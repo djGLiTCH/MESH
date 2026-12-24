@@ -27,7 +27,7 @@ profiles, panel layouts, effects, lighting animations and combos.
 2. Attach the file MESH saves to the **Data Submission** form, which MESH opens for you.
 3. Agree to the [MESH Contributor and Data Terms](CONTRIBUTOR-TERMS.md) on the form, and send it.
 
-The user manual's [Sharing what you make](docs/MESH-USER-MANUAL.md#293-sharing-what-you-make) section has
+The user manual's [Sharing what you make](https://github.com/djGLiTCH/MESH/wiki/Updates-storage-and-platforms#sharing-what-you-make) section has
 each step in full.
 
 **What you agree to.** You keep the copyright in what you share, and the terms give the MESH developer a

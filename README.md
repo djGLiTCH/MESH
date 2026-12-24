@@ -3,6 +3,7 @@
 [![Licence: MESH End-User Licence](https://img.shields.io/badge/Licence-MESH_End--User_Licence-2F9BFF.svg?labelColor=16181E)](LICENSE.md)
 [![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20Linux-9A5CFF.svg?labelColor=16181E)](#what-it-runs-on)
 [![Built with](https://img.shields.io/badge/Built%20with-.NET%2010%20%2F%20Avalonia-512BD4.svg?labelColor=16181E&logo=dotnet&logoColor=white)](https://avaloniaui.net)
+[![Wiki](https://img.shields.io/badge/Wiki-Read_the_Manual-27AE60.svg?labelColor=16181E&logo=github&logoColor=white)](https://github.com/djGLiTCH/MESH/wiki)
 [![Discord](https://img.shields.io/badge/Discord-Join_the_Server-5865F2.svg?labelColor=16181E&logo=discord&logoColor=white)](https://discord.gg/eXpTvEVh8F)
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/D8V5271HKL)
@@ -13,6 +14,11 @@
     <img src="imgs/banners/MESH_Banner_Dark.png" alt="MESH (Modern Emulator State Hub)" width="1408">
   </picture>
 </p>
+
+If you are new to MESH, or would like to know how something works, please visit the
+**[MESH wiki](https://github.com/djGLiTCH/MESH/wiki)**. It is the full user manual, and it explains every
+page and setting in MESH. [Quick Setup](https://github.com/djGLiTCH/MESH/wiki/Quick-Setup) is the best place
+to start, as it takes you from a download to a working game in a few steps.
 
 MESH (Modern Emulator State Hub) makes your arcade cabinet react to the games you play. As a game
 runs, MESH reads what happens in it, such as a shot fired, a hit taken or a credit added. It turns
@@ -45,14 +51,14 @@ and Pixelcade, which need their own software running too.
 | **Marquees** | Pixelcade marquees, with their Pulse lighting |
 
 The user manual says what MESH can do with each
-[lightgun](docs/MESH-USER-MANUAL.md#141-devices) and each [LED
-controller](docs/MESH-USER-MANUAL.md#16-led-controllers).
+[lightgun](https://github.com/djGLiTCH/MESH/wiki/The-Peripherals-tab#devices) and each [LED
+controller](https://github.com/djGLiTCH/MESH/wiki/LED-Controllers).
 
 ## What MESH knows about your games
 
 **Recoil and ammo.** More than 230 lightgun games give MESH their recoil, and more than 120 give
 their ammo. They run in MAME, TeknoParrot, U-Shoot, DemulShooter, Dolphin, DuckStation, PCSX2 and
-others. [Outputs by Emulator](docs/MESH-USER-MANUAL.md#4-outputs-by-emulator) lists what each game
+others. [Outputs by Emulator](https://github.com/djGLiTCH/MESH/wiki/Outputs-by-Emulator) lists what each game
 gives, racing games included.
 
 **Real panel colours.** MESH lights your buttons, joysticks, trackballs and other controls in the
@@ -60,12 +66,12 @@ colours of the game's own panel, for more than 1,750 MAME games and their clones
 in U-Shoot and DemulShooter.
 
 **Real control names.** MESH knows what each control does in about 1,200 MAME games and their clones,
-such as Jump or Fire. The [Panel View](docs/MESH-USER-MANUAL.md#panel-view) shows the names over the
+such as Jump or Fire. The [Panel View](https://github.com/djGLiTCH/MESH/wiki/The-Settings-tab#panel-view) shows the names over the
 game, on a picture of your own panel. It works whether or not your controls have lights.
 
 **The game you pick.** Frontends such as LaunchBox, BigBox, RetroFE, HyperSpin, Batocera, ES-DE,
 RetroBat and Attract-Mode tell MESH the game you pick, once you have [set yours
-up](docs/MESH-USER-MANUAL.md#274-setting-up-your-frontend).
+up](https://github.com/djGLiTCH/MESH/wiki/The-command-line#setting-up-your-frontend).
 
 ## MESH and hooker programs
 
@@ -84,7 +90,7 @@ Hook Of The Reaper reads only part of the MAMEhooker INI format, so MESH gives i
 instead.
 
 Please back up the hooker program's folder first, as MESH writes its files there. [Working with external
-hooker programs](docs/MESH-USER-MANUAL.md#26-working-with-external-hooker-programs) says how to share your
+hooker programs](https://github.com/djGLiTCH/MESH/wiki/Working-with-external-hooker-programs) says how to share your
 devices between the two.
 
 The [Hooker Program Compatibility Matrix](docs/HOOKER-COMPATIBILITY-MATRIX.md) lists what each program
@@ -115,7 +121,7 @@ Each has a portable bundle too, with `-portable` in its name. It is everything i
 Plugin's downloads, so a cabinet can be set up with no internet connection.
 
 macOS and Windows on Arm have no build yet, and the [Roadmap](docs/ROADMAP.md) says what is planned. The
-user manual's [Platforms](docs/MESH-USER-MANUAL.md#295-platforms) section has what a Linux PC needs.
+user manual's [Platforms](https://github.com/djGLiTCH/MESH/wiki/Updates-storage-and-platforms#platforms) section has what a Linux PC needs.
 
 MESH updates itself, once you say yes to a new version. Help > About names the build you have.
 
@@ -127,21 +133,24 @@ MESH updates itself, once you say yes to a new version. Help > About names the b
    frontend, with the recommended answers already picked.
 3. Launch a supported game, and your cabinet reacts.
 
-[Quick Setup](docs/MESH-USER-MANUAL.md#1-quick-setup), at the start of the user manual, takes you
-through each step.
+If you would like help along the way, please visit [Quick Setup](https://github.com/djGLiTCH/MESH/wiki/Quick-Setup)
+on the MESH wiki, which takes you through each step.
 
 **For MAME games,** please use standalone MAME, best with the MSOP Plugin. Recoil, rumble and lights that
 react as you play need the game's outputs, and RetroArch's cores send none, except for the Flycast core.
 
 ## The documents
 
-Every download carries these as PDFs with light or dark pages. You open them from Help > Manuals.
+You can read the User Manual, Basic Mode and Command Line on the [MESH wiki](https://github.com/djGLiTCH/MESH/wiki).
+Every download also comes with all five documents as PDFs, with light or dark pages, and with the User
+Manual as web pages, so that you can read them without an internet connection. To open them, please go to
+Help > Manuals.
 
 | Document | What it has |
 | :-- | :-- |
-| **[User Manual](docs/MESH-USER-MANUAL.md)** | Every page and setting in MESH, starting with Quick Setup |
-| **[Basic Mode](docs/BASIC-MODE.md)** | Which controls Basic mode hides on each page |
-| **[Command Line](docs/COMMAND-LINE.md)** | Everything MESH can do from a script, a frontend or a terminal, headless runs on Batocera included |
+| **[User Manual](https://github.com/djGLiTCH/MESH/wiki)** | Every page and setting in MESH, starting with Quick Setup |
+| **[Basic Mode](https://github.com/djGLiTCH/MESH/wiki/Appendix-A-Basic-and-Advanced-quick-reference)** | Which controls Basic mode hides on each page |
+| **[Command Line](https://github.com/djGLiTCH/MESH/wiki/The-command-line)** | Everything MESH can do from a script, a frontend or a terminal, headless runs on Batocera included |
 | **[Hooker Program Compatibility Matrix](docs/HOOKER-COMPATIBILITY-MATRIX.md)** | The commands an INI file can hold, and which hooker programs run them |
 | **[Roadmap](docs/ROADMAP.md)** | What is planned for MESH after v1.0.0 |
 
@@ -203,7 +212,7 @@ lights a game right on every cabinet that plays it.
 2. Attach the file to the form, agree to the terms on it and send it. You need a free GitHub account.
 
 MESH sends nothing by itself, and every submission is reviewed before it joins the official data. The
-user manual's [Sharing what you make](docs/MESH-USER-MANUAL.md#293-sharing-what-you-make) section has
+user manual's [Sharing what you make](https://github.com/djGLiTCH/MESH/wiki/Updates-storage-and-platforms#sharing-what-you-make) section has
 each step in full.
 
 ---
@@ -284,7 +293,7 @@ With a key, Add Supporter Key reads Change Supporter Key and swaps in a newer ke
 
 A key MESH cannot accept says why, such as one changed since it was made, one withdrawn or one made for another version of MESH, with what to do.
 
-The [Supporter Edition](docs/MESH-USER-MANUAL.md#24-the-supporter-edition) page of the user manual says the same.
+The [Supporter Edition](https://github.com/djGLiTCH/MESH/wiki/The-Supporter-Edition) page of the user manual says the same.
 
 ---
 
