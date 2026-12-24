@@ -1,0 +1,30 @@
+{
+  "Outputs": {
+    "GunRecoil_P1": "P1_Recoil",
+    "P1_Ammo": "P1_Ammo",
+    "P1_Life": "P1_Life",
+    "P1_Damage": "P1_Damage",
+    "GunRecoil_P2": "P2_Recoil",
+    "P2_Ammo": "P2_Ammo",
+    "P2_Life": "P2_Life",
+    "P2_Damage": "P2_Damage",
+    "lamp0": "false",
+    "lamp1": "false",
+    "lamp2": "false",
+    "lamp3": "false",
+    "lamp4": "P2_LED_Start",
+    "lamp5": "false",
+    "lamp6": "false",
+    "lamp7": "P1_LED_Start"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "",
+    "Player_Seats": "",
+    "Gauge_Max": "Life=300",
+    "Gun_Off_Screen": ""
+  }
+}

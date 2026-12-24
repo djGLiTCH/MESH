@@ -1,0 +1,33 @@
+{
+    "Id": "fighter-rows",
+    "Name": "Fighter Rows (sticks)",
+    "Counts": {
+        "8": {
+            "Top": [1, 2, 3, 4],
+            "Bottom": [5, 6, 7, 8],
+            "Points": {
+                "BUTTON1": [2, 4],
+                "BUTTON2": [11, 0],
+                "BUTTON3": [21, 0],
+                "BUTTON4": [31, 0],
+                "BUTTON5": [0, 14],
+                "BUTTON6": [9, 11],
+                "BUTTON7": [19, 11],
+                "BUTTON8": [29, 11]
+            }
+        },
+        "7": {
+            "Top": [1, 2, 3, 4],
+            "Bottom": [5, 6, 7],
+            "Points": {
+                "BUTTON1": [2, 4],
+                "BUTTON2": [11, 0],
+                "BUTTON3": [21, 0],
+                "BUTTON4": [31, 0],
+                "BUTTON5": [0, 14],
+                "BUTTON6": [9, 11],
+                "BUTTON7": [19, 11]
+            }
+        }
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "_meta": {
+        "Source": "GameTDB's wiitdb.txt",
+        "Generated": "2026-11-11",
+        "Tool": "tools/game-titles-compiler",
+        "Rule": "A game's title, the name a game list shows in place of its rom, for every game MESH holds for this system that the source names."
+    }
+}

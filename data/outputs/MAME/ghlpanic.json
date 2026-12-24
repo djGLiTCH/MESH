@@ -1,0 +1,18 @@
+{
+  "Outputs": {
+    "P1_Start_lamp": "P1_LED_Start",
+    "P2_Start_lamp": "P2_LED_Start",
+    "Player1_Gun_Recoil": "P1_Recoil",
+    "Player2_Gun_Recoil": "P2_Recoil"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Lightguns",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

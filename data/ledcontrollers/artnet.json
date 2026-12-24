@@ -1,0 +1,26 @@
+{
+    "Metadata": {
+        "Device_Type": "LEDController",
+        "Manufacturer": "Art-Net",
+        "Model": "DMX Node (any manufacturer)",
+        "Short_Name": "Art-Net",
+        "Description": "Any Art-Net DMX node or interface: gateways, DMX decoders driving LED bars, strips and dimmers, and firmwares such as WLED in Art-Net receive mode. The profile streams ArtDMX over UDP to one universe per controller entry, with DMX channels 1-512 mapped to named lights, an RGB fixture as three channels and a dimmer or relay as one.",
+        "Profile_Status": "Experimental"
+    },
+    "Controller": {
+        "Protocol": "ArtNet",
+        "Recommended_Max_Send_Rate_Hz": 44,
+        "Connections": [ "Network" ],
+        "Keeps_Own_Lighting": null,
+        "Transition_Added_ms": null,
+        "Channel_Style": "Pins",
+        "Channels": 512,
+        "Brightness_Levels": 256,
+        "Supports_Colour": true,
+        "Default_Port": 6454,
+        "Pin_Layout": {
+            "Banks": 32,
+            "Pins_Per_Bank": 16
+        }
+    }
+}

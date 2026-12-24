@@ -1,0 +1,13 @@
+{
+  "Name": "Laser Grid (Reverse)",
+  "Description": "Laser Grid mirrored: the scan runs the opposite way, collapsing from cyan-white back through magenta and violet into darkness. Shutdown half of the Laser Grid pair.",
+  "Positional": true,
+  "Default_Period_ms": 4500,
+  "Stops": [
+    { "At": 0.0,  "Colour": "#B8F5FF" },
+    { "At": 0.25, "Colour": "#00E5FF" },
+    { "At": 0.5,  "Colour": "#FF00C8" },
+    { "At": 0.75, "Colour": "#6A00FF" },
+    { "At": 1.0,  "Colour": "#05001A" }
+  ]
+}

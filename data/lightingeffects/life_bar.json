@@ -1,0 +1,15 @@
+{
+    "Metadata": {
+        "Name": "Life Bar (Fill + Gradient)",
+        "Description": "The player's lives/health as a bar: a proportion of the light's pixels/channels lit (Style Partial), shifting from green when healthy to red when nearly dead. It is off until the player has had some life."
+    },
+    "Stack": [
+        {
+            "Event": "LED_Life",
+            "Colour": "#00FF00",
+            "Min_Colour": "#FF0000",
+            "Max_Value": "Auto",
+            "Style": "Partial"
+        }
+    ]
+}

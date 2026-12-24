@@ -1,0 +1,23 @@
+{
+  "Outputs": {
+    "cpuled0": "false",
+    "cpuled1": "false",
+    "cpuled2": "false",
+    "cpuled3": "false",
+    "cpuled4": "false",
+    "cpuled5": "false",
+    "cpuled6": "false",
+    "cpuled7": "false",
+    "mcuout1": "P1_Recoil"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Lightguns",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

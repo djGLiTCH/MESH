@@ -1,0 +1,16 @@
+{
+    "Id": "grid-2x2",
+    "Name": "2 x 2 Square (Tekken)",
+    "Counts": {
+        "4": {
+            "Top": [
+                1,
+                2
+            ],
+            "Bottom": [
+                3,
+                4
+            ]
+        }
+    }
+}

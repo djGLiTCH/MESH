@@ -1,0 +1,80 @@
+{
+    "_comment": "MESH's key lists, which MESH Keys writes whole. WithdrawnSupporters and WithdrawnCommercial are the key numbers MESH no longer accepts, C3 written as 3. WithdrawnSigners holds the fingerprints of signing keys withdrawn. SupportersList is the list Help > About thanks, in the order shown, each line with its tier, None where there is no tier, the Original Crew and Supplier marks, and for a supplier the brand and https website. It never holds an email, a payment or a key.",
+    "WithdrawnSupporters": [],
+    "WithdrawnCommercial": [],
+    "WithdrawnSigners": [],
+    "SupportersList": [
+        {
+            "Name": "Anonymous",
+            "Tier": "Diamond",
+            "Crew": true,
+            "Supplier": false
+        },
+        {
+            "Name": "Cineaste",
+            "Tier": "Gold",
+            "Crew": true,
+            "Supplier": false
+        },
+        {
+            "Name": "DJ GLiTCH",
+            "Tier": "None",
+            "Crew": true,
+            "Supplier": false
+        },
+        {
+            "Name": "Muggins",
+            "Tier": "None",
+            "Crew": true,
+            "Supplier": false
+        },
+        {
+            "Name": "Hexxed",
+            "Tier": "None",
+            "Crew": true,
+            "Supplier": false
+        },
+        {
+            "Name": "Endprodukt",
+            "Tier": "None",
+            "Crew": true,
+            "Supplier": false
+        },
+        {
+            "Name": "magicray1028",
+            "Tier": "None",
+            "Crew": true,
+            "Supplier": true,
+            "Brand": "RPEG Electronics",
+            "Website": "https://www.rpegelectronics.com/"
+        },
+        {
+            "Name": "gStAv",
+            "Tier": "None",
+            "Crew": true,
+            "Supplier": false
+        },
+        {
+            "Name": "JoeViking245",
+            "Tier": "None",
+            "Crew": true,
+            "Supplier": false
+        },
+        {
+            "Name": "Andy",
+            "Tier": "None",
+            "Crew": false,
+            "Supplier": true,
+            "Brand": "Sinden",
+            "Website": "https://www.sindenlightgun.com"
+        },
+        {
+            "Name": "alinke",
+            "Tier": "None",
+            "Crew": false,
+            "Supplier": true,
+            "Brand": "Pixelcade",
+            "Website": "https://www.pixelcade.org/"
+        }
+    ]
+}

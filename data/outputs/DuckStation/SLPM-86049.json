@@ -1,0 +1,16 @@
+{
+  "Outputs": {
+    "TriggerPress_P1": "P1_Recoil",
+    "TriggerPress_P2": "P2_Recoil"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Lightguns",
+    "Player_Seats": "P1=P2, P2=P1",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

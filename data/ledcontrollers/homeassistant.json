@@ -1,0 +1,23 @@
+{
+    "Metadata": {
+        "Device_Type": "LEDController",
+        "Manufacturer": "Home Assistant",
+        "Model": "Light Entities (Zigbee / Matter / Wi-Fi)",
+        "Short_Name": "Home Assistant",
+        "Description": "Lights that already live in a local Home Assistant instance, whatever their radio. Zigbee, Matter and Wi-Fi bulbs all work through the one connection. The profile relays each colour change as a service call paced to a few per second per light, which suits ambient lights rather than fast gauges, and can restore every light's pre-game state when the engine releases.",
+        "Profile_Status": "Experimental"
+    },
+    "Controller": {
+        "Protocol": "HomeAssistant",
+        "Recommended_Max_Send_Rate_Hz": 5,
+        "Connections": [
+            "Network"
+        ],
+        "Keeps_Own_Lighting": true,
+        "Transition_Added_ms": 0,
+        "Channel_Style": "Entities",
+        "Supports_Colour": true,
+        "Default_Port": 8123,
+        "Min_Light_Interval_ms": 150
+    }
+}

@@ -1,0 +1,25 @@
+{
+  "Outputs": {
+    "Credits": "Global_Credits",
+    "LmpLeft": "false",
+    "LmpRight": "false",
+    "P1_CtmRecoil": "P1_Recoil",
+    "P1_LmpCard_G": "false",
+    "P1_LmpCard_R": "false",
+    "P1_LmpStart": "P1_LED_Start",
+    "P2_CtmRecoil": "P2_Recoil",
+    "P2_LmpCard_G": "false",
+    "P2_LmpCard_R": "false",
+    "P2_LmpStart": "P2_LED_Start"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Lightguns",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

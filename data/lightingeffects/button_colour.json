@@ -1,0 +1,15 @@
+{
+    "Metadata": {
+        "Name": "Button Colour",
+        "Description": "Lights in the colour the game gives the player's button colour lamp, made from its red, green and blue outputs, the fields ButtonMixR, ButtonMixG and ButtonMixB. Max Value is 1, so a channel reads full at any value above 0, whether the game sends it as on and off or as a brightness. All three at 0 paint the light black. With Channel Mix at Zero Shows Fallback Colours switched on under Lighting > Settings, the step stands aside at 0 instead, and as this effect has no step beneath it, MESH stops holding the light, so it goes dark or another program sharing the device can light it."
+    },
+    "Stack": [
+        {
+            "Event": "LED_ChannelMix",
+            "Max_Value": 1,
+            "Red_Field": "ButtonMixR",
+            "Green_Field": "ButtonMixG",
+            "Blue_Field": "ButtonMixB"
+        }
+    ]
+}

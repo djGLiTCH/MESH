@@ -1,0 +1,10 @@
+{
+  "Format_Version": 4,
+  "Players": [
+    {
+      "Player": 1, "Port": 1,
+      "Trigger": { "Mode": "Press_Window", "Window_ms": 100, "Consumed_By_Shot": true },
+      "While": [ { "Read": "Direct", "Width_bits": 8, "Address": "0x8036040D", "Equals": "0x9" } ]
+    }
+  ]
+}

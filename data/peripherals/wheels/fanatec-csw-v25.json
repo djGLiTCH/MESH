@@ -1,0 +1,77 @@
+{
+    "Metadata": {
+        "Device_Type": "Wheel",
+        "Manufacturer": "Fanatec",
+        "Model": "ClubSport Wheel Base V2.5",
+        "Profile_Variant": "",
+        "SDL_Name_Match": "ClubSport",
+        "Description": "The Fanatec ClubSport Wheel Base V2.5, and the V2, which reports the same name. The base must be in PC mode with a rim attached for force feedback to reach it. The profile drives constant force and spring centring through SDL with a conservative force ceiling for a strong belt-driven base, and a minimum-force floor to lift small forces out of the mechanical dead band.",
+        "Profile_Status": "Experimental"
+    },
+    "Safety": {
+        "Max_Force_Percent": 40,
+        "Min_Force_Percent": 8,
+        "Watchdog_Timeout_ms": 1500
+    },
+    "FFB_Outputs": {
+        "FFB_Constant": {
+            "Effect": "Constant",
+            "Scale": "Signed255"
+        },
+        "FFB_Spring": {
+            "Effect": "Spring",
+            "Scale": "Unsigned255",
+            "Strength": 0.6
+        },
+        "FFB_Damper": {
+            "Effect": "Damper",
+            "Scale": "Unsigned255",
+            "Strength": 0.6
+        },
+        "FFB_Friction": {
+            "Effect": "Friction",
+            "Scale": "Unsigned255",
+            "Strength": 0.6
+        },
+        "FFB_Sine": {
+            "Effect": "Sine",
+            "Scale": "Unsigned255",
+            "Duration_ms": 150
+        },
+        "FFB_Rumble": {
+            "Effect": "Rumble",
+            "Scale": "Unsigned255",
+            "Continuous": true
+        },
+        "Rumble": {
+            "Effect": "Rumble",
+            "Scale": "Unit",
+            "Duration_ms": 1000
+        },
+        "FFB_Collision": {
+            "Effect": "Sine",
+            "Scale": "Unsigned255",
+            "Duration_ms": 200
+        },
+        "FFB_GearChange": {
+            "Effect": "Sine",
+            "Scale": "Unsigned255",
+            "Duration_ms": 80
+        },
+        "FFB_SurfaceRumble": {
+            "Effect": "Rumble",
+            "Scale": "Unsigned255",
+            "Continuous": true
+        },
+        "FFB_TyreSlip": {
+            "Effect": "Rumble",
+            "Scale": "Unsigned255",
+            "Continuous": true
+        },
+        "FFB_EngineRumble": {
+            "Effect": "Rumble",
+            "Scale": "Unsigned255",
+            "Continuous": true
+        }
+    }
+}

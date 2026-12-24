@@ -1,0 +1,33 @@
+{
+    "_meta": {
+        "Source": "PCSX2's GameIndex.yaml, and the compiler's own titles of PCSX2x6's arcade games and Capcom's GunCon 2 bundle",
+        "Generated": "2026-10-25",
+        "Tool": "tools/game-titles-compiler",
+        "Rule": "A game's title, the name a game list shows in place of its rom, for every game MESH holds for this system that the source names."
+    },
+    "CPCS-01002": "Gun Survivor 3 - Dino Crisis [with GunCon 2]",
+    "NM00003": "Vampire Night",
+    "NM00012": "Time Crisis 3",
+    "NM00021": "Cobra The Arcade",
+    "NM00032": "Time Crisis 4",
+    "SCES-50300": "Time Crisis 2",
+    "SCES-51844": "Time Crisis 3",
+    "SLES-50650": "Resident Evil Gun Survivor 2 - Code Veronica",
+    "SLES-50930": "Dino Stalker",
+    "SLES-51095": "Dino Stalker",
+    "SLES-51229": "Virtua Cop - Elite Edition",
+    "SLES-51289": "Gunfighter 2 - Legend of Jesse James",
+    "SLES-51617": "Starsky & Hutch",
+    "SLES-52620": "Guncom 2",
+    "SLPM-65139": "Gun Survivor 3 - Dino Crisis",
+    "SLPS-25165": "Gunvari Collection + Time Crisis with Guncon2",
+    "SLUS-20219": "Time Crisis II",
+    "SLUS-20221": "Vampire Night",
+    "SLUS-20389": "Endgame",
+    "SLUS-20485": "Dino Stalker",
+    "SLUS-20492": "Ninja Assault",
+    "SLUS-20619": "Starsky & Hutch",
+    "SLUS-20645": "Time Crisis 3 [with Guncon]",
+    "SLUS-20669": "Resident Evil - Dead Aim",
+    "SLUS-20927": "Time Crisis - Crisis Zone"
+}

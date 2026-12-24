@@ -1,0 +1,16 @@
+{
+  "Name": "Coin-Up Chase (Reverse)",
+  "Description": "Coin-Up Chase mirrored: the gold sparks run the opposite way and the marquee glow dims out to near-black - the coin returned. Built as the shutdown half of the Coin-Up pair.",
+  "Positional": true,
+  "Default_Period_ms": 3500,
+  "Stops": [
+    { "At": 0.0,  "Colour": "#FFD700" },
+    { "At": 0.2,  "Colour": "#201000" },
+    { "At": 0.32, "Colour": "#FFE066" },
+    { "At": 0.42, "Colour": "#FF9F00" },
+    { "At": 0.62, "Colour": "#201000" },
+    { "At": 0.72, "Colour": "#FFE066" },
+    { "At": 0.82, "Colour": "#FF9F00" },
+    { "At": 1.0,  "Colour": "#100800" }
+  ]
+}

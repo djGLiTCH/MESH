@@ -1,0 +1,133 @@
+{
+    "_default": {
+        "P1_COIN": "White",
+        "P1_START": "Blue",
+        "P1_LIGHTGUN": "Blue",
+        "P2_COIN": "White",
+        "P2_START": "Red",
+        "P2_LIGHTGUN": "Red",
+        "P3_COIN": "White",
+        "P3_START": "Green",
+        "P3_LIGHTGUN": "Green",
+        "P4_COIN": "White",
+        "P4_START": "Yellow",
+        "P4_LIGHTGUN": "Yellow"
+    },
+    "2spicy": {
+        "P1_COIN": "White",
+        "P1_START": "Blue",
+        "P1_LIGHTGUN": "Blue"
+    },
+    "bel": {
+        "P1_COIN": "White",
+        "P1_START": "Blue",
+        "P1_LIGHTGUN": "Blue",
+        "P2_COIN": "White",
+        "P2_START": "Magenta",
+        "P2_LIGHTGUN": "Magenta"
+    },
+    "gsevo": {
+        "P1_COIN": "White",
+        "P1_START": "Blue",
+        "P1_LIGHTGUN": "Blue",
+        "P2_COIN": "White",
+        "P2_START": "Magenta",
+        "P2_LIGHTGUN": "Magenta"
+    },
+    "gsoz": {
+        "P1_COIN": "White",
+        "P1_START": "Blue",
+        "P1_LIGHTGUN": "Blue",
+        "P2_COIN": "White",
+        "P2_START": "Magenta",
+        "P2_LIGHTGUN": "Magenta"
+    },
+    "gsquad": {
+        "P1_COIN": "White",
+        "P1_START": "Blue",
+        "P1_LIGHTGUN": "Blue",
+        "P2_COIN": "White",
+        "P2_START": "Magenta",
+        "P2_LIGHTGUN": "Magenta"
+    },
+    "hotd": {
+        "P1_COIN": "White",
+        "P1_START": "Blue",
+        "P1_LIGHTGUN": "Blue",
+        "P2_COIN": "White",
+        "P2_START": "Magenta",
+        "P2_LIGHTGUN": "Magenta"
+    },
+    "hotd2": {
+        "P1_COIN": "White",
+        "P1_START": "Blue",
+        "P1_LIGHTGUN": "Blue",
+        "P2_COIN": "White",
+        "P2_START": "Magenta",
+        "P2_LIGHTGUN": "Magenta"
+    },
+    "hotd4": {
+        "P1_COIN": "White",
+        "P1_START": "Blue",
+        "P1_LIGHTGUN": "Blue",
+        "P2_COIN": "White",
+        "P2_START": "Magenta",
+        "P2_LIGHTGUN": "Magenta"
+    },
+    "hotd4sp": {
+        "P1_COIN": "White",
+        "P1_START": "Blue",
+        "P1_LIGHTGUN": "Blue",
+        "P2_COIN": "White",
+        "P2_START": "Magenta",
+        "P2_LIGHTGUN": "Magenta"
+    },
+    "hotdex": {
+        "P1_COIN": "White",
+        "P1_START": "Blue",
+        "P1_LIGHTGUN": "Blue",
+        "P2_COIN": "White",
+        "P2_START": "Magenta",
+        "P2_LIGHTGUN": "Magenta"
+    },
+    "lgi": {
+        "P1_COIN": "White",
+        "P1_START": "Blue",
+        "P1_LIGHTGUN": "Blue",
+        "P2_COIN": "White",
+        "P2_START": "Magenta",
+        "P2_LIGHTGUN": "Magenta"
+    },
+    "lgj": {
+        "P1_COIN": "White",
+        "P1_START": "Blue",
+        "P1_LIGHTGUN": "Blue",
+        "P2_COIN": "White",
+        "P2_START": "Magenta",
+        "P2_LIGHTGUN": "Magenta"
+    },
+    "vcop": {
+        "P1_COIN": "White",
+        "P1_START": "Blue",
+        "P1_LIGHTGUN": "Blue",
+        "P2_COIN": "White",
+        "P2_START": "Magenta",
+        "P2_LIGHTGUN": "Magenta"
+    },
+    "vcop2": {
+        "P1_COIN": "White",
+        "P1_START": "Blue",
+        "P1_LIGHTGUN": "Blue",
+        "P2_COIN": "White",
+        "P2_START": "Magenta",
+        "P2_LIGHTGUN": "Magenta"
+    },
+    "vcop3": {
+        "P1_COIN": "White",
+        "P1_START": "Blue",
+        "P1_LIGHTGUN": "Blue",
+        "P2_COIN": "White",
+        "P2_START": "Magenta",
+        "P2_LIGHTGUN": "Magenta"
+    }
+}

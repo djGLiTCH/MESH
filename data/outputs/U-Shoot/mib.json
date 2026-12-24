@@ -1,0 +1,24 @@
+{
+  "Outputs": {
+    "P1_LmpGun": "false",
+    "P2_LmpGun": "false",
+    "P1_GunMotor": "P1_Rumble",
+    "P2_GunMotor": "P2_Rumble",
+    "P1_CtmRecoil": "P1_Recoil",
+    "P2_CtmRecoil": "P2_Recoil",
+    "P1_Damaged": "P1_Damage",
+    "P2_Damaged": "P2_Damage",
+    "Neuralizer": "Global_Rumble",
+    "Credits": "Global_Credits"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Lightguns",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

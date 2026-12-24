@@ -1,0 +1,33 @@
+{
+  "Outputs": {
+    "1pHolderLamp": "P1_LED_Holder",
+    "2pHolderLamp": "P2_LED_Holder",
+    "2pLampStart": "P2_LED_Start",
+    "Base0 Left": "P1_LED_Seat",
+    "Base0 Right": "P1_LED_Seat",
+    "Base1 Left": "P1_LED_Seat",
+    "Base1 Right": "P1_LED_Cabinet",
+    "Billboard Blue": "P1_LED_Billboard",
+    "Billboard Green": "P1_LED_Seat",
+    "BillboardLamp": "P1_LED_Billboard",
+    "Billboard Red": "P1_LED_Billboard",
+    "Billboard White": "P1_LED_Cabinet",
+    "LampGreen": "P1_LED_Cabinet",
+    "LampOnline": "P1_LED_Cabinet",
+    "LampRed": "P1_LED_Cabinet",
+    "LampStart": "P1_LED_Start",
+    "LampView1": "P1_LED_Holder",
+    "LampView2": "P2_LED_Holder",
+    "LampView3": "P1_LED_Cabinet"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

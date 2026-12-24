@@ -1,0 +1,102 @@
+{
+    "Metadata": {
+        "Device_Type": "Lightgun",
+        "Manufacturer": "GUN4IR",
+        "Model": "GUN4IR",
+        "Profile_Variant": "",
+        "Description": "The GUN4IR lightgun over its USB serial port at 9600 baud. The profile drives recoil, rumble and the LED with the gun's own S, E, F and M commands. Detect matches the USB IDs GUN4IR guns report, one per player. A gun on the driver package's Pro Micro IDs still matches through the alternates, without its player.",
+        "Profile_Status": "Experimental",
+        "Communication_Method": "Serial",
+        "Baud_Rate": 9600,
+        "Default_Network_Address": null,
+        "VID": "0x2341",
+        "PID_P1": "0x8046",
+        "PID_P2": "0x8047",
+        "PID_P3": "0x8048",
+        "PID_P4": "0x8049",
+        "USB_Id_Alternates": [
+            "0x2341:0x8042",
+            "0x2341:0x8043",
+            "0x2341:0x8044",
+            "0x2341:0x8045"
+        ],
+        "Includes_LED": true,
+        "Includes_Display": false,
+        "Default_Routing_Mode": "Basic",
+        "Recoil_Min_Interval_Note": "The manufacturer gives no figure. MESH spaces recoils 100 ms apart, so MESH alone decides which rapid recoils are skipped. Set the gun's own solenoid interval in its firmware no higher than 100 ms.",
+        "Recoil_Min_Interval_Verified": false,
+        "Recoil_Paced_By_Gun": true,
+        "Slide_Hold_Kind": "Rumble",
+        "Slide_Hold_Note": "No solenoid hold. The manufacturer keeps the solenoid in pulses for safety. MESH holds the rumble motor instead, until the reload or for 5 seconds."
+    },
+    "Default_Priorities": {
+        "LED": [],
+        "Display": []
+    },
+    "Controllable_Zones": {
+        "Gun Light": {
+            "Type": "LED",
+            "Default_Priority": [
+                "LED_Death",
+                "LED_Damage",
+                "LED_Reload"
+            ]
+        }
+    },
+    "Native_LED": {
+        "Zone_Name": "Gun Light",
+        "Set_Colour": "F2.1.<R>. F3.1.<G>. F4.1.<B>.",
+        "Off": "F2.0.0. F3.0.0. F4.0.0."
+    },
+    "Commands": {
+        "Connection_Open": "S6. F3.2.1. M1.2.",
+        "Connection_Close": "F2.2.1. E",
+        "Command_Interval_ms": 0,
+        "Keepalive_Command": false,
+        "Keepalive_Interval_ms": false,
+        "Recoil_Trigger": "F0.2.0.",
+        "Recoil_Value": "F0.%s%.",
+        "Recoil_Ammo_Ladder": false,
+        "Recoil_Min_Interval_ms": 100,
+        "Rumble_Trigger": "F1.2.0.",
+        "Damage_Trigger": "F1.2.0.",
+        "Death_Trigger": "F1.2.0.",
+        "Reload_Trigger": "F1.2.0.",
+        "Ammo_Value": false,
+        "Life_Value": "F1.2.0.",
+        "Slide_Hold": "F1.1.120.",
+        "Slide_Release": "F1.0.0.",
+        "Slide_Hold_Delay_ms": 150,
+        "Slide_Hold_Timeout_ms": 5000,
+        "LED_Auto": false,
+        "LED_Ammo": false,
+        "LED_Credits": false,
+        "LED_Damage": "F2.2.1.",
+        "LED_Death": "F2.2.3.",
+        "LED_Empty": "F2.1.255.",
+        "LED_Heal": "F3.2.1.",
+        "LED_Life": false,
+        "LED_Recoil": false,
+        "LED_Reload": "F4.2.1.",
+        "LED_Rumble": false,
+        "LED_Start": false,
+        "Display_Ammo": false,
+        "Display_Ammo_Init": false,
+        "Display_Credits": false,
+        "Display_DamageHit": false,
+        "Display_Life": false,
+        "Display_LifeLost": false,
+        "Display_Life_Init": false,
+        "Display_Other": false,
+        "Display_Other_Init": false,
+        "Display_RecoilShot": false,
+        "Aspect_Ratio_4_3": "M3.1.",
+        "Aspect_Ratio_16_9": "M3.0.",
+        "Input_Mode_Joystick": "M0.1.",
+        "Input_Mode_Keyboard_Mouse": "M0.0.",
+        "Offscreen_Button": "M1.2.",
+        "Offscreen_Normal_Shot": "M1.3.",
+        "Offscreen_Left_Corner": "M1.1.",
+        "Offscreen_Disable": "M1.0."
+    }
+}

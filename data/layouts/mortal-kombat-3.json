@@ -1,0 +1,7 @@
+{
+    "Id": "mortal-kombat-3",
+    "Name": "Mortal Kombat 3 / UMK3",
+    "Counts": {
+        "6": { "Top": [1, 2, 3], "Bottom": [4, 6, 5] }
+    }
+}

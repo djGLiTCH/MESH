@@ -1,0 +1,19 @@
+{
+  "Format_Version": 4,
+  "Players": [
+    {
+      "Player": 1, "Port": 1,
+      "Trigger": { "Mode": "Press_Window", "Window_ms": 100, "Consumed_By_Shot": true },
+      "While": [
+        { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x806B59A4", "Offset": "0x21D", "Equals": "0x0" }
+      ]
+    },
+    {
+      "Player": 2, "Port": 2,
+      "Trigger": { "Mode": "Press_Window", "Window_ms": 100, "Consumed_By_Shot": true },
+      "While": [
+        { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x806B59A4", "Offset": "0x225", "Equals": "0x0" }
+      ]
+    }
+  ]
+}

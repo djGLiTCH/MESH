@@ -1,0 +1,88 @@
+{
+    "Metadata": {
+        "Name": "Default Admin",
+        "Description": "The default for an Admin Control, such as Escape, Pause, Service or a coin door. Every event but a coin and a death plays its animation over a static white floor, so the button is easy to find even when nothing is happening. A coin going in is a gold sparkle across the lights, every light twinkling once on black. A death is two red rings out from the middle of each player's controls, on black too. A hit is two red pulses, and a rumble four purple pulses shaking across the lights. A shot is a muzzle flare out from the middle, cooling to amber and ember red. A reload is two blue bands in from the edges to the middle. The magazine going empty is three orange pulses, and a health pickup a green swell rising up the panel. A death, a hit, a shot, the magazine going empty and a reload also play Pixelcade's matching effect on the marquee. This is what such a colour or dimmable light already runs with no effect of its own. An on or off pin skips the white floor, so a wired lamp is never left energised."
+    },
+    "Stack": [
+        {
+            "Event": "LED_Credits",
+            "Colour": "#FFC000",
+            "Animation": "Sparkle",
+            "Length_ms": 1000,
+            "Density": 100,
+            "Spread": "Seats",
+            "Show_Background": false
+        },
+        {
+            "Event": "LED_Death",
+            "Animation": "Ripple",
+            "Length_ms": 900,
+            "Times": 2,
+            "Width": 40,
+            "Spread": "Seats",
+            "Show_Background": false,
+            "Pixelcade": "LcdEffect",
+            "Pixelcade_Effect": "generic_death"
+        },
+        {
+            "Event": "LED_Damage",
+            "Animation": "Pulses",
+            "Times": 2,
+            "On_ms": 60,
+            "Gap_ms": 60,
+            "Pixelcade": "LcdEffect",
+            "Pixelcade_Effect": "generic_hit"
+        },
+        {
+            "Event": "LED_Rumble",
+            "Animation": "Pulses",
+            "Times": 4,
+            "On_ms": 60,
+            "Gap_ms": 60,
+            "Spread": "Seats",
+            "Retrigger": "Finish"
+        },
+        {
+            "Event": "LED_EmptyMagazine",
+            "Animation": "Pulses",
+            "Times": 3,
+            "On_ms": 80,
+            "Gap_ms": 80,
+            "Pixelcade": "LcdEffect",
+            "Pixelcade_Effect": "generic_outofammo"
+        },
+        {
+            "Event": "LED_Recoil",
+            "Animation": "Flare",
+            "Colour_2": "#FFAA00",
+            "Colour_3": "#FF3000",
+            "Length_ms": 200,
+            "Spread": "Seats",
+            "Direction": "FromMiddle",
+            "Retrigger": "Overlap",
+            "Pixelcade": "LcdEffect",
+            "Pixelcade_Effect": "generic_shot"
+        },
+        {
+            "Event": "LED_Reload",
+            "Animation": "Sweep",
+            "Length_ms": 350,
+            "Times": 2,
+            "Spread": "Seats",
+            "Direction": "ToMiddle",
+            "Pixelcade": "LcdEffect",
+            "Pixelcade_Effect": "generic_reload"
+        },
+        {
+            "Event": "LED_Heal",
+            "Animation": "Glow",
+            "Length_ms": 1000,
+            "Spread": "Seats",
+            "Direction": "BottomToTop"
+        },
+        {
+            "Event": "LED_Standby",
+            "Colour": "#FFFFFF"
+        }
+    ]
+}

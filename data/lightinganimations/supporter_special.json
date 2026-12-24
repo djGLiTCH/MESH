@@ -1,0 +1,31 @@
+{
+  "Name": "Supporter Special",
+  "Description": "A light show kept for those who support MESH.",
+  "Supporter": true,
+  "Positional": true,
+  "Default_Period_ms": 10000,
+  "Outside_Colour": "#000000",
+  "Stops": [
+    { "At": 0.0,  "Colour": "#000000" },
+    { "At": 0.06, "Colour": "#3A2400" },
+    { "At": 0.12, "Colour": "#C98404" },
+    { "At": 0.18, "Colour": "#FFC928" },
+    { "At": 0.22, "Colour": "#FFF1A6" },
+    { "At": 0.24, "Colour": "#FFFFFF" },
+    { "At": 0.26, "Colour": "#FFF1A6" },
+    { "At": 0.32, "Colour": "#FF3D3D" },
+    { "At": 0.38, "Colour": "#FF9A1F" },
+    { "At": 0.44, "Colour": "#FFD21F" },
+    { "At": 0.5,  "Colour": "#33D16A" },
+    { "At": 0.56, "Colour": "#2F9BFF" },
+    { "At": 0.62, "Colour": "#9A5CFF" },
+    { "At": 0.68, "Colour": "#FF3D3D" },
+    { "At": 0.74, "Colour": "#FFC928" },
+    { "At": 0.78, "Colour": "#FFFFFF" },
+    { "At": 0.8,  "Colour": "#FFC928" },
+    { "At": 0.84, "Colour": "#FFFFFF" },
+    { "At": 0.86, "Colour": "#FFC928" },
+    { "At": 0.92, "Colour": "#DC8F06" },
+    { "At": 1.0,  "Colour": "#000000" }
+  ]
+}

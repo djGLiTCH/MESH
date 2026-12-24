@@ -1,0 +1,561 @@
+{
+    "_default": {
+        "P1_JOYSTICK": "White",
+        "P1_DIAL": "White",
+        "P1_TRACKBALL": "White",
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Yellow",
+        "P1_BUTTON3": "Violet",
+        "P1_BUTTON4": "Green",
+        "P1_BUTTON5": "Red",
+        "P1_BUTTON6": "Orange",
+        "P1_BUTTON7": "Cyan",
+        "P1_BUTTON8": "Magenta",
+        "P1_START": "Green",
+        "P1_COIN": "Yellow",
+        "P2_JOYSTICK": "White",
+        "P2_DIAL": "White",
+        "P2_TRACKBALL": "White",
+        "P2_BUTTON1": "Blue",
+        "P2_BUTTON2": "Yellow",
+        "P2_BUTTON3": "Violet",
+        "P2_BUTTON4": "Green",
+        "P2_BUTTON5": "Red",
+        "P2_BUTTON6": "Orange",
+        "P2_BUTTON7": "Cyan",
+        "P2_BUTTON8": "Magenta",
+        "P2_START": "Green",
+        "P2_COIN": "Yellow",
+        "P3_JOYSTICK": "White",
+        "P3_DIAL": "White",
+        "P3_TRACKBALL": "White",
+        "P3_BUTTON1": "Blue",
+        "P3_BUTTON2": "Yellow",
+        "P3_BUTTON3": "Violet",
+        "P3_BUTTON4": "Green",
+        "P3_BUTTON5": "Red",
+        "P3_BUTTON6": "Orange",
+        "P3_BUTTON7": "Cyan",
+        "P3_BUTTON8": "Magenta",
+        "P3_START": "Green",
+        "P3_COIN": "Yellow",
+        "P4_JOYSTICK": "White",
+        "P4_DIAL": "White",
+        "P4_TRACKBALL": "White",
+        "P4_BUTTON1": "Blue",
+        "P4_BUTTON2": "Yellow",
+        "P4_BUTTON3": "Violet",
+        "P4_BUTTON4": "Green",
+        "P4_BUTTON5": "Red",
+        "P4_BUTTON6": "Orange",
+        "P4_BUTTON7": "Cyan",
+        "P4_BUTTON8": "Magenta",
+        "P4_START": "Green",
+        "P4_COIN": "Yellow"
+    },
+    "99_Vidas": {
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Lime",
+        "P1_BUTTON3": "Orange",
+        "P1_BUTTON4": "Red",
+        "P1_BUTTON5": "Blue",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Lime",
+        "P2_BUTTON3": "Orange",
+        "P2_BUTTON4": "Red",
+        "P2_BUTTON5": "Blue"
+    },
+    "Baki_Hanma:_Blood_Arena": {
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_BUTTON3": "Orange",
+        "P1_BUTTON4": "Green",
+        "P1_BUTTON5": "Green",
+        "P1_BUTTON6": "Orange"
+    },
+    "Blade_Arcus_from_Shining": {
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Red",
+        "P1_BUTTON3": "Lime",
+        "P1_BUTTON4": "Orange",
+        "P2_BUTTON1": "Blue",
+        "P2_BUTTON2": "Red",
+        "P2_BUTTON3": "Lime",
+        "P2_BUTTON4": "Orange"
+    },
+    "Bot_Vice": {
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON4": "Red",
+        "P1_BUTTON7": "Green"
+    },
+    "Broforce": {
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Blue",
+        "P1_BUTTON3": "Yellow",
+        "P1_BUTTON4": "Lime",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Blue",
+        "P2_BUTTON3": "Yellow",
+        "P2_BUTTON4": "Lime"
+    },
+    "Bullet_Soul_Infinite_Burst": {
+        "P1_BUTTON1": "Lime",
+        "P1_BUTTON2": "Red",
+        "P2_BUTTON1": "Lime",
+        "P2_BUTTON2": "Red"
+    },
+    "Cuphead": {
+        "P1_BUTTON1": "Lime",
+        "P1_BUTTON2": "Lime",
+        "P1_BUTTON3": "Red",
+        "P1_BUTTON4": "Red",
+        "P1_BUTTON5": "Magenta",
+        "P1_BUTTON6": "White",
+        "P2_BUTTON1": "Lime",
+        "P2_BUTTON2": "Lime",
+        "P2_BUTTON3": "Red",
+        "P2_BUTTON4": "Red",
+        "P2_BUTTON5": "Magenta",
+        "P2_BUTTON6": "White"
+    },
+    "Danmaku_Unlimited_3": {
+        "P1_BUTTON1": "Violet",
+        "P1_BUTTON2": "Blue",
+        "P1_BUTTON3": "Red"
+    },
+    "Deathwish_Enforcers": {
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Lime",
+        "P1_BUTTON4": "Red",
+        "P2_BUTTON1": "Blue",
+        "P2_BUTTON2": "Lime",
+        "P2_BUTTON4": "Red"
+    },
+    "Fight_n_Rage": {
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Blue",
+        "P1_BUTTON3": "Violet",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Blue",
+        "P2_BUTTON3": "Violet"
+    },
+    "Fix-It_Felix_Jr.": {
+        "P1_BUTTON1": "Yellow",
+        "P1_BUTTON2": "Yellow"
+    },
+    "Ghost_Blade_HD": {
+        "P1_BUTTON1": "Violet",
+        "P1_BUTTON2": "Blue",
+        "P1_BUTTON3": "Red",
+        "P2_BUTTON1": "Violet",
+        "P2_BUTTON2": "Blue",
+        "P2_BUTTON3": "Red"
+    },
+    "Ghosts_n_Demons": {
+        "P1_BUTTON1": "Yellow",
+        "P1_BUTTON2": "Green"
+    },
+    "GI_Joe_Wrath_of_Cobra": {
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Yellow",
+        "P1_BUTTON4": "Green",
+        "P1_BUTTON5": "Red",
+        "P2_BUTTON1": "Blue",
+        "P2_BUTTON2": "Yellow",
+        "P2_BUTTON4": "Green",
+        "P2_BUTTON5": "Red"
+    },
+    "Gunvein": {
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "#FFC0CB",
+        "P1_BUTTON4": "Blue"
+    },
+    "Horizon_Chase_Turbo": {
+        "P1_BUTTON1": "Orange"
+    },
+    "Huntdown": {
+        "P1_BUTTON1": "Yellow",
+        "P1_BUTTON2": "Lime",
+        "P1_BUTTON3": "Blue",
+        "P1_BUTTON4": "Red",
+        "P1_BUTTON5": "White",
+        "P2_BUTTON1": "Yellow",
+        "P2_BUTTON2": "Lime",
+        "P2_BUTTON3": "Blue",
+        "P2_BUTTON4": "Red",
+        "P2_BUTTON5": "White"
+    },
+    "Huntdown - Overtime": {
+        "P1_BUTTON1": "Yellow",
+        "P1_BUTTON2": "Lime",
+        "P1_BUTTON3": "Blue",
+        "P1_BUTTON4": "Red",
+        "P1_BUTTON5": "White",
+        "P2_BUTTON1": "Yellow",
+        "P2_BUTTON2": "Lime",
+        "P2_BUTTON3": "Blue",
+        "P2_BUTTON4": "Red",
+        "P2_BUTTON5": "White"
+    },
+    "Iron_Meat": {
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Yellow",
+        "P1_BUTTON3": "Red",
+        "P1_BUTTON4": "Lime",
+        "P2_BUTTON1": "Blue",
+        "P2_BUTTON2": "Yellow",
+        "P2_BUTTON3": "Red",
+        "P2_BUTTON4": "Lime"
+    },
+    "MARVEL_Cosmic_Invasion": {
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Yellow",
+        "P1_BUTTON4": "Green",
+        "P1_BUTTON5": "Red",
+        "P1_BUTTON6": "Blue",
+        "P2_BUTTON1": "Blue",
+        "P2_BUTTON2": "Yellow",
+        "P2_BUTTON4": "Green",
+        "P2_BUTTON5": "Red",
+        "P2_BUTTON6": "Blue"
+    },
+    "Marvel_vs_Capcom_Infinite_Deluxe_Edition": {
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Yellow",
+        "P1_BUTTON3": "Cyan",
+        "P1_BUTTON4": "Lime",
+        "P1_BUTTON5": "Red",
+        "P1_BUTTON6": "Red",
+        "P1_BUTTON7": "White",
+        "P2_BUTTON1": "Blue",
+        "P2_BUTTON2": "Yellow",
+        "P2_BUTTON3": "Cyan",
+        "P2_BUTTON4": "Lime",
+        "P2_BUTTON5": "Red",
+        "P2_BUTTON6": "Red",
+        "P2_BUTTON7": "White"
+    },
+    "Mega_Man_11": {
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Lime",
+        "P1_BUTTON3": "Green",
+        "P1_BUTTON4": "Magenta",
+        "P1_BUTTON5": "Yellow",
+        "P1_BUTTON6": "Orange",
+        "P1_BUTTON7": "White",
+        "P1_BUTTON8": "White"
+    },
+    "Metal_Slug_XX": {
+        "P1_BUTTON1": "Yellow",
+        "P1_BUTTON2": "Lime",
+        "P1_BUTTON3": "Blue",
+        "P1_BUTTON4": "Red",
+        "P2_BUTTON1": "Yellow",
+        "P2_BUTTON2": "Lime",
+        "P2_BUTTON3": "Blue",
+        "P2_BUTTON4": "Red"
+    },
+    "Mighty_Morphin_Power_Rangers_-_Ritas_Rewind": {
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Yellow",
+        "P1_BUTTON4": "Green",
+        "P1_BUTTON5": "Red",
+        "P2_BUTTON1": "Blue",
+        "P2_BUTTON2": "Yellow",
+        "P2_BUTTON4": "Green",
+        "P2_BUTTON5": "Red"
+    },
+    "Mission_in_SnowdriftLand": {
+        "P1_BUTTON1": "Blue"
+    },
+    "MKP_Season_2.9_MKA's_Update_Revitalized": {
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "White",
+        "P1_BUTTON3": "Blue",
+        "P1_BUTTON4": "Red",
+        "P1_BUTTON5": "Yellow",
+        "P1_BUTTON6": "Blue",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "White",
+        "P2_BUTTON3": "Blue",
+        "P2_BUTTON4": "Red",
+        "P2_BUTTON5": "Yellow",
+        "P2_BUTTON6": "Blue"
+    },
+    "Mortal_Kombat_Komplete_Edition": {
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "White",
+        "P1_BUTTON3": "Blue",
+        "P1_BUTTON4": "Red",
+        "P1_BUTTON5": "Yellow",
+        "P1_BUTTON6": "Blue",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "White",
+        "P2_BUTTON3": "Blue",
+        "P2_BUTTON4": "Red",
+        "P2_BUTTON5": "Yellow",
+        "P2_BUTTON6": "Blue"
+    },
+    "Mortal_Kombat_X": {
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "White",
+        "P1_BUTTON3": "Blue",
+        "P1_BUTTON4": "Red",
+        "P1_BUTTON5": "Yellow",
+        "P1_BUTTON6": "Blue",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "White",
+        "P2_BUTTON3": "Blue",
+        "P2_BUTTON4": "Red",
+        "P2_BUTTON5": "Yellow",
+        "P2_BUTTON6": "Blue"
+    },
+    "Neon_Inferno": {
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Yellow",
+        "P1_BUTTON4": "Green",
+        "P1_BUTTON5": "Red",
+        "P2_BUTTON1": "Blue",
+        "P2_BUTTON2": "Yellow",
+        "P2_BUTTON4": "Green",
+        "P2_BUTTON5": "Red"
+    },
+    "Nidhogg_II": {
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON4": "Red",
+        "P2_BUTTON1": "Blue",
+        "P2_BUTTON4": "Red"
+    },
+    "Night_Slashers_Remake": {
+        "P1_BUTTON1": "#FFC0CB",
+        "P1_BUTTON2": "Red",
+        "P1_BUTTON4": "Blue",
+        "P2_BUTTON1": "#FFC0CB",
+        "P2_BUTTON2": "Red",
+        "P2_BUTTON4": "Blue"
+    },
+    "Ninja_Gaiden_Ragebound": {
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_BUTTON4": "Blue",
+        "P1_BUTTON5": "Green"
+    },
+    "PAC-MAN_Championship_Edition_2": {
+        "P1_BUTTON1": "Red"
+    },
+    "PAC-MAN_Championship_Edition_DX+": {
+        "P1_BUTTON1": "Red"
+    },
+    "Pang_Adventures": {
+        "P1_BUTTON1": "Lime",
+        "P1_BUTTON2": "Red",
+        "P1_BUTTON4": "Blue",
+        "P2_BUTTON1": "Lime"
+    },
+    "Power_Bomberman": {
+        "P1_BUTTON1": "Green",
+        "P1_BUTTON2": "Blue",
+        "P1_BUTTON4": "Red",
+        "P1_BUTTON5": "Yellow",
+        "P2_BUTTON1": "Green",
+        "P2_BUTTON2": "Blue",
+        "P2_BUTTON4": "Red",
+        "P2_BUTTON5": "Yellow"
+    },
+    "Raiden_IV_OverKill": {
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Red"
+    },
+    "Raiden_V_-_Directors_Cut": {
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Red",
+        "P1_BUTTON4": "Lime"
+    },
+    "RetroRealms_Arcade": {
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Yellow",
+        "P1_BUTTON3": "Green",
+        "P1_BUTTON4": "Red"
+    },
+    "Rhythm_Doctor": {
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_BUTTON3": "Red",
+        "P1_BUTTON4": "Red",
+        "P1_BUTTON5": "Red",
+        "P1_BUTTON6": "Red",
+        "P1_BUTTON7": "Red",
+        "P1_BUTTON8": "Red"
+    },
+    "Rigid_Force_Alpha": {
+        "P1_BUTTON1": "Magenta",
+        "P1_BUTTON2": "Magenta",
+        "P1_BUTTON3": "Lime",
+        "P1_BUTTON4": "Blue",
+        "P1_BUTTON5": "Blue",
+        "P1_BUTTON6": "White"
+    },
+    "Scott_Pilgrim_vs_The_World": {
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Yellow",
+        "P1_BUTTON3": "Magenta",
+        "P1_BUTTON4": "Green",
+        "P1_BUTTON5": "Red",
+        "P2_BUTTON1": "Blue",
+        "P2_BUTTON2": "Yellow",
+        "P2_BUTTON3": "Magenta",
+        "P2_BUTTON4": "Green",
+        "P2_BUTTON5": "Red"
+    },
+    "SineMora_EX": {
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_BUTTON3": "Lime"
+    },
+    "Sky_Force_Reloaded": {
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_BUTTON3": "Blue",
+        "P1_BUTTON4": "Lime",
+        "P1_BUTTON5": "Orange",
+        "P1_BUTTON6": "Yellow",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red",
+        "P2_BUTTON3": "Blue",
+        "P2_BUTTON4": "Lime",
+        "P2_BUTTON5": "Orange",
+        "P2_BUTTON6": "Yellow"
+    },
+    "Soulcalibur_VI": {
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_BUTTON3": "Red",
+        "P1_BUTTON4": "Blue",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red",
+        "P2_BUTTON3": "Red",
+        "P2_BUTTON4": "Blue"
+    },
+    "Street_Fighter_V": {
+        "P1_BUTTON1": "Cyan",
+        "P1_BUTTON2": "Violet",
+        "P1_BUTTON3": "Blue",
+        "P1_BUTTON4": "Cyan",
+        "P1_BUTTON5": "Violet",
+        "P1_BUTTON6": "Blue",
+        "P2_BUTTON1": "Cyan",
+        "P2_BUTTON2": "Violet",
+        "P2_BUTTON3": "Blue",
+        "P2_BUTTON4": "Cyan",
+        "P2_BUTTON5": "Violet",
+        "P2_BUTTON6": "Blue"
+    },
+    "Street_Fighter_X_Megaman": {
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Blue",
+        "P1_BUTTON3": "Violet",
+        "P1_BUTTON4": "Violet"
+    },
+    "Street_Fighter_X_Tekken": {
+        "P1_BUTTON1": "Cyan",
+        "P1_BUTTON2": "Violet",
+        "P1_BUTTON3": "Blue",
+        "P1_BUTTON4": "Cyan",
+        "P1_BUTTON5": "Violet",
+        "P1_BUTTON6": "Blue",
+        "P2_BUTTON1": "Cyan",
+        "P2_BUTTON2": "Violet",
+        "P2_BUTTON3": "Blue",
+        "P2_BUTTON4": "Cyan",
+        "P2_BUTTON5": "Violet",
+        "P2_BUTTON6": "Blue"
+    },
+    "Super_Bomberman_R": {
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Orange",
+        "P1_BUTTON4": "Lime",
+        "P1_BUTTON5": "Red"
+    },
+    "Teenage_Mutant_Ninja_Turtles:_Shredder's_Revenge": {
+        "P1_BUTTON1": "Lime",
+        "P1_BUTTON2": "Lime",
+        "P1_BUTTON3": "Green",
+        "P1_BUTTON4": "Lime",
+        "P1_BUTTON5": "Lime",
+        "P1_BUTTON6": "Green",
+        "P2_BUTTON1": "Lime",
+        "P2_BUTTON2": "Lime",
+        "P2_BUTTON3": "Green",
+        "P2_BUTTON4": "Lime",
+        "P2_BUTTON5": "Lime",
+        "P2_BUTTON6": "Green"
+    },
+    "Terminator_2D_NO_FATE": {
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Green",
+        "P1_BUTTON3": "Blue",
+        "P1_BUTTON4": "Green"
+    },
+    "Terrordrome_-_Rise_of_the_Boogeymen": {
+        "P1_BUTTON1": "Cyan",
+        "P1_BUTTON2": "Violet",
+        "P1_BUTTON3": "Blue",
+        "P1_BUTTON4": "Cyan",
+        "P1_BUTTON5": "Violet",
+        "P1_BUTTON6": "Blue",
+        "P2_BUTTON1": "Cyan",
+        "P2_BUTTON2": "Violet",
+        "P2_BUTTON3": "Blue",
+        "P2_BUTTON4": "Cyan",
+        "P2_BUTTON5": "Violet",
+        "P2_BUTTON6": "Blue"
+    },
+    "The_Karate_Kid_Street_Rumble": {
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Yellow",
+        "P1_BUTTON4": "Green",
+        "P1_BUTTON5": "Red",
+        "P2_BUTTON1": "Blue",
+        "P2_BUTTON2": "Yellow",
+        "P2_BUTTON4": "Green",
+        "P2_BUTTON5": "Red"
+    },
+    "The_TakeOver": {
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Yellow",
+        "P1_BUTTON4": "Green",
+        "P1_BUTTON5": "Red",
+        "P2_BUTTON1": "Blue",
+        "P2_BUTTON2": "Yellow",
+        "P2_BUTTON4": "Green",
+        "P2_BUTTON5": "Red"
+    },
+    "Ultimate_Marvel_vs_Capcom_3": {
+        "P1_BUTTON1": "Lime",
+        "P1_BUTTON2": "Orange",
+        "P1_BUTTON3": "Yellow",
+        "P1_BUTTON4": "Red",
+        "P2_BUTTON1": "Lime",
+        "P2_BUTTON2": "Orange",
+        "P2_BUTTON3": "Yellow",
+        "P2_BUTTON4": "Red"
+    },
+    "Vengeance_Hunters": {
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Yellow",
+        "P1_BUTTON3": "Blue",
+        "P1_BUTTON4": "Lime",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Yellow",
+        "P2_BUTTON3": "Blue",
+        "P2_BUTTON4": "Lime"
+    },
+    "Wild_Guns_Reloaded": {
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON5": "Lime",
+        "P1_BUTTON6": "Red",
+        "P2_BUTTON1": "Blue",
+        "P2_BUTTON5": "Lime",
+        "P2_BUTTON6": "Red"
+    }
+}

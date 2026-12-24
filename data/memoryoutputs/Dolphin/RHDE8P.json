@@ -1,0 +1,7 @@
+{
+  "Format_Version": 4,
+  "Players": [
+    { "Player": 1, "Port": 1, "Ammo": { "Read": "Sum", "Width_bits": 8, "Addresses": [ "0x804078ED", "0x8042F367" ] } },
+    { "Player": 2, "Port": 2, "Ammo": { "Read": "Sum", "Width_bits": 8, "Addresses": [ "0x80407C5D", "0x8042FA0B" ] } }
+  ]
+}

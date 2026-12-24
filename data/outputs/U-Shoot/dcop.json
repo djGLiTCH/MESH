@@ -1,0 +1,25 @@
+{
+  "Outputs": {
+    "P1_GunRecoil": "false",
+    "Lmp_DirectHit": "false",
+    "Lmp_PoliceBar": "false",
+    "Lmp_GreenTestLight": "false",
+    "Lmp_RedLight": "false",
+    "Lmp_WhiteStrobe": "false",
+    "P1_LmpGun": "false",
+    "P1_CtmRecoil": "P1_Recoil",
+    "P1_Damaged": "P1_Damage",
+    "P1_Ammo": "P1_Ammo",
+    "P1_Life": "P1_Life"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Lightguns",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

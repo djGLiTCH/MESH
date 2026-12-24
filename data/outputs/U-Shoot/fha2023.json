@@ -1,0 +1,35 @@
+{
+  "Outputs": {
+    "P1_LmpStart": "P1_LED_Start",
+    "P2_LmpStart": "P2_LED_Start",
+    "P3_LmpStart": "P3_LED_Start",
+    "P4_LmpStart": "P4_LED_Start",
+    "WaterPump": "false",
+    "P1_WaterFire": "P1_Recoil",
+    "P2_WaterFire": "P2_Recoil",
+    "P3_WaterFire": "P3_Recoil",
+    "P4_WaterFire": "P4_Recoil",
+    "P1_BigGun": "false",
+    "P2_BigGun": "false",
+    "P3_BigGun": "false",
+    "P4_BigGun": "false",
+    "P1_GunMotor": "P1_Rumble",
+    "P2_GunMotor": "P2_Rumble",
+    "P3_GunMotor": "P3_Rumble",
+    "P4_GunMotor": "P4_Rumble",
+    "P1_Credits": "P1_Credits",
+    "P2_Credits": "P2_Credits",
+    "P3_Credits": "P3_Credits",
+    "P4_Credits": "P4_Credits"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Lightguns",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

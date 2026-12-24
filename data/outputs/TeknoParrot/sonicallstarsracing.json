@@ -1,0 +1,29 @@
+{
+  "Outputs": {
+    "FFB": "P1_FFB",
+    "ItemLEDBlue": "P1_ButtonMixB",
+    "ItemLEDGreen": "P1_ButtonMixG",
+    "ItemLEDRed": "P1_ButtonMixR",
+    "LampBlue": "P1_LampMixB",
+    "LampGreen": "P1_LampMixG",
+    "LampLeader": "P1_LED_Leader",
+    "LampRed": "P1_LampMixR",
+    "LampStart": "P1_LED_Start",
+    "SideLEDBlue": "P1_SideMixB",
+    "SideLEDGreen": "P1_SideMixG",
+    "SideLEDRed": "P1_SideMixR",
+    "WooferLEDBlue": "P1_SpeakerMixB",
+    "WooferLEDGreen": "P1_SpeakerMixG",
+    "WooferLEDRed": "P1_SpeakerMixR"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Wheels",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

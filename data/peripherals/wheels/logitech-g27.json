@@ -1,0 +1,78 @@
+{
+    "Metadata": {
+        "Device_Type": "Wheel",
+        "Manufacturer": "Logitech",
+        "Model": "G27",
+        "Profile_Variant": "",
+        "SDL_Name_Match": "G27",
+        "USB_Ids": [ "046D:C29B" ],
+        "Description": "The Logitech G27 racing wheel, the G25's successor with quieter helical gearing, 900 degrees of rotation, a clutch pedal and an H-shifter. The profile drives constant force and spring centring through SDL, matching the wheel by name or by the USB ID its driver reports.",
+        "Profile_Status": "Experimental"
+    },
+    "Safety": {
+        "Max_Force_Percent": 55,
+        "Min_Force_Percent": 10,
+        "Watchdog_Timeout_ms": 1500
+    },
+    "FFB_Outputs": {
+        "FFB_Constant": {
+            "Effect": "Constant",
+            "Scale": "Signed255"
+        },
+        "FFB_Spring": {
+            "Effect": "Spring",
+            "Scale": "Unsigned255",
+            "Strength": 0.6
+        },
+        "FFB_Damper": {
+            "Effect": "Damper",
+            "Scale": "Unsigned255",
+            "Strength": 0.6
+        },
+        "FFB_Friction": {
+            "Effect": "Friction",
+            "Scale": "Unsigned255",
+            "Strength": 0.6
+        },
+        "FFB_Sine": {
+            "Effect": "Sine",
+            "Scale": "Unsigned255",
+            "Duration_ms": 150
+        },
+        "FFB_Rumble": {
+            "Effect": "Rumble",
+            "Scale": "Unsigned255",
+            "Continuous": true
+        },
+        "Rumble": {
+            "Effect": "Rumble",
+            "Scale": "Unit",
+            "Duration_ms": 1000
+        },
+        "FFB_Collision": {
+            "Effect": "Sine",
+            "Scale": "Unsigned255",
+            "Duration_ms": 200
+        },
+        "FFB_GearChange": {
+            "Effect": "Sine",
+            "Scale": "Unsigned255",
+            "Duration_ms": 80
+        },
+        "FFB_SurfaceRumble": {
+            "Effect": "Rumble",
+            "Scale": "Unsigned255",
+            "Continuous": true
+        },
+        "FFB_TyreSlip": {
+            "Effect": "Rumble",
+            "Scale": "Unsigned255",
+            "Continuous": true
+        },
+        "FFB_EngineRumble": {
+            "Effect": "Rumble",
+            "Scale": "Unsigned255",
+            "Continuous": true
+        }
+    }
+}

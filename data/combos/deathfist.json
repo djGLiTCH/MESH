@@ -1,0 +1,54 @@
+{
+  "Schema": 1,
+  "Id": "deathfist",
+  "Name": "Deathfist",
+  "Description": "Paul Phoenix's Phoenix Smasher. Down, down-forward, forward, then Right Punch.",
+  "Author": "DJ GLiTCH",
+  "Version": 1,
+  "Games": [
+    {
+      "Platform": "mame",
+      "Game": "tekken2"
+    },
+    {
+      "Platform": "mame",
+      "Game": "tekken3"
+    }
+  ],
+  "Match_Either_Side": true,
+  "Chord_Tolerance_ms": 50,
+  "Steps": [
+    {
+      "Kind": "Press",
+      "Controls": [
+        "JOYSTICK_DOWN"
+      ]
+    },
+    {
+      "Kind": "Press",
+      "Controls": [
+        "JOYSTICK_DOWN",
+        "JOYSTICK_RIGHT"
+      ],
+      "Within_ms": 200
+    },
+    {
+      "Kind": "Press",
+      "Controls": [
+        "JOYSTICK_RIGHT"
+      ],
+      "Within_ms": 200
+    },
+    {
+      "Kind": "Press",
+      "Controls": [
+        "BUTTON2"
+      ],
+      "Within_ms": 250
+    }
+  ],
+  "Animation": "Pulses",
+  "Colour": "#FF2020",
+  "Lights": "Panel",
+  "Times": 2
+}

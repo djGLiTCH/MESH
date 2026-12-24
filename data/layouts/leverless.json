@@ -1,0 +1,70 @@
+{
+    "Id": "leverless",
+    "Name": "Leverless (hitbox)",
+    "Counts": {
+        "8": {
+            "Top": [
+                1,
+                2,
+                3,
+                7
+            ],
+            "Bottom": [
+                4,
+                5,
+                6,
+                8
+            ],
+            "Points": {
+                "JOYSTICK_LEFT": [
+                    0,
+                    4
+                ],
+                "JOYSTICK_DOWN": [
+                    10,
+                    4
+                ],
+                "JOYSTICK_RIGHT": [
+                    19,
+                    8
+                ],
+                "JOYSTICK_UP": [
+                    25,
+                    26
+                ],
+                "BUTTON1": [
+                    31,
+                    4
+                ],
+                "BUTTON2": [
+                    41,
+                    0
+                ],
+                "BUTTON3": [
+                    51,
+                    0
+                ],
+                "BUTTON4": [
+                    30,
+                    15
+                ],
+                "BUTTON5": [
+                    38,
+                    11
+                ],
+                "BUTTON6": [
+                    48,
+                    11
+                ],
+                "BUTTON7": [
+                    61,
+                    0
+                ],
+                "BUTTON8": [
+                    58,
+                    11
+                ]
+            }
+        }
+    }
+}

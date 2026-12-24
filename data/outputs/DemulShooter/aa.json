@@ -1,0 +1,43 @@
+{
+  "Outputs": {
+    "Credits": "Global_Credits",
+    "LmpBillboard": "false",
+    "LmpLowerCtrlPanel": "false",
+    "LmpMarqueeBacklight": "false",
+    "LmpMarqueeUplight": "false",
+    "LmpSpeaker": "false",
+    "LmpUpperCtrlPanel": "false",
+    "P1_Ammo": "P1_Ammo",
+    "P1_Clip": "P1_Clip",
+    "P1_CtmRecoil": "P1_Recoil",
+    "P1_Damaged": "P1_Damage",
+    "P1_GunMotor": "P1_Rumble",
+    "P1_Life": "P1_Life",
+    "P1_LmpGun": "false",
+    "P1_LmpGunGrenadeBtn": "false",
+    "P1_LmpGunMolding": "false",
+    "P1_LmpHolder": "false",
+    "P1_LmpStart": "P1_LED_Start",
+    "P2_Ammo": "P2_Ammo",
+    "P2_Clip": "P2_Clip",
+    "P2_CtmRecoil": "P2_Recoil",
+    "P2_Damaged": "P2_Damage",
+    "P2_GunMotor": "P2_Rumble",
+    "P2_Life": "P2_Life",
+    "P2_LmpGun": "false",
+    "P2_LmpGunGrenadeBtn": "false",
+    "P2_LmpGunMolding": "false",
+    "P2_LmpHolder": "false",
+    "P2_LmpStart": "P2_LED_Start"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Lightguns",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

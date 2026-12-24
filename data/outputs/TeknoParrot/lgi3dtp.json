@@ -1,0 +1,24 @@
+{
+  "Outputs": {
+    "1pAirFront": "P1_AirFront",
+    "1pAirRear": "P1_AirRear",
+    "1pMotor": "P1_Recoil",
+    "2pAirFront": "P2_AirFront",
+    "2pAirRear": "P2_AirRear",
+    "2pLampStart": "P2_LED_Start",
+    "2pMotor": "P2_Recoil",
+    "LampStart": "P1_LED_Start",
+    "RawLamps": "false",
+    "VisualChange2D/3D": "P1_LED_View1"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "Repeat",
+    "Hold_Devices": "Lightguns",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

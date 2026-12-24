@@ -1,0 +1,32 @@
+{
+  "Outputs": {
+    "P1_LmpStart": "P1_LED_Start",
+    "P2_LmpStart": "P2_LED_Start",
+    "Lmp2D3D": "false",
+    "P1_AirFront": "P1_AirFront",
+    "P2_AirFront": "P2_AirFront",
+    "P1_AirRear": "P1_AirRear",
+    "P2_AirRear": "P2_AirRear",
+    "P1_GunRecoil": "false",
+    "P1_GunMotor": "P1_Rumble",
+    "P2_GunRecoil": "false",
+    "P2_GunMotor": "P2_Rumble",
+    "P1_CtmRecoil": "P1_Recoil",
+    "P2_CtmRecoil": "P2_Recoil",
+    "P1_Life": "P1_Life",
+    "P2_Life": "P2_Life",
+    "P1_Damaged": "P1_Damage",
+    "P2_Damaged": "P2_Damage",
+    "Credits": "Global_Credits"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Lightguns",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

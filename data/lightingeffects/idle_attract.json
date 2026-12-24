@@ -1,0 +1,12 @@
+{
+  "Metadata": {
+    "Name": "Idle (Rainbow Wave)",
+    "Description": "The cabinet's idle look while nothing is running, a slow rainbow wave that sweeps across every mapped light, so an idle machine in the frontend still draws the eye. Idle Lights runs it on any light you have not given an idle effect of its own. Assign a different effect, or Lights Off, to a light to override it, or switch Idle Animation off on Lighting > Settings to leave the cabinet dark when idle."
+  },
+  "Stack": [
+    {
+      "Event": "LED_Standby",
+      "Style": "RainbowWave"
+    }
+  ]
+}

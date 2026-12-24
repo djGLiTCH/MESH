@@ -1,0 +1,23 @@
+{
+    "Metadata": {
+        "Device_Type": "LEDController",
+        "Manufacturer": "Nanoleaf",
+        "Model": "Matter WiFi Essentials (Lightstrip / String Lights / Rope / Floor Lamp)",
+        "Short_Name": "Nanoleaf",
+        "Description": "Nanoleaf's Wi-Fi Essentials family (lightstrips, string lights, rope lights and the floor lamp) on firmware 3.0.10 or newer, paired from the controller entry through the Nanoleaf app's Connect to API window. The profile streams every LED over Nanoleaf's own UDP protocol at up to 10 updates a second, with pixel ranges of LED indices mapped to named lights. Wall panels use the Nanoleaf profile.",
+        "Profile_Status": "Experimental"
+    },
+    "Controller": {
+        "Protocol": "NanoleafEssentials",
+        "Recommended_Max_Send_Rate_Hz": 10,
+        "Connections": [
+            "Streaming"
+        ],
+        "Keeps_Own_Lighting": true,
+        "Transition_Added_ms": 100,
+        "Channel_Style": "PixelRanges",
+        "Supports_Colour": true,
+        "Supports_Per_LED_Colour": true,
+        "Default_Port": 16021
+    }
+}

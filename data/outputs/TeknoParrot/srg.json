@@ -1,0 +1,20 @@
+{
+  "Outputs": {
+    "BillboardLamp": "P1_LED_Billboard",
+    "Dash": "P1_LED_Cabinet",
+    "LampStart": "P1_LED_Start",
+    "LampView1": "P1_LED_View1",
+    "LampSide": "P1_LED_Cabinet",
+    "LampSide2": "P1_LED_Cabinet"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

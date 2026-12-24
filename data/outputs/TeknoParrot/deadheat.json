@@ -1,0 +1,24 @@
+{
+  "Outputs": {
+    "Base": "P1_LED_Cabinet",
+    "BillboardLamp": "P1_LED_Billboard",
+    "Dash": "P1_LED_Cabinet",
+    "Keypad": "P1_LED_Button",
+    "LampStart": "P1_LED_Button",
+    "LampView1": "P1_LED_Start",
+    "LampView2": "false",
+    "LampView3": "false",
+    "LampView4": "false",
+    "SeatLamp1": "P1_LED_Seat"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

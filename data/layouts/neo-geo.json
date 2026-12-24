@@ -1,0 +1,7 @@
+{
+    "Id": "neo-geo",
+    "Name": "Neo Geo (A B C D)",
+    "Counts": {
+        "4": { "Top": [1, 2, 3, 4], "Bottom": [] }
+    }
+}

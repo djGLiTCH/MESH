@@ -1,0 +1,52 @@
+{
+  "Format_Version": 4,
+  "Version_Check": { "Read": "Direct", "Width_bits": 32, "Address": "0x8C08F19C" },
+  "Versions": [
+    {
+      "Name": "lupinsho", "Value": "0xF7954124",
+      "Players": [
+        {
+          "Player": 1,
+          "While": [
+            { "Read": "Direct", "Width_bits": 32, "Address": "0x8CA4C740", "Equals": "0x3F800000" },
+            { "Read": "Direct", "Width_bits": 32, "Address": "0x8CA4C760", "Equals": "0x3F800000" }
+          ],
+          "Ammo": { "Read": "Direct", "Width_bits": 32, "Number": "Float", "Address": "0x8CA4C830" },
+          "Life": { "Read": "Direct", "Width_bits": 32, "Number": "Float", "Address": "0x8CA4C8B0", "Most": 9 }
+        },
+        {
+          "Player": 2,
+          "While": [
+            { "Read": "Direct", "Width_bits": 32, "Address": "0x8CA4C744", "Equals": "0x3F800000" },
+            { "Read": "Direct", "Width_bits": 32, "Address": "0x8CA4C764", "Equals": "0x3F800000" }
+          ],
+          "Ammo": { "Read": "Direct", "Width_bits": 32, "Number": "Float", "Address": "0x8CA4C834" },
+          "Life": { "Read": "Direct", "Width_bits": 32, "Number": "Float", "Address": "0x8CA4C8B4", "Most": 9 }
+        }
+      ]
+    },
+    {
+      "Name": "lupinshoo", "Value": "0x22194124",
+      "Players": [
+        {
+          "Player": 1,
+          "While": [
+            { "Read": "Direct", "Width_bits": 32, "Address": "0x8CA4C728", "Equals": "0x3F800000" },
+            { "Read": "Direct", "Width_bits": 32, "Address": "0x8CA4C738", "Equals": "0x3F800000" }
+          ],
+          "Ammo": { "Read": "Direct", "Width_bits": 32, "Number": "Float", "Address": "0x8CA4C808" },
+          "Life": { "Read": "Direct", "Width_bits": 32, "Number": "Float", "Address": "0x8CA4C888", "Most": 9 }
+        },
+        {
+          "Player": 2,
+          "While": [
+            { "Read": "Direct", "Width_bits": 32, "Address": "0x8CA4C728", "Equals": "0x3F800000" },
+            { "Read": "Direct", "Width_bits": 32, "Address": "0x8CA4C73C", "Equals": "0x3F800000" }
+          ],
+          "Ammo": { "Read": "Direct", "Width_bits": 32, "Number": "Float", "Address": "0x8CA4C80C" },
+          "Life": { "Read": "Direct", "Width_bits": 32, "Number": "Float", "Address": "0x8CA4C88C", "Most": 9 }
+        }
+      ]
+    }
+  ]
+}

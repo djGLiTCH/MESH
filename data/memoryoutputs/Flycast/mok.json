@@ -1,0 +1,29 @@
+{
+  "Format_Version": 4,
+  "Version_Check": { "Read": "Direct", "Width_bits": 32, "Address": "0x8C034FF4" },
+  "Versions": [
+    {
+      "Name": "mok", "Value": "0x1E026303",
+      "Players": [
+        {
+          "Player": 1,
+          "While": [
+            { "Read": "Pointer", "Width_bits": 32, "Base_Address": "0x8C023464", "Offset": "0x48", "Equals": "0x08" },
+            { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C023464", "Offset": "0x84", "Equals": "0x01" }
+          ],
+          "Ammo": { "Read": "Pointer", "Width_bits": 32, "Base_Address": "0x8C023464", "Offset": "0x58" },
+          "Life": { "Read": "Pointer", "Width_bits": 32, "Base_Address": "0x8C023464", "Offset": "0x5C", "Most": 9 }
+        },
+        {
+          "Player": 2,
+          "While": [
+            { "Read": "Pointer", "Width_bits": 32, "Base_Address": "0x8C023464", "Offset": "0xAC", "Equals": "0x08" },
+            { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C023464", "Offset": "0xE8", "Equals": "0x01" }
+          ],
+          "Ammo": { "Read": "Pointer", "Width_bits": 32, "Base_Address": "0x8C023464", "Offset": "0xBC" },
+          "Life": { "Read": "Pointer", "Width_bits": 32, "Base_Address": "0x8C023464", "Offset": "0xC0", "Most": 9 }
+        }
+      ]
+    }
+  ]
+}

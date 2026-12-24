@@ -1,0 +1,365 @@
+{
+  "_comment": "Flycast's game ID -> MAME's set names for it, the game's main set first. Flycast names a Naomi, Naomi 2, Atomiswave or System SP game by its cartridge's own title, trimmed, where every output profile and colours entry keys on the set name, so a Flycast session starts under the set the frontend named where it is one of these, and under the first otherwise. An ID is matched with its spacing, punctuation and case aside, and an ID not listed is read through MAME's titles of the games on those boards, which MESH takes from MAME's data whatever this file holds. An ID neither names starts under the frontend's name, or as sent. A frontend's launch of a game on one of those boards is read the same way, by its title. To add your own, copy this file to the app-data User/events/ folder (the User copy replaces this one whole).",
+  "Platform": "Flycast",
+  "Sets": {
+    "18WHEELER": [
+      "18wheelr",
+      "18wheelro",
+      "18wheelrt",
+      "18wheels",
+      "18wheelu"
+    ],
+    "AIRLINE PILOTS IN JAPAN": [
+      "alpilot",
+      "alpilotj"
+    ],
+    "AIRLINE PILOTS IN JAPAN-SLAVE": [
+      "alpilot",
+      "alpilotj"
+    ],
+    "ALIEN FRONT": [
+      "alienfnt",
+      "alienfnta"
+    ],
+    "ANPANMAN POPCORN KOUJOU 2": [
+      "anpanman2",
+      "anpanman2a"
+    ],
+    "BASS FISHING SIMULATOR VER.A": [
+      "basschal"
+    ],
+    "BEACH SPIKERS JAPAN": [
+      "beachspi"
+    ],
+    "BIOHAZARD  GUN SURVIVOR2": [
+      "gunsur2",
+      "gunsur2j"
+    ],
+    "BTR 2K9 VER 1.004": [
+      "btlracer"
+    ],
+    "CAPCOM VS SNK PRO  JAPAN": [
+      "cvsgd"
+    ],
+    "CHOCO MARKER": [
+      "chocomk"
+    ],
+    "CLUB KART IN JAPAN": [
+      "clubkrt",
+      "clubkrto",
+      "clubkrta",
+      "clubkrtc",
+      "clubk2k3",
+      "clubk2kp",
+      "clubk2kpa"
+    ],
+    "CONFIDENTIAL MISSION ---------": [
+      "confmiss"
+    ],
+    "COSMIC SMASH IN JAPAN": [
+      "csmash",
+      "csmasho"
+    ],
+    "DEAD OR ALIVE 2": [
+      "doa2m",
+      "doa2",
+      "doa2a"
+    ],
+    "DEATH CRIMSON OX": [
+      "deathcox",
+      "deathcoxo",
+      "deathcoxj"
+    ],
+    "DERBY OWNERS CLUB ------------": [
+      "derbyoc"
+    ],
+    "DERBY OWNERS CLUB II-----------": [
+      "derbyoc2"
+    ],
+    "DERBY OWNERS CLUB WE ---------": [
+      "derbyocw",
+      "drbyocwa",
+      "drbyocwb",
+      "drbyocwc",
+      "drbyocwt"
+    ],
+    "Dirty Pigskin Football": [
+      "dirtypig"
+    ],
+    "Dolphin Blue": [
+      "dolphin"
+    ],
+    "DRAGON TREASURE": [
+      "dragntr",
+      "dragntra"
+    ],
+    "DRAGON TREASURE 2": [
+      "dragntr2"
+    ],
+    "DRAGON TREASURE 3": [
+      "dragntr3"
+    ],
+    "DRIVE": [
+      "waidrive"
+    ],
+    "DYNAMIC GOLF": [
+      "dygolf",
+      "dygolfp"
+    ],
+    "DYNAMITE DEKA EX": [
+      "asndynmt",
+      "asndynmto"
+    ],
+    "EXTREME HUNTING": [
+      "xtrmhunt"
+    ],
+    "F355 CHALLENGE JAPAN": [
+      "f355",
+      "f355twin",
+      "f355twinp"
+    ],
+    "FASTER THAN SPEED": [
+      "ftspeed"
+    ],
+    "Fixed BOOT strapper": [
+      "xtrmhnt2"
+    ],
+    "GUILTY GEAR isuka": [
+      "ggisuka"
+    ],
+    "GUN SPIKE": [
+      "cspike"
+    ],
+    "HEAVY METAL JAPAN": [
+      "hmgeo"
+    ],
+    "INITIAL D": [
+      "initd",
+      "initdo",
+      "initdexp",
+      "initdexpo"
+    ],
+    "INITIAL D CYCRAFT": [
+      "inidv3cy",
+      "inidv3ca"
+    ],
+    "INITIAL D Ver.2": [
+      "initdv2j",
+      "initdv2jo",
+      "initdv2ja",
+      "initdv2e"
+    ],
+    "INITIAL D Ver.3": [
+      "initdv3j",
+      "initdv3jb",
+      "initdv3e"
+    ],
+    "INU NO OSANPO": [
+      "inunoos"
+    ],
+    "INW PUPPY 2008 VER1.001": [
+      "isshoni"
+    ],
+    "JAMBO SAFARI ------------": [
+      "jambo"
+    ],
+    "KICK '4' CASH": [
+      "kick4csh"
+    ],
+    "KNIGHTS OF VALOUR  THE 7 SPIRITS": [
+      "kov7sprt"
+    ],
+    "------La Keyboardxyu------": [
+      "keyboard"
+    ],
+    "LOVE AND BERRY 3 EXP VER1.002": [
+      "loveber3"
+    ],
+    "LOVE AND BERRY USA VER1.003": [
+      "lovebero"
+    ],
+    "LOVE AND BERRY USA VER2.000": [
+      "lovebery"
+    ],
+    "LUPIN THE THIRD  -THE SHOOTING-": [
+      "lupinsho",
+      "lupinshoo"
+    ],
+    "LUPIN THE THIRD  -THE TYPING-": [
+      "luptype"
+    ],
+    "MAXIMUM SPEED": [
+      "maxspeed"
+    ],
+    "MAZAN": [
+      "mazan",
+      "mazanu",
+      "mazanj"
+    ],
+    "METAL SLUG 6": [
+      "mslug6"
+    ],
+    "MIRAI YOSOU STUDIO": [
+      "ntvmys"
+    ],
+    "MJ JAPAN": [
+      "mj1"
+    ],
+    "MKG TKOB 2 JPN VER2.001-": [
+      "mushik2e"
+    ],
+    "MKG TKOB 4 JPN VER2.000-": [
+      "mushik4e"
+    ],
+    "MOBILE SUIT GUNDAM DELUXE JAPAN": [
+      "gundmxgd"
+    ],
+    "MOBILE SUIT GUNDAM JAPAN": [
+      "gundmct",
+      "gundmgd"
+    ],
+    "MONKEY BALL JAPAN VERSION": [
+      "monkeyba"
+    ],
+    "MUSHIUSA '04 1ST VER0.900-": [
+      "mushikep"
+    ],
+    "NINJA ASSAULT": [
+      "ninjaslt",
+      "ninjasltu",
+      "ninjaslta",
+      "ninjasltj"
+    ],
+    "OUTTRIGGER     JAPAN": [
+      "otrigger"
+    ],
+    "POKASUKA GHOST (JAPANESE)": [
+      "manicpnc",
+      "pokasuka"
+    ],
+    "POWER STONE 2 JAPAN": [
+      "pstone2",
+      "pstone2b"
+    ],
+    "RADIRGY NOA": [
+      "radirgyn"
+    ],
+    "RANGER MISSION": [
+      "rangrmsn"
+    ],
+    "RINGOUT 4X4 JAPAN": [
+      "ringout",
+      "ringouto"
+    ],
+    "ROYAL RUMBLE": [
+      "wwfroyal"
+    ],
+    "SAMBA DE AMIGO": [
+      "samba",
+      "sambaa",
+      "sambap"
+    ],
+    "SAMURAI SPIRITS 6": [
+      "samsptk"
+    ],
+    "SEGA CLAY CHALLENGE": [
+      "claychal"
+    ],
+    "SEGA DRIVING SIMULATOR": [
+      "sgdrvsim"
+    ],
+    "SEGA MARINE FISHING JAPAN": [
+      "smarinef"
+    ],
+    "SEGA STRIKE FIGHTER IN JPN-SLAVE": [
+      "sstrkfgt",
+      "sstrkfgta"
+    ],
+    "SEGA TETRIS": [
+      "sgtetris"
+    ],
+    "SLASHOUT JAPAN VERSION": [
+      "slasho",
+      "slashout"
+    ],
+    "SOUL SURFER IN JAPAN": [
+      "soulsurf"
+    ],
+    "SPAWN JAPAN": [
+      "spawn"
+    ],
+    "SPIKERS BATTLE JAPAN VERSION": [
+      "spkrbtl"
+    ],
+    "Sports Shooting USA": [
+      "sprtshot"
+    ],
+    "THE KING OF ROUTE66": [
+      "kingrt66",
+      "kingrt66p"
+    ],
+    "THE MAZE OF THE KINGS": [
+      "mok"
+    ],
+    "THE TYPING OF THE DEAD": [
+      "totd",
+      "totdo"
+    ],
+    "TOKYO BUS GUIDE": [
+      "tokyobus"
+    ],
+    "TOUCH DE UNOH -------------": [
+      "tduno"
+    ],
+    "TOUCH DE UNOH 2 -----------": [
+      "tduno2"
+    ],
+    "TOUCH DE ZUNO (JAPAN)": [
+      "zunou"
+    ],
+    "TOY FIGHTER": [
+      "toyfight"
+    ],
+    "VF4 EVOLUTION JAPAN": [
+      "vf4evo",
+      "vf4evob",
+      "vf4evoa",
+      "vf4evoct"
+    ],
+    "VF4 FINAL TUNED JAPAN": [
+      "vf4tuned",
+      "vf4tunedd",
+      "vf4tuneda"
+    ],
+    "VIRTUA ATHLETE": [
+      "vathlete"
+    ],
+    "VIRTUA FIGHTER 4 JAPAN": [
+      "vf4",
+      "vf4o",
+      "vf4b",
+      "vf4cart"
+    ],
+    "VIRTUAL-ON ORATORIO TANGRAM": [
+      "vonot"
+    ],
+    "WAVE RUNNER GP": [
+      "wrungp",
+      "wrungpo"
+    ],
+    "WORLD KICKS": [
+      "wldkicks",
+      "wldkicksj",
+      "wldkicksu"
+    ],
+    "WORLD KICKS PCB": [
+      "wldkickspw",
+      "wldkickspj"
+    ],
+    "ZOMBIE REVENGE IN JAPAN": [
+      "zombrvn",
+      "zombrvno",
+      "zombrvne"
+    ]
+  }
+}

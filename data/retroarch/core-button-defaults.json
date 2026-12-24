@@ -1,0 +1,90 @@
+{
+    "_comment": "RetroArch core default button tables: which RetroPad input each MAME-convention BUTTONn maps to by default in each core, per content folder ('_default' covers the rest). Compiled into each core's binary, so recorded here as data - MESH re-keys game colours through a user's .rmp remap only when a table exists for the core; no table means no re-key, never a guess. Button values are RetroPad names: B Y Select Start Up Down Left Right A X L R L2 R2 L3 R3. Key the outer object by the core's remap folder name (the parenthesised part of the playlist core_name, or the .info corename for directly loaded content). Never add a core from memory.",
+    "FinalBurn Neo": {
+        "_comment": "Classic device: Street-Fighter-pattern games auto-use the fighter layout Y X L / B A R, which is what an arcade cabinet runs; verified live on a real CPS-2 cabinet. Coin = Select, start = Start, Neo Geo's included.",
+        "_default": {
+            "BUTTON1": "Y", "BUTTON2": "X", "BUTTON3": "L",
+            "BUTTON4": "B", "BUTTON5": "A", "BUTTON6": "R",
+            "START": "Start", "COIN": "Select"
+        },
+        "neogeo": {
+            "BUTTON1": "B", "BUTTON2": "A", "BUTTON3": "Y", "BUTTON4": "X",
+            "START": "Start", "COIN": "Select"
+        }
+    },
+    "FB Alpha 2012": {
+        "_comment": "Classic device: general fire order B A Y X R L (fire 5 = R, fire 6 = L); Street-Fighter-pattern games ((nPunchx3==7)&&(nKickx3==7)) auto-switch to the fighter layout the CPS split cores below record. A fighter run under this umbrella core follows the CPS table, not this one. Its standard layout: coin = Select, start = Start.",
+        "_default": {
+            "BUTTON1": "B", "BUTTON2": "A", "BUTTON3": "Y",
+            "BUTTON4": "X", "BUTTON5": "R", "BUTTON6": "L",
+            "START": "Start", "COIN": "Select"
+        },
+        "neogeo": {
+            "BUTTON1": "B", "BUTTON2": "A", "BUTTON3": "Y", "BUTTON4": "X",
+            "START": "Start", "COIN": "Select"
+        }
+    },
+    "FB Alpha 2012 CPS-1": {
+        "_comment": "CPS fighters match the Street Fighter pattern, so this whole core defaults to the fighter layout (Classic device: strong punch = L, strong kick = R). Each player's Coin = Select, Start = Start.",
+        "_default": {
+            "BUTTON1": "Y", "BUTTON2": "X", "BUTTON3": "L",
+            "BUTTON4": "B", "BUTTON5": "A", "BUTTON6": "R",
+            "START": "Start", "COIN": "Select"
+        }
+    },
+    "FB Alpha 2012 CPS-2": {
+        "_comment": "CPS fighters match the Street Fighter pattern, so this whole core defaults to the fighter layout (Classic device: strong punch = L, strong kick = R). Each player's Coin = Select, Start = Start.",
+        "_default": {
+            "BUTTON1": "Y", "BUTTON2": "X", "BUTTON3": "L",
+            "BUTTON4": "B", "BUTTON5": "A", "BUTTON6": "R",
+            "START": "Start", "COIN": "Select"
+        }
+    },
+    "FB Alpha 2012 CPS-3": {
+        "_comment": "CPS fighters match the Street Fighter pattern, so this whole core defaults to the fighter layout (Classic device: strong punch = L, strong kick = R). Coin = Select, start = Start.",
+        "_default": {
+            "BUTTON1": "Y", "BUTTON2": "X", "BUTTON3": "L",
+            "BUTTON4": "B", "BUTTON5": "A", "BUTTON6": "R",
+            "START": "Start", "COIN": "Select"
+        }
+    },
+    "FB Alpha 2012 Neo Geo": {
+        "_comment": "The same general order as FB Alpha 2012; Neo Geo games have four fire buttons: B A Y X. Coin = Select, start = Start.",
+        "_default": {
+            "BUTTON1": "B", "BUTTON2": "A", "BUTTON3": "Y", "BUTTON4": "X",
+            "START": "Start", "COIN": "Select"
+        }
+    },
+    "MAME": {
+        "_comment": "Base default B A Y X L R. CAVEAT: with the buttons_profiles core option ON (its default), a hardcoded game list remaps per title - 6-button Capcom fighters (sf2, sfa*, mvsc, CPS/ZN family) become Y X L / B A R while Neo Geo titles stay B A Y X - so on those listed games a remap conjugates through the game profile, not this base table. Correct for everything outside that list; treat re-keyed colours on the listed fighters as approximate under this core. Start is the pad's Start item and Coin its Select item, which MAME's own Start 1 to 4 and Coin 1 to 4 take by default.",
+        "_default": {
+            "BUTTON1": "B", "BUTTON2": "A", "BUTTON3": "Y",
+            "BUTTON4": "X", "BUTTON5": "L", "BUTTON6": "R",
+            "START": "Start", "COIN": "Select"
+        }
+    },
+    "MAME 2003-Plus": {
+        "_comment": "The default 'Classic Gamepad' layout: B A Y X L R L2 R2 -> buttons 1-8. The optional 6-button/8-button layouts differ - a player who switched layout should not rely on this table. Each player's Select is Coin and Start is Start.",
+        "_default": {
+            "BUTTON1": "B", "BUTTON2": "A", "BUTTON3": "Y", "BUTTON4": "X",
+            "BUTTON5": "L", "BUTTON6": "R", "BUTTON7": "L2", "BUTTON8": "R2",
+            "START": "Start", "COIN": "Select"
+        }
+    },
+    "MAME 2003 (0.78)": {
+        "_comment": "B Y X A L R L2 R2 -> buttons 1-8 (NOTE: buttons 2-4 are Y X A here - NOT the same as MAME 2003-Plus). Select is Insert Coin, Start is Start.",
+        "_default": {
+            "BUTTON1": "B", "BUTTON2": "Y", "BUTTON3": "X", "BUTTON4": "A",
+            "BUTTON5": "L", "BUTTON6": "R", "BUTTON7": "L2", "BUTTON8": "R2",
+            "START": "Start", "COIN": "Select"
+        }
+    },
+    "MAME 2010 (0.139)": {
+        "_comment": "A B X Y L R L2 -> buttons 1-7. Each player's Coin = Select, Start = Start.",
+        "_default": {
+            "BUTTON1": "A", "BUTTON2": "B", "BUTTON3": "X", "BUTTON4": "Y",
+            "BUTTON5": "L", "BUTTON6": "R", "BUTTON7": "L2",
+            "START": "Start", "COIN": "Select"
+        }
+    }
+}

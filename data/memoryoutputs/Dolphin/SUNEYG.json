@@ -1,0 +1,10 @@
+{
+  "Format_Version": 4,
+  "Players": [
+    {
+      "Player": 1, "Port": 1,
+      "Ammo": { "Read": "Direct", "Width_bits": 32, "Number": "Float", "Address": "0x903D53AC" }
+    },
+    { "Player": 2, "Port": 2, "Ammo": { "Read": "Direct", "Width_bits": 16, "Address": "0x903D576C" } }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+    "Id": "namco-noir",
+    "Name": "Namco Noir",
+    "Counts": {
+        "8": {
+            "Top": [1, 2, 3, 7],
+            "Bottom": [4, 5, 6, 8],
+            "Points": {
+                "JOYSTICK": [-23, 8],
+                "BUTTON1": [1, 3],
+                "BUTTON2": [10, 0],
+                "BUTTON3": [20, 1],
+                "BUTTON7": [30, 5],
+                "BUTTON4": [0, 14],
+                "BUTTON5": [9, 11],
+                "BUTTON6": [19, 12],
+                "BUTTON8": [29, 16]
+            }
+        }
+    }
+}

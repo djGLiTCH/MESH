@@ -1,0 +1,33 @@
+name: Feature Request
+description: Suggest an idea or an improvement for MESH
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: checkboxes
+    id: pre_flight
+    attributes:
+      label: Before You Submit
+      options:
+        - label: "I have searched the open and closed issues, and nobody has asked for this yet."
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: The Problem It Would Solve
+      description: What you can't do in MESH today, or what is harder than it should be.
+    validations:
+      required: false
+  - type: textarea
+    id: solution
+    attributes:
+      label: The Feature You Would Like
+      description: What it should do, and how it should work in MESH.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What You Do Today
+      description: Any other way you have found to get the same result.
+    validations:
+      required: false

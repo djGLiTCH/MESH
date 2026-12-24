@@ -1,0 +1,32 @@
+{
+    "Metadata": {
+        "Device_Type": "LEDController",
+        "Manufacturer": "Ultimarc",
+        "Model": "PacDrive",
+        "Short_Name": "PacDrive",
+        "Description": "The Ultimarc PacDrive, 16 on/off outputs with no brightness or colour, suited to lamps and single-colour LEDs. The profile drives it over USB HID.",
+        "Profile_Status": "Experimental"
+    },
+    "Controller": {
+        "Protocol": "PacDrive",
+        "DOF_Kind": "PacDrive",
+        "Recommended_Max_Send_Rate_Hz": 60,
+        "LEDBlinky_Type": 2,
+        "Connections": [ "HID" ],
+        "Keeps_Own_Lighting": false,
+        "Transition_Added_ms": 0,
+        "Channel_Style": "Pins",
+        "Channels": 16,
+        "Brightness_Levels": 2,
+        "Supports_Colour": false,
+        "Default_VID_PID": "D209:1500",
+        "VID_PID_Range": [
+            "D209:1500",
+            "D209:1500"
+        ],
+        "Pin_Layout": {
+            "Banks": 1,
+            "Pins_Per_Bank": 16
+        }
+    }
+}

@@ -1,0 +1,16 @@
+{
+  "Format_Version": 4,
+  "Game": { "Two_Player_Mode": { "Read": "Direct", "Width_bits": 8, "Address": "0x0043A16C" } },
+  "Players": [
+    {
+      "Player": 1, "Port": 1,
+      "Ammo": { "Read": "Direct", "Width_bits": 32, "Address": "0x01EF5134" },
+      "Weapon": { "Read": "Direct", "Width_bits": 32, "Address": "0x019A67E0" }
+    },
+    {
+      "Player": 2, "Port": 2,
+      "Ammo": { "Read": "Direct", "Width_bits": 32, "Address": "0x01EF51E4" },
+      "Weapon": { "Read": "Direct", "Width_bits": 32, "Address": "0x019A6830" }
+    }
+  ]
+}

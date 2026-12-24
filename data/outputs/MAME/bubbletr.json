@@ -1,0 +1,22 @@
+{
+  "Outputs": {
+    "diorama0": "false",
+    "diorama1": "false",
+    "diorama2": "false",
+    "diorama3": "false",
+    "diorama4": "false",
+    "diorama5": "false",
+    "gun_recoil0": "P1_Recoil",
+    "gun_recoil1": "P2_Recoil"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Lightguns",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

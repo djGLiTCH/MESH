@@ -1,0 +1,114 @@
+{
+  "Schema": 1,
+  "Id": "hadouken",
+  "Name": "Hadouken",
+  "Description": "Ryu and Ken's fireball. Down, down-forward, forward, then Light Punch.",
+  "Author": "DJ GLiTCH",
+  "Version": 1,
+  "Games": [
+    {
+      "Platform": "mame",
+      "Game": "sf2"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sf2ce"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sf2hf"
+    },
+    {
+      "Platform": "mame",
+      "Game": "ssf2"
+    },
+    {
+      "Platform": "mame",
+      "Game": "ssf2t"
+    },
+    {
+      "Platform": "mame",
+      "Game": "hsf2"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sfa"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sfa2"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sfz2al"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sfa3"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sfiii"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sfiii2"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sfiii3"
+    },
+    {
+      "Platform": "mame",
+      "Game": "xmvsf"
+    },
+    {
+      "Platform": "mame",
+      "Game": "mshvsf"
+    },
+    {
+      "Platform": "mame",
+      "Game": "mvsc"
+    },
+    {
+      "Platform": "mame",
+      "Game": "capsnk"
+    }
+  ],
+  "Match_Either_Side": true,
+  "Chord_Tolerance_ms": 50,
+  "Steps": [
+    {
+      "Kind": "Press",
+      "Controls": [
+        "JOYSTICK_DOWN"
+      ]
+    },
+    {
+      "Kind": "Press",
+      "Controls": [
+        "JOYSTICK_DOWN",
+        "JOYSTICK_RIGHT"
+      ],
+      "Within_ms": 200
+    },
+    {
+      "Kind": "Press",
+      "Controls": [
+        "JOYSTICK_RIGHT"
+      ],
+      "Within_ms": 200
+    },
+    {
+      "Kind": "Press",
+      "Controls": [
+        "BUTTON1"
+      ],
+      "Within_ms": 250
+    }
+  ],
+  "Animation": "Ripple",
+  "Colour": "#00B4FF",
+  "Lights": "Panel",
+  "Times": 1
+}

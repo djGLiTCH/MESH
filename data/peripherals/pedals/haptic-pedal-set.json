@@ -1,0 +1,57 @@
+{
+    "Metadata": {
+        "Device_Type": "Pedal",
+        "Manufacturer": "Generic",
+        "Model": "Haptic Pedal Set",
+        "Profile_Variant": "",
+        "SDL_Name_Match": "Pedal",
+        "Description": "A pedal set with its own USB connection and haptic motors. Pedals wired through a wheel base are driven by the wheel's profile, and input-only pedals need no profile at all. The profile turns ABS judder and traction-loss effects into rumble on the pedal motors through SDL.",
+        "Profile_Status": "Experimental"
+    },
+    "Safety": {
+        "Max_Force_Percent": 80,
+        "Watchdog_Timeout_ms": 1500
+    },
+    "FFB_Outputs": {
+        "Rumble": {
+            "Effect": "Rumble",
+            "Scale": "Unit",
+            "Duration_ms": 1000
+        },
+        "FFB_Rumble": {
+            "Effect": "Rumble",
+            "Scale": "Unsigned255",
+            "Continuous": true
+        },
+        "FFB_Sine": {
+            "Effect": "Rumble",
+            "Scale": "Unsigned255",
+            "Duration_ms": 150
+        },
+        "FFB_Collision": {
+            "Effect": "Rumble",
+            "Scale": "Unsigned255",
+            "Duration_ms": 200
+        },
+        "FFB_GearChange": {
+            "Effect": "Rumble",
+            "Scale": "Unsigned255",
+            "Duration_ms": 80
+        },
+        "FFB_SurfaceRumble": {
+            "Effect": "Rumble",
+            "Scale": "Unsigned255",
+            "Continuous": true
+        },
+        "FFB_TyreSlip": {
+            "Effect": "Rumble",
+            "Scale": "Unsigned255",
+            "Continuous": true
+        },
+        "FFB_EngineRumble": {
+            "Effect": "Rumble",
+            "Scale": "Unsigned255",
+            "Continuous": true
+        }
+    }
+}

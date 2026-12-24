@@ -1,0 +1,33 @@
+{
+    "Metadata": {
+        "Device_Type": "LEDController",
+        "Manufacturer": "Groovy Game Gear",
+        "Model": "LED-Wiz+GP",
+        "Short_Name": "LED-Wiz+GP",
+        "Description": "The GGG LED-Wiz+GP, 16 LED outputs at 49 brightness levels alongside 16 gamepad inputs. The profile speaks the standard LED-Wiz protocol over USB HID. The gamepad half is an ordinary game controller set up in the emulator, not here.",
+        "Profile_Status": "Experimental"
+    },
+    "Controller": {
+        "Protocol": "LEDWiz",
+        "DOF_Kind": "LedWiz",
+        "Recommended_Max_Send_Rate_Hz": 50,
+        "Connections": [ "HID" ],
+        "Keeps_Own_Lighting": false,
+        "Transition_Added_ms": 0,
+        "Channel_Style": "Pins",
+        "Channels": 16,
+        "Brightness_Levels": 49,
+        "Min_Report_Interval_ms": 2,
+        "Supports_Colour": true,
+        "Default_VID_PID": "FAFA:00F0",
+        "VID_PID_Range": [
+            "FAFA:00F0",
+            "FAFA:00FF"
+        ],
+        "VID_PID_Range_Is_Per_Board": true,
+        "Pin_Layout": {
+            "Banks": 1,
+            "Pins_Per_Bank": 16
+        }
+    }
+}

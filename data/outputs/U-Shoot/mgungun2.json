@@ -1,0 +1,22 @@
+{
+  "Outputs": {
+    "P1_Lmp_B": "false",
+    "P2_Lmp_B": "false",
+    "P1_Lmp_R": "false",
+    "P2_Lmp_R": "false",
+    "LmpLBtn": "false",
+    "LmpMBtn": "false",
+    "LmpRBtn": "false",
+    "Credits": "Global_Credits"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

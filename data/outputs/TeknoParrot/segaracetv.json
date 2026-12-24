@@ -1,0 +1,21 @@
+{
+  "Outputs": {
+    "Boost Lamp": "P1_LED_Button",
+    "LampBlue": "P1_LampMixB",
+    "LampBlue2": "P1_Lamp2MixB",
+    "LampRed": "P1_LampMixR",
+    "LampRed2": "P1_Lamp2MixR",
+    "LampStart": "P1_LED_Start",
+    "LampView1": "P1_LED_View1"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

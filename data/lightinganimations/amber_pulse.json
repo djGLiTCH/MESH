@@ -1,0 +1,12 @@
+{
+  "Name": "Amber Pulse (Game Paused)",
+  "Description": "Every light together rises to amber and falls back, slowly and without a break, while a game is paused.",
+  "Positional": false,
+  "Default_Period_ms": 4000,
+  "Made_For": "GamePaused",
+  "Stops": [
+    { "At": 0.0, "Colour": "#2A1A00" },
+    { "At": 0.5, "Colour": "#FFA000" },
+    { "At": 1.0, "Colour": "#2A1A00" }
+  ]
+}

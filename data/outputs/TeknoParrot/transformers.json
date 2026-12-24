@@ -1,0 +1,26 @@
+{
+  "Outputs": {
+    "2pLampStart": "P2_LED_Start",
+    "BillboardLamp": "P1_LED_Billboard",
+    "1p Brake Lamp": "P1_LED_Brake",
+    "2p Brake Lamp": "P2_LED_Brake",
+    "1p Controller Lamp": "P1_LED_Button",
+    "2p Controller Lamp": "P2_LED_Button",
+    "Emblem Lamp Blue": "P1_BillboardMixB",
+    "Emblem Lamp Green": "P1_BillboardMixG",
+    "Emblem Lamp Red": "P1_BillboardMixR",
+    "LampStart": "P1_LED_Start",
+    "Shoot1p": "P1_Recoil",
+    "Shoot2p": "P2_Recoil"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Lightguns",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

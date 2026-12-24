@@ -1,0 +1,58 @@
+{
+  "Schema": 1,
+  "Id": "web_ball",
+  "Name": "Web Ball",
+  "Description": "Spider-Man's web shot. Down, down-forward, forward, then Heavy Punch, so it never meets Ryu's fireball or Wolverine's claws.",
+  "Author": "DJ GLiTCH",
+  "Version": 1,
+  "Games": [
+    {
+      "Platform": "mame",
+      "Game": "msh"
+    },
+    {
+      "Platform": "mame",
+      "Game": "mshvsf"
+    },
+    {
+      "Platform": "mame",
+      "Game": "mvsc"
+    }
+  ],
+  "Match_Either_Side": true,
+  "Chord_Tolerance_ms": 50,
+  "Steps": [
+    {
+      "Kind": "Press",
+      "Controls": [
+        "JOYSTICK_DOWN"
+      ]
+    },
+    {
+      "Kind": "Press",
+      "Controls": [
+        "JOYSTICK_DOWN",
+        "JOYSTICK_RIGHT"
+      ],
+      "Within_ms": 200
+    },
+    {
+      "Kind": "Press",
+      "Controls": [
+        "JOYSTICK_RIGHT"
+      ],
+      "Within_ms": 200
+    },
+    {
+      "Kind": "Press",
+      "Controls": [
+        "BUTTON3"
+      ],
+      "Within_ms": 250
+    }
+  ],
+  "Animation": "Glow",
+  "Colour": "#FFFFFF",
+  "Lights": "Panel",
+  "Times": 1
+}

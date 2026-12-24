@@ -1,0 +1,27 @@
+{
+  "Outputs": {
+    "analog0": "false",
+    "gun_recoil": "P1_Recoil",
+    "lamp0": "false",
+    "lamp1": "false",
+    "lamp2": "false",
+    "lamp3": "false",
+    "lamp4": "false",
+    "lamp5": "false",
+    "lamp6": "false",
+    "lamp7": "false",
+    "out0": "false",
+    "out1": "false",
+    "out2": "false"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "Repeat",
+    "Hold_Devices": "Lightguns",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

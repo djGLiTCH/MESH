@@ -1,0 +1,55 @@
+# Every path this repository may hold. Anything not matched here fails the Public paths check.
+#
+# One pattern a line. * matches any run of characters, slashes included, so data/*.json is every JSON
+# file under data at any depth. ? is one character and [abc] is a set. Matching is case-sensitive.
+
+# What MESH downloads from the repository's main branch
+updates/mesh-content.json
+updates/mesh-changelog.json
+updates/mesh-keys.json
+
+# The issue forms MESH and the README open
+.github/ISSUE_TEMPLATE/config.yml
+.github/ISSUE_TEMPLATE/bug_report.yml
+.github/ISSUE_TEMPLATE/data_submission.yml
+.github/ISSUE_TEMPLATE/feature_request.yml
+.github/ISSUE_TEMPLATE/sponsored_feature.yml
+
+# The front page and the terms
+README.md
+LICENSE.md
+THIRD-PARTY-NOTICES.txt
+CONTRIBUTING.md
+CONTRIBUTOR-TERMS.md
+imgs/banners/MESH_Banner_Dark.png
+imgs/banners/MESH_Banner_Light.png
+
+# The runtime data, as every release's mesh-data.zip carries it
+data/*.json
+data/controls/README.txt
+
+# The user documents, as every build's Docs folder carries the PDFs, and the pictures the manual shows
+docs/MESH-USER-MANUAL.md
+docs/MESH-USER-MANUAL.pdf
+docs/MESH-USER-MANUAL-dark.pdf
+docs/manual/images/*.png
+docs/BASIC-MODE.md
+docs/BASIC-MODE.pdf
+docs/BASIC-MODE-dark.pdf
+docs/COMMAND-LINE.md
+docs/COMMAND-LINE.pdf
+docs/COMMAND-LINE-dark.pdf
+docs/HOOKER-COMPATIBILITY-MATRIX.md
+docs/HOOKER-COMPATIBILITY-MATRIX.pdf
+docs/HOOKER-COMPATIBILITY-MATRIX-dark.pdf
+docs/ROADMAP.md
+docs/ROADMAP.pdf
+docs/ROADMAP-dark.pdf
+docs/linux/70-mesh-gp2040ce.rules
+docs/batocera/mesh
+
+# The repository's own files
+.gitignore
+.github/allowed-paths.txt
+.gitattributes
+.github/workflows/public-paths.yml

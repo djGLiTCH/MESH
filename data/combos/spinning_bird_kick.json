@@ -1,0 +1,66 @@
+{
+  "Schema": 1,
+  "Id": "spinning_bird_kick",
+  "Name": "Spinning Bird Kick",
+  "Description": "Chun-Li's charge kick. Hold down for a second, then up, up-forward or up-back and Light Kick together.",
+  "Author": "DJ GLiTCH",
+  "Version": 1,
+  "Games": [
+    {
+      "Platform": "mame",
+      "Game": "sf2"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sf2ce"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sf2hf"
+    },
+    {
+      "Platform": "mame",
+      "Game": "ssf2"
+    },
+    {
+      "Platform": "mame",
+      "Game": "ssf2t"
+    },
+    {
+      "Platform": "mame",
+      "Game": "hsf2"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sfiii3"
+    },
+    {
+      "Platform": "mame",
+      "Game": "capsnk"
+    }
+  ],
+  "Match_Either_Side": true,
+  "Chord_Tolerance_ms": 50,
+  "Steps": [
+    {
+      "Kind": "Hold",
+      "Controls": [
+        "JOYSTICK_DOWN"
+      ],
+      "Hold_ms": 1000
+    },
+    {
+      "Kind": "Press_Together",
+      "Controls": [
+        "JOYSTICK_UP",
+        "BUTTON4"
+      ],
+      "Within_ms": 250,
+      "Diagonals_Count": true
+    }
+  ],
+  "Animation": "Ripple",
+  "Colour": "#4DA6FF",
+  "Lights": "Panel",
+  "Times": 1
+}

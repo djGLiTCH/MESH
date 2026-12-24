@@ -1,0 +1,44 @@
+{
+    "Metadata": {
+        "Device_Type": "LEDController",
+        "Manufacturer": "WLED",
+        "Model": "Generic (ESP32/ESP8266)",
+        "Short_Name": "WLED",
+        "Description": "An addressable LED strip on a WLED node. The profile drives it over the node's HTTP JSON API by default, over USB serial with the Adalight protocol, by DDP per-pixel streaming over UDP, or as an E1.31 stream the node takes on its Sync Interfaces page. All four share one mapping of WLED segments to named lights.",
+        "Profile_Status": "Experimental"
+    },
+    "Controller": {
+        "Protocol": "WLED",
+        "Recommended_Max_Send_Rate_Hz": 40,
+        "Connections": [
+            "Network",
+            "Serial",
+            "DDP",
+            "E1.31"
+        ],
+        "Keeps_Own_Lighting": true,
+        "Transition_Added_ms": 0,
+        "Channel_Style": "Segments",
+        "Supports_Colour": true,
+        "Supports_Per_LED_Colour": true,
+        "Default_Port": 80,
+        "Default_Baud_Rate": 115200,
+        "DDP_Port": 4048,
+        "E131_Port": 5568,
+        "Live_Mode_Timeout_ms": 2500,
+        "Default_Target_Refresh_Rate_Hz": 42,
+        "JSON_Request_Limit_bytes": 16384,
+        "Exact_LED_Limit_Min": 50,
+        "Exact_LED_Limit_Max": 900,
+        "Exact_LED_Limit_By_Chip": {
+            "ESP8266": 240,
+            "ESP32-S2": 650,
+            "ESP32": 900
+        },
+        "E131_Universes_By_Chip": {
+            "ESP8266": 9,
+            "ESP32": 12
+        },
+        "E131_Universes_Ethernet": 20
+    }
+}

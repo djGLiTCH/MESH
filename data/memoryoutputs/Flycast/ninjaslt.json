@@ -1,0 +1,98 @@
+{
+  "Format_Version": 4,
+  "Version_Check": { "Read": "Direct", "Width_bits": 32, "Address": "0x8C15D6D8" },
+  "Versions": [
+    {
+      "Name": "ninjaslt", "Value": "0xF53CF36D",
+      "Players": [
+        {
+          "Player": 1,
+          "While": [
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C3D9CCA", "Equals": "0x01" },
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C3869BC", "Equals": "0x01" }
+          ],
+          "Ammo": { "Read": "Direct", "Width_bits": 16, "Address": "0x8C3D9D12" },
+          "Life": { "Read": "Direct", "Width_bits": 16, "Address": "0x8C3D9D04", "Most": 256 }
+        },
+        {
+          "Player": 2,
+          "While": [
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C3D9CCA", "Equals": "0x01" },
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C3869EC", "Equals": "0x01" }
+          ],
+          "Ammo": { "Read": "Direct", "Width_bits": 16, "Address": "0x8C3D9D14" },
+          "Life": { "Read": "Direct", "Width_bits": 16, "Address": "0x8C3D9D06", "Most": 256 }
+        }
+      ]
+    },
+    {
+      "Name": "ninjaslta", "Value": "0xF3E6FD31",
+      "Players": [
+        {
+          "Player": 1,
+          "While": [
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C3D9D4A", "Equals": "0x01" },
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C386A3C", "Equals": "0x01" }
+          ],
+          "Ammo": { "Read": "Direct", "Width_bits": 16, "Address": "0x8C3D9D92" },
+          "Life": { "Read": "Direct", "Width_bits": 16, "Address": "0x8C3D9D84", "Most": 256 }
+        },
+        {
+          "Player": 2,
+          "While": [
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C3D9D4A", "Equals": "0x01" },
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C386A6C", "Equals": "0x01" }
+          ],
+          "Ammo": { "Read": "Direct", "Width_bits": 16, "Address": "0x8C3D9D94" },
+          "Life": { "Read": "Direct", "Width_bits": 16, "Address": "0x8C3D9D86", "Most": 256 }
+        }
+      ]
+    },
+    {
+      "Name": "ninjasltj", "Value": "0xF44BF45B",
+      "Players": [
+        {
+          "Player": 1,
+          "While": [
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C3D9C92", "Equals": "0x01" },
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C386984", "Equals": "0x01" }
+          ],
+          "Ammo": { "Read": "Direct", "Width_bits": 16, "Address": "0x8C3D9CDA" },
+          "Life": { "Read": "Direct", "Width_bits": 16, "Address": "0x8C3D9CCC", "Most": 256 }
+        },
+        {
+          "Player": 2,
+          "While": [
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C3D9C92", "Equals": "0x01" },
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C3869B4", "Equals": "0x01" }
+          ],
+          "Ammo": { "Read": "Direct", "Width_bits": 16, "Address": "0x8C3D9CDC" },
+          "Life": { "Read": "Direct", "Width_bits": 16, "Address": "0x8C3D9CCE", "Most": 256 }
+        }
+      ]
+    },
+    {
+      "Name": "ninjasltu", "Value": "0xFE166313",
+      "Players": [
+        {
+          "Player": 1,
+          "While": [
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C3D9D4A", "Equals": "0x01" },
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C386A3C", "Equals": "0x01" }
+          ],
+          "Ammo": { "Read": "Direct", "Width_bits": 16, "Address": "0x8C3D9D92" },
+          "Life": { "Read": "Direct", "Width_bits": 16, "Address": "0x8C3D9D84", "Most": 256 }
+        },
+        {
+          "Player": 2,
+          "While": [
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C3D9D4A", "Equals": "0x01" },
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C386A6C", "Equals": "0x01" }
+          ],
+          "Ammo": { "Read": "Direct", "Width_bits": 16, "Address": "0x8C3D9D94" },
+          "Life": { "Read": "Direct", "Width_bits": 16, "Address": "0x8C3D9D86", "Most": 256 }
+        }
+      ]
+    }
+  ]
+}

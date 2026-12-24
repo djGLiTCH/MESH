@@ -1,0 +1,16 @@
+{
+    "Id": "neo-geo-arc",
+    "Name": "Neo Geo Arc",
+    "Counts": {
+        "4": {
+            "Top": [2, 3, 4],
+            "Bottom": [1],
+            "Points": {
+                "BUTTON1": [0, 8],
+                "BUTTON2": [9, 3],
+                "BUTTON3": [18, 0],
+                "BUTTON4": [28, 0]
+            }
+        }
+    }
+}

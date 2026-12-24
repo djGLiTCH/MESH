@@ -1,0 +1,26 @@
+{
+  "Outputs": {
+    "LampRevMax": "P1_LED_RevLimit",
+    "LampStart": "P1_LED_Start",
+    "LampView1": "P1_LED_View1",
+    "LampView2": "P1_LED_View2",
+    "RawDrive": "false",
+    "RawLamps": "false",
+    "lamp0": "false",
+    "lamp1": "false",
+    "lamp2": "false",
+    "lamp3": "false",
+    "lamp4": "false",
+    "lamp5": "false"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

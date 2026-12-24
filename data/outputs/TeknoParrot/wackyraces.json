@@ -1,0 +1,32 @@
+{
+  "Outputs": {
+    "FFB": "P1_FFB",
+    "FFB1": "P1_FFB",
+    "FFB2": "P2_FFB",
+    "FFB3": "P3_FFB",
+    "FFB4": "P4_FFB",
+    "LampStart": "P1_LED_Start",
+    "LampView1": "P1_LED_View1",
+    "PanelLamp": "P1_LED_Cabinet",
+    "SeatLamp1": "P1_LED_Seat",
+    "SeatLamp2": "P1_LED_Seat",
+    "SeatLamp3": "P1_LED_Seat",
+    "SeatLamp4": "P1_LED_Seat",
+    "SeatLamp5": "P1_LED_Seat",
+    "SeatLamp6": "P1_LED_Seat",
+    "SeatLamp7": "P1_LED_Seat",
+    "SlotLamp1": "P1_LED_Cabinet",
+    "SlotLamp2": "P1_LED_Cabinet",
+    "SlotLamp3": "P1_LED_Cabinet"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Wheels",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

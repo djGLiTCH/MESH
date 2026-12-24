@@ -1,0 +1,642 @@
+{
+    "_meta": {
+        "Source": "data/outputs/U-Shoot",
+        "Generated": "2026-12-20",
+        "Tool": "tools/output-profile-controls-compiler",
+        "Rule": "Players from every P<n>_ prefix on a profile's keys and values and the <n>p prefix of raw TeknoParrot names, highest index wins and every index up to it is a player; P<n>_COIN and P<n>_START per player; a value naming P<n>_LED_Button<k> adds P<n>_BUTTON<k>; a profile with no player evidence gets no row, so the full palette lights. Keys starting with _ are file notes."
+    },
+    "2spicy": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "ads": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "akuma": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "aliens": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "artdead": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "bbhdw": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "bbhr": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "bbhut": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "bestate": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "bugbust": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "bullseye": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "cobrata": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "coltwws": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "confmiss": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "dcop": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "de4d": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "deadstormse": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "deathcox": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "deathcoxo": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "dino": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "drk": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "eadp": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "eai": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "fearland": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "fha2023": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "friction": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "gashn": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "gashn2": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "gattack4": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "grangers": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "gsevo": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "gsoz": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "gunman": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "halo": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "hcv": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "hfa": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "hfss": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "hmuseum": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "hmuseum2": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "hod2pc": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "hod3pc": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "hodsd": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "hotd2": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "hotd2e": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "hotd2o": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "hotd2p": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "hotd4": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "hotd4sp": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "hotdex": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "hotdopc": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "hsfr": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "le3": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "lgi3d": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "lgj": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "lgjsp": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "lma": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "lupinsho": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "madbul": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "marss": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "mechd": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "mecht": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "mgungun2": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "mia": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "mib": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "mok": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "nha2": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "ninjaslt": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "ninjaslta": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "ninjasltj": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "ninjasltu": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "og": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "opwolfr": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "pblankx": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "primeval": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "racramp": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "rambo": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "reload": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "rha": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "rhood": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "rtna": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "sailorz": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "sdr": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "sgg": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "sha": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "skullos": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "tb": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "tha": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "timecris3": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "timecris4": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "topgun": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "topgun2": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "tra": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "tsr": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "vnight": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "wd": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "wws": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "wzombies": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "zcrisis": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ]
+}

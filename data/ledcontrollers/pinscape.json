@@ -1,0 +1,31 @@
+{
+    "Metadata": {
+        "Device_Type": "LEDController",
+        "Manufacturer": "Pinscape",
+        "Model": "Controller (KL25Z)",
+        "Short_Name": "Pinscape",
+        "Description": "The Pinscape Controller, the open-source KL25Z virtual-pinball I/O board, with up to 128 outputs at 8-bit brightness wired singly or as RGB triples. The profile drives it over USB HID through the board's extended output protocol. A unit flashed in LED-Wiz emulation mode reports the LED-Wiz USB ID, so set that unit's VID:PID on the controller entry.",
+        "Profile_Status": "Experimental"
+    },
+    "Controller": {
+        "Protocol": "Pinscape",
+        "DOF_Kind": "Pinscape",
+        "Recommended_Max_Send_Rate_Hz": 60,
+        "Connections": [ "HID" ],
+        "Keeps_Own_Lighting": false,
+        "Transition_Added_ms": 0,
+        "Channel_Style": "Pins",
+        "Channels": 128,
+        "Brightness_Levels": 256,
+        "Supports_Colour": true,
+        "Default_VID_PID": "1209:EAEA",
+        "VID_PID_Range": [
+            "1209:EAEA",
+            "1209:EAEA"
+        ],
+        "Pin_Layout": {
+            "Banks": 8,
+            "Pins_Per_Bank": 16
+        }
+    }
+}

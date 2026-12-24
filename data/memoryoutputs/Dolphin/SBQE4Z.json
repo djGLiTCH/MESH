@@ -1,0 +1,13 @@
+{
+  "Format_Version": 4,
+  "Players": [
+    {
+      "Player": 1, "Port": 1,
+      "Shots": { "Read": "Sum", "Width_bits": 8, "Addresses": [ "0x8035FBD3", "0x8035FC4F" ] }
+    },
+    {
+      "Player": 2, "Port": 2,
+      "Shots": { "Read": "Sum", "Width_bits": 8, "Addresses": [ "0x8035FBD7", "0x8035FC4B" ] }
+    }
+  ]
+}

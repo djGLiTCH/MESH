@@ -1,0 +1,6 @@
+{
+  "Format_Version": 4,
+  "Players": [
+    { "Player": 1, "Port": 1, "Ammo": { "Read": "Direct", "Width_bits": 8, "Address": "0x8025A55F" } }
+  ]
+}

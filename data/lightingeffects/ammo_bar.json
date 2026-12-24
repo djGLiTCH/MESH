@@ -1,0 +1,15 @@
+{
+    "Metadata": {
+        "Name": "Ammo Bar (Fill + Gradient)",
+        "Description": "The player's ammo as a bar: the value lights a proportion of the light's pixels/channels (Style Partial - set Pixels on a WLED segment mapping, or map several Single channels as one light), shifting from green when full to red when nearly empty. It is off until the player has had some ammo."
+    },
+    "Stack": [
+        {
+            "Event": "LED_Ammo",
+            "Colour": "#00FF00",
+            "Min_Colour": "#FF0000",
+            "Max_Value": "Auto",
+            "Style": "Partial"
+        }
+    ]
+}

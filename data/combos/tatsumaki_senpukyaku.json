@@ -1,0 +1,114 @@
+{
+  "Schema": 1,
+  "Id": "tatsumaki_senpukyaku",
+  "Name": "Tatsumaki Senpukyaku",
+  "Description": "Ryu and Ken's hurricane kick. Down, down-back, back, then Light Kick.",
+  "Author": "DJ GLiTCH",
+  "Version": 1,
+  "Games": [
+    {
+      "Platform": "mame",
+      "Game": "sf2"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sf2ce"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sf2hf"
+    },
+    {
+      "Platform": "mame",
+      "Game": "ssf2"
+    },
+    {
+      "Platform": "mame",
+      "Game": "ssf2t"
+    },
+    {
+      "Platform": "mame",
+      "Game": "hsf2"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sfa"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sfa2"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sfz2al"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sfa3"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sfiii"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sfiii2"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sfiii3"
+    },
+    {
+      "Platform": "mame",
+      "Game": "xmvsf"
+    },
+    {
+      "Platform": "mame",
+      "Game": "mshvsf"
+    },
+    {
+      "Platform": "mame",
+      "Game": "mvsc"
+    },
+    {
+      "Platform": "mame",
+      "Game": "capsnk"
+    }
+  ],
+  "Match_Either_Side": true,
+  "Chord_Tolerance_ms": 50,
+  "Steps": [
+    {
+      "Kind": "Press",
+      "Controls": [
+        "JOYSTICK_DOWN"
+      ]
+    },
+    {
+      "Kind": "Press",
+      "Controls": [
+        "JOYSTICK_DOWN",
+        "JOYSTICK_LEFT"
+      ],
+      "Within_ms": 200
+    },
+    {
+      "Kind": "Press",
+      "Controls": [
+        "JOYSTICK_LEFT"
+      ],
+      "Within_ms": 200
+    },
+    {
+      "Kind": "Press",
+      "Controls": [
+        "BUTTON4"
+      ],
+      "Within_ms": 250
+    }
+  ],
+  "Animation": "Sweep",
+  "Colour": "#FFFFFF",
+  "Lights": "Panel",
+  "Times": 1
+}

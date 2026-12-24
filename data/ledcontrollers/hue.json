@@ -1,0 +1,28 @@
+{
+    "Metadata": {
+        "Device_Type": "LEDController",
+        "Manufacturer": "Philips",
+        "Model": "Hue Bridge",
+        "Short_Name": "Philips Hue",
+        "Description": "Philips Hue lights through a Hue Bridge, paired from the controller entry with the bridge's link button. The profile streams an entertainment area over DTLS by default, one named light per channel, or drives individual lights over the bridge's rate-limited REST API for slow ambient use.",
+        "Profile_Status": "Experimental"
+    },
+    "Controller": {
+        "Protocol": "Hue",
+        "DOF_Kind": "PhilipsHueController",
+        "Recommended_Max_Send_Rate_Hz": 25,
+        "Recommended_Max_Send_Rate_By_Connection_Hz": {
+            "Network": 10
+        },
+        "Connections": [
+            "Entertainment",
+            "Network"
+        ],
+        "Keeps_Own_Lighting": true,
+        "Transition_Added_ms": null,
+        "Channel_Style": "Entities",
+        "Supports_Colour": true,
+        "Default_Port": 443,
+        "Min_Request_Interval_ms": 100
+    }
+}

@@ -1,0 +1,114 @@
+{
+  "Format_Version": 4,
+  "Version_Check": { "Read": "Direct", "Width_bits": 32, "Address": "0x8C0A586C" },
+  "Versions": [
+    {
+      "Name": "hotd2", "Value": "0x8F068802",
+      "Players": [
+        {
+          "Player": 1,
+          "While": [
+            {
+              "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C096FA0", "Offset": "0x4",
+              "Equals": [ "0x05", "0x04" ]
+            }
+          ],
+          "Ammo": { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C096FA0", "Offset": "0x24" },
+          "Life": { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C096FA0", "Offset": "0x10", "Most": 9 }
+        },
+        {
+          "Player": 2,
+          "While": [
+            {
+              "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C096FA0", "Offset": "0x104",
+              "Equals": [ "0x05", "0x04" ]
+            }
+          ],
+          "Ammo": { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C096FA0", "Offset": "0x124" },
+          "Life": { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C096FA0", "Offset": "0x110", "Most": 9 }
+        }
+      ]
+    },
+    {
+      "Name": "hotd2o", "Value": "0xD3676242",
+      "Players": [
+        {
+          "Player": 1,
+          "While": [
+            {
+              "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C096F58", "Offset": "0x4",
+              "Equals": [ "0x05", "0x04" ]
+            }
+          ],
+          "Ammo": { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C096F58", "Offset": "0x24" },
+          "Life": { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C096F58", "Offset": "0x10", "Most": 9 }
+        },
+        {
+          "Player": 2,
+          "While": [
+            {
+              "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C096F58", "Offset": "0x104",
+              "Equals": [ "0x05", "0x04" ]
+            }
+          ],
+          "Ammo": { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C096F58", "Offset": "0x124" },
+          "Life": { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C096F58", "Offset": "0x110", "Most": 9 }
+        }
+      ]
+    },
+    {
+      "Name": "hotd2e", "Value": "0x8F068803",
+      "Players": [
+        {
+          "Player": 1,
+          "While": [
+            {
+              "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C096FA0", "Offset": "0x4",
+              "Equals": [ "0x05", "0x04" ]
+            }
+          ],
+          "Ammo": { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C096FA0", "Offset": "0x24" },
+          "Life": { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C096FA0", "Offset": "0x10", "Most": 9 }
+        },
+        {
+          "Player": 2,
+          "While": [
+            {
+              "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C096FA0", "Offset": "0x104",
+              "Equals": [ "0x05", "0x04" ]
+            }
+          ],
+          "Ammo": { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C096FA0", "Offset": "0x124" },
+          "Life": { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C096FA0", "Offset": "0x110", "Most": 9 }
+        }
+      ]
+    },
+    {
+      "Name": "hotd2p", "Value": "0x8FF763A4",
+      "Players": [
+        {
+          "Player": 1,
+          "While": [
+            {
+              "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C082D00", "Offset": "0x4",
+              "Equals": [ "0x05", "0x04" ]
+            }
+          ],
+          "Ammo": { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C082D00", "Offset": "0x24" },
+          "Life": { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C082D00", "Offset": "0x10", "Most": 9 }
+        },
+        {
+          "Player": 2,
+          "While": [
+            {
+              "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C082D00", "Offset": "0x104",
+              "Equals": [ "0x05", "0x04" ]
+            }
+          ],
+          "Ammo": { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C082D00", "Offset": "0x124" },
+          "Life": { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x8C082D00", "Offset": "0x110", "Most": 9 }
+        }
+      ]
+    }
+  ]
+}

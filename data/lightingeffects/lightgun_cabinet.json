@@ -1,0 +1,59 @@
+{
+    "Metadata": {
+        "Name": "Lightgun Cabinet",
+        "Description": "For a gun cabinet's panel and marquee lights, resting on white: a shot is a muzzle flare cooling to amber, a reload a blue sweep across the lights, an empty magazine three orange pulses and the lights red until the reload, a hit is two red pulses and a death a red ring on black, out from the middle of each player's controls."
+    },
+    "Stack": [
+        {
+            "Event": "LED_Death",
+            "Animation": "Ripple",
+            "Length_ms": 1200,
+            "Width": 35,
+            "Spread": "Seats",
+            "Show_Background": false,
+            "Pixelcade": "LcdEffect",
+            "Pixelcade_Effect": "generic_death"
+        },
+        {
+            "Event": "LED_Damage",
+            "Animation": "Pulses",
+            "Times": 2,
+            "On_ms": 60,
+            "Gap_ms": 60,
+            "Pixelcade": "LcdEffect",
+            "Pixelcade_Effect": "generic_hit"
+        },
+        {
+            "Event": "LED_EmptyMagazine",
+            "Animation": "Pulses",
+            "Times": 3,
+            "On_ms": 80,
+            "Gap_ms": 80,
+            "Pixelcade": "LcdEffect",
+            "Pixelcade_Effect": "generic_outofammo"
+        },
+        {
+            "Event": "LED_Recoil",
+            "Animation": "Flare",
+            "Colour_2": "#FFAA00",
+            "Length_ms": 150,
+            "Pixelcade": "LcdEffect",
+            "Pixelcade_Effect": "generic_shot"
+        },
+        {
+            "Event": "LED_Reload",
+            "Animation": "Sweep",
+            "Length_ms": 600,
+            "Spread": "Seats",
+            "Pixelcade": "LcdEffect",
+            "Pixelcade_Effect": "generic_reload"
+        },
+        {
+            "Event": "LED_Empty"
+        },
+        {
+            "Event": "LED_Standby",
+            "Colour": "#FFFFFF"
+        }
+    ]
+}

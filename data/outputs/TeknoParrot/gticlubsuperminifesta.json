@@ -1,0 +1,21 @@
+{
+  "Outputs": {
+    "FFB": "P1_FFB",
+    "LampAction": "P1_LED_Button",
+    "LampSelectDown": "P1_LED_SelectDown",
+    "LampSelectLeft": "P1_LED_SelectLeft",
+    "LampSelectRight": "P1_LED_SelectRight",
+    "LampSelectUp": "P1_LED_SelectUp",
+    "LampStart": "P1_LED_Start"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Wheels",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

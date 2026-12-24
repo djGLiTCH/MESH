@@ -1,0 +1,13 @@
+{
+  "Name": "Sunset Drift",
+  "Description": "A warm sunset palette drifting smoothly over ~8 seconds - a calm whole-light idle glow. Copy this file into your User lightinganimations folder and edit the Stops (fraction 0..1 -> #RRGGBB) to make your own.",
+  "Positional": false,
+  "Default_Period_ms": 8000,
+  "Stops": [
+    { "At": 0.0,  "Colour": "#3A0CA3" },
+    { "At": 0.25, "Colour": "#F72585" },
+    { "At": 0.5,  "Colour": "#FF8500" },
+    { "At": 0.75, "Colour": "#FFD60A" },
+    { "At": 1.0,  "Colour": "#3A0CA3" }
+  ]
+}

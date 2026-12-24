@@ -1,0 +1,33 @@
+{
+    "App": [
+        {
+            "Version": "1.0.0",
+            "ReleaseDate": "2026.12.24",
+            "Changes": [
+                "This is the first public release of MESH. The work behind it began with MSOP 12 months ago. Until now MESH has been private, with 65+ releases to a small group of testers and 3,900+ changes along the way.",
+                "MESH works with MAME, TeknoParrot, DemulShooter, U-Shoot, Dolphin, DuckStation, PCSX2 and others.",
+                "It drives RetroShooter, Sinden, OpenFIRE, GUN4IR, Blamcon and other lightguns, with recoil in 230+ games and ammo in 120+.",
+                "It drives force feedback on wheels, pedals, gamepads and joysticks.",
+                "It lights LED controllers, LED strips, smart lights and Pixelcade marquees.",
+                "It lights your controls in the panel colours of 5,700+ MAME games, clones included, and in the button colours of 85+ consoles and handhelds.",
+                "It knows what each control does in 4,800+ MAME games, clones included. The Panel View shows this over the game, on a picture of your panel, whether or not your controls have lights.",
+                "It follows the game you pick in LaunchBox, BigBox, RetroFE, HyperSpin, Batocera, ES-DE, RetroBat and Attract-Mode, once you have set up your frontend.",
+                "Added: 900+ new features and additions.",
+                "Improved: 1,400+ changes to how MESH works, looks and performs.",
+                "Fixed: 1,300+ faults.",
+                "A fix is planned for each known issue.",
+                "Known issue: if your cabinet also plays Visual Pinball or PinballX tables, Set Up on LED Controllers Kept From DOF can leave their DOF opening the LED controllers MESH lights. Health Checks names the program, and the section of the manual that shows how to stop it.",
+                "Known issue: some games, such as those on the Neo Geo, light buttons they don't use. MESH takes each game's buttons from MAME, which can list every button the platform has and not only the ones the game uses.",
+                "Known issue: in Peripheral Models, a change to Communication, Baud Rate, Transport, Default Address or Device Type isn't saved by itself, as your other changes there are. Please press Save Custom Peripheral Profile to keep it.",
+                "Known issue: if you change a lightgun's network address on Peripherals > Devices, please restart MESH so that it uses the new one.",
+                "Known issue: if MESH shares your LED controllers with LEDBlinky, both can light them at the same time, or LEDBlinky can open or close when it shouldn't. This is rare, and can happen if a game ends just as you change which program lights your games.",
+                "Known issue: MESH can stop responding for a moment while it makes a big change, such as when you change the theme. The last of this work is still being moved to the background.",
+                "Thank you to everyone who tested MESH and shared their ideas with me, including Muggins, Hexxed, magicray1028, Endprodukt, Cineaste, gStAv, JoeViking245 and many more.",
+                "Thank you to argonlefou for DemulShooter and U-Shoot, which bring lightgun support and outputs to many more games.",
+                "Thank you to Ray from RPEG, Andy from Sinden and Al from Pixelcade, who provide their products free of charge so MESH can support them.",
+                "Please see the README for everyone else who makes MESH possible.",
+                "Only Windows x64 has been tested extensively. If something goes wrong on any system, please report it and attach your files from Export MESH Logs and Settings."
+            ]
+        }
+    ]
+}

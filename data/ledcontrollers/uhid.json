@@ -1,0 +1,32 @@
+{
+    "Metadata": {
+        "Device_Type": "LEDController",
+        "Manufacturer": "Ultimarc",
+        "Model": "U-HID",
+        "Short_Name": "U-HID",
+        "Description": "The Ultimarc U-HID, a general-purpose I/O board with 16 on/off LED outputs. The profile drives it over USB HID with the PacDrive's output protocol.",
+        "Profile_Status": "Experimental"
+    },
+    "Controller": {
+        "Protocol": "UHID",
+        "Recommended_Max_Send_Rate_Hz": 60,
+        "LEDBlinky_Type": 4,
+        "Connections": [ "HID" ],
+        "Keeps_Own_Lighting": false,
+        "Transition_Added_ms": 0,
+        "Channel_Style": "Pins",
+        "Channels": 16,
+        "Brightness_Levels": 2,
+        "Supports_Colour": false,
+        "Default_VID_PID": "D209:1501",
+        "VID_PID_Range": [
+            "D209:1501",
+            "D209:1508"
+        ],
+        "VID_PID_Range_Is_Per_Board": true,
+        "Pin_Layout": {
+            "Banks": 1,
+            "Pins_Per_Bank": 16
+        }
+    }
+}

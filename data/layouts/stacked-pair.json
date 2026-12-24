@@ -1,0 +1,7 @@
+{
+    "Id": "stacked-pair",
+    "Name": "Stacked Pair (fire / bomb)",
+    "Counts": {
+        "2": { "Top": [1], "Bottom": [2] }
+    }
+}

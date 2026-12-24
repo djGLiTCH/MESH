@@ -1,0 +1,44 @@
+name: Data Submission
+description: Offer the game colours, game controls, game control names, game notes, output profiles, peripheral profiles, LED controller profiles, panel layouts, effects, lighting animations and combos you made for MESH's official data
+title: "[Data]: "
+labels: ["data submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for sharing what you made. Make the file in MESH with **Settings > MESH > Backup & Restore > Submit for Inclusion**. A combo's file comes from the Combo Editor's own **Submit for Inclusion**. Then drag the `.mesh-share.zip` or `.mesh-combo.json` file MESH saved into the box below. Every submission is reviewed before anything joins the official data, and a submission may be changed or declined.
+  - type: textarea
+    id: file
+    attributes:
+      label: Shared data file
+      description: Drag the .mesh-share.zip or .mesh-combo.json file MESH saved into this box.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What it is
+      description: The games, devices or controllers it covers, what you made or changed, and any third-party source it comes from, with its licence.
+    validations:
+      required: true
+  - type: textarea
+    id: tested
+    attributes:
+      label: How it was tried
+      description: The hardware, emulators and games you used it with, and anything that did not work.
+    validations:
+      required: false
+  - type: input
+    id: credit
+    attributes:
+      label: Credit
+      description: The name or handle you would like credited in MESH's changelog, in the file and in MESH, or leave it blank for none.
+    validations:
+      required: false
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Permission
+      options:
+        - label: "I made this, or have the right to share it, and I agree to the [MESH Contributor and Data Terms](https://github.com/djGLiTCH/MESH/blob/main/CONTRIBUTOR-TERMS.md)."
+          required: true

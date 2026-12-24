@@ -1,0 +1,12 @@
+{
+  "Format_Version": 4,
+  "Players": [
+    {
+      "Player": 1, "Port": 1,
+      "Ammo": {
+        "Read": "Sum", "Width_bits": 8,
+        "Addresses": [ "0x90D399BB", "0x90D399B7", "0x90D399B3", "0x90D399AF", "0x90D399CB" ]
+      }
+    }
+  ]
+}

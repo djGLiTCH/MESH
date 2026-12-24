@@ -1,0 +1,50 @@
+name: Sponsored Feature Request
+description: Back a feature or a hardware integration with a tip on Ko-fi
+title: "[Sponsored]: "
+labels: ["enhancement", "sponsored"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for supporting MESH. If you would like to back a feature or a hardware integration with a tip, please describe it below.
+
+        **Please wait before you tip.** Submit this request first, and wait until we have talked it through. Not every feature can be built, and the work each one takes varies a great deal.
+
+        **A sponsorship is a tip.** It promises no feature, fix, date or support, and it gives you no ownership of MESH or of any part of it.
+
+        **Your privacy.** Everyone can read this request, so please don't include your email address, real name or transaction IDs. Once this issue is created, you can give its number, such as #42, in a private message or a tip's note on Ko-fi.
+
+        You can send a tip or a private message on [MESH's Ko-fi page](https://ko-fi.com/dj_glitch).
+  - type: input
+    id: public_contact
+    attributes:
+      label: Public Handle (Optional)
+      description: If you would prefer to talk it through on [MESH's Discord server](https://discord.gg/eXpTvEVh8F), leave your public Discord username here. Otherwise leave this blank, and we will talk it through in this thread or privately on Ko-fi.
+    validations:
+      required: false
+  - type: textarea
+    id: problem
+    attributes:
+      label: The Problem It Would Solve
+      description: What you can't do in MESH today, such as use a device MESH doesn't drive.
+    validations:
+      required: false
+  - type: textarea
+    id: solution
+    attributes:
+      label: The Feature or Integration You Would Like to Sponsor
+      description: What it should do, and how it should work in MESH.
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Sponsorship
+      description: Please agree to the following to submit a sponsored request.
+      options:
+        - label: "I understand that I should wait for the feature to be talked through before I tip."
+          required: true
+        - label: "I understand that a sponsorship is a tip. It promises no feature, fix, date or support, and it does not let me or my organisation use MESH commercially, share it or set aside any part of the MESH End-User Licence."
+          required: true
+        - label: "I understand that a sponsored feature that MESH gains is part of MESH for every user, and that sponsoring it gives me no ownership of it or of MESH."
+          required: true

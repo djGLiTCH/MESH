@@ -1,0 +1,32 @@
+#!/bin/bash
+# MESH background service for Batocera.
+#
+# Install:
+#   1. Unpack the MESH portable bundle to /userdata/system/mesh
+#      (MESH-linux-arm64-portable.tar.gz on Pi-class boards, MESH-linux-arm-portable.tar.gz
+#      on one with a 32-bit Batocera, MESH-linux-x64-portable.tar.gz on PC hardware).
+#   2. Copy this file to /userdata/system/services/mesh and make it executable:
+#        chmod +x /userdata/system/services/mesh
+#   3. Enable it in EmulationStation: System Settings > Services > mesh.
+#   4. Put MESH's event script in EmulationStation's scripts folder, so it tells the service
+#      each game you highlight, launch and quit:
+#        /userdata/system/mesh/MESH -installfrontendscripts batocera
+#
+# The service starts MESH's display-free mode at boot and stops it with the safe hardware
+# shutdown (lights black out, guns release, ports close). Service output goes to
+# /userdata/system/logs/mesh-service.log. MESH's own service log is headless.log in
+# the Logs folder beside its settings.
+
+MESH_DIR=/userdata/system/mesh
+LOG=/userdata/system/logs/mesh-service.log
+
+case "$1" in
+    start)
+        mkdir -p "$(dirname "$LOG")"
+        "$MESH_DIR/MESH" -headless >> "$LOG" 2>&1 &
+        ;;
+    stop)
+        # The clean stop: the running service tears hardware down, then exits.
+        "$MESH_DIR/MESH" -shutdown >> "$LOG" 2>&1
+        ;;
+esac

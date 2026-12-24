@@ -1,0 +1,21 @@
+{
+  "Outputs": {
+    "P1_GunMotor": "P1_Rumble",
+    "P2_GunMotor": "P2_Rumble",
+    "P1_LmpStart": "P1_LED_Start",
+    "P2_LmpStart": "P2_LED_Start",
+    "P1_CtmRecoil": "P1_Recoil",
+    "P2_CtmRecoil": "P2_Recoil",
+    "Credits": "Global_Credits"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Lightguns",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

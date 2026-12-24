@@ -1,0 +1,21 @@
+{
+  "Format_Version": 4,
+  "Players": [
+    {
+      "Player": 1, "Port": 1,
+      "Ammo": {
+        "Read": "Indexed", "Width_bits": 16, "Base_Address": "0x80EAA8CA", "Stride": "0x3C",
+        "Index": { "Read": "Direct", "Width_bits": 16, "Address": "0x80EAA99E" }
+      },
+      "Weapon": { "Read": "Direct", "Width_bits": 16, "Address": "0x80EAA99E" }
+    },
+    {
+      "Player": 2, "Port": 2,
+      "Ammo": {
+        "Read": "Indexed", "Width_bits": 16, "Base_Address": "0x809F0F2A", "Stride": "0x3C",
+        "Index": { "Read": "Direct", "Width_bits": 16, "Address": "0x809F0FFE" }
+      },
+      "Weapon": { "Read": "Direct", "Width_bits": 16, "Address": "0x809F0FFE" }
+    }
+  ]
+}

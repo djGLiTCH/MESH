@@ -1,0 +1,13 @@
+{
+    "Metadata": {
+        "Name": "Ammo Gauge",
+        "Description": "A steady amber light with a brightness that tracks the player's remaining ammo (full at the game's full magazine, learned as you play, dark at empty)."
+    },
+    "Stack": [
+        {
+            "Event": "LED_Ammo",
+            "Colour": "#FFB400",
+            "Max_Value": "Auto"
+        }
+    ]
+}

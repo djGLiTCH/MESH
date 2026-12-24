@@ -1,0 +1,27 @@
+{
+    "Metadata": {
+        "Device_Type": "LEDController",
+        "Manufacturer": "RPEG Electronics",
+        "Model": "Brook x RPEG Arcade",
+        "Short_Name": "Brook x RPEG",
+        "Description": "The Brook x RPEG arcade encoder, a four-player board with up to 32 addressable LEDs on each player's chain. The profile streams per-LED colours over USB HID with the board's own firmware protocol, routing each mapped light to its player's chain, and can set the board's display mode so that streamed colours show.",
+        "Profile_Status": "Official"
+    },
+    "Controller": {
+        "Protocol": "BrookRpeg",
+        "Recommended_Max_Send_Rate_Hz": 60,
+        "Connections": [ "HID" ],
+        "Keeps_Own_Lighting": true,
+        "Transition_Added_ms": 0,
+        "Channel_Style": "PixelRanges",
+        "Supports_Colour": true,
+        "Brightness_Levels": 256,
+        "Default_VID_PID": "0C12:01F3",
+        "VID_PID_Range": [
+            "0C12:01F3",
+            "0C12:01F4"
+        ],
+        "VID_PID_Range_Is_Per_Board": false,
+        "Lowest_Supported_Firmware": "V1.1.26"
+    }
+}

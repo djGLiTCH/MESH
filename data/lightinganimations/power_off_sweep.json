@@ -1,0 +1,14 @@
+{
+  "Name": "Power Off Sweep (Reverse)",
+  "Description": "Power On Sweep mirrored: bright white drains back through cyan and blue, the chase runs the opposite way, and everything fades to black. Built for the Shutdown Animation - one cycle ends dark, so the blackout that follows is seamless.",
+  "Positional": true,
+  "Default_Period_ms": 4000,
+  "Stops": [
+    { "At": 0.0,  "Colour": "#E8F4FF" },
+    { "At": 0.08, "Colour": "#FFFFFF" },
+    { "At": 0.25, "Colour": "#00E0FF" },
+    { "At": 0.5,  "Colour": "#0070E0" },
+    { "At": 0.8,  "Colour": "#001848" },
+    { "At": 1.0,  "Colour": "#000000" }
+  ]
+}

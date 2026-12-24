@@ -1,0 +1,23 @@
+{
+  "Outputs": {
+    "Credits": "Global_Credits",
+    "LmpCannonBtn": "false",
+    "LmpCannon_B": "false",
+    "LmpCannon_G": "false",
+    "LmpCannon_R": "false",
+    "P1_Damaged": "P1_Damage",
+    "P1_LmpStart": "P1_LED_Start",
+    "P2_Damaged": "P2_Damage",
+    "P2_LmpStart": "P2_LED_Start"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

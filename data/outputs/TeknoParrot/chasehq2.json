@@ -1,0 +1,19 @@
+{
+  "Outputs": {
+    "FFB": "P1_FFB",
+    "LampPato": "P1_LED_Cabinet",
+    "LampPatoButtonB": "P1_LED_Button",
+    "LampPatoButtonR": "P1_LED_Button",
+    "LampStart": "P1_LED_Start"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Wheels",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

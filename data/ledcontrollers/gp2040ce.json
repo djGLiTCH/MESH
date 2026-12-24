@@ -1,0 +1,19 @@
+{
+    "Metadata": {
+        "Device_Type": "LEDController",
+        "Manufacturer": "GP2040-CE",
+        "Model": "GP2040-CE (HLP)",
+        "Short_Name": "GP2040-CE",
+        "Description": "A GP2040-CE controller board on GP2040-CE v0.8.0 or later, with Host Lighting switched on in the board's web configurator. The profile finds the lighting interface by its own HID identity whatever the board's input mode, drives one light per mapped control plus the player, turbo and case LEDs, and hands the board back to its own animations on shutdown.",
+        "Profile_Status": "Official"
+    },
+    "Controller": {
+        "Protocol": "Gp2040ceHlp",
+        "Connections": [ "HID" ],
+        "Keeps_Own_Lighting": true,
+        "Transition_Added_ms": 0,
+        "Channel_Style": "Entities",
+        "Supports_Colour": true,
+        "Recommended_Max_Send_Rate_Hz": 60
+    }
+}

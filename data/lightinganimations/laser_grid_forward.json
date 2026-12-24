@@ -1,0 +1,13 @@
+{
+  "Name": "Laser Grid (Forward)",
+  "Description": "A synthwave scan: violet into hot magenta into cyan, chasing forward and ending on a bright cyan-white edge. Startup half of the Laser Grid pair - all neon, very arcade.",
+  "Positional": true,
+  "Default_Period_ms": 4500,
+  "Stops": [
+    { "At": 0.0,  "Colour": "#05001A" },
+    { "At": 0.25, "Colour": "#6A00FF" },
+    { "At": 0.5,  "Colour": "#FF00C8" },
+    { "At": 0.75, "Colour": "#00E5FF" },
+    { "At": 1.0,  "Colour": "#B8F5FF" }
+  ]
+}

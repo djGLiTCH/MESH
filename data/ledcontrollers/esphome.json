@@ -1,0 +1,37 @@
+{
+    "Metadata": {
+        "Device_Type": "LEDController",
+        "Manufacturer": "ESPHome",
+        "Model": "Generic (ESP32/ESP8266)",
+        "Short_Name": "ESPHome",
+        "Description": "Lights exposed by an ESPHome node, driven over its web server REST API, its native API with optional encryption, USB serial with the Adalight protocol, or as an E1.31 or WLED-style UDP stream to a light running the node's e131 or wled effect. The network routes map light entities to named lights, and the serial route maps pixel ranges.",
+        "Profile_Status": "Experimental"
+    },
+    "Controller": {
+        "Protocol": "ESPHome",
+        "Recommended_Max_Send_Rate_Hz": 40,
+        "Recommended_Max_Send_Rate_By_Connection_Hz": {
+            "E1.31": 60,
+            "E1.31 + Native API": 60,
+            "WLED UDP + Native API": 60
+        },
+        "Connections": [
+            "Network",
+            "Native API",
+            "Serial",
+            "E1.31",
+            "E1.31 + Native API",
+            "WLED UDP + Native API"
+        ],
+        "Keeps_Own_Lighting": true,
+        "Transition_Added_ms": 0,
+        "Channel_Style": "Entities",
+        "Serial_Channel_Style": "PixelRanges",
+        "Supports_Colour": true,
+        "Supports_Per_LED_Colour": true,
+        "Default_Port": 80,
+        "E131_Port": 5568,
+        "WLED_UDP_Port": 21324,
+        "Default_Baud_Rate": 115200
+    }
+}

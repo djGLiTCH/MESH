@@ -1,0 +1,35 @@
+{
+    "Metadata": {
+        "Device_Type": "LEDController",
+        "Manufacturer": "Ultimarc",
+        "Model": "I-PAC Ultimate I/O",
+        "Short_Name": "I-PAC Ultimate I/O",
+        "Description": "The Ultimarc I-PAC Ultimate I/O, a keyboard encoder with a 96-output LED board at 256 brightness levels, up to 32 RGB LEDs. The profile drives it over USB HID with the same message set as the PacLED64.",
+        "Profile_Status": "Experimental"
+    },
+    "Controller": {
+        "Protocol": "IPacUltimateIO",
+        "DOF_Kind": "PacUIO",
+        "Recommended_Max_Send_Rate_Hz": 60,
+        "LEDBlinky_Type": 6,
+        "Connections": [ "HID" ],
+        "Keeps_Own_Lighting": false,
+        "Transition_Added_ms": 0,
+        "Channel_Style": "Pins",
+        "Channels": 96,
+        "Brightness_Levels": 256,
+        "Supports_Colour": true,
+        "Default_VID_PID": "D209:0410",
+        "VID_PID_Range": [
+            "D209:0410",
+            "D209:0413"
+        ],
+        "VID_PID_Range_Is_Per_Board": true,
+        "Pin_Layout": {
+            "Banks": 6,
+            "Pins_Per_Bank": 16,
+            "Count_Down_Banks": 3,
+            "Reverse_Wiring_From_Channel": 49
+        }
+    }
+}

@@ -1,0 +1,92 @@
+{
+    "Metadata": {
+        "Device_Type": "Lightgun",
+        "Manufacturer": "Blamcon",
+        "Model": "Blamcon",
+        "Profile_Variant": "",
+        "Description": "The Blamcon lightgun over its USB serial port at 9600 baud. The profile drives the solenoid, rumble, the ammo-counter display and the LED colours with the gun's own SM and FB commands. The Blamcon Phaser has no solenoid, so recoil commands do nothing on it.",
+        "Profile_Status": "Experimental",
+        "Communication_Method": "Serial",
+        "Baud_Rate": 9600,
+        "Default_Network_Address": null,
+        "VID": "0x3673",
+        "PID_P1": "0x0100",
+        "PID_P2": "0x0101",
+        "PID_P3": "0x0102",
+        "PID_P4": "0x0103",
+        "Includes_LED": true,
+        "Includes_Display": true,
+        "Default_Routing_Mode": "Basic",
+        "Recoil_Min_Interval_Note": "The manufacturer gives no figure. 100 ms is the common default.",
+        "Recoil_Min_Interval_Verified": false,
+        "Slide_Hold_Kind": "None",
+        "Slide_Hold_Note": "Not supported. The manufacturer documents no hold command."
+    },
+    "Default_Priorities": {
+        "LED": [],
+        "Display": []
+    },
+    "Controllable_Zones": {
+        "Gun Light": {
+            "Type": "LED",
+            "Default_Priority": [
+                "LED_Death",
+                "LED_Damage",
+                "LED_Rumble",
+                "LED_Reload"
+            ]
+        }
+    },
+    "Native_LED": {
+        "Zone_Name": "Gun Light",
+        "Set_Colour": "FB.2.1.<RGBDEC>",
+        "Off": "FB.2.0"
+    },
+    "Commands": {
+        "Connection_Open": "SM.6.1 FB.2.1.65280.1",
+        "Connection_Close": "FB.2.1.16711680.1 ES",
+        "Command_Interval_ms": 0,
+        "Keepalive_Command": false,
+        "Keepalive_Interval_ms": false,
+        "Recoil_Trigger": "FB.0.1",
+        "Recoil_Value": false,
+        "Recoil_Ammo_Ladder": false,
+        "Recoil_Min_Interval_ms": 100,
+        "Rumble_Trigger": "FB.1.1",
+        "Damage_Trigger": "FB.1.1",
+        "Death_Trigger": "FB.1.2",
+        "Reload_Trigger": "FB.1.1",
+        "Ammo_Value": false,
+        "Life_Value": "FB.1.1",
+        "LED_Auto": false,
+        "LED_Ammo": false,
+        "LED_Credits": false,
+        "LED_Damage": "FB.2.1.16711680.1",
+        "LED_Death": "FB.2.1.16711680.3",
+        "LED_Empty": "FB.2.1.16711680",
+        "LED_Heal": "FB.2.1.65280.1",
+        "LED_Life": false,
+        "LED_Recoil": false,
+        "LED_Reload": "FB.2.1.255.1",
+        "LED_Rumble": "FB.2.1.10486015.1",
+        "LED_Start": false,
+        "Display_Ammo": "FB.5.1.%s%",
+        "Display_Ammo_Init": "FB.5.0",
+        "Display_Credits": false,
+        "Display_DamageHit": false,
+        "Display_Life": "FB.5.1.%s%",
+        "Display_LifeLost": false,
+        "Display_Life_Init": "FB.5.0",
+        "Display_Other": "FB.5.1.%s%",
+        "Display_Other_Init": "FB.5.0",
+        "Display_RecoilShot": false,
+        "Aspect_Ratio_4_3": "CM.3.1",
+        "Aspect_Ratio_16_9": "CM.3.0",
+        "Input_Mode_Joystick": "CM.0.1",
+        "Input_Mode_Keyboard_Mouse": "CM.0.0",
+        "Offscreen_Button": "CM.1.2",
+        "Offscreen_Normal_Shot": "CM.1.0",
+        "Offscreen_Left_Corner": "CM.1.1",
+        "Offscreen_Disable": "CM.1.0"
+    }
+}

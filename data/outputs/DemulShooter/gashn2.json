@@ -1,0 +1,26 @@
+{
+  "Outputs": {
+    "CoinBlocker_1": "false",
+    "Credits": "Global_Credits",
+    "MotorUnit_1": "false",
+    "MotorUnit_2": "false",
+    "P1_LmpFront": "false",
+    "P1_LmpStart": "P1_LED_Start",
+    "P2_LmpFront": "false",
+    "P2_LmpStart": "P2_LED_Start",
+    "P3_LmpFront": "false",
+    "P3_LmpStart": "P3_LED_Start",
+    "P4_LmpFront": "false",
+    "P4_LmpStart": "P4_LED_Start"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

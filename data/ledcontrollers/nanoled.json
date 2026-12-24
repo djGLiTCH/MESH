@@ -1,0 +1,32 @@
+{
+    "Metadata": {
+        "Device_Type": "LEDController",
+        "Manufacturer": "Ultimarc",
+        "Model": "Nano-LED",
+        "Short_Name": "Nano-LED",
+        "Description": "The Ultimarc Nano-LED, a 60-output board at 256 brightness levels, up to 20 RGB LEDs. The profile drives it over USB HID with the same message set as the PacLED64.",
+        "Profile_Status": "Official"
+    },
+    "Controller": {
+        "Protocol": "NanoLED",
+        "Recommended_Max_Send_Rate_Hz": 60,
+        "LEDBlinky_Type": 8,
+        "Connections": [ "HID" ],
+        "Keeps_Own_Lighting": false,
+        "Transition_Added_ms": 0,
+        "Channel_Style": "Pins",
+        "Channels": 60,
+        "Brightness_Levels": 256,
+        "Supports_Colour": true,
+        "Default_VID_PID": "D209:1481",
+        "VID_PID_Range": [
+            "D209:1481",
+            "D209:1484"
+        ],
+        "VID_PID_Range_Is_Per_Board": true,
+        "Pin_Layout": {
+            "Banks": 4,
+            "Pins_Per_Bank": 15
+        }
+    }
+}

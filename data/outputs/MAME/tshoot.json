@@ -1,0 +1,17 @@
+{
+  "Outputs": {
+    "Grenade_lamp": "false",
+    "Gun_lamp": "false",
+    "Player1_Gun_Recoil": "P1_Recoil"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Lightguns",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

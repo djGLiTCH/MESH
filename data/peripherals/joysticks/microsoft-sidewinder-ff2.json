@@ -1,0 +1,76 @@
+{
+    "Metadata": {
+        "Device_Type": "Joystick",
+        "Manufacturer": "Microsoft",
+        "Model": "SideWinder Force Feedback 2",
+        "Profile_Variant": "",
+        "SDL_Name_Match": "SideWinder",
+        "Description": "The Microsoft SideWinder Force Feedback 2, the classic force-feedback stick and a favourite for arcade cabinet retrofits. The profile drives it through SDL with a lower force ceiling than the generic joystick profile, because its motors are strong for its size.",
+        "Profile_Status": "Experimental"
+    },
+    "Safety": {
+        "Max_Force_Percent": 50,
+        "Watchdog_Timeout_ms": 1500
+    },
+    "FFB_Outputs": {
+        "FFB_Constant": {
+            "Effect": "Constant",
+            "Scale": "Signed255"
+        },
+        "FFB_Spring": {
+            "Effect": "Spring",
+            "Scale": "Unsigned255",
+            "Strength": 0.6
+        },
+        "FFB_Damper": {
+            "Effect": "Damper",
+            "Scale": "Unsigned255",
+            "Strength": 0.6
+        },
+        "FFB_Friction": {
+            "Effect": "Friction",
+            "Scale": "Unsigned255",
+            "Strength": 0.6
+        },
+        "FFB_Sine": {
+            "Effect": "Sine",
+            "Scale": "Unsigned255",
+            "Duration_ms": 150
+        },
+        "FFB_Rumble": {
+            "Effect": "Rumble",
+            "Scale": "Unsigned255",
+            "Continuous": true
+        },
+        "Rumble": {
+            "Effect": "Rumble",
+            "Scale": "Unit",
+            "Duration_ms": 1000
+        },
+        "FFB_Collision": {
+            "Effect": "Sine",
+            "Scale": "Unsigned255",
+            "Duration_ms": 200
+        },
+        "FFB_GearChange": {
+            "Effect": "Sine",
+            "Scale": "Unsigned255",
+            "Duration_ms": 80
+        },
+        "FFB_SurfaceRumble": {
+            "Effect": "Rumble",
+            "Scale": "Unsigned255",
+            "Continuous": true
+        },
+        "FFB_TyreSlip": {
+            "Effect": "Rumble",
+            "Scale": "Unsigned255",
+            "Continuous": true
+        },
+        "FFB_EngineRumble": {
+            "Effect": "Rumble",
+            "Scale": "Unsigned255",
+            "Continuous": true
+        }
+    }
+}

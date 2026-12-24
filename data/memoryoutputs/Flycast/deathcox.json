@@ -1,0 +1,87 @@
+{
+  "Format_Version": 4,
+  "Version_Check": { "Read": "Direct", "Width_bits": 32, "Address": "0x8C031688" },
+  "Versions": [
+    {
+      "Name": "deathcox", "Value": "0x9425D21B",
+      "Players": [
+        {
+          "Player": 1,
+          "While": [
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C0982B8", "Equals": "0x01" },
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C18E3A1", "Equals": "0x01" }
+          ],
+          "Ammo": { "Read": "Direct", "Width_bits": 8, "Address": "0x8C18E395" },
+          "Life": {
+            "Read": "Direct", "Width_bits": 32, "Number": "Float", "Address": "0x8C099180", "Most": 300, "Times": 100
+          }
+        },
+        {
+          "Player": 2,
+          "While": [
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C0982B8", "Equals": "0x01" },
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C18E3DD", "Equals": "0x01" }
+          ],
+          "Ammo": { "Read": "Direct", "Width_bits": 8, "Address": "0x8C18E3D1" },
+          "Life": {
+            "Read": "Direct", "Width_bits": 32, "Number": "Float", "Address": "0x8C099184", "Most": 300, "Times": 100
+          }
+        }
+      ]
+    },
+    {
+      "Name": "deathcoxo", "Value": "0xD43FD140",
+      "Players": [
+        {
+          "Player": 1,
+          "While": [
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C096680", "Equals": "0x01" },
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C18BFD5", "Equals": "0x01" }
+          ],
+          "Ammo": { "Read": "Direct", "Width_bits": 8, "Address": "0x8C18BFC9" },
+          "Life": {
+            "Read": "Direct", "Width_bits": 32, "Number": "Float", "Address": "0x8C0974AC", "Most": 300, "Times": 100
+          }
+        },
+        {
+          "Player": 2,
+          "While": [
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C096680", "Equals": "0x01" },
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C18C011", "Equals": "0x01" }
+          ],
+          "Ammo": { "Read": "Direct", "Width_bits": 8, "Address": "0x8C18C005" },
+          "Life": {
+            "Read": "Direct", "Width_bits": 32, "Number": "Float", "Address": "0x8C0974B0", "Most": 300, "Times": 100
+          }
+        }
+      ]
+    },
+    {
+      "Name": "deathcoxj", "Value": "0x60320F16",
+      "Players": [
+        {
+          "Player": 1,
+          "While": [
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C096680", "Equals": "0x01" },
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C18BFD5", "Equals": "0x01" }
+          ],
+          "Ammo": { "Read": "Direct", "Width_bits": 8, "Address": "0x8C18BFC9" },
+          "Life": {
+            "Read": "Direct", "Width_bits": 32, "Number": "Float", "Address": "0x8C0974AC", "Most": 300, "Times": 100
+          }
+        },
+        {
+          "Player": 2,
+          "While": [
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C096680", "Equals": "0x01" },
+            { "Read": "Direct", "Width_bits": 8, "Address": "0x8C18C011", "Equals": "0x01" }
+          ],
+          "Ammo": { "Read": "Direct", "Width_bits": 8, "Address": "0x8C18C005" },
+          "Life": {
+            "Read": "Direct", "Width_bits": 32, "Number": "Float", "Address": "0x8C0974B0", "Most": 300, "Times": 100
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "Format_Version": 4,
+  "Players": [
+    {
+      "Player": 1, "Port": 1,
+      "Trigger": { "Mode": "Press_Window", "Window_ms": 100, "Consumed_By_Shot": true, "Least_Gap_ms": 300 },
+      "While": [ { "Read": "Direct", "Width_bits": 8, "Address": "0x802ECD41", "Equals": "0x0" } ]
+    },
+    {
+      "Player": 2, "Port": 2,
+      "Trigger": { "Mode": "Press_Window", "Window_ms": 100, "Consumed_By_Shot": true, "Least_Gap_ms": 300 },
+      "While": [ { "Read": "Direct", "Width_bits": 8, "Address": "0x802ECD6F", "Equals": "0x0" } ]
+    }
+  ]
+}

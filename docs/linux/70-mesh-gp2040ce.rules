@@ -1,0 +1,21 @@
+# MESH (Modern Emulator State Hub) - https://github.com/djGLiTCH/MESH
+#
+# Lets the user at the desktop, and any user in the input group, reach a GP2040-CE board's Host
+# Lighting interface on Linux, where a hidraw node is otherwise open only to root. A user who is
+# not at the desktop, such as one over SSH, running MESH as a service or headless, needs to be in
+# the input group. The first line reads each hidraw node's USB ID. Then one line per input mode
+# that has the interface, at that mode's USB ID: XInput with Host Lighting, Keyboard, Generic HID
+# and SInput. A USB ID override set in the board's web configurator changes the ID, and needs a
+# line of its own. Each line opens only HID interfaces with two endpoints, as the lighting
+# interface has. Those with one stay closed: the board's keyboards, and its controller in
+# Keyboard and Generic HID modes.
+#
+# Install: copy this file to /etc/udev/rules.d/, run
+#   sudo udevadm control --reload-rules
+# and replug the board.
+
+KERNEL=="hidraw*", SUBSYSTEMS=="usb", IMPORT{builtin}="usb_id"
+KERNEL=="hidraw*", ENV{ID_VENDOR_ID}=="24c6", ENV{ID_MODEL_ID}=="5bad", ATTRS{bNumEndpoints}=="02", TAG+="uaccess", MODE="0660", GROUP="input"
+KERNEL=="hidraw*", ENV{ID_VENDOR_ID}=="cafe", ENV{ID_MODEL_ID}=="0001", ATTRS{bNumEndpoints}=="02", TAG+="uaccess", MODE="0660", GROUP="input"
+KERNEL=="hidraw*", ENV{ID_VENDOR_ID}=="10c4", ENV{ID_MODEL_ID}=="82c0", ATTRS{bNumEndpoints}=="02", TAG+="uaccess", MODE="0660", GROUP="input"
+KERNEL=="hidraw*", ENV{ID_VENDOR_ID}=="2e8a", ENV{ID_MODEL_ID}=="10c6", ATTRS{bNumEndpoints}=="02", TAG+="uaccess", MODE="0660", GROUP="input"

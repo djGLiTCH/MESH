@@ -1,0 +1,74 @@
+# Fails a push or pull request when its tree holds a path outside .github/allowed-paths.txt, a source,
+# build, script, key or package kind, a source header, a private key block, an assistant's name or a
+# task number. A pull request is checked against the list on its base branch, and may not change
+# anything under .github. One short Linux job, and standard runners cost nothing on a public repository.
+name: Public paths
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: public-paths-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  paths:
+    name: Every path on the list
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - name: Check the tree
+        shell: bash
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          set +e
+          set -f
+          fail=0
+          refuse() { echo "::error::$1"; printf '%s\n' "$2" | sed 's/^/  /'; fail=1; }
+
+          if [ -n "$BASE_REF" ]; then
+            git fetch --quiet --depth=1 --no-tags origin "$BASE_REF" || { echo "::error::cannot fetch $BASE_REF"; exit 1; }
+            list=$(git show FETCH_HEAD:.github/allowed-paths.txt)
+            changed=$(git diff --name-only FETCH_HEAD HEAD -- .github)
+            [ -z "$changed" ] || refuse "A pull request may not change .github" "$changed"
+          else
+            list=$(cat .github/allowed-paths.txt)
+          fi
+          [ -n "$list" ] || { echo "::error::no .github/allowed-paths.txt"; exit 1; }
+          patterns=$(printf '%s\n' "$list" | sed -e 's/^[[:space:]]*#.*$//' -e 's/[[:space:]]*<=.*$//' \
+            -e 's/^[[:space:]]*//' -e 's/[[:space:]]*$//' -e '/^$/d')
+
+          paths=$(git -c core.quotepath=off ls-files)
+          outside=""
+          while IFS= read -r p; do
+            ok=""
+            while IFS= read -r pat; do
+              case "$p" in $pat) ok=1; break ;; esac
+            done <<< "$patterns"
+            [ -n "$ok" ] || outside+="$p"$'\n'
+          done <<< "$paths"
+          [ -z "$outside" ] || refuse "Paths not on .github/allowed-paths.txt" "${outside%$'\n'}"
+
+          kinds=$(printf '%s\n' "$paths" | grep -iE '\.(cs|csproj|axaml|xaml|sln|slnx|props|targets|resx|py|pyc|ps1|psm1|psd1|bat|cmd|sh|vbs|lua|pem|key|pfx|p12|snk|crt|cer|meshkey|env|dll|exe|pdb|so|dylib|a|lib|obj|zip|7z|rar|tar|gz|nupkg|log|diff|patch)$|(^|/)(src|tests|tools|\.cl[a]ude|\.vs|\.config|dist|bin|obj)/|signing-key|ledger|secret|id_rsa|id_ed25519')
+          [ -z "$kinds" ] || refuse "Source, build, script, key or package kinds, or a private folder" "$kinds"
+
+          names='\b(cl[a]ude|anthr[o]pic|op[u]s|f[a]ble|s[o]nnet|h[a]iku|chatg[p]t|open[a]i)\b|co-auth[o]red-by'
+          hits=$(git grep -IlE '^[[:space:]]*(//|#|REM|;)[[:space:]]*(Filename|Folder):|-----BEGIN [A-Z ]*PRIVATE KEY-----')
+          [ -z "$hits" ] || refuse "A source header or a private key block" "$hits"
+          hits=$(git grep -IliE "$names" -- . ':(exclude)data/controls/titles_*.json')
+          hits+=$(printf '%s\n' "$paths" | grep -iE "$names")
+          [ -z "$hits" ] || refuse "An assistant's name" "$hits"
+          hits=$(git grep -IlE '\bX[0-9]{3,4}\b' -- . ':(exclude)data/')
+          [ -z "$hits" ] || refuse "A task number" "$hits"
+
+          [ "$fail" = 0 ] && echo "Every path is on the list."
+          exit "$fail"

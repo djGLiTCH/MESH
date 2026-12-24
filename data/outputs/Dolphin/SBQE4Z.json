@@ -1,0 +1,18 @@
+{
+  "Outputs": {
+    "GunRecoil_P1": "P1_Recoil",
+    "GunRecoil_P2": "P2_Recoil",
+    "Rumble_P1": "P1_Rumble",
+    "Rumble_P2": "P2_Rumble"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Lightguns",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

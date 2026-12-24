@@ -1,0 +1,25 @@
+{
+  "Format_Version": 4,
+  "Version_Check": { "Read": "Direct", "Width_bits": 32, "Address": "0x00590930" },
+  "Versions": [
+    {
+      "Name": "CBR1", "Value": "0x3A643225",
+      "Players": [
+        { "Player": 1, "Port": 1, "Ammo": { "Read": "Direct", "Width_bits": 32, "Address": "0x0059B098" } }
+      ]
+    },
+    {
+      "Name": "CBR2",
+      "Players": [
+        {
+          "Player": 1, "Port": 1,
+          "Ammo": { "Read": "Direct", "Width_bits": 32, "Address": "0x0059AE98" },
+          "Life": {
+            "Read": "Direct", "Width_bits": 32, "Address": "0x0059BB60", "Most": 9,
+            "While": [ { "Read": "Direct", "Width_bits": 32, "Address": "0x0059AEB8", "Equals": "0x00000003" } ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+    "Metadata": {
+        "Device_Type": "LEDController",
+        "Manufacturer": "Adalight",
+        "Model": "Generic (Arduino / FastLED sketch)",
+        "Short_Name": "Adalight",
+        "Description": "An addressable LED strip on any Adalight-speaking microcontroller plugged in over USB: the classic Arduino sketch, FastLED sketches, Hyperion and Prismatik receivers. The profile streams pixel colours over the serial port at the sketch's baud rate, with pixel ranges on the strip mapped to named lights.",
+        "Profile_Status": "Experimental"
+    },
+    "Controller": {
+        "Protocol": "Adalight",
+        "Recommended_Max_Send_Rate_Hz": 60,
+        "Connections": [
+            "Serial"
+        ],
+        "Keeps_Own_Lighting": null,
+        "Transition_Added_ms": null,
+        "Channel_Style": "PixelRanges",
+        "Supports_Colour": true,
+        "Supports_Per_LED_Colour": true,
+        "Default_Baud_Rate": 115200
+    }
+}

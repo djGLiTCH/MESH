@@ -1,0 +1,23 @@
+{
+  "Outputs": {
+    "LampStart": "P1_LED_Start",
+    "RawDrive": "false",
+    "RawLamps": "false",
+    "lamp0": "false",
+    "lamp1": "P2_LED_Start",
+    "lamp2": "false",
+    "lamp3": "false",
+    "lamp4": "P1_Recoil",
+    "lamp5": "P2_Recoil"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Lightguns",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

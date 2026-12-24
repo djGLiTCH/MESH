@@ -1,0 +1,16 @@
+{
+  "Name": "Coin-Up Chase (Forward)",
+  "Description": "Classic marquee chase lamps: twin gold sparks run forward along the strip like a coin dropping through the mech, ending on full gold. A warm, old-school startup look; pair with Coin-Up Chase (Reverse) for the matching shutdown.",
+  "Positional": true,
+  "Default_Period_ms": 4000,
+  "Stops": [
+    { "At": 0.0,  "Colour": "#100800" },
+    { "At": 0.18, "Colour": "#FF9F00" },
+    { "At": 0.28, "Colour": "#FFE066" },
+    { "At": 0.38, "Colour": "#201000" },
+    { "At": 0.58, "Colour": "#FF9F00" },
+    { "At": 0.68, "Colour": "#FFE066" },
+    { "At": 0.8,  "Colour": "#201000" },
+    { "At": 1.0,  "Colour": "#FFD700" }
+  ]
+}

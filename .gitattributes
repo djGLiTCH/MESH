@@ -1,0 +1,10 @@
+# Text files are stored with LF and checked out with the platform's line ends.
+* text=auto
+
+# Data files MESH writes with CRLF on every platform.
+data/controls/controls_mame.json eol=crlf
+data/controls/details_mame.json eol=crlf
+data/controls/names_mame.json eol=crlf
+data/controls/parents_mame.json eol=crlf
+data/controls/systems.json eol=crlf
+data/controls/submitted/names_mame.json eol=crlf

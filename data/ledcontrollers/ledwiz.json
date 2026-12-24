@@ -1,0 +1,34 @@
+{
+    "Metadata": {
+        "Device_Type": "LEDController",
+        "Manufacturer": "Groovy Game Gear",
+        "Model": "LED-Wiz",
+        "Short_Name": "LED-Wiz",
+        "Description": "The GGG LED-Wiz, 32 outputs at 49 brightness levels, wired singly or as RGB triples in any colour order. The profile drives it over USB HID. Clones vary in their USB IDs, so a unit the default ID does not match takes its own VID:PID on the controller entry.",
+        "Profile_Status": "Experimental"
+    },
+    "Controller": {
+        "Protocol": "LEDWiz",
+        "DOF_Kind": "LedWiz",
+        "Recommended_Max_Send_Rate_Hz": 50,
+        "LEDBlinky_Type": 1,
+        "Connections": [ "HID" ],
+        "Keeps_Own_Lighting": false,
+        "Transition_Added_ms": 0,
+        "Channel_Style": "Pins",
+        "Channels": 32,
+        "Brightness_Levels": 49,
+        "Min_Report_Interval_ms": 2,
+        "Supports_Colour": true,
+        "Default_VID_PID": "FAFA:00F0",
+        "VID_PID_Range": [
+            "FAFA:00F0",
+            "FAFA:00FF"
+        ],
+        "VID_PID_Range_Is_Per_Board": true,
+        "Pin_Layout": {
+            "Banks": 2,
+            "Pins_Per_Bank": 16
+        }
+    }
+}

@@ -1,0 +1,8 @@
+{
+  "Format_Version": 4,
+  "Game": { "Two_Player_Mode": { "Read": "Direct", "Width_bits": 8, "Address": "0x0063EE64" } },
+  "Players": [
+    { "Player": 1, "Port": 1, "Ammo": { "Read": "Direct", "Width_bits": 32, "Address": "0x00643ABC" } },
+    { "Player": 2, "Port": 2, "Ammo": { "Read": "Direct", "Width_bits": 32, "Address": "0x00643AEC" } }
+  ]
+}

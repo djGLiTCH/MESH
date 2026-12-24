@@ -1,0 +1,100 @@
+{
+    "Metadata": {
+        "Device_Type": "Lightgun",
+        "Manufacturer": "RetroShooter",
+        "Model": "RS3 Reaper",
+        "Profile_Variant": "",
+        "Description": "The RetroShooter RS3 Reaper lightgun over USB serial at 115200 baud. MESH holds it for the length of a game, kept alive so it never fires on its own trigger, and sends each recoil as the ammo rung for the bullets left, so the last shot can hold the slide back. Its own lighting is not offered, since the keepalive ends it within seconds.",
+        "Profile_Status": "Official",
+        "Communication_Method": "Serial",
+        "Baud_Rate": 115200,
+        "Default_Network_Address": null,
+        "VID": "0x0483",
+        "PID_P1": "0x5750",
+        "PID_P2": "0x5751",
+        "PID_P3": null,
+        "PID_P4": null,
+        "USB_Id_Alternates": null,
+        "Includes_LED": true,
+        "Includes_Display": false,
+        "Default_Routing_Mode": "Basic",
+        "Recoil_Min_Interval_Note": "The manufacturer's documentation gives 8 to 12 recoils a second, with at least 83 ms between commands.",
+        "Recoil_Min_Interval_Verified": true,
+        "Slide_Hold_Kind": "Solenoid",
+        "Slide_Hold_Note": "Supported by the manufacturer. The slide locks back on the last shot, and the gun returns it by itself after 10 seconds."
+    },
+    "Default_Priorities": {
+        "LED": [
+            "LED_Auto",
+            "LED_Recoil",
+            "LED_Reload"
+        ],
+        "Display": []
+    },
+    "Controllable_Zones": {
+        "Barrel Lights": {
+            "Type": "LED",
+            "Default_Priority": [
+                "LED_Auto",
+                "LED_Recoil",
+                "LED_Reload"
+            ]
+        }
+    },
+    "Commands": {
+        "Connection_Open": "ZS",
+        "Connection_Close": "ZX",
+        "Command_Interval_ms": 83,
+        "Keepalive_Command": "ZS",
+        "Keepalive_Interval_ms": 8000,
+        "Recoil_Trigger": "Z5",
+        "Recoil_Value": false,
+        "Recoil_Ammo_Ladder": "Z0|Z1|Z2|Z3|Z4|Z5",
+        "Recoil_Min_Interval_ms": 100,
+        "Rumble_Trigger": "ZZ",
+        "Damage_Trigger": "ZZ",
+        "Death_Trigger": "ZZ",
+        "Reload_Trigger": "Z6",
+        "Ammo_Value": false,
+        "Life_Value": false,
+        "Slide_Hold": "Z0",
+        "Slide_Release": "Z6",
+        "Slide_Hold_Delay_ms": 150,
+        "Slide_Hold_Timeout_ms": 10000,
+        "LED_Auto": false,
+        "LED_Ammo": false,
+        "LED_Credits": false,
+        "LED_Damage": false,
+        "LED_Death": false,
+        "LED_Empty": false,
+        "LED_Heal": false,
+        "LED_Life": false,
+        "LED_Recoil": false,
+        "LED_Reload": false,
+        "LED_Rumble": false,
+        "LED_Start": false,
+        "Display_Ammo": false,
+        "Display_Ammo_Init": false,
+        "Display_Credits": false,
+        "Display_DamageHit": false,
+        "Display_Life": false,
+        "Display_LifeLost": false,
+        "Display_Life_Init": false,
+        "Display_Other": false,
+        "Display_Other_Init": false,
+        "Display_RecoilShot": false,
+        "Aspect_Ratio_4_3": "ZN",
+        "Aspect_Ratio_16_9": "ZW",
+        "Input_Mode_Joystick": "ZJ",
+        "Input_Mode_Keyboard_Mouse": "ZM",
+        "Offscreen_Button": false,
+        "Offscreen_Normal_Shot": false,
+        "Offscreen_Left_Corner": false,
+        "Offscreen_Disable": "ZB"
+    },
+    "Player_Query": {
+        "Query": "ID",
+        "Reply": "id=%p%",
+        "Query_Timeout_ms": 500
+    }
+}

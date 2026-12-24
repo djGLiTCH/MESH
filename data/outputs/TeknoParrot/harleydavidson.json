@@ -1,0 +1,17 @@
+{
+  "Outputs": {
+    "LampLeader": "P1_LED_Leader",
+    "LampLeader2": "P2_LED_Leader",
+    "LampStart": "P1_LED_Start"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

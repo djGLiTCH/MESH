@@ -1,0 +1,13 @@
+{
+  "Name": "CRT Switch-Off",
+  "Description": "The old telly pop: a bright white flash collapses through cold blue into darkness, gone in a couple of seconds. A whole-light shutdown look for any cabinet that deserves a proper click-off.",
+  "Positional": false,
+  "Default_Period_ms": 2200,
+  "Stops": [
+    { "At": 0.0,  "Colour": "#FFFFFF" },
+    { "At": 0.15, "Colour": "#C8DCFF" },
+    { "At": 0.4,  "Colour": "#2846A0" },
+    { "At": 0.7,  "Colour": "#060E28" },
+    { "At": 1.0,  "Colour": "#000000" }
+  ]
+}

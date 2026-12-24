@@ -1,0 +1,22 @@
+{
+  "Outputs": {
+    "FFB": "P1_FFB",
+    "LampLeader": "P1_LED_Leader",
+    "LampStart": "P1_LED_Start",
+    "LampView1": "P1_LED_View1",
+    "LampView2": "P1_LED_View2",
+    "LampView3": "P1_LED_View3",
+    "LampView4": "P1_LED_View4",
+    "RPM": "P1_Gauge"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Wheels",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

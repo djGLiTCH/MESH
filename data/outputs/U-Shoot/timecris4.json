@@ -1,0 +1,22 @@
+{
+  "Outputs": {
+    "Lmp_MainSpeaker": "P1_LED_Cabinet",
+    "Lmp_GunTower": "P1_LED_Holder",
+    "Lmp_VoiceSpeaker": "P1_LED_Cabinet",
+    "P1_Ammo": "P1_Ammo",
+    "P1_CtmRecoil": "P1_Recoil",
+    "P1_Life": "P1_Life",
+    "P1_Damaged": "P1_Damage",
+    "Credits": "Global_Credits"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Lightguns",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

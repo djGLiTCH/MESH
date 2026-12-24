@@ -1,0 +1,62 @@
+{
+  "Schema": 1,
+  "Id": "sonic_boom",
+  "Name": "Sonic Boom",
+  "Description": "Guile's charge move. Hold back for a second, then forward, up-forward or down-forward and Light Punch together.",
+  "Author": "DJ GLiTCH",
+  "Version": 1,
+  "Games": [
+    {
+      "Platform": "mame",
+      "Game": "sf2"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sf2ce"
+    },
+    {
+      "Platform": "mame",
+      "Game": "sf2hf"
+    },
+    {
+      "Platform": "mame",
+      "Game": "ssf2"
+    },
+    {
+      "Platform": "mame",
+      "Game": "ssf2t"
+    },
+    {
+      "Platform": "mame",
+      "Game": "hsf2"
+    },
+    {
+      "Platform": "mame",
+      "Game": "capsnk"
+    }
+  ],
+  "Match_Either_Side": true,
+  "Chord_Tolerance_ms": 50,
+  "Steps": [
+    {
+      "Kind": "Hold",
+      "Controls": [
+        "JOYSTICK_LEFT"
+      ],
+      "Hold_ms": 1000
+    },
+    {
+      "Kind": "Press_Together",
+      "Controls": [
+        "JOYSTICK_RIGHT",
+        "BUTTON1"
+      ],
+      "Within_ms": 250,
+      "Diagonals_Count": true
+    }
+  ],
+  "Animation": "Sweep",
+  "Colour": "#FFD000",
+  "Lights": "Panel",
+  "Times": 1
+}

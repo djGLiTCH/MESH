@@ -1,0 +1,13 @@
+{
+    "Metadata": {
+        "Name": "Life Gauge",
+        "Description": "A steady green light with a brightness that tracks the player's remaining lives/health (full at the game's own top, learned as you play)."
+    },
+    "Stack": [
+        {
+            "Event": "LED_Life",
+            "Colour": "#00FF00",
+            "Max_Value": "Auto"
+        }
+    ]
+}

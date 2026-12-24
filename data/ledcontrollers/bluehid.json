@@ -1,0 +1,25 @@
+{
+    "Metadata": {
+        "Device_Type": "LEDController",
+        "Manufacturer": "Ultimarc",
+        "Model": "Blue-HID",
+        "Short_Name": "Blue-HID",
+        "Description": "The Ultimarc Blue-HID, a board with 16 on/off LED outputs and no brightness or colour. The profile drives it over HID with the Blue-HID's own form of the PacDrive's output message. A Blue-HID has no fixed USB ID, so its box on Lighting > LED Controllers takes the board's VID:PID.",
+        "Profile_Status": "Experimental"
+    },
+    "Controller": {
+        "Protocol": "BlueHID",
+        "Recommended_Max_Send_Rate_Hz": 60,
+        "Connections": [ "HID" ],
+        "Keeps_Own_Lighting": false,
+        "Transition_Added_ms": 0,
+        "Channel_Style": "Pins",
+        "Channels": 16,
+        "Brightness_Levels": 2,
+        "Supports_Colour": false,
+        "Pin_Layout": {
+            "Banks": 1,
+            "Pins_Per_Bank": 16
+        }
+    }
+}

@@ -1,0 +1,75 @@
+name: Bug Report
+description: Report something in MESH that doesn't work as it should
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is for the MESH desktop app. If a game in MAME reports the wrong thing, or nothing, through the MSOP Plugin, please open the issue in the [MSOP repository](https://github.com/djGLiTCH/MSOP) instead.
+  - type: checkboxes
+    id: pre_flight
+    attributes:
+      label: Before You Submit
+      description: Please confirm both of these.
+      options:
+        - label: "I have updated MESH to its latest release, and the bug still happens."
+          required: true
+        - label: "I have searched the open and closed issues, and this bug isn't there."
+          required: true
+  - type: input
+    id: mesh_version
+    attributes:
+      label: MESH Version
+      description: The version at the top of Help > About, such as v1.0.0.
+    validations:
+      required: true
+  - type: input
+    id: mame_version
+    attributes:
+      label: MAME Version
+      description: The version of standalone MAME you use, such as 0.280, and the version of the MSOP Plugin if you use it. If you don't use MAME, write N/A.
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating System
+      description: Its name and version, such as Windows 11 25H2, macOS Sonoma or Ubuntu 22.04.
+    validations:
+      required: true
+  - type: textarea
+    id: peripherals
+    attributes:
+      label: Peripherals (Game Controllers)
+      description: The game controllers this bug affects, such as GUN4IR, Sinden or RetroShooter lightguns, or Logitech, Fanatec or Moza racing wheels. If none, write N/A.
+    validations:
+      required: true
+  - type: textarea
+    id: led_controllers
+    attributes:
+      label: LED Controllers (Lighting)
+      description: The lighting hardware this bug affects, such as WLED on an ESP32, a Brook x RPEG, a GP2040-CE or an Ultimarc PacDrive. If none, write N/A.
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the Bug
+      description: What happens, and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: The steps that make the bug happen, one to a line.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs & Screenshots
+      description: Press Export MESH Logs and Settings on Diagnostics > Health Checks, then drag the .zip it saves into this box. If MESH isn't reading a game's outputs, please add a screenshot of Diagnostics > Output Monitor.
+    validations:
+      required: false

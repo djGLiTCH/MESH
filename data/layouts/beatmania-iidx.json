@@ -1,0 +1,7 @@
+{
+    "Id": "beatmania-iidx",
+    "Name": "Beatmania IIDX",
+    "Counts": {
+        "7": { "Top": [2, 4, 6], "Bottom": [1, 3, 5, 7] }
+    }
+}

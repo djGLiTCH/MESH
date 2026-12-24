@@ -1,0 +1,21 @@
+{
+  "Format_Version": 4,
+  "Players": [
+    {
+      "Player": 1, "Port": 1,
+      "Ammo": { "Read": "Direct", "Width_bits": 32, "Address": "0x003CBBC4" },
+      "Life": {
+        "Read": "Direct", "Width_bits": 32, "Address": "0x003CBBB0", "Most": 9,
+        "While": [ { "Read": "Direct", "Width_bits": 32, "Address": "0x003CBBA4", "Equals": "0x00000005" } ]
+      }
+    },
+    {
+      "Player": 2, "Port": 2,
+      "Ammo": { "Read": "Direct", "Width_bits": 32, "Address": "0x003CBE78" },
+      "Life": {
+        "Read": "Direct", "Width_bits": 32, "Address": "0x003CBE64", "Most": 9,
+        "While": [ { "Read": "Direct", "Width_bits": 32, "Address": "0x003CBE58", "Equals": "0x00000005" } ]
+      }
+    }
+  ]
+}

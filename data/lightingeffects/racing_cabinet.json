@@ -1,0 +1,39 @@
+{
+    "Metadata": {
+        "Name": "Racing Cabinet",
+        "Description": "For a racing cabinet's lights, over the game's colour: a win is three gold swells, a checkpoint a cyan sweep across the lights, and the brake and rev-limit lamps red and the race leader's lamp gold for as long as the game holds them on."
+    },
+    "Stack": [
+        {
+            "Event": "LED_Winner",
+            "Animation": "Glow",
+            "Length_ms": 600,
+            "Times": 3,
+            "Pixelcade": "LcdEffect",
+            "Pixelcade_Effect": "racing_winner"
+        },
+        {
+            "Event": "LED_CheckPoint",
+            "Colour": "#00FFFF",
+            "Animation": "Sweep",
+            "Length_ms": 700,
+            "Spread": "Seats",
+            "Pixelcade": "LcdEffect",
+            "Pixelcade_Effect": "racing_checkpoint"
+        },
+        {
+            "Event": "LED_Brake"
+        },
+        {
+            "Event": "LED_RevLimit"
+        },
+        {
+            "Event": "LED_Leader",
+            "Pixelcade": "LcdEffect",
+            "Pixelcade_Effect": "racing_leader"
+        },
+        {
+            "Event": "LED_GameColour"
+        }
+    ]
+}

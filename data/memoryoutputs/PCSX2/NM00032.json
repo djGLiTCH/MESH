@@ -1,0 +1,14 @@
+{
+  "Format_Version": 4,
+  "Players": [
+    {
+      "Player": 1, "Port": 1,
+      "While": [ { "Read": "Direct", "Width_bits": 32, "Address": "0x005ACB58", "Equals": "0x00000003" } ],
+      "Ammo": {
+        "Read": "Indexed", "Width_bits": 32, "Base_Address": "0x00A6D9C4", "Stride": "0x4", "Rows": 4,
+        "Index": { "Read": "Direct", "Width_bits": 32, "Address": "0x00A6D9E4" }
+      },
+      "Life": { "Read": "Direct", "Width_bits": 32, "Address": "0x00A6D854", "Most": 9 }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+    "Id": "x-arcade",
+    "Name": "X-Arcade",
+    "Counts": {
+        "8": {
+            "Top": [1, 2, 7],
+            "Bottom": [4, 5, 3, 8, 6],
+            "Points": {
+                "JOYSTICK": [-20, 10],
+                "BUTTON1": [0, 0],
+                "BUTTON2": [10, 0],
+                "BUTTON7": [20, 0],
+                "BUTTON4": [0, 10],
+                "BUTTON5": [10, 10],
+                "BUTTON3": [20, 10],
+                "BUTTON8": [0, 20],
+                "BUTTON6": [10, 20]
+            }
+        }
+    }
+}

@@ -1,0 +1,13 @@
+{
+  "Name": "Power Down Embers",
+  "Description": "A whole-light power-down: warm white cools through orange to a deep red ember and dies to black. The default Shutdown Animation - works on every light, single-colour buttons included, and ends dark so the blackout is seamless.",
+  "Positional": false,
+  "Default_Period_ms": 3000,
+  "Stops": [
+    { "At": 0.0,  "Colour": "#FFC878" },
+    { "At": 0.3,  "Colour": "#FF7020" },
+    { "At": 0.6,  "Colour": "#7A1408" },
+    { "At": 0.85, "Colour": "#1C0402" },
+    { "At": 1.0,  "Colour": "#000000" }
+  ]
+}

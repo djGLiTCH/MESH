@@ -1,0 +1,31 @@
+{
+    "Metadata": {
+        "Name": "Classic Flashes",
+        "Description": "Each event as a plain flash in its own colour over the game's control colour: a death red for a second, a hit red, a rumble purple, a shot muzzle yellow, a reload blue and a health pickup green. The look the built-in defaults had before they played animations, for a panel you prefer quieter, or for wired lamps."
+    },
+    "Stack": [
+        {
+            "Event": "LED_Death"
+        },
+        {
+            "Event": "LED_Damage",
+            "Pixelcade": "LcdEffect",
+            "Pixelcade_Effect": "generic_lifelost"
+        },
+        {
+            "Event": "LED_Rumble"
+        },
+        {
+            "Event": "LED_Recoil"
+        },
+        {
+            "Event": "LED_Reload"
+        },
+        {
+            "Event": "LED_Heal"
+        },
+        {
+            "Event": "LED_GameColour"
+        }
+    ]
+}

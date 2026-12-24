@@ -1,0 +1,11 @@
+{
+  "Format_Version": 4,
+  "Players": [
+    {
+      "Player": 1, "Port": 1,
+      "Ammo": { "Read": "Direct", "Width_bits": 32, "Address": "0x007D1394" },
+      "Weapon": { "Read": "Direct", "Width_bits": 32, "Address": "0x0079C688" }
+    },
+    { "Player": 2, "Port": 2, "Ammo": { "Read": "Direct", "Width_bits": 32, "Address": "0x007D13D4" } }
+  ]
+}

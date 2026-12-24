@@ -1,0 +1,442 @@
+{
+    "Event_Types": {
+        "Global_GameActive": "Value",
+        "Global_AttractActive": "Value",
+        "Global_Credits": "Value",
+        "Global_Rumble": "Trigger",
+        "Global_AirFront": "Trigger",
+        "Global_Damage": "Trigger",
+        "Global_FFB": "Value",
+        "PX_Credits": "Value",
+        "PX_LED_Start": "Trigger",
+        "PX_LED_Brake": "Trigger",
+        "PX_LED_Winner": "Trigger",
+        "PX_LED_Leader": "Trigger",
+        "PX_LED_CheckPoint": "Trigger",
+        "PX_LED_View1": "Trigger",
+        "PX_LED_View2": "Trigger",
+        "PX_LED_View3": "Trigger",
+        "PX_LED_View4": "Trigger",
+        "PX_LED_SelectUp": "Trigger",
+        "PX_LED_SelectDown": "Trigger",
+        "PX_LED_SelectLeft": "Trigger",
+        "PX_LED_SelectRight": "Trigger",
+        "PX_LED_Billboard": "Trigger",
+        "PX_LED_Holder": "Trigger",
+        "PX_LED_Seat": "Trigger",
+        "PX_LED_Button": "Trigger",
+        "PX_LED_RevLimit": "Trigger",
+        "PX_LED_Cabinet": "Trigger",
+        "PX_Status": "Value",
+        "PX_Ammo": "Value",
+        "PX_Clip": "Value",
+        "PX_Life": "Value",
+        "PX_Recoil": "Trigger",
+        "PX_Reload": "Trigger",
+        "PX_Damage": "Trigger",
+        "PX_Death": "Trigger",
+        "PX_Rumble": "Trigger",
+        "PX_AirFront": "Trigger",
+        "PX_AirRear": "Trigger",
+        "PX_FFB": "Value",
+        "PX_RecoilShotCount": "Value",
+        "PX_LifeLostCount": "Value",
+        "PX_DamageHitCount": "Value",
+        "PX_Gauge": "Value",
+        "PX_GaugeLamp": "Value",
+        "PX_LampMixR": "Value",
+        "PX_LampMixG": "Value",
+        "PX_LampMixB": "Value",
+        "PX_Lamp2MixR": "Value",
+        "PX_Lamp2MixG": "Value",
+        "PX_Lamp2MixB": "Value",
+        "PX_BillboardMixR": "Value",
+        "PX_BillboardMixG": "Value",
+        "PX_BillboardMixB": "Value",
+        "PX_SideMixR": "Value",
+        "PX_SideMixG": "Value",
+        "PX_SideMixB": "Value",
+        "PX_RearMixR": "Value",
+        "PX_RearMixG": "Value",
+        "PX_RearMixB": "Value",
+        "PX_SpeakerMixR": "Value",
+        "PX_SpeakerMixG": "Value",
+        "PX_SpeakerMixB": "Value",
+        "PX_ButtonMixR": "Value",
+        "PX_ButtonMixG": "Value",
+        "PX_ButtonMixB": "Value",
+        "PX_FFB_Constant": "Value",
+        "PX_FFB_Spring": "Value",
+        "PX_FFB_Damper": "Value",
+        "PX_FFB_Friction": "Value",
+        "PX_FFB_Sine": "Value",
+        "PX_FFB_Rumble": "Value",
+        "PX_FFB_Raw": "Value",
+        "PX_FFB_Collision": "Trigger",
+        "PX_FFB_GearChange": "Trigger",
+        "PX_FFB_SurfaceRumble": "Value",
+        "PX_FFB_TyreSlip": "Value",
+        "PX_FFB_EngineRumble": "Value"
+    },
+    "Event_Descriptions": {
+        "Global_GameActive": "Indicates whether the game is currently in an active, playable state.",
+        "Global_AttractActive": "Indicates whether the game is currently running its attract mode sequence.",
+        "Global_Credits": "The total number of shared credits currently inserted into the machine.",
+        "Global_Rumble": "An instant trigger activated to output a general vibration effect across all connected players, typically for environmental events like earthquakes.",
+        "Global_AirFront": "A cabinet's air jet or fan in front of the players, which blows at them while the game has it on and stops when the game sends 0. Fans out to every player's front air jet, like Global_Rumble.",
+        "Global_Damage": "An instant trigger activated when damage is taken at the machine level (shared health pools or single-seat cabinets), firing every connected player's damage feedback together.",
+        "Global_FFB": "The proportional force-feedback strength for a shared wheel/yoke motor on single-seat cabinets, where 0 releases the motor and higher values drive it harder. Fans out to every player's hardware, like Global_Rumble.",
+        "PX_Credits": "The individual credits assigned specifically to this player slot.",
+        "PX_LED_Start": "An instant trigger for the player's Start-button LED, activated when the start button is supposed to flash.",
+        "PX_LED_Brake": "The player's brake lamp, on while the game asserts the brake indicator (racing cabinets). MESH's lighting holds the light for as long as it is on.",
+        "PX_LED_Winner": "An instant trigger for the player's winner lamp, activated when the player finishes first (racing cabinets).",
+        "PX_LED_Leader": "The player's race-leader lamp, on while the player holds first place mid-race (twin racing cabinets). MESH's lighting holds the light for as long as it is on.",
+        "PX_LED_CheckPoint": "An instant trigger for the player's checkpoint lamp, activated when the player passes a checkpoint / extends their time (racing cabinets).",
+        "PX_LED_View1": "The player's first view-change button lamp, on while the game lights it. MESH's lighting holds the light for as long as it is on.",
+        "PX_LED_View2": "The player's second view-change button lamp, on while the game lights it. MESH's lighting holds the light for as long as it is on.",
+        "PX_LED_View3": "The player's third view-change button lamp, on while the game lights it. MESH's lighting holds the light for as long as it is on.",
+        "PX_LED_View4": "The player's fourth view-change button lamp, on while the game lights it. MESH's lighting holds the light for as long as it is on.",
+        "PX_LED_SelectUp": "The player's select-up button lamp, on while the game lights it. MESH's lighting holds the light for as long as it is on.",
+        "PX_LED_SelectDown": "The player's select-down button lamp, on while the game lights it. MESH's lighting holds the light for as long as it is on.",
+        "PX_LED_SelectLeft": "The player's select-left button lamp, on while the game lights it. MESH's lighting holds the light for as long as it is on.",
+        "PX_LED_SelectRight": "The player's select-right button lamp, on while the game lights it. MESH's lighting holds the light for as long as it is on.",
+        "PX_LED_Billboard": "The player's marquee or billboard lamp, on while the game lights it. MESH's lighting holds the light for as long as it is on.",
+        "PX_LED_Holder": "The player's gun holder lamp, on while the game lights it (lightgun cabinets). MESH's lighting holds the light for as long as it is on.",
+        "PX_LED_Seat": "The player's seat lamp, on while the game lights any of its seat lamps. MESH's lighting holds the light for as long as one is on.",
+        "PX_LED_Button": "A game's own button lamp other than Start, View and Select, on while the game lights any of them. MESH's lighting holds the light for as long as one is on.",
+        "PX_LED_RevLimit": "The player's rev-limit or shift lamp, on while the game lights it (racing cabinets). MESH's lighting holds the light for as long as it is on.",
+        "PX_LED_Cabinet": "Any other bodywork, dash or surround lamp of the player's cabinet, on while the game lights any of them. MESH's lighting holds the light for as long as one is on.",
+        "PX_Status": "Indicates whether the player is currently active in the game.",
+        "PX_Ammo": "Tracks the current number of bullets loaded in the player's primary weapon.",
+        "PX_Clip": "Whether the player's clip still holds rounds: 1 while ammo remains, 0 the moment it runs dry. A companion to Ammo for hardware that only needs empty/not-empty - a magazine lamp, or an LED that goes out on the last round.",
+        "PX_Life": "Monitors the player's current health pool or remaining lives.",
+        "PX_Recoil": "An instant trigger activated every time the player fires their weapon.",
+        "PX_Reload": "An instant trigger activated when the player successfully reloads.",
+        "PX_Damage": "An instant trigger activated when the player takes damage.",
+        "PX_Death": "An instant trigger activated exactly once when the player's life reaches zero.",
+        "PX_Rumble": "An instant trigger activated to output a general vibration effect, completely separate from taking damage.",
+        "PX_AirFront": "An air jet or fan in front of the player, which blows at them while the game has it on and stops when the game sends 0.",
+        "PX_AirRear": "An air jet or fan behind the player, which blows at them while the game has it on and stops when the game sends 0.",
+        "PX_FFB": "The proportional force-feedback strength for this player's wheel/yoke motor, where 0 releases the motor and higher values drive it harder (steering wheel motors, aircraft yokes).",
+        "PX_RecoilShotCount": "A continuous, incrementing counter tracking the total number of shots fired by the player.",
+        "PX_LifeLostCount": "A continuous, incrementing counter tracking the total amount of health the player has lost.",
+        "PX_DamageHitCount": "A continuous, incrementing counter tracking the total number of times the player has been hit.",
+        "PX_Gauge": "A generic numeric gauge value for this player - vehicle speed, RPM, a train's notch/pressure, or any other magnitude a game reports - suited to LED bar gauges and numeric displays.",
+        "PX_GaugeLamp": "A gauge made of the player's cabinet lamps, such as a ring of boost lamps, each output one of its lamps. MESH's lighting reads how many of them the game has on, and its Gauge Lamp event shows the share of them that is lit.",
+        "PX_LampMixR": "The red channel of the player's colour lamp. A Channel Mix event makes it one colour with the green and blue channels.",
+        "PX_LampMixG": "The green channel of the player's colour lamp. A Channel Mix event makes it one colour with the red and blue channels.",
+        "PX_LampMixB": "The blue channel of the player's colour lamp. A Channel Mix event makes it one colour with the red and green channels.",
+        "PX_Lamp2MixR": "The red channel of the player's second colour lamp. A Channel Mix event makes it one colour with the green and blue channels.",
+        "PX_Lamp2MixG": "The green channel of the player's second colour lamp. A Channel Mix event makes it one colour with the red and blue channels.",
+        "PX_Lamp2MixB": "The blue channel of the player's second colour lamp. A Channel Mix event makes it one colour with the red and green channels.",
+        "PX_BillboardMixR": "The red channel of the player's marquee or billboard colour lamp. A Channel Mix event makes it one colour with the green and blue channels.",
+        "PX_BillboardMixG": "The green channel of the player's marquee or billboard colour lamp. A Channel Mix event makes it one colour with the red and blue channels.",
+        "PX_BillboardMixB": "The blue channel of the player's marquee or billboard colour lamp. A Channel Mix event makes it one colour with the red and green channels.",
+        "PX_SideMixR": "The red channel of the player's side colour lamp. A Channel Mix event makes it one colour with the green and blue channels.",
+        "PX_SideMixG": "The green channel of the player's side colour lamp. A Channel Mix event makes it one colour with the red and blue channels.",
+        "PX_SideMixB": "The blue channel of the player's side colour lamp. A Channel Mix event makes it one colour with the red and green channels.",
+        "PX_RearMixR": "The red channel of the player's rear colour lamp. A Channel Mix event makes it one colour with the green and blue channels.",
+        "PX_RearMixG": "The green channel of the player's rear colour lamp. A Channel Mix event makes it one colour with the red and blue channels.",
+        "PX_RearMixB": "The blue channel of the player's rear colour lamp. A Channel Mix event makes it one colour with the red and green channels.",
+        "PX_SpeakerMixR": "The red channel of the player's speaker colour lamp. A Channel Mix event makes it one colour with the green and blue channels.",
+        "PX_SpeakerMixG": "The green channel of the player's speaker colour lamp. A Channel Mix event makes it one colour with the red and blue channels.",
+        "PX_SpeakerMixB": "The blue channel of the player's speaker colour lamp. A Channel Mix event makes it one colour with the red and green channels.",
+        "PX_ButtonMixR": "The red channel of the player's button colour lamp. A Channel Mix event makes it one colour with the green and blue channels.",
+        "PX_ButtonMixG": "The green channel of the player's button colour lamp. A Channel Mix event makes it one colour with the red and blue channels.",
+        "PX_ButtonMixB": "The blue channel of the player's button colour lamp. A Channel Mix event makes it one colour with the red and green channels.",
+        "PX_FFB_Constant": "The signed steering force for this player's wheel (-255..+255): positive pushes from the right, 0 releases. The primary force-feedback stream - persists until the game changes it.",
+        "PX_FFB_Spring": "Game-commanded centring-spring strength for this player's wheel (0-255; 0 releases). Persists until changed - arcade drive boards receive commands, not snapshots.",
+        "PX_FFB_Damper": "Game-commanded velocity damping for this player's wheel (0-255; 0 releases). Persists until changed.",
+        "PX_FFB_Friction": "Game-commanded steering friction / clutch drag for this player's wheel (0-255; 0 releases). Persists until changed.",
+        "PX_FFB_Sine": "Drive-board-commanded shake strength for this player (0-255) - the shake period is a device-profile knob.",
+        "PX_FFB_Rumble": "A CONTINUOUS force-correlated motor level for this player (0-255; 0 releases) - a held level, unlike the pulse-style PX_Rumble. On one motor pair the two mix by MAX, never sum.",
+        "PX_FFB_Raw": "The game's undecoded raw force value - diagnostics and new-game analysis only. Device profiles should never map this.",
+        "PX_FFB_Collision": "A wall or car hit for this player, strength-valued (0-255) then explicitly zeroed.",
+        "PX_FFB_GearChange": "A shifter event for this player, strength-valued (0-255) then explicitly zeroed.",
+        "PX_FFB_SurfaceRumble": "Rough-terrain rumble for this player (grass, sand, rumble strips - one output; per-game strengths distinguish surfaces). 0 releases.",
+        "PX_FFB_TyreSlip": "Wheelspin / drift rumble strength for this player (0-255; 0 releases).",
+        "PX_FFB_EngineRumble": "Idle / boost engine shake strength for this player (0-255; 0 releases)."
+    },
+    "Event_Colours": {
+        "Global_GameActive": "#3498DB",
+        "Global_AttractActive": "#5D6D7E",
+        "Global_Credits": "#F1C40F",
+        "Global_Rumble": "#E67E22",
+        "Global_AirFront": "#E67E22",
+        "Global_Damage": "#E74C3C",
+        "Global_FFB": "#D35400",
+        "PX_Credits": "#F1C40F",
+        "PX_LED_Start": "#3498DB",
+        "PX_LED_Brake": "#3498DB",
+        "PX_LED_Winner": "#3498DB",
+        "PX_LED_Leader": "#3498DB",
+        "PX_LED_CheckPoint": "#3498DB",
+        "PX_LED_View1": "#3498DB",
+        "PX_LED_View2": "#3498DB",
+        "PX_LED_View3": "#3498DB",
+        "PX_LED_View4": "#3498DB",
+        "PX_LED_SelectUp": "#3498DB",
+        "PX_LED_SelectDown": "#3498DB",
+        "PX_LED_SelectLeft": "#3498DB",
+        "PX_LED_SelectRight": "#3498DB",
+        "PX_LED_Billboard": "#3498DB",
+        "PX_LED_Holder": "#3498DB",
+        "PX_LED_Seat": "#3498DB",
+        "PX_LED_Button": "#3498DB",
+        "PX_LED_RevLimit": "#3498DB",
+        "PX_LED_Cabinet": "#3498DB",
+        "PX_Status": "#3498DB",
+        "PX_Ammo": "#F39C12",
+        "PX_Clip": "#F39C12",
+        "PX_Life": "#1ABC9C",
+        "PX_Recoil": "#F1C40F",
+        "PX_Reload": "#27AE60",
+        "PX_Damage": "#E74C3C",
+        "PX_Death": "#9B59B6",
+        "PX_Rumble": "#E67E22",
+        "PX_AirFront": "#E67E22",
+        "PX_AirRear": "#E67E22",
+        "PX_FFB": "#D35400",
+        "PX_RecoilShotCount": "#F1C40F",
+        "PX_LifeLostCount": "#C0392B",
+        "PX_DamageHitCount": "#E74C3C",
+        "PX_Gauge": "#16A085",
+        "PX_GaugeLamp": "#16A085",
+        "PX_LampMixR": "#3498DB",
+        "PX_LampMixG": "#3498DB",
+        "PX_LampMixB": "#3498DB",
+        "PX_Lamp2MixR": "#3498DB",
+        "PX_Lamp2MixG": "#3498DB",
+        "PX_Lamp2MixB": "#3498DB",
+        "PX_BillboardMixR": "#3498DB",
+        "PX_BillboardMixG": "#3498DB",
+        "PX_BillboardMixB": "#3498DB",
+        "PX_SideMixR": "#3498DB",
+        "PX_SideMixG": "#3498DB",
+        "PX_SideMixB": "#3498DB",
+        "PX_RearMixR": "#3498DB",
+        "PX_RearMixG": "#3498DB",
+        "PX_RearMixB": "#3498DB",
+        "PX_SpeakerMixR": "#3498DB",
+        "PX_SpeakerMixG": "#3498DB",
+        "PX_SpeakerMixB": "#3498DB",
+        "PX_ButtonMixR": "#3498DB",
+        "PX_ButtonMixG": "#3498DB",
+        "PX_ButtonMixB": "#3498DB",
+        "PX_FFB_Constant": "#D35400",
+        "PX_FFB_Spring": "#D35400",
+        "PX_FFB_Damper": "#D35400",
+        "PX_FFB_Friction": "#D35400",
+        "PX_FFB_Sine": "#D35400",
+        "PX_FFB_Rumble": "#D35400",
+        "PX_FFB_Raw": "#7F8C8D",
+        "PX_FFB_Collision": "#E67E22",
+        "PX_FFB_GearChange": "#E67E22",
+        "PX_FFB_SurfaceRumble": "#E67E22",
+        "PX_FFB_TyreSlip": "#E67E22",
+        "PX_FFB_EngineRumble": "#E67E22"
+    },
+    "Event_Commands": {
+        "Global_Rumble": [
+            "Rumble_Trigger",
+            "LED_Rumble"
+        ],
+        "Global_AirFront": [
+            "Air_Front_Trigger"
+        ],
+        "Global_Damage": [
+            "Damage_Trigger",
+            "LED_Damage"
+        ],
+        "Global_FFB": [
+            "FFB_Value",
+            "LED_FFB"
+        ],
+        "Global_Credits": [
+            "Display_Credits",
+            "LED_Credits"
+        ],
+        "PX_Credits": [
+            "Display_Credits",
+            "LED_Credits"
+        ],
+        "PX_LED_Start": [
+            "LED_Start"
+        ],
+        "PX_LED_Brake": [
+            "LED_Brake"
+        ],
+        "PX_LED_Winner": [
+            "LED_Winner"
+        ],
+        "PX_LED_Leader": [
+            "LED_Leader"
+        ],
+        "PX_LED_CheckPoint": [
+            "LED_CheckPoint"
+        ],
+        "PX_LED_View1": [
+            "LED_View1"
+        ],
+        "PX_LED_View2": [
+            "LED_View2"
+        ],
+        "PX_LED_View3": [
+            "LED_View3"
+        ],
+        "PX_LED_View4": [
+            "LED_View4"
+        ],
+        "PX_LED_SelectUp": [
+            "LED_SelectUp"
+        ],
+        "PX_LED_SelectDown": [
+            "LED_SelectDown"
+        ],
+        "PX_LED_SelectLeft": [
+            "LED_SelectLeft"
+        ],
+        "PX_LED_SelectRight": [
+            "LED_SelectRight"
+        ],
+        "PX_LED_Billboard": [
+            "LED_Billboard"
+        ],
+        "PX_LED_Holder": [
+            "LED_Holder"
+        ],
+        "PX_LED_Seat": [
+            "LED_Seat"
+        ],
+        "PX_LED_Button": [
+            "LED_Button"
+        ],
+        "PX_LED_RevLimit": [
+            "LED_RevLimit"
+        ],
+        "PX_LED_Cabinet": [
+            "LED_Cabinet"
+        ],
+        "PX_Ammo": [
+            "Ammo_Value",
+            "Display_Ammo",
+            "LED_Ammo"
+        ],
+        "PX_Clip": [
+            "LED_Clip"
+        ],
+        "PX_Life": [
+            "Display_Life",
+            "LED_Life"
+        ],
+        "PX_Recoil": [
+            "Recoil_Trigger",
+            "LED_Recoil"
+        ],
+        "PX_Reload": [
+            "Reload_Trigger",
+            "LED_Reload"
+        ],
+        "PX_Damage": [
+            "Damage_Trigger",
+            "LED_Damage"
+        ],
+        "PX_Death": [
+            "Death_Trigger",
+            "LED_Death"
+        ],
+        "PX_Rumble": [
+            "Rumble_Trigger",
+            "LED_Rumble"
+        ],
+        "PX_AirFront": [
+            "Air_Front_Trigger"
+        ],
+        "PX_AirRear": [
+            "Air_Rear_Trigger"
+        ],
+        "PX_FFB": [
+            "FFB_Value",
+            "LED_FFB"
+        ],
+        "PX_RecoilShotCount": [
+            "Display_RecoilShot"
+        ],
+        "PX_LifeLostCount": [
+            "Display_LifeLost"
+        ],
+        "PX_DamageHitCount": [
+            "Display_DamageHit"
+        ],
+        "PX_Gauge": [
+            "Display_Other",
+            "LED_Gauge"
+        ],
+        "PX_GaugeLamp": [
+            "LED_GaugeLamp"
+        ],
+        "PX_FFB_Constant": [
+            "FFB_Constant"
+        ],
+        "PX_FFB_Spring": [
+            "FFB_Spring"
+        ],
+        "PX_FFB_Damper": [
+            "FFB_Damper"
+        ],
+        "PX_FFB_Friction": [
+            "FFB_Friction"
+        ],
+        "PX_FFB_Sine": [
+            "FFB_Sine"
+        ],
+        "PX_FFB_Rumble": [
+            "FFB_Rumble"
+        ],
+        "PX_FFB_Collision": [
+            "FFB_Collision"
+        ],
+        "PX_FFB_GearChange": [
+            "FFB_GearChange"
+        ],
+        "PX_FFB_SurfaceRumble": [
+            "FFB_SurfaceRumble"
+        ],
+        "PX_FFB_TyreSlip": [
+            "FFB_TyreSlip"
+        ],
+        "PX_FFB_EngineRumble": [
+            "FFB_EngineRumble"
+        ]
+    },
+    "System_Event_Commands": {
+        "MameStart": [
+            "Connection_Open"
+        ],
+        "MameStop": [
+            "Connection_Close"
+        ],
+        "StateChange": [],
+        "OnRotate": [],
+        "OnPause": []
+    },
+    "Output_Fallback_Alias_Exclusions": [
+        "diorama*",
+        "lamp?",
+        "*:lamp?",
+        "LampLeader",
+        "LampView*",
+        "Left_Flash*",
+        "Right_Flash*",
+        "X_P?",
+        "Bank_Motor*",
+        "cpuled?",
+        "led?",
+        "digit?",
+        "mcuout*",
+        "system_led",
+        "Power",
+        "Base",
+        "Extra"
+    ]
+}

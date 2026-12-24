@@ -1,0 +1,24 @@
+{
+  "Outputs": {
+    "Ammo1pA": "P1_Ammo",
+    "Ammo1pB": "false",
+    "Ammo2pA": "P2_Ammo",
+    "Ammo2pB": "false",
+    "Flame1pBool": "false",
+    "Flame2pBool": "false",
+    "Health1pBool": "P1_Life",
+    "Health2pBool": "P2_Life",
+    "Shoot1p": "P1_Recoil",
+    "Shoot2p": "P2_Recoil"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "Lightguns",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

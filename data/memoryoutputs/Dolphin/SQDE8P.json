@@ -1,0 +1,21 @@
+{
+  "Format_Version": 4,
+  "Players": [
+    {
+      "Player": 1, "Port": 1,
+      "Trigger": { "Mode": "Active_Only", "Window_ms": 0, "Consumed_By_Shot": false, "Auto_ms": 160 }
+    },
+    {
+      "Player": 2, "Port": 2,
+      "Trigger": { "Mode": "Active_Only", "Window_ms": 0, "Consumed_By_Shot": false, "Auto_ms": 160 }
+    },
+    {
+      "Player": 3, "Port": 3,
+      "Trigger": { "Mode": "Active_Only", "Window_ms": 0, "Consumed_By_Shot": false, "Auto_ms": 160 }
+    },
+    {
+      "Player": 4, "Port": 4,
+      "Trigger": { "Mode": "Active_Only", "Window_ms": 0, "Consumed_By_Shot": false, "Auto_ms": 160 }
+    }
+  ]
+}

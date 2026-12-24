@@ -1,0 +1,310 @@
+{
+    "_meta": {
+        "Source": "data/outputs/TeknoParrot",
+        "Generated": "2026-10-11",
+        "Tool": "tools/output-profile-controls-compiler",
+        "Rule": "Players from every P<n>_ prefix on a profile's keys and values and the <n>p prefix of raw TeknoParrot names, highest index wins and every index up to it is a player; P<n>_COIN and P<n>_START per player; a value naming P<n>_LED_Button<k> adds P<n>_BUTTON<k>; a profile with no player evidence gets no row, so the full palette lights. Keys starting with _ are file notes."
+    },
+    "afterburnerclimax": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "aliensextermination": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "arcticthunder": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "batman": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "battlegear4": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "battlegear4tuned": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "battlepod": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "cars": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "chasehq2": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "crazyride": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "cruisnblast": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "daytonachampionshipusa": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "daytonachampionshipusanse": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "deadheat": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "dirtydrivin": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "fnfdrift": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "fnfsupercars": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "ghostsquadevo": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "grid": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "gticlubsuperminifesta": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "h2overdrive": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "harleydavidson": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "hotd4vera": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "hotd4verc": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "hummer": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "hummerextreme": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "id0v131": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "id0v211": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "initiald4": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "initiald5": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "initiald6": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "initiald6update": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "initiald7": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "initiald8": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "jurassicpark": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "lgi3dtp": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "lgitp": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "m2emulator": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "machstorm": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "mariokart118": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "mariokartgpdxjp110": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "motogp": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "operationghost": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "outrun2sp": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "rtuned": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "segaracetv": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "segaracingclassic": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "segarally3": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "sonicallstarsracing": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "srg": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "superbikes2": [
+        "P1_COIN",
+        "P1_START"
+    ],
+    "thewalkingdead": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "transformers": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "virtuatennis4": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "wackyraces": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "wmmt5": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "wmmt5dx": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "wmmt5dxplus": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "wmmt6": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ],
+    "wmmt6r": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START",
+        "P3_COIN",
+        "P3_START",
+        "P4_COIN",
+        "P4_START"
+    ]
+}

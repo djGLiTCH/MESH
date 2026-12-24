@@ -1,0 +1,13 @@
+{
+  "Name": "Ocean Wave",
+  "Description": "A deep-blue-to-teal gradient that scrolls along an addressable strip (WLED / DDP / Adalight / RPEG). On single-LED devices it gently cycles the colours instead. Set Positional to false for a whole-light version.",
+  "Positional": true,
+  "Default_Period_ms": 5000,
+  "Stops": [
+    { "At": 0.0,  "Colour": "#001B44" },
+    { "At": 0.35, "Colour": "#0066CC" },
+    { "At": 0.6,  "Colour": "#00D1B2" },
+    { "At": 0.85, "Colour": "#7CF9FF" },
+    { "At": 1.0,  "Colour": "#001B44" }
+  ]
+}

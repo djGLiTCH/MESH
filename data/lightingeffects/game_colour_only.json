@@ -1,0 +1,11 @@
+{
+    "Metadata": {
+        "Name": "Game Colour Only",
+        "Description": "The game's control colours and nothing else: no event plays, so the panel stays quiet, each control in its colour for as long as the game runs."
+    },
+    "Stack": [
+        {
+            "Event": "LED_GameColour"
+        }
+    ]
+}

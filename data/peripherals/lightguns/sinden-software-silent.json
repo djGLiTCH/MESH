@@ -1,0 +1,128 @@
+{
+    "Metadata": {
+        "Device_Type": "Lightgun",
+        "Manufacturer": "Sinden",
+        "Model": "Sinden Lightgun",
+        "Profile_Variant": "Silent, via Sinden Software",
+        "Description": "The silent Sinden profile for quiet hours and shared spaces. The takeover at game start turns off the gun's own recoil on a trigger pull and sets its recoil strength to 0, through the Sinden software's TCP recoil server. Nothing fires while a game runs, and aiming is unaffected. Game end hands the app's own settings back.",
+        "Profile_Status": "Official",
+        "Communication_Method": "Network",
+        "Baud_Rate": null,
+        "Default_Network_Address": "127.0.0.1:13000",
+        "VID": "0x16C0",
+        "PID_P1": "0x0F01",
+        "PID_P2": "0x0F02",
+        "PID_P3": null,
+        "PID_P4": null,
+        "USB_Id_Alternates": [
+            "0x16C0:0x0F38",
+            "0x16C0:0x0F39"
+        ],
+        "Includes_LED": false,
+        "Includes_Display": false,
+        "Default_Routing_Mode": "Basic",
+        "Recoil_Min_Interval_Note": "The manufacturer gives no figure. 100 ms is the common default.",
+        "Recoil_Min_Interval_Verified": false,
+        "Slide_Hold_Kind": "None",
+        "Slide_Hold_Note": "Not supported. This profile sends the gun no recoil."
+    },
+    "Default_Priorities": {
+        "LED": [],
+        "Display": []
+    },
+    "Controllable_Zones": {},
+    "Status_Query": {
+        "Query_Interval_ms": 3000,
+        "Query_Timeout_ms": 90000,
+        "Reply_Terminator": "\\r",
+        "Request_Terminator": "\\n",
+        "P1": {
+            "Query": "QAS",
+            "Ready_Replies": [
+                "R",
+                "S"
+            ],
+            "Absent_Replies": [
+                "N"
+            ]
+        },
+        "P2": {
+            "Query": "QBS",
+            "Ready_Replies": [
+                "R",
+                "S"
+            ],
+            "Absent_Replies": [
+                "N"
+            ]
+        }
+    },
+    "Commands": {
+        "Connection_Open": false,
+        "Connection_Close": false,
+        "Command_Interval_ms": 25,
+        "Keepalive_Command": false,
+        "Keepalive_Interval_ms": false,
+        "Recoil_Trigger": false,
+        "Recoil_Value": false,
+        "Recoil_Ammo_Ladder": false,
+        "Recoil_Min_Interval_ms": 100,
+        "Recoil_Intensity_Percent": 0,
+        "Rumble_Trigger": false,
+        "Damage_Trigger": false,
+        "Death_Trigger": false,
+        "Reload_Trigger": false,
+        "Ammo_Value": false,
+        "Life_Value": false,
+        "LED_Auto": false,
+        "LED_Ammo": false,
+        "LED_Credits": false,
+        "LED_Damage": false,
+        "LED_Death": false,
+        "LED_Empty": false,
+        "LED_Heal": false,
+        "LED_Life": false,
+        "LED_Recoil": false,
+        "LED_Reload": false,
+        "LED_Rumble": false,
+        "LED_Start": false,
+        "Display_Ammo": false,
+        "Display_Ammo_Init": false,
+        "Display_Credits": false,
+        "Display_DamageHit": false,
+        "Display_Life": false,
+        "Display_LifeLost": false,
+        "Display_Life_Init": false,
+        "Display_Other": false,
+        "Display_Other_Init": false,
+        "Display_RecoilShot": false,
+        "Aspect_Ratio_4_3": false,
+        "Aspect_Ratio_16_9": false,
+        "Input_Mode_Joystick": false,
+        "Input_Mode_Keyboard_Mouse": false,
+        "Offscreen_Button": false,
+        "Offscreen_Normal_Shot": false,
+        "Offscreen_Left_Corner": false,
+        "Offscreen_Disable": false,
+        "P1": {
+            "Connection_Open": "1K0, 1J0",
+            "Connection_Close": "1K1, 1S",
+            "Recoil_Trigger": false,
+            "Damage_Trigger": false,
+            "Death_Trigger": false,
+            "Reload_Trigger": false,
+            "Ammo_Value": false,
+            "Life_Value": false
+        },
+        "P2": {
+            "Connection_Open": "2K0, 2J0",
+            "Connection_Close": "2K1, 2S",
+            "Recoil_Trigger": false,
+            "Damage_Trigger": false,
+            "Death_Trigger": false,
+            "Reload_Trigger": false,
+            "Ammo_Value": false,
+            "Life_Value": false
+        }
+    }
+}

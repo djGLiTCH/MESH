@@ -1,0 +1,20 @@
+{
+    "Id": "sega-hybrid",
+    "Name": "Sega Hybrid",
+    "Counts": {
+        "8": {
+            "Top": [1, 2, 3, 7],
+            "Bottom": [4, 5, 6, 8],
+            "Points": {
+                "BUTTON1": [0, 4],
+                "BUTTON2": [9, 0],
+                "BUTTON3": [19, 0],
+                "BUTTON7": [28, 4],
+                "BUTTON4": [0, 14],
+                "BUTTON5": [9, 10],
+                "BUTTON6": [19, 10],
+                "BUTTON8": [28, 14]
+            }
+        }
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "Id": "neo-geo-a-dropped",
+    "Name": "Neo Geo (A dropped)",
+    "Counts": {
+        "4": {
+            "Top": [2, 3, 4],
+            "Bottom": [1],
+            "Points": {
+                "BUTTON1": [0, 5],
+                "BUTTON2": [9, 0],
+                "BUTTON3": [19, 0],
+                "BUTTON4": [29, 0]
+            }
+        }
+    }
+}

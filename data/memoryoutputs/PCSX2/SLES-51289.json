@@ -1,0 +1,13 @@
+{
+  "Format_Version": 4,
+  "Players": [
+    {
+      "Player": 1, "Port": 2,
+      "Ammo": { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x00209984", "Offset": "0x11C" }
+    },
+    {
+      "Player": 2, "Port": 1,
+      "Ammo": { "Read": "Pointer", "Width_bits": 8, "Base_Address": "0x00209984", "Offset": "0x174" }
+    }
+  ]
+}

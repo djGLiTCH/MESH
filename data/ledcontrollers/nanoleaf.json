@@ -1,0 +1,23 @@
+{
+    "Metadata": {
+        "Device_Type": "LEDController",
+        "Manufacturer": "Nanoleaf",
+        "Model": "Light Panels / Shapes / Canvas / Lines / Elements",
+        "Short_Name": "Nanoleaf",
+        "Description": "Nanoleaf wall panels (Light Panels, Shapes, Canvas, Lines, Elements) over the device's own OpenAPI, paired from the controller entry by holding the controller's power button. The profile paints the whole wall in one update at up to 10 updates a second, each panel mapped to a named light, over REST or through the optional streaming connection.",
+        "Profile_Status": "Experimental"
+    },
+    "Controller": {
+        "Protocol": "Nanoleaf",
+        "Recommended_Max_Send_Rate_Hz": 10,
+        "Connections": [
+            "Network",
+            "Streaming"
+        ],
+        "Keeps_Own_Lighting": true,
+        "Transition_Added_ms": 100,
+        "Channel_Style": "Entities",
+        "Supports_Colour": true,
+        "Default_Port": 16021
+    }
+}

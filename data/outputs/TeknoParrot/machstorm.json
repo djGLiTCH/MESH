@@ -1,0 +1,21 @@
+{
+  "Outputs": {
+    "LampBlue": "P1_LampMixB",
+    "LampGreen": "P1_LampMixG",
+    "LampRed": "P1_LampMixR",
+    "LampWhite": "false",
+    "Power": "P1_Gauge",
+    "LEDRearCover": "P1_LED_Cabinet",
+    "Vibration": "P1_Rumble"
+  },
+  "Settings": {
+    "Aspect_Ratio": "",
+    "Input_Mode": "",
+    "LED_Auto": "",
+    "Recoil_While_Held": "",
+    "Hold_Devices": "",
+    "Player_Seats": "",
+    "Gauge_Max": "",
+    "Gun_Off_Screen": ""
+  }
+}

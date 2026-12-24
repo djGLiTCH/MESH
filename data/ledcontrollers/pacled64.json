@@ -1,0 +1,33 @@
+{
+    "Metadata": {
+        "Device_Type": "LEDController",
+        "Manufacturer": "Ultimarc",
+        "Model": "PacLED64",
+        "Short_Name": "PacLED64",
+        "Description": "The Ultimarc PacLED64, 64 outputs at 256 brightness levels, up to 21 RGB LEDs wired singly or as triples in any colour order. The profile drives it over USB HID.",
+        "Profile_Status": "Experimental"
+    },
+    "Controller": {
+        "Protocol": "PacLED64",
+        "DOF_Kind": "PacLed64",
+        "Recommended_Max_Send_Rate_Hz": 60,
+        "LEDBlinky_Type": 3,
+        "Connections": [ "HID" ],
+        "Keeps_Own_Lighting": false,
+        "Transition_Added_ms": 0,
+        "Channel_Style": "Pins",
+        "Channels": 64,
+        "Brightness_Levels": 256,
+        "Supports_Colour": true,
+        "Default_VID_PID": "D209:1401",
+        "VID_PID_Range": [
+            "D209:1401",
+            "D209:1408"
+        ],
+        "VID_PID_Range_Is_Per_Board": true,
+        "Pin_Layout": {
+            "Banks": 4,
+            "Pins_Per_Bank": 16
+        }
+    }
+}

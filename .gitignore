@@ -1,0 +1,44 @@
+# Everything is ignored, and only the paths on .github/allowed-paths.txt are let back in.
+# This only keeps a stray file out of git add. The pre-commit hook and the Public paths
+# check are what refuse a path outside the list.
+*
+!*/
+!/updates/mesh-content.json
+!/updates/mesh-changelog.json
+!/updates/mesh-keys.json
+!/.github/ISSUE_TEMPLATE/config.yml
+!/.github/ISSUE_TEMPLATE/bug_report.yml
+!/.github/ISSUE_TEMPLATE/data_submission.yml
+!/.github/ISSUE_TEMPLATE/feature_request.yml
+!/.github/ISSUE_TEMPLATE/sponsored_feature.yml
+!/README.md
+!/LICENSE.md
+!/THIRD-PARTY-NOTICES.txt
+!/CONTRIBUTING.md
+!/CONTRIBUTOR-TERMS.md
+!/imgs/banners/MESH_Banner_Dark.png
+!/imgs/banners/MESH_Banner_Light.png
+!/data/**/*.json
+!/data/controls/README.txt
+!/docs/MESH-USER-MANUAL.md
+!/docs/MESH-USER-MANUAL.pdf
+!/docs/MESH-USER-MANUAL-dark.pdf
+!/docs/manual/images/**/*.png
+!/docs/BASIC-MODE.md
+!/docs/BASIC-MODE.pdf
+!/docs/BASIC-MODE-dark.pdf
+!/docs/COMMAND-LINE.md
+!/docs/COMMAND-LINE.pdf
+!/docs/COMMAND-LINE-dark.pdf
+!/docs/HOOKER-COMPATIBILITY-MATRIX.md
+!/docs/HOOKER-COMPATIBILITY-MATRIX.pdf
+!/docs/HOOKER-COMPATIBILITY-MATRIX-dark.pdf
+!/docs/ROADMAP.md
+!/docs/ROADMAP.pdf
+!/docs/ROADMAP-dark.pdf
+!/docs/linux/70-mesh-gp2040ce.rules
+!/docs/batocera/mesh
+!/.gitignore
+!/.github/allowed-paths.txt
+!/.gitattributes
+!/.github/workflows/public-paths.yml

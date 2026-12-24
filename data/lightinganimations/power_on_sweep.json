@@ -1,0 +1,14 @@
+{
+  "Name": "Power On Sweep (Forward)",
+  "Description": "The cabinet waking up: darkness ignites into electric blue, chases forward along addressable strips and lands on a bright white settle. Built for the Startup Animation - one cycle ends lit, ready to hand over to idle. Pair with Power Off Sweep (Reverse) for a matching shutdown.",
+  "Positional": true,
+  "Default_Period_ms": 5000,
+  "Stops": [
+    { "At": 0.0,  "Colour": "#000000" },
+    { "At": 0.2,  "Colour": "#001848" },
+    { "At": 0.5,  "Colour": "#0070E0" },
+    { "At": 0.75, "Colour": "#00E0FF" },
+    { "At": 0.92, "Colour": "#FFFFFF" },
+    { "At": 1.0,  "Colour": "#E8F4FF" }
+  ]
+}
