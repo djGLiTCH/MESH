@@ -1,7 +1,8 @@
 # Fails a push or pull request when its tree holds a path outside .github/allowed-paths.txt, a source,
-# build, script, key or package kind, a source header, a private key block, an assistant's name or a
-# task number. A pull request is checked against the list on its base branch, and may not change
-# anything under .github. One short Linux job, and standard runners cost nothing on a public repository.
+# build, script, key or package kind, symbols, a source header, a private key block, an assistant's
+# name or a task number. A pull request is checked against the list on its base branch, and may not
+# change anything under .github. One short Linux job, and standard runners cost nothing on a public
+# repository.
 name: Public paths
 
 on:
@@ -58,8 +59,8 @@ jobs:
           done <<< "$paths"
           [ -z "$outside" ] || refuse "Paths not on .github/allowed-paths.txt" "${outside%$'\n'}"
 
-          kinds=$(printf '%s\n' "$paths" | grep -iE '\.(cs|csproj|axaml|xaml|sln|slnx|props|targets|resx|py|pyc|ps1|psm1|psd1|bat|cmd|sh|vbs|lua|pem|key|pfx|p12|snk|crt|cer|meshkey|env|dll|exe|pdb|so|dylib|a|lib|obj|zip|7z|rar|tar|gz|nupkg|log|diff|patch)$|(^|/)(src|tests|tools|\.cl[a]ude|\.vs|\.config|dist|bin|obj)/|signing-key|ledger|secret|id_rsa|id_ed25519')
-          [ -z "$kinds" ] || refuse "Source, build, script, key or package kinds, or a private folder" "$kinds"
+          kinds=$(printf '%s\n' "$paths" | grep -iE '\.(cs|csproj|axaml|xaml|sln|slnx|props|targets|resx|py|pyc|ps1|psm1|psd1|bat|cmd|sh|vbs|lua|pem|key|pfx|p12|snk|crt|cer|meshkey|env|dll|exe|pdb|dbg|so|dylib|a|lib|obj|zip|7z|rar|tar|gz|nupkg|log|diff|patch)$|(^|/)(src|tests|tools|\.cl[a]ude|\.vs|\.config|dist|bin|obj)/|signing-key|ledger|secret|symbols|\.dsym|id_rsa|id_ed25519')
+          [ -z "$kinds" ] || refuse "Source, build, script, key or package kinds, symbols, or a private folder" "$kinds"
 
           names='\b(cl[a]ude|anthr[o]pic|op[u]s|f[a]ble|s[o]nnet|h[a]iku|chatg[p]t|open[a]i)\b|co-auth[o]red-by'
           hits=$(git grep -IlE '^[[:space:]]*(//|#|REM|;)[[:space:]]*(Filename|Folder):|-----BEGIN [A-Z ]*PRIVATE KEY-----')

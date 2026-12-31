@@ -1,13 +1,19 @@
 {
     "_meta": {
         "Source": "data/outputs/U-Shoot",
-        "Generated": "2026-12-20",
+        "Generated": "2026-12-31",
         "Tool": "tools/output-profile-controls-compiler",
         "Rule": "Players from every P<n>_ prefix on a profile's keys and values and the <n>p prefix of raw TeknoParrot names, highest index wins and every index up to it is a player; P<n>_COIN and P<n>_START per player; a value naming P<n>_LED_Button<k> adds P<n>_BUTTON<k>; a profile with no player evidence gets no row, so the full palette lights. Keys starting with _ are file notes."
     },
     "2spicy": [
         "P1_COIN",
         "P1_START"
+    ],
+    "aa": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
     ],
     "ads": [
         "P1_COIN",
@@ -50,6 +56,12 @@
         "P2_START"
     ],
     "bestate": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "bkbs": [
         "P1_COIN",
         "P1_START",
         "P2_COIN",
@@ -337,6 +349,12 @@
         "P4_COIN",
         "P4_START"
     ],
+    "jp": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
     "le3": [
         "P1_COIN",
         "P1_START",
@@ -599,7 +617,19 @@
         "P4_COIN",
         "P4_START"
     ],
+    "ts": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
     "tsr": [
+        "P1_COIN",
+        "P1_START",
+        "P2_COIN",
+        "P2_START"
+    ],
+    "ttg": [
         "P1_COIN",
         "P1_START",
         "P2_COIN",

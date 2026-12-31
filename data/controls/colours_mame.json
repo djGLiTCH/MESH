@@ -14,13 +14,22 @@
         "P1_BUTTON2": "White"
     },
     "18w": {
-        "P1_BUTTON1": "Orange"
+        "P1_BUTTON2": "White",
+        "P1_BUTTON3": "White",
+        "P1_BUTTON4": "White",
+        "P1_BUTTON5": "White",
+        "P1_BUTTON6": "White",
+        "P1_PEDAL": "White"
     },
     "18wheelr": {
-        "P1_BUTTON1": "Orange"
+        "P1_BUTTON1": "Orange",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "18wheelu": {
-        "P1_BUTTON1": "Orange"
+        "P1_BUTTON1": "Orange",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "1941": {
         "P1_BUTTON1": "Red",
@@ -54,7 +63,9 @@
     },
     "1943kai": {
         "P1_BUTTON1": "Red",
-        "P2_BUTTON1": "Red"
+        "P1_BUTTON2": "Blue",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Blue"
     },
     "1943mii": {
         "P1_BUTTON1": "Red",
@@ -112,7 +123,8 @@
         "P1_BUTTON1": "Red"
     },
     "25pacman": {
-        "P1_BUTTON1": "Red"
+        "P1_BUTTON1": "Red",
+        "P2_BUTTON1": "Red"
     },
     "3countb": {
         "P1_COIN": "White",
@@ -149,13 +161,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Blue",
         "P1_BUTTON2": "Blue",
-        "P1_BUTTON3": "Blue",
         "P1_JOYSTICK": "Blue",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Red",
-        "P2_BUTTON3": "Red",
         "P2_JOYSTICK": "Red"
     },
     "720": {
@@ -174,6 +184,17 @@
         "P1_COIN": "Blue",
         "P1_START": "Blue",
         "P1_BUTTON1": "Blue",
+        "P1_JOYSTICK": "White",
+        "P2_COIN": "Blue",
+        "P2_START": "Blue",
+        "P2_BUTTON1": "Blue",
+        "P2_JOYSTICK": "White"
+    },
+    "8bpm": {
+        "P1_COIN": "Blue",
+        "P1_START": "Blue",
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "Blue",
         "P2_START": "Blue",
@@ -235,7 +256,6 @@
     "aburner2": {
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Red",
-        "P1_BUTTON3": "Red",
         "P1_JOYSTICK": "White"
     },
     "ace": {
@@ -352,14 +372,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "alpine": {
@@ -373,9 +391,7 @@
         "P2_JOYSTICK": "White"
     },
     "alpinerd": {
-        "P1_BUTTON1": "White",
-        "P1_BUTTON2": "Red",
-        "P1_BUTTON3": "Red",
+        "P1_START": "White",
         "P1_JOYSTICK": "White"
     },
     "altbeast": {
@@ -431,15 +447,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "anmlbskta": {
@@ -466,14 +478,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "aof": {
@@ -526,15 +536,20 @@
     },
     "apache3": {
         "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_BUTTON3": "White",
         "P1_JOYSTICK": "White",
-        "P2_BUTTON1": "Red"
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red",
+        "P2_BUTTON3": "White"
     },
     "apb": {
         "P1_COIN": "White",
         "P1_START": "White",
-        "P1_BUTTON1": "Yellow",
         "P1_BUTTON2": "Red",
-        "P1_DIAL": "White"
+        "P1_BUTTON3": "Yellow",
+        "P1_DIAL": "White",
+        "P1_PEDAL": "White"
     },
     "aquajack": {
         "P1_BUTTON1": "White",
@@ -946,26 +961,18 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "White",
-        "P1_BUTTON3": "Red",
         "P1_JOYSTICK": "White",
         "P2_COIN": "Blue",
         "P2_START": "Blue",
         "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "White",
-        "P2_BUTTON3": "Red",
         "P2_JOYSTICK": "White",
         "P3_COIN": "White",
         "P3_START": "White",
         "P3_BUTTON1": "Red",
-        "P3_BUTTON2": "White",
-        "P3_BUTTON3": "Red",
         "P3_JOYSTICK": "White",
         "P4_COIN": "Blue",
         "P4_START": "Blue",
         "P4_BUTTON1": "Red",
-        "P4_BUTTON2": "White",
-        "P4_BUTTON3": "Red",
         "P4_JOYSTICK": "White"
     },
     "attackfc": {
@@ -1161,14 +1168,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "bankp": {
@@ -1188,15 +1193,9 @@
     "barrier": {
         "P1_COIN": "White",
         "P1_START": "White",
-        "P1_BUTTON1": "White",
-        "P1_BUTTON2": "White",
-        "P1_BUTTON3": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
-        "P2_BUTTON1": "White",
-        "P2_BUTTON2": "White",
-        "P2_BUTTON3": "White",
         "P2_JOYSTICK": "White"
     },
     "basebal2": {
@@ -1274,14 +1273,18 @@
     "batrider": {
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Blue",
+        "P1_BUTTON3": "White",
         "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "Blue"
+        "P2_BUTTON2": "Blue",
+        "P2_BUTTON3": "White"
     },
     "batsugun": {
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
+        "P1_BUTTON3": "White",
         "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "Yellow"
+        "P2_BUTTON2": "Yellow",
+        "P2_BUTTON3": "White"
     },
     "battlane": {
         "P1_COIN": "White",
@@ -1490,12 +1493,10 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "White",
-        "P1_BUTTON2": "White",
         "P1_TRACKBALL": "Yellow",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "White",
-        "P2_BUTTON2": "White",
         "P2_TRACKBALL": "Yellow"
     },
     "bigprowr": {
@@ -1513,8 +1514,11 @@
     "bigrun": {
         "P1_COIN": "Red",
         "P1_START": "Red",
-        "P1_BUTTON5": "Lime",
-        "P1_DIAL": "White"
+        "P1_BUTTON2": "White",
+        "P1_BUTTON3": "White",
+        "P1_BUTTON4": "Lime",
+        "P1_DIAL": "White",
+        "P1_PEDAL": "White"
     },
     "biofreak": {
         "P1_COIN": "White",
@@ -1562,19 +1566,19 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "bjtwin": {
         "P1_BUTTON1": "Red",
-        "P2_BUTTON1": "Red"
+        "P1_BUTTON2": "Red",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red"
     },
     "bking": {
         "P1_COIN": "Yellow",
@@ -1709,15 +1713,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "bldyror2": {
@@ -1733,15 +1733,15 @@
     "blitz": {
         "P1_COIN": "Yellow",
         "P1_START": "Yellow",
-        "P1_BUTTON1": "White",
+        "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Blue",
-        "P1_BUTTON3": "Red",
+        "P1_BUTTON3": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "Yellow",
         "P2_START": "Yellow",
-        "P2_BUTTON1": "White",
+        "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Blue",
-        "P2_BUTTON3": "Red",
+        "P2_BUTTON3": "White",
         "P2_JOYSTICK": "White"
     },
     "blitz2k": {
@@ -1865,6 +1865,30 @@
         "P2_JOYSTICK": "White"
     },
     "bloxeed": {
+        "P1_COIN": "White",
+        "P1_START": "White",
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_BUTTON3": "Red",
+        "P1_JOYSTICK": "White",
+        "P2_COIN": "White",
+        "P2_START": "White",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red",
+        "P2_BUTTON3": "Red",
+        "P2_JOYSTICK": "White"
+    },
+    "bloxeedc": {
+        "P1_COIN": "White",
+        "P1_START": "White",
+        "P1_BUTTON1": "Red",
+        "P1_JOYSTICK": "White",
+        "P2_COIN": "White",
+        "P2_START": "White",
+        "P2_BUTTON1": "Red",
+        "P2_JOYSTICK": "White"
+    },
+    "bloxeedu": {
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
@@ -2163,6 +2187,15 @@
     "botss": {
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Red",
+        "P1_BUTTON3": "Blue",
+        "P1_JOYSTICK": "White"
+    },
+    "botss11": {
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_BUTTON3": "Blue",
+        "P1_BUTTON4": "White",
+        "P1_BUTTON5": "White",
         "P1_JOYSTICK": "White"
     },
     "bottom9": {
@@ -2180,9 +2213,13 @@
     "bouldash": {
         "P1_COIN": "Red",
         "P1_START": "Red",
+        "P1_BUTTON1": "White",
+        "P1_BUTTON2": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "Red",
         "P2_START": "Red",
+        "P2_BUTTON1": "White",
+        "P2_BUTTON2": "White",
         "P2_JOYSTICK": "White"
     },
     "bowler": {
@@ -2500,7 +2537,8 @@
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Red",
         "P2_BUTTON3": "Red",
-        "P2_JOYSTICK": "White"
+        "P2_JOYSTICK": "White",
+        "P1_PEDAL": "White"
     },
     "bucky": {
         "P1_BUTTON1": "Red",
@@ -2513,9 +2551,9 @@
     "buggychl": {
         "P1_COIN": "Cyan",
         "P1_START": "Cyan",
-        "P1_BUTTON1": "White",
         "P1_BUTTON2": "White",
-        "P1_DIAL": "White"
+        "P1_DIAL": "White",
+        "P1_PEDAL": "White"
     },
     "bullfgt": {
         "P1_COIN": "White",
@@ -2551,14 +2589,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "bwidow": {
@@ -2596,11 +2632,13 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "White",
+        "P1_BUTTON3": "Yellow",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "White",
+        "P2_BUTTON3": "Yellow",
         "P2_JOYSTICK": "White"
     },
     "cabaluk": {
@@ -2674,10 +2712,16 @@
         "P2_DIAL": "Green"
     },
     "calspeed": {
-        "P1_BUTTON1": "Red",
+        "P1_BUTTON3": "White",
+        "P1_BUTTON4": "White",
+        "P1_BUTTON5": "White",
+        "P1_BUTTON6": "White",
+        "P1_BUTTON7": "Red",
         "P1_BUTTON8": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON5": "Orange"
+        "P1_BUTTON9": "Green",
+        "P1_BUTTON10": "Orange",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "cameltry": {
         "P1_COIN": "White",
@@ -2855,11 +2899,13 @@
         "P1_COIN": "Yellow",
         "P1_START": "Yellow",
         "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
         "P2_JOYSTICK": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "Yellow",
         "P2_START": "Yellow",
-        "P2_BUTTON1": "Red"
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red"
     },
     "cbtime": {
         "P1_COIN": "Yellow",
@@ -2885,6 +2931,7 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
         "P1_TRACKBALL": "Red",
         "P2_COIN": "White",
         "P2_START": "White",
@@ -2895,6 +2942,7 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
         "P1_JOYSTICK": "Red",
         "P2_COIN": "White",
         "P2_START": "White",
@@ -3025,10 +3073,12 @@
         "P1_COIN": "Yellow",
         "P1_START": "Yellow",
         "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
         "P1_JOYSTICK": "White",
         "P2_COIN": "Yellow",
         "P2_START": "Yellow",
         "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red",
         "P2_JOYSTICK": "White"
     },
     "challeng": {
@@ -3048,15 +3098,15 @@
     "champbas": {
         "P1_COIN": "Red",
         "P1_START": "Red",
-        "P1_BUTTON1": "Blue",
-        "P1_BUTTON2": "Red",
-        "P1_BUTTON3": "Orange",
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Orange",
+        "P1_BUTTON3": "Blue",
         "P1_JOYSTICK": "Yellow",
         "P2_COIN": "Red",
         "P2_START": "Red",
-        "P2_BUTTON1": "Blue",
-        "P2_BUTTON2": "Red",
-        "P2_BUTTON3": "Orange",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Orange",
+        "P2_BUTTON3": "Blue",
         "P2_JOYSTICK": "Yellow"
     },
     "champbb2": {
@@ -3076,10 +3126,11 @@
     "changela": {
         "P1_COIN": "White",
         "P1_START": "White",
+        "P1_BUTTON2": "White",
         "P1_JOYSTICK": "White",
         "P1_DIAL": "White",
-        "P2_BUTTON1": "White",
-        "P2_BUTTON2": "White"
+        "P2_BUTTON2": "White",
+        "P1_PEDAL": "White"
     },
     "chaosbrk": {
         "P1_BUTTON1": "#FFC0CB",
@@ -3233,17 +3284,27 @@
         "P1_BUTTON1": "White",
         "P1_BUTTON2": "White",
         "P1_BUTTON3": "White",
-        "P1_BUTTON4": "White",
-        "P1_BUTTON5": "Cyan",
+        "P1_BUTTON4": "Cyan",
         "P1_DIAL": "White",
         "P2_COIN": "Lime",
         "P2_START": "Lime",
         "P2_BUTTON1": "White",
         "P2_BUTTON2": "White",
         "P2_BUTTON3": "White",
-        "P2_BUTTON4": "White",
-        "P2_BUTTON5": "Cyan",
+        "P2_BUTTON4": "Cyan",
         "P2_DIAL": "White"
+    },
+    "cityatta": {
+        "P1_COIN": "Red",
+        "P1_START": "Red",
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_JOYSTICK": "Yellow",
+        "P2_COIN": "White",
+        "P2_START": "White",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red",
+        "P2_JOYSTICK": "Yellow"
     },
     "ckong": {
         "P1_COIN": "White",
@@ -3355,10 +3416,12 @@
         "P1_COIN": "Yellow",
         "P1_START": "Yellow",
         "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
         "P1_JOYSTICK": "White",
         "P2_COIN": "Yellow",
         "P2_START": "Yellow",
         "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red",
         "P2_JOYSTICK": "White"
     },
     "cninja": {
@@ -3497,13 +3560,9 @@
         "P1_START": "Cyan",
         "P1_BUTTON1": "White",
         "P1_BUTTON2": "White",
-        "P1_BUTTON3": "White",
-        "P1_BUTTON4": "White",
-        "P1_BUTTON5": "White",
-        "P1_BUTTON6": "White",
-        "P1_BUTTON7": "White",
-        "P1_BUTTON8": "White",
-        "P1_TRACKBALL": "White"
+        "P1_TRACKBALL": "White",
+        "P2_BUTTON1": "White",
+        "P2_BUTTON2": "White"
     },
     "copsnrob": {
         "P1_BUTTON1": "White",
@@ -3638,14 +3697,12 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Red",
-        "P1_BUTTON3": "Red",
         "P1_JOYSTICK": "White",
         "P1_DIAL": "Red",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Red",
-        "P2_BUTTON3": "Red",
         "P2_JOYSTICK": "White",
         "P2_DIAL": "Red"
     },
@@ -3748,15 +3805,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "crszone": {
@@ -3775,16 +3828,30 @@
         "P2_JOYSTICK": "Red"
     },
     "crusnusa": {
+        "P1_BUTTON1": "Orange",
         "P1_BUTTON2": "Red",
         "P1_BUTTON3": "White",
         "P1_BUTTON4": "Blue",
-        "P1_BUTTON1": "Orange"
+        "P1_BUTTON5": "White",
+        "P1_BUTTON6": "White",
+        "P1_BUTTON7": "White",
+        "P1_BUTTON8": "White",
+        "P1_BUTTON9": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "crusnwld": {
+        "P1_BUTTON1": "Orange",
         "P1_BUTTON2": "Red",
         "P1_BUTTON3": "White",
         "P1_BUTTON4": "Blue",
-        "P1_BUTTON1": "Orange"
+        "P1_BUTTON5": "White",
+        "P1_BUTTON6": "White",
+        "P1_BUTTON7": "White",
+        "P1_BUTTON8": "White",
+        "P1_BUTTON9": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "cryptklr": {
         "P1_COIN": "Orange",
@@ -3865,7 +3932,9 @@
         "P1_DIAL": "White",
         "P2_COIN": "White",
         "P2_START": "White",
-        "P2_DIAL": "White"
+        "P2_DIAL": "White",
+        "P1_PEDAL": "White",
+        "P2_PEDAL": "White"
     },
     "cstlevna": {
         "P1_COIN": "Blue",
@@ -3893,10 +3962,12 @@
         "P1_COIN": "Yellow",
         "P1_START": "Yellow",
         "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "Yellow",
         "P2_START": "Yellow",
         "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "White",
         "P2_JOYSTICK": "White"
     },
     "ctisland": {
@@ -3915,24 +3986,24 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "ctornado": {
         "P1_COIN": "Yellow",
         "P1_START": "Yellow",
         "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "Yellow",
         "P2_START": "Yellow",
         "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "White",
         "P2_JOYSTICK": "White"
     },
     "ctribe": {
@@ -4066,14 +4137,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "cybots": {
@@ -4098,7 +4167,6 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Red",
         "P1_BUTTON3": "Red",
-        "P1_BUTTON4": "Red",
         "P1_JOYSTICK": "White",
         "P2_COIN": "Red",
         "P2_START": "Red",
@@ -4107,8 +4175,10 @@
     "cyvern": {
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Magenta",
+        "P1_BUTTON3": "Yellow",
         "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "Magenta"
+        "P2_BUTTON2": "Magenta",
+        "P2_BUTTON3": "Yellow"
     },
     "czeroize": {
         "P1_COIN": "Yellow",
@@ -4145,13 +4215,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Blue",
-        "P1_BUTTON3": "White",
         "P1_JOYSTICK": "Red",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Blue",
-        "P2_BUTTON3": "White",
         "P2_JOYSTICK": "Red"
     },
     "dangerz": {
@@ -4166,15 +4234,11 @@
         "P1_START": "Red",
         "P1_BUTTON1": "White",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Yellow",
-        "P1_BUTTON4": "White",
         "P1_JOYSTICK": "Red",
         "P2_COIN": "Red",
         "P2_START": "Red",
         "P2_BUTTON1": "Cyan",
         "P2_BUTTON2": "Red",
-        "P2_BUTTON3": "Yellow",
-        "P2_BUTTON4": "Cyan",
         "P2_JOYSTICK": "Cyan"
     },
     "darius2": {
@@ -4225,19 +4289,38 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Blue",
         "P1_BUTTON3": "Yellow",
-        "P1_BUTTON7": "Green"
+        "P1_BUTTON4": "Green",
+        "P1_BUTTON5": "White",
+        "P1_BUTTON6": "White",
+        "P1_BUTTON7": "White",
+        "P1_BUTTON8": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "daytona": {
-        "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "Blue",
-        "P1_BUTTON3": "Yellow",
-        "P1_BUTTON7": "Lime"
+        "P1_BUTTON1": "White",
+        "P1_BUTTON2": "White",
+        "P1_BUTTON3": "White",
+        "P1_BUTTON4": "White",
+        "P1_BUTTON5": "White",
+        "P1_BUTTON6": "Red",
+        "P1_BUTTON7": "Blue",
+        "P1_BUTTON8": "Yellow",
+        "P1_BUTTON9": "Lime",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "daytona2": {
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Blue",
         "P1_BUTTON3": "Yellow",
-        "P1_BUTTON7": "Green"
+        "P1_BUTTON4": "Green",
+        "P1_BUTTON5": "White",
+        "P1_BUTTON6": "White",
+        "P1_BUTTON7": "White",
+        "P1_BUTTON8": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "dbreed": {
         "P1_BUTTON1": "Red"
@@ -4280,12 +4363,10 @@
         "P1_BUTTON1": "Blue",
         "P1_BUTTON2": "Lime",
         "P1_BUTTON3": "Blue",
-        "P1_BUTTON4": "Red",
         "P1_JOYSTICK": "Lime",
         "P2_BUTTON1": "Blue",
         "P2_BUTTON2": "Lime",
         "P2_BUTTON3": "Blue",
-        "P2_BUTTON4": "Red",
         "P2_JOYSTICK": "Lime"
     },
     "dday": {
@@ -4547,11 +4628,6 @@
         "P1_BUTTON1": "White",
         "P1_BUTTON2": "White",
         "P1_BUTTON3": "White",
-        "P1_BUTTON4": "White",
-        "P1_BUTTON5": "White",
-        "P1_BUTTON6": "White",
-        "P1_BUTTON7": "White",
-        "P1_BUTTON8": "White",
         "P1_JOYSTICK": "White",
         "P1_TRACKBALL": "White",
         "P1_DIAL": "White",
@@ -4561,11 +4637,6 @@
         "P2_BUTTON1": "White",
         "P2_BUTTON2": "White",
         "P2_BUTTON3": "White",
-        "P2_BUTTON4": "White",
-        "P2_BUTTON5": "White",
-        "P2_BUTTON6": "White",
-        "P2_BUTTON7": "White",
-        "P2_BUTTON8": "White",
         "P2_JOYSTICK": "White",
         "P2_TRACKBALL": "White",
         "P2_DIAL": "White",
@@ -4575,11 +4646,6 @@
         "P3_BUTTON1": "White",
         "P3_BUTTON2": "White",
         "P3_BUTTON3": "White",
-        "P3_BUTTON4": "White",
-        "P3_BUTTON5": "White",
-        "P3_BUTTON6": "White",
-        "P3_BUTTON7": "White",
-        "P3_BUTTON8": "White",
         "P3_JOYSTICK": "White",
         "P3_TRACKBALL": "White",
         "P3_DIAL": "White",
@@ -4589,11 +4655,6 @@
         "P4_BUTTON1": "White",
         "P4_BUTTON2": "White",
         "P4_BUTTON3": "White",
-        "P4_BUTTON4": "White",
-        "P4_BUTTON5": "White",
-        "P4_BUTTON6": "White",
-        "P4_BUTTON7": "White",
-        "P4_BUTTON8": "White",
         "P4_JOYSTICK": "White",
         "P4_TRACKBALL": "White",
         "P4_DIAL": "White",
@@ -4613,11 +4674,13 @@
         "P1_JOYSTICK": "White"
     },
     "desert": {
-        "P1_BUTTON1": "Green",
-        "P1_BUTTON2": "Yellow",
+        "P1_BUTTON1": "Yellow",
+        "P1_BUTTON2": "Magenta",
         "P1_BUTTON3": "Cyan",
-        "P1_BUTTON4": "Red",
-        "P1_BUTTON5": "Magenta"
+        "P1_BUTTON4": "Blue",
+        "P1_BUTTON5": "Green",
+        "P1_BUTTON6": "Red",
+        "P1_PEDAL": "Green"
     },
     "desertgu": {
         "P1_COIN": "White",
@@ -4778,7 +4841,16 @@
         "P3_JOYSTICK": "Red"
     },
     "dirtdvls": {
-        "P1_BUTTON1": "Red"
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Blue",
+        "P1_BUTTON3": "Yellow",
+        "P1_BUTTON4": "Green",
+        "P1_BUTTON5": "White",
+        "P1_BUTTON6": "White",
+        "P1_BUTTON7": "White",
+        "P1_BUTTON8": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "dirtypig": {
         "P1_BUTTON1": "Red",
@@ -4885,16 +4957,19 @@
         "P2_START": "White",
         "P2_BUTTON1": "Blue",
         "P2_BUTTON2": "Blue",
+        "P2_BUTTON3": "Green",
         "P2_JOYSTICK": "Red"
     },
     "docastle": {
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
         "P1_JOYSTICK": "Red",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red",
         "P2_JOYSTICK": "Red"
     },
     "dodgem": {
@@ -4949,10 +5024,12 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Orange",
+        "P1_BUTTON2": "Orange",
         "P1_JOYSTICK": "Red",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Orange",
+        "P2_BUTTON2": "Orange",
         "P2_JOYSTICK": "Red"
     },
     "dotron": {
@@ -4993,10 +5070,12 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
         "P1_JOYSTICK": "Red",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red",
         "P2_JOYSTICK": "Red"
     },
     "downtown": {
@@ -5041,6 +5120,7 @@
         "P1_BUTTON3": "White",
         "P1_BUTTON4": "White",
         "P1_BUTTON5": "White",
+        "P1_BUTTON6": "White",
         "P1_DIAL": "White",
         "P2_COIN": "White",
         "P2_START": "White",
@@ -5049,6 +5129,7 @@
         "P2_BUTTON3": "White",
         "P2_BUTTON4": "White",
         "P2_BUTTON5": "White",
+        "P2_BUTTON6": "White",
         "P2_DIAL": "White"
     },
     "drgdance": {
@@ -5102,13 +5183,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "White",
         "P2_JOYSTICK": "White"
     },
     "dstlk": {
@@ -5135,12 +5214,10 @@
         "P1_COIN": "Blue",
         "P1_START": "Blue",
         "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "White",
         "P1_LIGHTGUN": "White",
         "P2_COIN": "Lime",
         "P2_START": "Lime",
-        "P2_BUTTON1": "White",
-        "P2_BUTTON2": "Red"
+        "P2_BUTTON1": "Red"
     },
     "dunkmnia": {
         "P1_COIN": "Yellow",
@@ -5192,7 +5269,8 @@
     },
     "dyger": {
         "P1_BUTTON1": "Blue",
-        "P1_BUTTON2": "Yellow"
+        "P1_BUTTON2": "Yellow",
+        "P1_BUTTON3": "Yellow"
     },
     "dygolf": {
         "P1_COIN": "White",
@@ -5206,7 +5284,9 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Lime",
         "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "Lime"
+        "P2_BUTTON2": "Lime",
+        "P1_PEDAL": "White",
+        "P2_PEDAL2": "White"
     },
     "dynablst": {
         "P1_COIN": "White",
@@ -5275,7 +5355,6 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Red",
         "P1_BUTTON3": "Red",
-        "P1_BUTTON4": "Red",
         "P1_TRACKBALL": "White",
         "P2_COIN": "White",
         "P2_START": "White",
@@ -5294,7 +5373,11 @@
         "P2_TRACKBALL": "White"
     },
     "eca": {
-        "P1_BUTTON1": "Yellow"
+        "P1_BUTTON1": "Yellow",
+        "P1_BUTTON2": "White",
+        "P1_BUTTON3": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "ecofghtr": {
         "P1_COIN": "White",
@@ -5342,14 +5425,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "elecyoyo": {
@@ -5405,7 +5486,9 @@
     "enduror": {
         "P1_COIN": "White",
         "P1_START": "Green",
-        "P1_JOYSTICK": "Red"
+        "P1_JOYSTICK": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "enigma2": {
         "P1_COIN": "White",
@@ -5592,30 +5675,31 @@
     "f1en": {
         "P1_COIN": "Lime",
         "P1_START": "Lime",
-        "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "Red",
+        "P1_BUTTON3": "Red",
+        "P1_BUTTON4": "Red",
         "P1_DIAL": "White",
         "P2_COIN": "Lime",
         "P2_START": "Lime",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Red",
-        "P2_DIAL": "White"
+        "P2_DIAL": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White",
+        "P2_PEDAL": "White",
+        "P2_PEDAL2": "White"
     },
     "f1gpstar": {
         "P1_COIN": "Lime",
         "P1_START": "Lime",
-        "P1_BUTTON1": "White",
         "P1_BUTTON2": "White",
         "P1_BUTTON3": "White",
-        "P1_BUTTON4": "White",
         "P1_DIAL": "White",
         "P2_COIN": "Lime",
         "P2_START": "Lime",
-        "P2_BUTTON1": "White",
         "P2_BUTTON2": "White",
         "P2_BUTTON3": "White",
-        "P2_BUTTON4": "White",
-        "P2_DIAL": "White"
+        "P2_DIAL": "White",
+        "P1_PEDAL": "White"
     },
     "fantasy": {
         "P1_COIN": "White",
@@ -5685,14 +5769,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "fatfury2": {
@@ -5768,13 +5850,11 @@
         "P1_START": "Cyan",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "White",
-        "P1_BUTTON3": "Red",
         "P1_JOYSTICK": "White",
         "P2_COIN": "Cyan",
         "P2_START": "Cyan",
         "P2_BUTTON1": "Cyan",
         "P2_BUTTON2": "White",
-        "P2_BUTTON3": "Cyan",
         "P2_JOYSTICK": "White"
     },
     "ffight2b": {
@@ -5853,7 +5933,9 @@
         "P1_COIN": "Red",
         "P1_START": "Red",
         "P1_BUTTON1": "White",
-        "P1_DIAL": "White"
+        "P1_DIAL": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "finalb": {
         "P1_COIN": "White",
@@ -5901,8 +5983,6 @@
         "P2_COIN": "Red",
         "P2_START": "Red",
         "P2_BUTTON1": "White",
-        "P2_BUTTON2": "Red",
-        "P2_BUTTON3": "Red",
         "P2_DIAL": "White"
     },
     "fitegolf": {
@@ -5933,14 +6013,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "flstory": {
@@ -5948,13 +6026,11 @@
         "P1_START": "Red",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Cyan",
-        "P1_BUTTON3": "Yellow",
         "P1_JOYSTICK": "White",
         "P2_COIN": "Red",
         "P2_START": "Red",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Cyan",
-        "P2_BUTTON3": "Yellow",
         "P2_JOYSTICK": "White"
     },
     "flyboy": {
@@ -6080,7 +6156,6 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "Red",
         "P1_JOYSTICK": "Yellow"
     },
     "frontlin": {
@@ -6129,7 +6204,9 @@
     },
     "ftspeed": {
         "P1_BUTTON1": "Green",
-        "P1_BUTTON2": "Blue"
+        "P1_BUTTON2": "Blue",
+        "P1_PEDAL": "Green",
+        "P1_PEDAL2": "White"
     },
     "funkybee": {
         "P1_BUTTON1": "Red",
@@ -6252,13 +6329,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Red",
-        "P1_BUTTON3": "Red",
         "P1_JOYSTICK": "Red",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Red",
-        "P2_BUTTON3": "Red",
         "P2_JOYSTICK": "Red"
     },
     "galaxian": {
@@ -6385,14 +6460,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "gaplus": {
@@ -6825,15 +6898,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "ghostsev": {
@@ -6905,30 +6974,52 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "White",
-        "P1_BUTTON4": "White",
         "P1_JOYSTICK": "Red",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "White",
-        "P2_BUTTON4": "White",
         "P2_JOYSTICK": "Red",
         "P3_COIN": "White",
         "P3_START": "White",
         "P3_BUTTON1": "Red",
         "P3_BUTTON2": "Yellow",
-        "P3_BUTTON3": "White",
-        "P3_BUTTON4": "White",
         "P3_JOYSTICK": "Red",
         "P4_COIN": "White",
         "P4_START": "White",
         "P4_BUTTON1": "Red",
         "P4_BUTTON2": "Yellow",
-        "P4_BUTTON3": "White",
-        "P4_BUTTON4": "White",
         "P4_JOYSTICK": "Red"
+    },
+    "glfgreatj": {
+        "P1_COIN": "White",
+        "P1_START": "White",
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "White",
+        "P1_BUTTON3": "White",
+        "P1_BUTTON4": "Yellow",
+        "P2_COIN": "White",
+        "P2_START": "White",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "White",
+        "P2_BUTTON3": "White",
+        "P2_BUTTON4": "Yellow",
+        "P3_COIN": "White",
+        "P3_START": "White",
+        "P3_BUTTON1": "Red",
+        "P3_BUTTON2": "White",
+        "P3_BUTTON3": "White",
+        "P3_BUTTON4": "Yellow",
+        "P4_COIN": "White",
+        "P4_START": "White",
+        "P4_BUTTON1": "Red",
+        "P4_BUTTON2": "White",
+        "P4_BUTTON3": "White",
+        "P4_BUTTON4": "Yellow",
+        "P1_PEDAL": "White",
+        "P2_PEDAL": "White",
+        "P3_PEDAL": "White",
+        "P4_PEDAL": "White"
     },
     "gloc": {
         "P1_COIN": "Cyan",
@@ -6980,14 +7071,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "gogomile": {
@@ -7124,15 +7213,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "gram2000": {
@@ -7176,7 +7261,8 @@
     "grchamp": {
         "P1_COIN": "Red",
         "P1_START": "Red",
-        "P1_DIAL": "White"
+        "P1_DIAL": "White",
+        "P1_PEDAL": "White"
     },
     "grdians": {
         "P1_BUTTON1": "Blue",
@@ -7446,8 +7532,6 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Yellow",
-        "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
@@ -7470,12 +7554,10 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "White",
-        "P1_BUTTON2": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "White",
-        "P2_BUTTON2": "White",
         "P2_JOYSTICK": "White"
     },
     "gtgt10": {
@@ -7483,42 +7565,44 @@
         "P1_START": "White",
         "P1_BUTTON1": "Yellow",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
         "P1_TRACKBALL": "White",
         "P2_COIN": "White",
         "P2_START": "White",
-        "P2_BUTTON1": "Yellow"
+        "P2_BUTTON1": "Yellow",
+        "P2_BUTTON2": "Yellow"
     },
     "gtgt20": {
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Yellow",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
         "P1_TRACKBALL": "White",
         "P2_COIN": "White",
         "P2_START": "White",
-        "P2_BUTTON1": "Yellow"
+        "P2_BUTTON1": "Yellow",
+        "P2_BUTTON2": "Yellow"
     },
     "gtgt21": {
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Yellow",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
         "P1_TRACKBALL": "White",
         "P2_COIN": "White",
         "P2_START": "White",
-        "P2_BUTTON1": "Yellow"
+        "P2_BUTTON1": "Yellow",
+        "P2_BUTTON2": "Yellow"
     },
     "gtmr": {
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "White",
+        "P1_BUTTON2": "White",
         "P1_DIAL": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "White",
+        "P2_BUTTON2": "White",
         "P2_DIAL": "White"
     },
     "gtmr2": {
@@ -7564,11 +7648,13 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Red",
+        "P1_BUTTON3": "Red",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Yellow",
         "P2_BUTTON2": "Yellow",
+        "P2_BUTTON3": "Yellow",
         "P2_JOYSTICK": "White"
     },
     "gunbird2": {
@@ -7594,6 +7680,7 @@
         "P2_LIGHTGUN": "Blue"
     },
     "gundhara": {
+        "P1_BUTTON1": "Blue",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Red",
         "P2_BUTTON1": "Blue",
@@ -7683,15 +7770,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "guwange": {
@@ -7757,7 +7840,9 @@
     "hangon": {
         "P1_COIN": "White",
         "P1_START": "Green",
-        "P1_DIAL": "Red"
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "harddunk": {
         "P1_BUTTON1": "White",
@@ -7765,7 +7850,19 @@
         "P1_BUTTON3": "Yellow",
         "P2_BUTTON1": "White",
         "P2_BUTTON2": "Blue",
-        "P2_BUTTON3": "Yellow"
+        "P2_BUTTON3": "Yellow",
+        "P3_BUTTON1": "White",
+        "P3_BUTTON2": "Blue",
+        "P3_BUTTON3": "Yellow",
+        "P4_BUTTON1": "White",
+        "P4_BUTTON2": "Blue",
+        "P4_BUTTON3": "Yellow",
+        "P5_BUTTON1": "White",
+        "P5_BUTTON2": "Blue",
+        "P5_BUTTON3": "Yellow",
+        "P6_BUTTON1": "White",
+        "P6_BUTTON2": "Blue",
+        "P6_BUTTON3": "Yellow"
     },
     "hardyard": {
         "P1_COIN": "White",
@@ -7981,16 +8078,10 @@
         "P1_COIN": "Yellow",
         "P1_START": "Yellow",
         "P1_BUTTON1": "Blue",
-        "P1_BUTTON2": "Blue",
-        "P1_BUTTON3": "Blue",
-        "P1_BUTTON4": "Blue",
         "P1_LIGHTGUN": "Blue",
         "P2_COIN": "Yellow",
         "P2_START": "Yellow",
         "P2_BUTTON1": "Blue",
-        "P2_BUTTON2": "Blue",
-        "P2_BUTTON3": "Blue",
-        "P2_BUTTON4": "Blue",
         "P2_LIGHTGUN": "Blue"
     },
     "hotdogst": {
@@ -8011,7 +8102,11 @@
         "P3_DIAL": "White",
         "P4_COIN": "Red",
         "P4_START": "Red",
-        "P4_DIAL": "White"
+        "P4_DIAL": "White",
+        "P1_PEDAL": "White",
+        "P2_PEDAL": "White",
+        "P3_PEDAL": "White",
+        "P4_PEDAL": "White"
     },
     "hsf2": {
         "P1_BUTTON1": "Red",
@@ -8096,11 +8191,11 @@
         "P1_COIN": "White",
         "P1_START": "Green",
         "P1_JOYSTICK": "Red",
-        "P1_BUTTON1": "Yellow",
-        "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "White",
         "P1_BUTTON4": "White",
-        "P1_BUTTON5": "White"
+        "P1_BUTTON5": "White",
+        "P1_PEDAL": "Yellow",
+        "P1_PEDAL2": "Yellow"
     },
     "ibara": {
         "P1_BUTTON1": "Red",
@@ -8132,7 +8227,9 @@
     },
     "iceclmrd": {
         "P1_BUTTON1": "Red",
-        "P2_BUTTON1": "Red"
+        "P1_BUTTON2": "White",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "White"
     },
     "iceclmrj": {
         "P1_COIN": "White",
@@ -8214,7 +8311,10 @@
         "P3_COIN": "Cyan",
         "P3_START": "Cyan",
         "P3_BUTTON1": "Cyan",
-        "P3_DIAL": "White"
+        "P3_DIAL": "White",
+        "P1_PEDAL": "White",
+        "P2_PEDAL": "White",
+        "P3_PEDAL": "White"
     },
     "indytemp": {
         "P1_COIN": "White",
@@ -8316,10 +8416,12 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "White",
+        "P1_BUTTON2": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "White",
+        "P2_BUTTON2": "White",
         "P2_JOYSTICK": "White"
     },
     "invrvnge": {
@@ -8346,12 +8448,10 @@
         "P1_COIN": "Red",
         "P1_START": "Red",
         "P1_BUTTON1": "White",
-        "P1_BUTTON2": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "Red",
         "P2_START": "Red",
         "P2_BUTTON1": "White",
-        "P2_BUTTON2": "White",
         "P2_JOYSTICK": "White"
     },
     "irrmaze": {
@@ -8573,15 +8673,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "jpark": {
@@ -8738,14 +8834,10 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "White",
-        "P1_BUTTON3": "White",
         "P1_JOYSTICK": "Red",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "White",
-        "P2_BUTTON3": "White",
         "P2_JOYSTICK": "Red"
     },
     "karnov": {
@@ -8878,11 +8970,13 @@
         "P1_START": "Red",
         "P1_BUTTON1": "Orange",
         "P1_BUTTON2": "White",
+        "P1_BUTTON3": "Orange",
         "P1_JOYSTICK": "White",
         "P2_COIN": "Red",
         "P2_START": "Red",
         "P2_BUTTON1": "Orange",
         "P2_BUTTON2": "White",
+        "P2_BUTTON3": "Orange",
         "P2_JOYSTICK": "White"
     },
     "kinst": {
@@ -9249,14 +9343,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "kotm2": {
@@ -9265,14 +9357,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "kov": {
@@ -9468,8 +9558,9 @@
     "lagunar": {
         "P1_COIN": "White",
         "P1_START": "White",
-        "P1_BUTTON1": "White",
-        "P1_DIAL": "White"
+        "P1_BUTTON2": "White",
+        "P1_DIAL": "White",
+        "P1_PEDAL": "White"
     },
     "laserbat": {
         "P1_COIN": "White",
@@ -9575,16 +9666,10 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "ldrun": {
@@ -9616,22 +9701,24 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "lemans24": {
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Blue",
         "P1_BUTTON3": "Yellow",
-        "P1_BUTTON7": "Green"
+        "P1_BUTTON4": "Green",
+        "P1_BUTTON5": "White",
+        "P1_BUTTON6": "White",
+        "P1_BUTTON7": "White",
+        "P1_BUTTON8": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "leprechn": {
         "P1_COIN": "White",
@@ -9727,9 +9814,9 @@
     "llander": {
         "P1_COIN": "Red",
         "P1_START": "Red",
-        "P1_BUTTON1": "Red",
+        "P1_BUTTON3": "Red",
         "P1_JOYSTICK": "Red",
-        "P1_DIAL": "White"
+        "P1_PEDAL": "White"
     },
     "lnc": {
         "P1_COIN": "White",
@@ -9792,12 +9879,10 @@
         "P1_COIN": "Red",
         "P1_START": "Red",
         "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "Red",
         "P1_LIGHTGUN": "Red",
         "P2_COIN": "Blue",
         "P2_START": "Blue",
         "P2_BUTTON1": "Blue",
-        "P2_BUTTON2": "Blue",
         "P2_LIGHTGUN": "Blue"
     },
     "losttomb": {
@@ -9837,15 +9922,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "lupin3": {
@@ -9863,13 +9944,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Cyan",
         "P1_BUTTON2": "Orange",
-        "P1_BUTTON3": "Yellow",
         "P1_JOYSTICK": "Red",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Cyan",
         "P2_BUTTON2": "Orange",
-        "P2_BUTTON3": "Yellow",
         "P2_JOYSTICK": "Red"
     },
     "m4": {
@@ -9964,15 +10043,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "magdrop3": {
@@ -9981,14 +10056,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "maglord": {
@@ -9996,15 +10069,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "magspot": {
@@ -10018,7 +10087,11 @@
         "P2_JOYSTICK": "White"
     },
     "magtruck": {
-        "P1_BUTTON1": "Red"
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "White",
+        "P1_BUTTON3": "White",
+        "P1_PEDAL": "Red",
+        "P1_PEDAL2": "White"
     },
     "mainevt": {
         "P1_COIN": "White",
@@ -10117,7 +10190,9 @@
         "P2_JOYSTICK": "Red"
     },
     "manxtt": {
-        "P1_BUTTON1": "Yellow"
+        "P1_JOYSTICK": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "mappy": {
         "P1_COIN": "White",
@@ -10254,18 +10329,20 @@
     "maxrpm": {
         "P1_COIN": "Cyan",
         "P1_START": "Cyan",
-        "P1_BUTTON1": "White",
-        "P1_BUTTON2": "White",
+        "P1_JOYSTICK": "White",
         "P1_DIAL": "White",
         "P2_COIN": "Red",
         "P2_START": "Red",
-        "P2_BUTTON1": "White",
-        "P2_BUTTON2": "White",
-        "P2_DIAL": "White"
+        "P2_JOYSTICK": "White",
+        "P2_DIAL": "White",
+        "P1_PEDAL": "White",
+        "P2_PEDAL": "White"
     },
     "maxspeed": {
         "P1_BUTTON1": "Green",
-        "P1_BUTTON2": "Cyan"
+        "P1_BUTTON2": "Cyan",
+        "P1_PEDAL": "Green",
+        "P1_PEDAL2": "White"
     },
     "mayday": {
         "P1_COIN": "Yellow",
@@ -10492,88 +10569,72 @@
         "P1_COIN": "Red",
         "P1_START": "Red",
         "P1_BUTTON1": "White",
-        "P1_BUTTON2": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "Red",
         "P2_START": "Red",
         "P2_BUTTON1": "White",
-        "P2_BUTTON2": "White",
         "P2_JOYSTICK": "White",
         "P3_COIN": "Red",
         "P3_START": "Red",
         "P3_BUTTON1": "White",
-        "P3_BUTTON2": "White",
         "P3_JOYSTICK": "White",
         "P4_COIN": "Red",
         "P4_START": "Red",
         "P4_BUTTON1": "White",
-        "P4_BUTTON2": "White",
         "P4_JOYSTICK": "White"
     },
     "mf_bdash": {
         "P1_COIN": "Red",
         "P1_START": "Red",
         "P1_BUTTON1": "White",
-        "P1_BUTTON2": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "Red",
         "P2_START": "Red",
         "P2_BUTTON1": "White",
-        "P2_BUTTON2": "White",
         "P2_JOYSTICK": "White",
         "P3_COIN": "Red",
         "P3_START": "Red",
         "P3_BUTTON1": "White",
-        "P3_BUTTON2": "White",
         "P3_JOYSTICK": "White",
         "P4_COIN": "Red",
         "P4_START": "Red",
         "P4_BUTTON1": "White",
-        "P4_BUTTON2": "White",
         "P4_JOYSTICK": "White"
     },
     "mf_brist": {
         "P1_COIN": "Red",
         "P1_START": "Red",
         "P1_BUTTON1": "White",
-        "P1_BUTTON2": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "Red",
         "P2_START": "Red",
         "P2_BUTTON1": "White",
-        "P2_BUTTON2": "White",
         "P2_JOYSTICK": "White",
         "P3_COIN": "Red",
         "P3_START": "Red",
         "P3_BUTTON1": "White",
-        "P3_BUTTON2": "White",
         "P3_JOYSTICK": "White",
         "P4_COIN": "Red",
         "P4_START": "Red",
         "P4_BUTTON1": "White",
-        "P4_BUTTON2": "White",
         "P4_JOYSTICK": "White"
     },
     "mf_flip": {
         "P1_COIN": "Red",
         "P1_START": "Red",
         "P1_BUTTON1": "White",
-        "P1_BUTTON2": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "Red",
         "P2_START": "Red",
         "P2_BUTTON1": "White",
-        "P2_BUTTON2": "White",
         "P2_JOYSTICK": "White",
         "P3_COIN": "Red",
         "P3_START": "Red",
         "P3_BUTTON1": "White",
-        "P3_BUTTON2": "White",
         "P3_JOYSTICK": "White",
         "P4_COIN": "Red",
         "P4_START": "Red",
         "P4_BUTTON1": "White",
-        "P4_BUTTON2": "White",
         "P4_JOYSTICK": "White"
     },
     "mhavoc": {
@@ -10607,15 +10668,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "mightybj": {
@@ -10726,6 +10783,7 @@
         "P1_BUTTON3": "Blue",
         "P1_BUTTON4": "Red",
         "P1_BUTTON5": "Blue",
+        "P1_BUTTON6": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
@@ -10734,6 +10792,7 @@
         "P2_BUTTON3": "Blue",
         "P2_BUTTON4": "Red",
         "P2_BUTTON5": "Blue",
+        "P2_BUTTON6": "White",
         "P2_JOYSTICK": "White"
     },
     "mk2": {
@@ -10744,6 +10803,7 @@
         "P1_BUTTON3": "Blue",
         "P1_BUTTON4": "Red",
         "P1_BUTTON5": "Blue",
+        "P1_BUTTON6": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
@@ -10752,6 +10812,7 @@
         "P2_BUTTON3": "Blue",
         "P2_BUTTON4": "Red",
         "P2_BUTTON5": "Blue",
+        "P2_BUTTON6": "White",
         "P2_JOYSTICK": "White"
     },
     "mk3": {
@@ -10777,20 +10838,20 @@
     "mk4": {
         "P1_COIN": "White",
         "P1_START": "White",
-        "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "White",
-        "P1_BUTTON3": "Blue",
-        "P1_BUTTON4": "Red",
-        "P1_BUTTON5": "Blue",
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Red",
+        "P1_BUTTON3": "White",
+        "P1_BUTTON4": "Blue",
+        "P1_BUTTON5": "Red",
         "P1_BUTTON6": "Yellow",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
-        "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "White",
-        "P2_BUTTON3": "Blue",
-        "P2_BUTTON4": "Red",
-        "P2_BUTTON5": "Blue",
+        "P2_BUTTON1": "Blue",
+        "P2_BUTTON2": "Red",
+        "P2_BUTTON3": "White",
+        "P2_BUTTON4": "Blue",
+        "P2_BUTTON5": "Red",
         "P2_BUTTON6": "Yellow",
         "P2_JOYSTICK": "White"
     },
@@ -10798,12 +10859,10 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "Blue",
         "P2_JOYSTICK": "White"
     },
     "mmpork": {
@@ -10839,7 +10898,6 @@
         "P2_BUTTON9": "Red"
     },
     "monkeyba": {
-        "P1_BUTTON1": "Magenta",
         "P1_JOYSTICK": "White"
     },
     "monsterb": {
@@ -10927,6 +10985,7 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Lime",
         "P1_BUTTON3": "Red",
+        "P1_BUTTON4": "Yellow",
         "P1_DIAL": "White",
         "P2_COIN": "White",
         "P2_START": "White",
@@ -11084,12 +11143,10 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "Green",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "Green",
         "P2_JOYSTICK": "White"
     },
     "mpatrol": {
@@ -11285,12 +11342,14 @@
         "P1_BUTTON2": "Lime",
         "P1_BUTTON3": "Blue",
         "P1_BUTTON4": "Red",
+        "P1_BUTTON5": "Yellow",
         "P1_COIN": "White",
         "P1_START": "White",
         "P2_BUTTON1": "#FF7D00",
         "P2_BUTTON2": "Lime",
         "P2_BUTTON3": "Blue",
         "P2_BUTTON4": "Red",
+        "P2_BUTTON5": "Yellow",
         "P2_COIN": "White",
         "P2_START": "White",
         "P1_JOYSTICK": "White",
@@ -11891,15 +11950,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "mvp": {
@@ -12018,25 +12073,21 @@
         "P1_START": "White",
         "P1_BUTTON1": "Green",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "White",
         "P1_JOYSTICK": "Yellow",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Blue",
-        "P2_BUTTON3": "White",
         "P2_JOYSTICK": "Blue",
         "P3_COIN": "White",
         "P3_START": "White",
         "P3_BUTTON1": "Green",
         "P3_BUTTON2": "Yellow",
-        "P3_BUTTON3": "White",
         "P3_JOYSTICK": "Yellow",
         "P4_COIN": "White",
         "P4_START": "White",
         "P4_BUTTON1": "Red",
         "P4_BUTTON2": "Blue",
-        "P4_BUTTON3": "White",
         "P4_JOYSTICK": "Blue"
     },
     "nam1975": {
@@ -12045,14 +12096,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "nametune": {
@@ -12074,15 +12123,15 @@
         "P1_START": "Blue",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Blue",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Red",
+        "P1_BUTTON3": "Red",
+        "P1_BUTTON4": "Green",
         "P1_JOYSTICK": "Blue",
         "P2_COIN": "Red",
         "P2_START": "Red",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Blue",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Red",
+        "P2_BUTTON3": "Red",
+        "P2_BUTTON4": "Green",
         "P2_JOYSTICK": "Red"
     },
     "nastar": {
@@ -12299,14 +12348,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "ncommand": {
@@ -12315,14 +12362,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "ncv1": {
@@ -12413,14 +12458,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "neocup98": {
@@ -12429,14 +12472,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "neodrift": {
@@ -12444,15 +12485,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "neogeo": {
@@ -12475,16 +12512,10 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "nflfoot": {
@@ -12497,7 +12528,13 @@
         "P1_BUTTON5": "Red",
         "P1_BUTTON6": "Red",
         "P1_BUTTON7": "White",
-        "P1_BUTTON8": "White"
+        "P2_BUTTON1": "White",
+        "P2_BUTTON2": "Red",
+        "P2_BUTTON3": "Red",
+        "P2_BUTTON4": "Red",
+        "P2_BUTTON5": "Red",
+        "P2_BUTTON6": "Red",
+        "P2_BUTTON7": "White"
     },
     "ngbc": {
         "P1_BUTTON1": "Lime",
@@ -12591,14 +12628,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "noahsark": {
@@ -12687,456 +12722,456 @@
     "nss_actr": {
         "P1_COIN": "White",
         "P1_START": "White",
-        "P1_BUTTON1": "Violet",
+        "P1_BUTTON1": "Purple",
         "P1_BUTTON2": "Purple",
-        "P1_BUTTON3": "Violet",
-        "P1_BUTTON4": "Purple",
-        "P1_BUTTON5": "White",
+        "P1_BUTTON3": "White",
+        "P1_BUTTON4": "Violet",
+        "P1_BUTTON5": "Violet",
         "P1_BUTTON6": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
-        "P2_BUTTON1": "Violet",
+        "P2_BUTTON1": "Purple",
         "P2_BUTTON2": "Purple",
-        "P2_BUTTON3": "Violet",
-        "P2_BUTTON4": "Purple",
-        "P2_BUTTON5": "White",
+        "P2_BUTTON3": "White",
+        "P2_BUTTON4": "Violet",
+        "P2_BUTTON5": "Violet",
         "P2_BUTTON6": "White",
         "P2_JOYSTICK": "White",
         "P3_COIN": "White",
         "P3_START": "White",
-        "P3_BUTTON1": "Violet",
+        "P3_BUTTON1": "Purple",
         "P3_BUTTON2": "Purple",
-        "P3_BUTTON3": "Violet",
-        "P3_BUTTON4": "Purple",
-        "P3_BUTTON5": "White",
+        "P3_BUTTON3": "White",
+        "P3_BUTTON4": "Violet",
+        "P3_BUTTON5": "Violet",
         "P3_BUTTON6": "White",
         "P3_JOYSTICK": "White",
         "P4_COIN": "White",
         "P4_START": "White",
-        "P4_BUTTON1": "Violet",
+        "P4_BUTTON1": "Purple",
         "P4_BUTTON2": "Purple",
-        "P4_BUTTON3": "Violet",
-        "P4_BUTTON4": "Purple",
-        "P4_BUTTON5": "White",
+        "P4_BUTTON3": "White",
+        "P4_BUTTON4": "Violet",
+        "P4_BUTTON5": "Violet",
         "P4_BUTTON6": "White",
         "P4_JOYSTICK": "White"
     },
     "nss_adam": {
         "P1_COIN": "White",
         "P1_START": "White",
-        "P1_BUTTON1": "Violet",
+        "P1_BUTTON1": "Purple",
         "P1_BUTTON2": "Purple",
-        "P1_BUTTON3": "Violet",
-        "P1_BUTTON4": "Purple",
-        "P1_BUTTON5": "White",
+        "P1_BUTTON3": "White",
+        "P1_BUTTON4": "Violet",
+        "P1_BUTTON5": "Violet",
         "P1_BUTTON6": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
-        "P2_BUTTON1": "Violet",
+        "P2_BUTTON1": "Purple",
         "P2_BUTTON2": "Purple",
-        "P2_BUTTON3": "Violet",
-        "P2_BUTTON4": "Purple",
-        "P2_BUTTON5": "White",
+        "P2_BUTTON3": "White",
+        "P2_BUTTON4": "Violet",
+        "P2_BUTTON5": "Violet",
         "P2_BUTTON6": "White",
         "P2_JOYSTICK": "White",
         "P3_COIN": "White",
         "P3_START": "White",
-        "P3_BUTTON1": "Violet",
+        "P3_BUTTON1": "Purple",
         "P3_BUTTON2": "Purple",
-        "P3_BUTTON3": "Violet",
-        "P3_BUTTON4": "Purple",
-        "P3_BUTTON5": "White",
+        "P3_BUTTON3": "White",
+        "P3_BUTTON4": "Violet",
+        "P3_BUTTON5": "Violet",
         "P3_BUTTON6": "White",
         "P3_JOYSTICK": "White",
         "P4_COIN": "White",
         "P4_START": "White",
-        "P4_BUTTON1": "Violet",
+        "P4_BUTTON1": "Purple",
         "P4_BUTTON2": "Purple",
-        "P4_BUTTON3": "Violet",
-        "P4_BUTTON4": "Purple",
-        "P4_BUTTON5": "White",
+        "P4_BUTTON3": "White",
+        "P4_BUTTON4": "Violet",
+        "P4_BUTTON5": "Violet",
         "P4_BUTTON6": "White",
         "P4_JOYSTICK": "White"
     },
     "nss_aten": {
         "P1_COIN": "White",
         "P1_START": "White",
-        "P1_BUTTON1": "Violet",
+        "P1_BUTTON1": "Purple",
         "P1_BUTTON2": "Purple",
-        "P1_BUTTON3": "Violet",
-        "P1_BUTTON4": "Purple",
-        "P1_BUTTON5": "White",
+        "P1_BUTTON3": "White",
+        "P1_BUTTON4": "Violet",
+        "P1_BUTTON5": "Violet",
         "P1_BUTTON6": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
-        "P2_BUTTON1": "Violet",
+        "P2_BUTTON1": "Purple",
         "P2_BUTTON2": "Purple",
-        "P2_BUTTON3": "Violet",
-        "P2_BUTTON4": "Purple",
-        "P2_BUTTON5": "White",
+        "P2_BUTTON3": "White",
+        "P2_BUTTON4": "Violet",
+        "P2_BUTTON5": "Violet",
         "P2_BUTTON6": "White",
         "P2_JOYSTICK": "White",
         "P3_COIN": "White",
         "P3_START": "White",
-        "P3_BUTTON1": "Violet",
+        "P3_BUTTON1": "Purple",
         "P3_BUTTON2": "Purple",
-        "P3_BUTTON3": "Violet",
-        "P3_BUTTON4": "Purple",
-        "P3_BUTTON5": "White",
+        "P3_BUTTON3": "White",
+        "P3_BUTTON4": "Violet",
+        "P3_BUTTON5": "Violet",
         "P3_BUTTON6": "White",
         "P3_JOYSTICK": "White",
         "P4_COIN": "White",
         "P4_START": "White",
-        "P4_BUTTON1": "Violet",
+        "P4_BUTTON1": "Purple",
         "P4_BUTTON2": "Purple",
-        "P4_BUTTON3": "Violet",
-        "P4_BUTTON4": "Purple",
-        "P4_BUTTON5": "White",
+        "P4_BUTTON3": "White",
+        "P4_BUTTON4": "Violet",
+        "P4_BUTTON5": "Violet",
         "P4_BUTTON6": "White",
         "P4_JOYSTICK": "White"
     },
     "nss_con3": {
         "P1_COIN": "White",
         "P1_START": "White",
-        "P1_BUTTON1": "Violet",
+        "P1_BUTTON1": "Purple",
         "P1_BUTTON2": "Purple",
-        "P1_BUTTON3": "Violet",
-        "P1_BUTTON4": "Purple",
-        "P1_BUTTON5": "White",
+        "P1_BUTTON3": "White",
+        "P1_BUTTON4": "Violet",
+        "P1_BUTTON5": "Violet",
         "P1_BUTTON6": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
-        "P2_BUTTON1": "Violet",
+        "P2_BUTTON1": "Purple",
         "P2_BUTTON2": "Purple",
-        "P2_BUTTON3": "Violet",
-        "P2_BUTTON4": "Purple",
-        "P2_BUTTON5": "White",
+        "P2_BUTTON3": "White",
+        "P2_BUTTON4": "Violet",
+        "P2_BUTTON5": "Violet",
         "P2_BUTTON6": "White",
         "P2_JOYSTICK": "White",
         "P3_COIN": "White",
         "P3_START": "White",
-        "P3_BUTTON1": "Violet",
+        "P3_BUTTON1": "Purple",
         "P3_BUTTON2": "Purple",
-        "P3_BUTTON3": "Violet",
-        "P3_BUTTON4": "Purple",
-        "P3_BUTTON5": "White",
+        "P3_BUTTON3": "White",
+        "P3_BUTTON4": "Violet",
+        "P3_BUTTON5": "Violet",
         "P3_BUTTON6": "White",
         "P3_JOYSTICK": "White",
         "P4_COIN": "White",
         "P4_START": "White",
-        "P4_BUTTON1": "Violet",
+        "P4_BUTTON1": "Purple",
         "P4_BUTTON2": "Purple",
-        "P4_BUTTON3": "Violet",
-        "P4_BUTTON4": "Purple",
-        "P4_BUTTON5": "White",
+        "P4_BUTTON3": "White",
+        "P4_BUTTON4": "Violet",
+        "P4_BUTTON5": "Violet",
         "P4_BUTTON6": "White",
         "P4_JOYSTICK": "White"
     },
     "nss_fzer": {
         "P1_COIN": "White",
         "P1_START": "White",
-        "P1_BUTTON1": "Violet",
+        "P1_BUTTON1": "Purple",
         "P1_BUTTON2": "Purple",
-        "P1_BUTTON3": "Violet",
-        "P1_BUTTON4": "Purple",
-        "P1_BUTTON5": "White",
+        "P1_BUTTON3": "White",
+        "P1_BUTTON4": "Violet",
+        "P1_BUTTON5": "Violet",
         "P1_BUTTON6": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
-        "P2_BUTTON1": "Violet",
+        "P2_BUTTON1": "Purple",
         "P2_BUTTON2": "Purple",
-        "P2_BUTTON3": "Violet",
-        "P2_BUTTON4": "Purple",
-        "P2_BUTTON5": "White",
+        "P2_BUTTON3": "White",
+        "P2_BUTTON4": "Violet",
+        "P2_BUTTON5": "Violet",
         "P2_BUTTON6": "White",
         "P2_JOYSTICK": "White",
         "P3_COIN": "White",
         "P3_START": "White",
-        "P3_BUTTON1": "Violet",
+        "P3_BUTTON1": "Purple",
         "P3_BUTTON2": "Purple",
-        "P3_BUTTON3": "Violet",
-        "P3_BUTTON4": "Purple",
-        "P3_BUTTON5": "White",
+        "P3_BUTTON3": "White",
+        "P3_BUTTON4": "Violet",
+        "P3_BUTTON5": "Violet",
         "P3_BUTTON6": "White",
         "P3_JOYSTICK": "White",
         "P4_COIN": "White",
         "P4_START": "White",
-        "P4_BUTTON1": "Violet",
+        "P4_BUTTON1": "Purple",
         "P4_BUTTON2": "Purple",
-        "P4_BUTTON3": "Violet",
-        "P4_BUTTON4": "Purple",
-        "P4_BUTTON5": "White",
+        "P4_BUTTON3": "White",
+        "P4_BUTTON4": "Violet",
+        "P4_BUTTON5": "Violet",
         "P4_BUTTON6": "White",
         "P4_JOYSTICK": "White"
     },
     "nss_lwep": {
         "P1_COIN": "White",
         "P1_START": "White",
-        "P1_BUTTON1": "Violet",
+        "P1_BUTTON1": "Purple",
         "P1_BUTTON2": "Purple",
-        "P1_BUTTON3": "Violet",
-        "P1_BUTTON4": "Purple",
-        "P1_BUTTON5": "White",
+        "P1_BUTTON3": "White",
+        "P1_BUTTON4": "Violet",
+        "P1_BUTTON5": "Violet",
         "P1_BUTTON6": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
-        "P2_BUTTON1": "Violet",
+        "P2_BUTTON1": "Purple",
         "P2_BUTTON2": "Purple",
-        "P2_BUTTON3": "Violet",
-        "P2_BUTTON4": "Purple",
-        "P2_BUTTON5": "White",
+        "P2_BUTTON3": "White",
+        "P2_BUTTON4": "Violet",
+        "P2_BUTTON5": "Violet",
         "P2_BUTTON6": "White",
         "P2_JOYSTICK": "White",
         "P3_COIN": "White",
         "P3_START": "White",
-        "P3_BUTTON1": "Violet",
+        "P3_BUTTON1": "Purple",
         "P3_BUTTON2": "Purple",
-        "P3_BUTTON3": "Violet",
-        "P3_BUTTON4": "Purple",
-        "P3_BUTTON5": "White",
+        "P3_BUTTON3": "White",
+        "P3_BUTTON4": "Violet",
+        "P3_BUTTON5": "Violet",
         "P3_BUTTON6": "White",
         "P3_JOYSTICK": "White",
         "P4_COIN": "White",
         "P4_START": "White",
-        "P4_BUTTON1": "Violet",
+        "P4_BUTTON1": "Purple",
         "P4_BUTTON2": "Purple",
-        "P4_BUTTON3": "Violet",
-        "P4_BUTTON4": "Purple",
-        "P4_BUTTON5": "White",
+        "P4_BUTTON3": "White",
+        "P4_BUTTON4": "Violet",
+        "P4_BUTTON5": "Violet",
         "P4_BUTTON6": "White",
         "P4_JOYSTICK": "White"
     },
     "nss_ncaa": {
         "P1_COIN": "White",
         "P1_START": "White",
-        "P1_BUTTON1": "Violet",
+        "P1_BUTTON1": "Purple",
         "P1_BUTTON2": "Purple",
-        "P1_BUTTON3": "Violet",
-        "P1_BUTTON4": "Purple",
-        "P1_BUTTON5": "White",
+        "P1_BUTTON3": "White",
+        "P1_BUTTON4": "Violet",
+        "P1_BUTTON5": "Violet",
         "P1_BUTTON6": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
-        "P2_BUTTON1": "Violet",
+        "P2_BUTTON1": "Purple",
         "P2_BUTTON2": "Purple",
-        "P2_BUTTON3": "Violet",
-        "P2_BUTTON4": "Purple",
-        "P2_BUTTON5": "White",
+        "P2_BUTTON3": "White",
+        "P2_BUTTON4": "Violet",
+        "P2_BUTTON5": "Violet",
         "P2_BUTTON6": "White",
         "P2_JOYSTICK": "White",
         "P3_COIN": "White",
         "P3_START": "White",
-        "P3_BUTTON1": "Violet",
+        "P3_BUTTON1": "Purple",
         "P3_BUTTON2": "Purple",
-        "P3_BUTTON3": "Violet",
-        "P3_BUTTON4": "Purple",
-        "P3_BUTTON5": "White",
+        "P3_BUTTON3": "White",
+        "P3_BUTTON4": "Violet",
+        "P3_BUTTON5": "Violet",
         "P3_BUTTON6": "White",
         "P3_JOYSTICK": "White",
         "P4_COIN": "White",
         "P4_START": "White",
-        "P4_BUTTON1": "Violet",
+        "P4_BUTTON1": "Purple",
         "P4_BUTTON2": "Purple",
-        "P4_BUTTON3": "Violet",
-        "P4_BUTTON4": "Purple",
-        "P4_BUTTON5": "White",
+        "P4_BUTTON3": "White",
+        "P4_BUTTON4": "Violet",
+        "P4_BUTTON5": "Violet",
         "P4_BUTTON6": "White",
         "P4_JOYSTICK": "White"
     },
     "nss_rob3": {
         "P1_COIN": "White",
         "P1_START": "White",
-        "P1_BUTTON1": "Violet",
+        "P1_BUTTON1": "Purple",
         "P1_BUTTON2": "Purple",
-        "P1_BUTTON3": "Violet",
-        "P1_BUTTON4": "Purple",
-        "P1_BUTTON5": "White",
+        "P1_BUTTON3": "White",
+        "P1_BUTTON4": "Violet",
+        "P1_BUTTON5": "Violet",
         "P1_BUTTON6": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
-        "P2_BUTTON1": "Violet",
+        "P2_BUTTON1": "Purple",
         "P2_BUTTON2": "Purple",
-        "P2_BUTTON3": "Violet",
-        "P2_BUTTON4": "Purple",
-        "P2_BUTTON5": "White",
+        "P2_BUTTON3": "White",
+        "P2_BUTTON4": "Violet",
+        "P2_BUTTON5": "Violet",
         "P2_BUTTON6": "White",
         "P2_JOYSTICK": "White",
         "P3_COIN": "White",
         "P3_START": "White",
-        "P3_BUTTON1": "Violet",
+        "P3_BUTTON1": "Purple",
         "P3_BUTTON2": "Purple",
-        "P3_BUTTON3": "Violet",
-        "P3_BUTTON4": "Purple",
-        "P3_BUTTON5": "White",
+        "P3_BUTTON3": "White",
+        "P3_BUTTON4": "Violet",
+        "P3_BUTTON5": "Violet",
         "P3_BUTTON6": "White",
         "P3_JOYSTICK": "White",
         "P4_COIN": "White",
         "P4_START": "White",
-        "P4_BUTTON1": "Violet",
+        "P4_BUTTON1": "Purple",
         "P4_BUTTON2": "Purple",
-        "P4_BUTTON3": "Violet",
-        "P4_BUTTON4": "Purple",
-        "P4_BUTTON5": "White",
+        "P4_BUTTON3": "White",
+        "P4_BUTTON4": "Violet",
+        "P4_BUTTON5": "Violet",
         "P4_BUTTON6": "White",
         "P4_JOYSTICK": "White"
     },
     "nss_skin": {
         "P1_COIN": "White",
         "P1_START": "White",
-        "P1_BUTTON1": "Violet",
+        "P1_BUTTON1": "Purple",
         "P1_BUTTON2": "Purple",
-        "P1_BUTTON3": "Violet",
-        "P1_BUTTON4": "Purple",
-        "P1_BUTTON5": "White",
+        "P1_BUTTON3": "White",
+        "P1_BUTTON4": "Violet",
+        "P1_BUTTON5": "Violet",
         "P1_BUTTON6": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
-        "P2_BUTTON1": "Violet",
+        "P2_BUTTON1": "Purple",
         "P2_BUTTON2": "Purple",
-        "P2_BUTTON3": "Violet",
-        "P2_BUTTON4": "Purple",
-        "P2_BUTTON5": "White",
+        "P2_BUTTON3": "White",
+        "P2_BUTTON4": "Violet",
+        "P2_BUTTON5": "Violet",
         "P2_BUTTON6": "White",
         "P2_JOYSTICK": "White",
         "P3_COIN": "White",
         "P3_START": "White",
-        "P3_BUTTON1": "Violet",
+        "P3_BUTTON1": "Purple",
         "P3_BUTTON2": "Purple",
-        "P3_BUTTON3": "Violet",
-        "P3_BUTTON4": "Purple",
-        "P3_BUTTON5": "White",
+        "P3_BUTTON3": "White",
+        "P3_BUTTON4": "Violet",
+        "P3_BUTTON5": "Violet",
         "P3_BUTTON6": "White",
         "P3_JOYSTICK": "White",
         "P4_COIN": "White",
         "P4_START": "White",
-        "P4_BUTTON1": "Violet",
+        "P4_BUTTON1": "Purple",
         "P4_BUTTON2": "Purple",
-        "P4_BUTTON3": "Violet",
-        "P4_BUTTON4": "Purple",
-        "P4_BUTTON5": "White",
+        "P4_BUTTON3": "White",
+        "P4_BUTTON4": "Violet",
+        "P4_BUTTON5": "Violet",
         "P4_BUTTON6": "White",
         "P4_JOYSTICK": "White"
     },
     "nss_smw": {
         "P1_COIN": "White",
         "P1_START": "White",
-        "P1_BUTTON1": "Violet",
+        "P1_BUTTON1": "Purple",
         "P1_BUTTON2": "Purple",
-        "P1_BUTTON3": "Violet",
-        "P1_BUTTON4": "Purple",
-        "P1_BUTTON5": "White",
+        "P1_BUTTON3": "White",
+        "P1_BUTTON4": "Violet",
+        "P1_BUTTON5": "Violet",
         "P1_BUTTON6": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
-        "P2_BUTTON1": "Violet",
+        "P2_BUTTON1": "Purple",
         "P2_BUTTON2": "Purple",
-        "P2_BUTTON3": "Violet",
-        "P2_BUTTON4": "Purple",
-        "P2_BUTTON5": "White",
+        "P2_BUTTON3": "White",
+        "P2_BUTTON4": "Violet",
+        "P2_BUTTON5": "Violet",
         "P2_BUTTON6": "White",
         "P2_JOYSTICK": "White",
         "P3_COIN": "White",
         "P3_START": "White",
-        "P3_BUTTON1": "Violet",
+        "P3_BUTTON1": "Purple",
         "P3_BUTTON2": "Purple",
-        "P3_BUTTON3": "Violet",
-        "P3_BUTTON4": "Purple",
-        "P3_BUTTON5": "White",
+        "P3_BUTTON3": "White",
+        "P3_BUTTON4": "Violet",
+        "P3_BUTTON5": "Violet",
         "P3_BUTTON6": "White",
         "P3_JOYSTICK": "White",
         "P4_COIN": "White",
         "P4_START": "White",
-        "P4_BUTTON1": "Violet",
+        "P4_BUTTON1": "Purple",
         "P4_BUTTON2": "Purple",
-        "P4_BUTTON3": "Violet",
-        "P4_BUTTON4": "Purple",
-        "P4_BUTTON5": "White",
+        "P4_BUTTON3": "White",
+        "P4_BUTTON4": "Violet",
+        "P4_BUTTON5": "Violet",
         "P4_BUTTON6": "White",
         "P4_JOYSTICK": "White"
     },
     "nss_ssoc": {
         "P1_COIN": "White",
         "P1_START": "White",
-        "P1_BUTTON1": "Violet",
+        "P1_BUTTON1": "Purple",
         "P1_BUTTON2": "Purple",
-        "P1_BUTTON3": "Violet",
-        "P1_BUTTON4": "Purple",
-        "P1_BUTTON5": "White",
+        "P1_BUTTON3": "White",
+        "P1_BUTTON4": "Violet",
+        "P1_BUTTON5": "Violet",
         "P1_BUTTON6": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
-        "P2_BUTTON1": "Violet",
+        "P2_BUTTON1": "Purple",
         "P2_BUTTON2": "Purple",
-        "P2_BUTTON3": "Violet",
-        "P2_BUTTON4": "Purple",
-        "P2_BUTTON5": "White",
+        "P2_BUTTON3": "White",
+        "P2_BUTTON4": "Violet",
+        "P2_BUTTON5": "Violet",
         "P2_BUTTON6": "White",
         "P2_JOYSTICK": "White",
         "P3_COIN": "White",
         "P3_START": "White",
-        "P3_BUTTON1": "Violet",
+        "P3_BUTTON1": "Purple",
         "P3_BUTTON2": "Purple",
-        "P3_BUTTON3": "Violet",
-        "P3_BUTTON4": "Purple",
-        "P3_BUTTON5": "White",
+        "P3_BUTTON3": "White",
+        "P3_BUTTON4": "Violet",
+        "P3_BUTTON5": "Violet",
         "P3_BUTTON6": "White",
         "P3_JOYSTICK": "White",
         "P4_COIN": "White",
         "P4_START": "White",
-        "P4_BUTTON1": "Violet",
+        "P4_BUTTON1": "Purple",
         "P4_BUTTON2": "Purple",
-        "P4_BUTTON3": "Violet",
-        "P4_BUTTON4": "Purple",
-        "P4_BUTTON5": "White",
+        "P4_BUTTON3": "White",
+        "P4_BUTTON4": "Violet",
+        "P4_BUTTON5": "Violet",
         "P4_BUTTON6": "White",
         "P4_JOYSTICK": "White"
     },
     "nss_sten": {
         "P1_COIN": "White",
         "P1_START": "White",
-        "P1_BUTTON1": "Violet",
+        "P1_BUTTON1": "Purple",
         "P1_BUTTON2": "Purple",
-        "P1_BUTTON3": "Violet",
-        "P1_BUTTON4": "Purple",
-        "P1_BUTTON5": "White",
+        "P1_BUTTON3": "White",
+        "P1_BUTTON4": "Violet",
+        "P1_BUTTON5": "Violet",
         "P1_BUTTON6": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
-        "P2_BUTTON1": "Violet",
+        "P2_BUTTON1": "Purple",
         "P2_BUTTON2": "Purple",
-        "P2_BUTTON3": "Violet",
-        "P2_BUTTON4": "Purple",
-        "P2_BUTTON5": "White",
+        "P2_BUTTON3": "White",
+        "P2_BUTTON4": "Violet",
+        "P2_BUTTON5": "Violet",
         "P2_BUTTON6": "White",
         "P2_JOYSTICK": "White",
         "P3_COIN": "White",
         "P3_START": "White",
-        "P3_BUTTON1": "Violet",
+        "P3_BUTTON1": "Purple",
         "P3_BUTTON2": "Purple",
-        "P3_BUTTON3": "Violet",
-        "P3_BUTTON4": "Purple",
-        "P3_BUTTON5": "White",
+        "P3_BUTTON3": "White",
+        "P3_BUTTON4": "Violet",
+        "P3_BUTTON5": "Violet",
         "P3_BUTTON6": "White",
         "P3_JOYSTICK": "White",
         "P4_COIN": "White",
         "P4_START": "White",
-        "P4_BUTTON1": "Violet",
+        "P4_BUTTON1": "Purple",
         "P4_BUTTON2": "Purple",
-        "P4_BUTTON3": "Violet",
-        "P4_BUTTON4": "Purple",
-        "P4_BUTTON5": "White",
+        "P4_BUTTON3": "White",
+        "P4_BUTTON4": "Violet",
+        "P4_BUTTON5": "Violet",
         "P4_BUTTON6": "White",
         "P4_JOYSTICK": "White"
     },
@@ -13197,13 +13232,23 @@
         "P3_COIN": "Blue",
         "P3_START": "Blue",
         "P3_BUTTON1": "Blue",
-        "P3_DIAL": "White"
+        "P3_DIAL": "White",
+        "P1_PEDAL": "White",
+        "P2_PEDAL": "White",
+        "P3_PEDAL": "White"
     },
     "offroadc": {
+        "P1_BUTTON1": "Blue",
         "P1_BUTTON2": "Red",
         "P1_BUTTON3": "Orange",
         "P1_BUTTON4": "Yellow",
-        "P1_BUTTON1": "Blue"
+        "P1_BUTTON5": "White",
+        "P1_BUTTON6": "White",
+        "P1_BUTTON7": "White",
+        "P1_BUTTON8": "White",
+        "P1_BUTTON9": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "offroadt": {
         "P1_COIN": "Red",
@@ -13217,7 +13262,10 @@
         "P3_COIN": "Blue",
         "P3_START": "Blue",
         "P3_BUTTON1": "Blue",
-        "P3_DIAL": "White"
+        "P3_DIAL": "White",
+        "P1_PEDAL": "White",
+        "P2_PEDAL": "White",
+        "P3_PEDAL": "White"
     },
     "offtwall": {
         "P1_COIN": "Yellow",
@@ -13342,20 +13390,21 @@
     "orunners": {
         "P1_COIN": "White",
         "P1_START": "Green",
-        "P1_BUTTON1": "Yellow",
-        "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Yellow",
-        "P1_BUTTON4": "White",
-        "P1_BUTTON5": "White",
+        "P1_BUTTON4": "Yellow",
+        "P1_BUTTON5": "Yellow",
+        "P1_BUTTON6": "White",
+        "P1_BUTTON7": "White",
         "P1_DIAL": "Red",
         "P2_COIN": "White",
         "P2_START": "Green",
-        "P2_BUTTON1": "Yellow",
-        "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Yellow",
-        "P2_BUTTON4": "White",
-        "P2_BUTTON5": "White",
-        "P2_DIAL": "Red"
+        "P2_BUTTON4": "Yellow",
+        "P2_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White",
+        "P2_PEDAL": "White",
+        "P2_PEDAL2": "White"
     },
     "osman": {
         "P1_BUTTON1": "Magenta",
@@ -13392,7 +13441,11 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Blue",
         "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "Blue"
+        "P2_BUTTON2": "Blue",
+        "P3_BUTTON1": "Red",
+        "P3_BUTTON2": "Blue",
+        "P4_BUTTON1": "Red",
+        "P4_BUTTON2": "Blue"
     },
     "outr2sdx": {
         "P1_BUTTON1": "Red"
@@ -13400,8 +13453,10 @@
     "outrun": {
         "P1_COIN": "Lime",
         "P1_START": "Lime",
-        "P1_BUTTON1": "White",
-        "P1_DIAL": "White"
+        "P1_BUTTON3": "White",
+        "P1_DIAL": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "outzone": {
         "P1_BUTTON1": "Red",
@@ -13418,23 +13473,22 @@
         "P1_DIAL": "White"
     },
     "overrev": {
-        "P1_BUTTON1": "Lime",
-        "P1_BUTTON2": "Red"
+        "P1_BUTTON3": "Lime",
+        "P1_BUTTON4": "Red",
+        "P1_JOYSTICK": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "overtop": {
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "p47": {
@@ -13461,11 +13515,13 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
-        "P1_JOYSTICK": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_BUTTON3": "Red",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
-        "P2_JOYSTICK": "Red"
+        "P2_BUTTON2": "Red",
+        "P2_BUTTON3": "Red"
     },
     "pacman": {
         "P1_COIN": "White",
@@ -13547,12 +13603,10 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Yellow",
-        "P1_BUTTON2": "Yellow",
         "P1_JOYSTICK": "Red",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Yellow",
-        "P2_BUTTON2": "Yellow",
         "P2_JOYSTICK": "Red"
     },
     "panic": {
@@ -13571,16 +13625,10 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "paperboy": {
@@ -13618,32 +13666,20 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "pbobblen": {
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "pc_1942": {
@@ -13791,6 +13827,7 @@
         "P1_START": "Red",
         "P1_BUTTON1": "White",
         "P1_BUTTON2": "Red",
+        "P1_BUTTON3": "Red",
         "P1_JOYSTICK": "White",
         "P1_LIGHTGUN": "Orange",
         "P2_COIN": "Red",
@@ -13889,6 +13926,7 @@
         "P1_START": "Red",
         "P1_BUTTON1": "White",
         "P1_BUTTON2": "Red",
+        "P1_BUTTON3": "Red",
         "P1_JOYSTICK": "White",
         "P1_LIGHTGUN": "Orange",
         "P2_COIN": "Red",
@@ -14351,6 +14389,7 @@
         "P1_START": "Red",
         "P1_BUTTON1": "White",
         "P1_BUTTON2": "Red",
+        "P1_BUTTON3": "Red",
         "P1_JOYSTICK": "White",
         "P1_LIGHTGUN": "Orange",
         "P2_COIN": "Red",
@@ -14384,8 +14423,10 @@
     "pdrift": {
         "P1_COIN": "Lime",
         "P1_START": "Lime",
-        "P1_BUTTON1": "White",
-        "P1_DIAL": "White"
+        "P1_BUTTON3": "White",
+        "P1_DIAL": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "peekaboo": {
         "P1_COIN": "White",
@@ -14570,10 +14611,12 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "White",
+        "P1_BUTTON2": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "White",
+        "P2_BUTTON2": "White",
         "P2_JOYSTICK": "White"
     },
     "pitfighj": {
@@ -14658,7 +14701,101 @@
         "P2_JOYSTICK": "White",
         "P2_LIGHTGUN": "Orange"
     },
+    "pleiadbl": {
+        "P1_COIN": "Red",
+        "P1_START": "Red",
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_JOYSTICK": "Yellow",
+        "P2_COIN": "White",
+        "P2_START": "White",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red",
+        "P2_JOYSTICK": "Yellow"
+    },
+    "pleiadce": {
+        "P1_COIN": "Red",
+        "P1_START": "Red",
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_JOYSTICK": "Yellow",
+        "P2_COIN": "White",
+        "P2_START": "White",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red",
+        "P2_JOYSTICK": "Yellow"
+    },
     "pleiads": {
+        "P1_COIN": "Red",
+        "P1_START": "Red",
+        "P1_BUTTON1": "Red",
+        "P1_JOYSTICK": "Yellow",
+        "P2_COIN": "White",
+        "P2_START": "White",
+        "P2_BUTTON1": "Red",
+        "P2_JOYSTICK": "Yellow"
+    },
+    "pleiadsgmp": {
+        "P1_COIN": "Red",
+        "P1_START": "Red",
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_JOYSTICK": "Yellow",
+        "P2_COIN": "White",
+        "P2_START": "White",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red",
+        "P2_JOYSTICK": "Yellow"
+    },
+    "pleiadsi": {
+        "P1_COIN": "Red",
+        "P1_START": "Red",
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_JOYSTICK": "Yellow",
+        "P2_COIN": "White",
+        "P2_START": "White",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red",
+        "P2_JOYSTICK": "Yellow"
+    },
+    "pleiadsia": {
+        "P1_COIN": "Red",
+        "P1_START": "Red",
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_JOYSTICK": "Yellow",
+        "P2_COIN": "White",
+        "P2_START": "White",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red",
+        "P2_JOYSTICK": "Yellow"
+    },
+    "pleiadsmm": {
+        "P1_COIN": "Red",
+        "P1_START": "Red",
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_JOYSTICK": "Yellow",
+        "P2_COIN": "White",
+        "P2_START": "White",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red",
+        "P2_JOYSTICK": "Yellow"
+    },
+    "pleiadsn": {
+        "P1_COIN": "Red",
+        "P1_START": "Red",
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_JOYSTICK": "Yellow",
+        "P2_COIN": "White",
+        "P2_START": "White",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red",
+        "P2_JOYSTICK": "Yellow"
+    },
+    "pleiadss": {
         "P1_COIN": "Red",
         "P1_START": "Red",
         "P1_BUTTON1": "Red",
@@ -14702,14 +14839,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "polaris": {
@@ -14725,14 +14860,18 @@
     "polepos": {
         "P1_COIN": "Red",
         "P1_START": "Red",
-        "P1_BUTTON1": "White",
-        "P1_DIAL": "White"
+        "P1_BUTTON3": "White",
+        "P1_DIAL": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "polepos2": {
         "P1_COIN": "Red",
         "P1_START": "Red",
-        "P1_BUTTON1": "White",
-        "P1_DIAL": "White"
+        "P1_BUTTON3": "White",
+        "P1_DIAL": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "policetr": {
         "P1_COIN": "White",
@@ -14763,12 +14902,10 @@
     "poolshrk": {
         "P1_COIN": "Red",
         "P1_START": "Red",
-        "P1_BUTTON1": "Red",
-        "P1_TRACKBALL": "White",
+        "P1_JOYSTICK": "White",
         "P2_COIN": "Red",
         "P2_START": "Red",
-        "P2_BUTTON1": "Red",
-        "P2_TRACKBALL": "White"
+        "P2_JOYSTICK": "White"
     },
     "pooyan": {
         "P1_COIN": "White",
@@ -14786,14 +14923,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "popeye": {
@@ -14879,15 +15014,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "primrag2": {
@@ -14957,15 +15088,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "pstone": {
@@ -15091,15 +15218,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "punchout": {
@@ -15196,16 +15319,10 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "puzzloop": {
@@ -15213,15 +15330,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "qad": {
@@ -15303,12 +15416,10 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Blue",
-        "P1_BUTTON2": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "Red",
         "P2_JOYSTICK": "White"
     },
     "quartet": {
@@ -15416,7 +15527,9 @@
     "rachero": {
         "P1_COIN": "White",
         "P1_START": "Green",
-        "P1_DIAL": "Red"
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "radarscp": {
         "P1_COIN": "Blue",
@@ -15453,17 +15566,21 @@
     "radr": {
         "P1_COIN": "White",
         "P1_START": "Green",
-        "P1_BUTTON1": "White",
-        "P1_DIAL": "Red"
+        "P1_BUTTON3": "White",
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "radrad": {
         "P1_COIN": "Yellow",
         "P1_START": "Yellow",
         "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
         "P1_JOYSTICK": "Red",
         "P2_COIN": "Yellow",
         "P2_START": "Yellow",
         "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red",
         "P2_JOYSTICK": "Red"
     },
     "ragnagrd": {
@@ -15671,7 +15788,10 @@
         "P2_JOYSTICK": "Red"
     },
     "raverace": {
-        "P1_BUTTON1": "Orange"
+        "P1_BUTTON3": "White",
+        "P1_BUTTON4": "Orange",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "rbff1": {
         "P1_COIN": "White",
@@ -15817,7 +15937,9 @@
         "P1_DIAL": "White",
         "P2_COIN": "Red",
         "P2_START": "Red",
-        "P2_DIAL": "White"
+        "P2_DIAL": "White",
+        "P1_PEDAL": "White",
+        "P2_PEDAL": "White"
     },
     "regulus": {
         "P1_COIN": "Red",
@@ -15928,19 +16050,19 @@
         "P1_COIN": "White",
         "P1_START": "Green",
         "P1_JOYSTICK": "White",
-        "P1_BUTTON1": "Yellow",
-        "P1_BUTTON2": "White",
         "P1_BUTTON3": "White",
-        "P1_DIAL": "Red"
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "Yellow",
+        "P1_PEDAL2": "White"
     },
     "ridgerac": {
         "P1_COIN": "White",
         "P1_START": "Green",
         "P1_JOYSTICK": "White",
-        "P1_BUTTON1": "Yellow",
-        "P1_BUTTON2": "White",
         "P1_BUTTON3": "White",
-        "P1_DIAL": "Red"
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "Yellow",
+        "P1_PEDAL2": "White"
     },
     "ridhero": {
         "P1_COIN": "White",
@@ -15948,14 +16070,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "rimrockn": {
@@ -15986,16 +16106,16 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Lime",
         "P1_BUTTON3": "Cyan",
-        "P1_BUTTON4": "Red",
         "P1_BUTTON5": "Lime",
+        "P1_BUTTON6": "Cyan",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Lime",
         "P2_BUTTON3": "Cyan",
-        "P2_BUTTON4": "Red",
         "P2_BUTTON5": "Lime",
+        "P2_BUTTON6": "Cyan",
         "P2_JOYSTICK": "White"
     },
     "ringout": {
@@ -16053,9 +16173,10 @@
     "roadblst": {
         "P1_COIN": "Red",
         "P1_START": "Red",
-        "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Red",
-        "P1_DIAL": "White"
+        "P1_BUTTON3": "Red",
+        "P1_DIAL": "White",
+        "P1_PEDAL": "White"
     },
     "roadf": {
         "P1_COIN": "Red",
@@ -16073,10 +16194,12 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red",
         "P2_JOYSTICK": "White"
     },
     "robby": {
@@ -16095,14 +16218,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "robocop": {
@@ -16136,19 +16257,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "White",
         "P1_BUTTON2": "White",
-        "P1_BUTTON3": "White",
-        "P1_BUTTON4": "White",
-        "P1_BUTTON5": "White",
-        "P1_BUTTON6": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "White",
-        "P2_BUTTON2": "White",
-        "P2_BUTTON3": "White",
-        "P2_BUTTON4": "White",
-        "P2_BUTTON5": "White",
-        "P2_BUTTON6": "White"
+        "P2_BUTTON2": "White"
     },
     "robotron": {
         "P1_COIN": "Blue",
@@ -16293,7 +16406,9 @@
     },
     "rtypeleo": {
         "P1_BUTTON1": "Violet",
-        "P2_BUTTON1": "Magenta"
+        "P1_BUTTON2": "Yellow",
+        "P2_BUTTON1": "Magenta",
+        "P2_BUTTON2": "Yellow"
     },
     "rumblef": {
         "P1_BUTTON1": "Lime",
@@ -16450,11 +16565,13 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Blue",
+        "P1_BUTTON3": "Red",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Blue",
+        "P2_BUTTON3": "Red",
         "P2_JOYSTICK": "White"
     },
     "s1945ii": {
@@ -16488,15 +16605,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "sailormn": {
@@ -16652,8 +16765,10 @@
     "samuraia": {
         "P1_BUTTON1": "Magenta",
         "P1_BUTTON2": "Violet",
+        "P1_BUTTON3": "Magenta",
         "P2_BUTTON1": "Magenta",
-        "P2_BUTTON2": "Violet"
+        "P2_BUTTON2": "Violet",
+        "P2_BUTTON3": "Magenta"
     },
     "sarge": {
         "P1_COIN": "Blue",
@@ -16705,10 +16820,12 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
         "P1_JOYSTICK": "Red",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Red",
         "P2_JOYSTICK": "Red"
     },
     "sbasketb": {
@@ -16761,16 +16878,10 @@
         "P1_COIN": "Red",
         "P1_START": "Red",
         "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "White",
-        "P1_BUTTON3": "White",
-        "P1_BUTTON4": "White",
         "P1_DIAL": "White",
         "P2_COIN": "Red",
         "P2_START": "Red",
         "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "White",
-        "P2_BUTTON3": "White",
-        "P2_BUTTON4": "White",
         "P2_DIAL": "White"
     },
     "sbugger": {
@@ -16778,15 +16889,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "White",
         "P1_BUTTON2": "White",
-        "P1_BUTTON3": "Red",
-        "P1_BUTTON4": "Red",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "White",
         "P2_BUTTON2": "White",
-        "P2_BUTTON3": "Red",
-        "P2_BUTTON4": "Red",
         "P2_JOYSTICK": "White"
     },
     "schamp": {
@@ -16902,17 +17009,9 @@
     "sdungeon": {
         "P1_COIN": "White",
         "P1_START": "White",
-        "P1_BUTTON1": "White",
-        "P1_BUTTON2": "White",
-        "P1_BUTTON3": "White",
-        "P1_BUTTON4": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
-        "P2_BUTTON1": "White",
-        "P2_BUTTON2": "White",
-        "P2_BUTTON3": "White",
-        "P2_BUTTON4": "White",
         "P2_JOYSTICK": "White"
     },
     "searchar": {
@@ -16961,9 +17060,11 @@
         "P1_BUTTON1": "Red"
     },
     "segawski": {
-        "P1_BUTTON1": "Yellow",
-        "P1_BUTTON2": "Red",
-        "P1_BUTTON3": "Lime"
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Lime",
+        "P1_BUTTON3": "Blue",
+        "P1_BUTTON4": "Yellow",
+        "P1_BUTTON5": "Orange"
     },
     "sengoku": {
         "P1_COIN": "White",
@@ -16971,14 +17072,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "sengoku2": {
@@ -17106,30 +17205,36 @@
     "sf2049": {
         "P1_COIN": "White",
         "P1_START": "Green",
-        "P1_BUTTON1": "Yellow",
-        "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Yellow",
         "P1_BUTTON4": "Yellow",
-        "P1_BUTTON5": "White",
-        "P1_BUTTON6": "White",
-        "P1_BUTTON7": "White",
+        "P1_BUTTON5": "Yellow",
+        "P1_BUTTON6": "Yellow",
+        "P1_BUTTON7": "Yellow",
         "P1_BUTTON8": "White",
         "P1_BUTTON9": "White",
-        "P1_DIAL": "Red"
+        "P1_BUTTON10": "White",
+        "P1_BUTTON11": "White",
+        "P1_BUTTON12": "White",
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White",
+        "P1_PEDAL3": "White"
     },
     "sf2049se": {
         "P1_COIN": "White",
         "P1_START": "Green",
-        "P1_BUTTON1": "Yellow",
-        "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Yellow",
         "P1_BUTTON4": "Yellow",
-        "P1_BUTTON5": "White",
-        "P1_BUTTON6": "White",
-        "P1_BUTTON7": "White",
+        "P1_BUTTON5": "Yellow",
+        "P1_BUTTON6": "Yellow",
+        "P1_BUTTON7": "Yellow",
         "P1_BUTTON8": "White",
         "P1_BUTTON9": "White",
-        "P1_DIAL": "Red"
+        "P1_BUTTON10": "White",
+        "P1_BUTTON11": "White",
+        "P1_BUTTON12": "White",
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White",
+        "P1_PEDAL3": "White"
     },
     "sf2ce": {
         "P1_COIN": "White",
@@ -17244,6 +17349,18 @@
         "P2_BUTTON5": "Yellow",
         "P2_BUTTON6": "Red",
         "P2_JOYSTICK": "Blue"
+    },
+    "sfan": {
+        "P1_COIN": "White",
+        "P1_START": "White",
+        "P1_JOYSTICK": "White",
+        "P2_COIN": "White",
+        "P2_START": "White",
+        "P2_JOYSTICK": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White",
+        "P2_PEDAL": "White",
+        "P2_PEDAL2": "White"
     },
     "sfex": {
         "P1_COIN": "White",
@@ -17385,6 +17502,18 @@
         "P2_BUTTON6": "Red",
         "P2_JOYSTICK": "White"
     },
+    "sfjan": {
+        "P1_COIN": "White",
+        "P1_START": "White",
+        "P1_JOYSTICK": "White",
+        "P2_COIN": "White",
+        "P2_START": "White",
+        "P2_JOYSTICK": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White",
+        "P2_PEDAL": "White",
+        "P2_PEDAL2": "White"
+    },
     "sfootbal": {
         "P1_COIN": "Red",
         "P1_START": "Red",
@@ -17397,39 +17526,59 @@
         "P2_JOYSTICK": "Red",
         "P2_TRACKBALL": "Red"
     },
+    "sfp": {
+        "P1_COIN": "White",
+        "P1_START": "White",
+        "P1_JOYSTICK": "White",
+        "P2_COIN": "White",
+        "P2_START": "White",
+        "P2_JOYSTICK": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White",
+        "P2_PEDAL": "White",
+        "P2_PEDAL2": "White"
+    },
     "sfrush": {
         "P1_COIN": "White",
         "P1_START": "Green",
-        "P1_BUTTON1": "Yellow",
-        "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Yellow",
         "P1_BUTTON4": "Yellow",
-        "P1_BUTTON5": "White",
-        "P1_BUTTON6": "White",
-        "P1_BUTTON7": "White",
+        "P1_BUTTON5": "Yellow",
+        "P1_BUTTON6": "Yellow",
+        "P1_BUTTON7": "Yellow",
         "P1_BUTTON8": "White",
         "P1_BUTTON9": "White",
         "P1_BUTTON10": "White",
         "P1_BUTTON11": "White",
         "P1_BUTTON12": "White",
-        "P1_DIAL": "Red"
+        "P1_BUTTON13": "White",
+        "P1_BUTTON14": "White",
+        "P1_BUTTON15": "White",
+        "P1_BUTTON16": "White",
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White",
+        "P1_PEDAL3": "White"
     },
     "sfrushrk": {
         "P1_COIN": "White",
         "P1_START": "Green",
-        "P1_BUTTON1": "Yellow",
-        "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Yellow",
         "P1_BUTTON4": "Yellow",
-        "P1_BUTTON5": "White",
-        "P1_BUTTON6": "White",
-        "P1_BUTTON7": "White",
+        "P1_BUTTON5": "Yellow",
+        "P1_BUTTON6": "Yellow",
+        "P1_BUTTON7": "Yellow",
         "P1_BUTTON8": "White",
         "P1_BUTTON9": "White",
         "P1_BUTTON10": "White",
         "P1_BUTTON11": "White",
         "P1_BUTTON12": "White",
-        "P1_DIAL": "Red"
+        "P1_BUTTON13": "White",
+        "P1_BUTTON14": "White",
+        "P1_BUTTON15": "White",
+        "P1_BUTTON16": "White",
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White",
+        "P1_PEDAL3": "White"
     },
     "sftm": {
         "P1_COIN": "White",
@@ -17471,6 +17620,22 @@
         "P1_JOYSTICK": "White",
         "P2_JOYSTICK": "White"
     },
+    "sfzch": {
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Yellow",
+        "P1_BUTTON3": "Red",
+        "P1_BUTTON4": "Blue",
+        "P1_BUTTON5": "Yellow",
+        "P1_BUTTON6": "Red",
+        "P1_JOYSTICK": "Blue",
+        "P2_BUTTON1": "Blue",
+        "P2_BUTTON2": "Yellow",
+        "P2_BUTTON3": "Red",
+        "P2_BUTTON4": "Blue",
+        "P2_BUTTON5": "Yellow",
+        "P2_BUTTON6": "Red",
+        "P2_JOYSTICK": "Blue"
+    },
     "sgemf": {
         "P1_COIN": "White",
         "P1_START": "White",
@@ -17486,8 +17651,10 @@
         "P2_JOYSTICK": "White"
     },
     "sgt24h": {
-        "P1_BUTTON1": "Green",
-        "P1_BUTTON2": "Red"
+        "P1_BUTTON3": "Green",
+        "P1_JOYSTICK": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "sgtetris": {
         "P1_BUTTON1": "Magenta",
@@ -17562,8 +17729,43 @@
     "shangon": {
         "P1_COIN": "White",
         "P1_START": "Green",
-        "P1_BUTTON1": "White",
-        "P1_DIAL": "Red"
+        "P1_BUTTON4": "White",
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
+    },
+    "shangonho": {
+        "P1_COIN": "White",
+        "P1_START": "Green",
+        "P1_BUTTON4": "White",
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
+    },
+    "shangonrb": {
+        "P1_COIN": "White",
+        "P1_START": "Green",
+        "P1_BUTTON4": "White",
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
+    },
+    "shangonrb2": {
+        "P1_COIN": "White",
+        "P1_START": "Green",
+        "P1_BUTTON4": "White",
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
+    },
+    "shangonro": {
+        "P1_COIN": "White",
+        "P1_START": "Green",
+        "P1_BUTTON3": "White",
+        "P1_BUTTON4": "White",
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "shaolins": {
         "P1_COIN": "Red",
@@ -17665,14 +17867,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "shocktro": {
@@ -17753,10 +17953,10 @@
         "P1_COIN": "White",
         "P1_START": "Green",
         "P1_JOYSTICK": "White",
-        "P1_BUTTON1": "Yellow",
-        "P1_BUTTON2": "White",
         "P1_BUTTON3": "White",
-        "P1_DIAL": "Red"
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "Yellow",
+        "P1_PEDAL2": "White"
     },
     "sidetrac": {
         "P1_COIN": "Red",
@@ -17800,6 +18000,51 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Blue",
         "P1_BUTTON3": "Blue",
+        "P1_JOYSTICK": "White",
+        "P2_COIN": "Red",
+        "P2_START": "Red",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Blue",
+        "P2_BUTTON3": "Blue",
+        "P2_JOYSTICK": "White"
+    },
+    "silkwormb": {
+        "P1_COIN": "Blue",
+        "P1_START": "Blue",
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Blue",
+        "P1_BUTTON3": "Blue",
+        "P1_BUTTON4": "White",
+        "P1_JOYSTICK": "White",
+        "P2_COIN": "Red",
+        "P2_START": "Red",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Blue",
+        "P2_BUTTON3": "Blue",
+        "P2_JOYSTICK": "White"
+    },
+    "silkwormb2": {
+        "P1_COIN": "Blue",
+        "P1_START": "Blue",
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Blue",
+        "P1_BUTTON3": "Blue",
+        "P1_BUTTON4": "White",
+        "P1_JOYSTICK": "White",
+        "P2_COIN": "Red",
+        "P2_START": "Red",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Blue",
+        "P2_BUTTON3": "Blue",
+        "P2_JOYSTICK": "White"
+    },
+    "silkwormp": {
+        "P1_COIN": "Blue",
+        "P1_START": "Blue",
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Blue",
+        "P1_BUTTON3": "Blue",
+        "P1_BUTTON4": "White",
         "P1_JOYSTICK": "White",
         "P2_COIN": "Red",
         "P2_START": "Red",
@@ -17874,14 +18119,15 @@
     },
     "skichamp": {
         "P1_BUTTON1": "Blue",
-        "P1_BUTTON2": "Red"
+        "P1_BUTTON2": "Red",
+        "P1_PEDAL": "White"
     },
     "skisuprg": {
-        "P1_BUTTON1": "Magenta",
-        "P1_BUTTON2": "Magenta",
-        "P1_BUTTON3": "Yellow",
-        "P1_BUTTON4": "Blue",
-        "P1_BUTTON5": "Red"
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Red",
+        "P1_BUTTON3": "Green",
+        "P1_BUTTON4": "Yellow",
+        "P1_BUTTON5": "Yellow"
     },
     "skullxbo": {
         "P1_COIN": "Cyan",
@@ -18022,6 +18268,11 @@
         "P1_BUTTON3": "Green",
         "P1_BUTTON4": "Orange"
     },
+    "slikshot": {
+        "P1_BUTTON1": "Green",
+        "P1_BUTTON2": "Yellow",
+        "P1_BUTTON3": "Red"
+    },
     "slither": {
         "P1_COIN": "White",
         "P1_START": "White",
@@ -18057,9 +18308,10 @@
     "smgp": {
         "P1_COIN": "White",
         "P1_START": "Green",
-        "P1_BUTTON1": "Yellow",
-        "P1_BUTTON2": "Yellow",
-        "P1_DIAL": "Red"
+        "P1_BUTTON5": "Yellow",
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "smlg99": {
         "P1_BUTTON1": "Lime",
@@ -18071,7 +18323,9 @@
         "P2_COIN": "White",
         "P2_START": "White",
         "P1_JOYSTICK": "White",
-        "P2_JOYSTICK": "White"
+        "P2_JOYSTICK": "White",
+        "P1_PEDAL": "White",
+        "P2_PEDAL": "White"
     },
     "snakjack": {
         "P1_COIN": "Red",
@@ -18108,15 +18362,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "sokyugrt": {
@@ -18165,15 +18415,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "sonicwi3": {
@@ -18181,15 +18427,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "soulclbr": {
@@ -18300,7 +18542,10 @@
         "P2_COIN": "Red",
         "P2_START": "Red",
         "P2_BUTTON1": "Yellow",
-        "P2_JOYSTICK": "Yellow"
+        "P2_BUTTON2": "Yellow",
+        "P2_BUTTON3": "Yellow",
+        "P2_BUTTON4": "Yellow",
+        "P2_BUTTON5": "Yellow"
     },
     "spacfury": {
         "P1_COIN": "White",
@@ -18397,10 +18642,12 @@
     "speedrcr": {
         "P1_COIN": "Red",
         "P1_START": "Red",
-        "P1_BUTTON1": "White",
-        "P1_BUTTON2": "White",
         "P1_BUTTON3": "White",
-        "P1_DIAL": "Red"
+        "P1_BUTTON5": "White",
+        "P1_BUTTON6": "White",
+        "P1_BUTTON7": "White",
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White"
     },
     "spf2t": {
         "P1_BUTTON1": "Red",
@@ -18464,12 +18711,10 @@
         "P1_COIN": "Red",
         "P1_START": "Red",
         "P1_BUTTON1": "White",
-        "P1_BUTTON2": "White",
         "P1_TRACKBALL": "Yellow",
         "P2_COIN": "Red",
         "P2_START": "Red",
         "P2_BUTTON1": "White",
-        "P2_BUTTON2": "White",
         "P2_TRACKBALL": "Yellow"
     },
     "spinmast": {
@@ -18478,14 +18723,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "spkrbtl": {
@@ -18510,6 +18753,7 @@
         "P1_BUTTON1": "Blue",
         "P1_BUTTON2": "Blue",
         "P1_BUTTON3": "Cyan",
+        "P1_BUTTON4": "Yellow",
         "P1_JOYSTICK": "White"
     },
     "sprtjam": {
@@ -18531,9 +18775,12 @@
         "P2_JOYSTICK": "Blue"
     },
     "spyhunt": {
-        "P1_BUTTON1": "Lime",
+        "P1_BUTTON2": "Lime",
         "P1_BUTTON3": "Red",
-        "P1_BUTTON4": "White"
+        "P1_BUTTON4": "White",
+        "P1_BUTTON5": "White",
+        "P1_BUTTON6": "Red",
+        "P1_PEDAL": "Lime"
     },
     "sqix": {
         "P1_COIN": "Red",
@@ -18632,15 +18879,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "ssideki2": {
@@ -18649,14 +18892,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "ssideki3": {
@@ -18665,14 +18906,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "ssideki4": {
@@ -18681,14 +18920,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "sspaceat": {
@@ -18742,15 +18979,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "stakwin2": {
@@ -18759,14 +18992,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "starcas": {
@@ -18808,6 +19039,16 @@
         "P2_BUTTON5": "Red",
         "P2_BUTTON6": "White",
         "P2_JOYSTICK": "Red"
+    },
+    "starglad": {
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Violet",
+        "P1_BUTTON3": "Red",
+        "P1_BUTTON4": "Lime",
+        "P2_BUTTON1": "Blue",
+        "P2_BUTTON2": "Violet",
+        "P2_BUTTON3": "Red",
+        "P2_BUTTON4": "Lime"
     },
     "starjack": {
         "P1_COIN": "White",
@@ -18856,8 +19097,11 @@
         "P2_DIAL": "White"
     },
     "stcc": {
-        "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "Blue"
+        "P1_BUTTON3": "Red",
+        "P1_BUTTON4": "Blue",
+        "P1_JOYSTICK": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "stocker": {
         "P1_COIN": "Red",
@@ -18896,15 +19140,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "strider": {
@@ -18972,14 +19212,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "suprglob": {
@@ -19068,15 +19306,15 @@
         "P1_COIN": "White",
         "P1_START": "White",
         "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "Green",
-        "P1_BUTTON3": "Yellow",
+        "P1_BUTTON2": "Yellow",
+        "P1_BUTTON3": "Green",
         "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "Green",
-        "P2_BUTTON3": "Yellow",
+        "P2_BUTTON2": "Yellow",
+        "P2_BUTTON3": "Green",
         "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
@@ -19267,8 +19505,6 @@
         "P1_BUTTON2": "Blue",
         "P1_BUTTON3": "Yellow",
         "P1_BUTTON4": "Red",
-        "P1_BUTTON5": "Blue",
-        "P1_BUTTON6": "Yellow",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
@@ -19276,8 +19512,6 @@
         "P2_BUTTON2": "Blue",
         "P2_BUTTON3": "Yellow",
         "P2_BUTTON4": "Red",
-        "P2_BUTTON5": "Blue",
-        "P2_BUTTON6": "Yellow",
         "P2_JOYSTICK": "White"
     },
     "tehkanwc": {
@@ -19367,8 +19601,10 @@
     "tengai": {
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
+        "P1_BUTTON3": "Red",
         "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "Yellow"
+        "P2_BUTTON2": "Yellow",
+        "P2_BUTTON3": "Red"
     },
     "terabrst": {
         "P1_COIN": "White",
@@ -19438,10 +19674,14 @@
         "P1_COIN": "Red",
         "P1_START": "Red",
         "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_BUTTON3": "Red",
         "P1_JOYSTICK": "White",
         "P2_COIN": "Blue",
         "P2_START": "Blue",
         "P2_BUTTON1": "Blue",
+        "P2_BUTTON2": "Blue",
+        "P2_BUTTON3": "Blue",
         "P2_JOYSTICK": "White"
     },
     "tetrisp": {
@@ -19468,6 +19708,40 @@
         "P2_BUTTON1": "Green",
         "P2_BUTTON2": "Green",
         "P2_BUTTON3": "Green",
+        "P2_JOYSTICK": "White"
+    },
+    "tetrist": {
+        "P1_COIN": "Red",
+        "P1_START": "Red",
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_JOYSTICK": "White",
+        "P2_COIN": "Blue",
+        "P2_START": "Blue",
+        "P2_BUTTON1": "Blue",
+        "P2_BUTTON2": "Blue",
+        "P2_JOYSTICK": "White"
+    },
+    "tetrista": {
+        "P1_COIN": "Red",
+        "P1_START": "Red",
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Red",
+        "P1_JOYSTICK": "White",
+        "P2_COIN": "Blue",
+        "P2_START": "Blue",
+        "P2_BUTTON1": "Blue",
+        "P2_BUTTON2": "Blue",
+        "P2_JOYSTICK": "White"
+    },
+    "tetristh": {
+        "P1_COIN": "Red",
+        "P1_START": "Red",
+        "P1_BUTTON1": "Red",
+        "P1_JOYSTICK": "White",
+        "P2_COIN": "Blue",
+        "P2_START": "Blue",
+        "P2_BUTTON1": "Blue",
         "P2_JOYSTICK": "White"
     },
     "tgm2p": {
@@ -19544,7 +19818,80 @@
         "P1_COIN": "White",
         "P1_START": "Green",
         "P1_JOYSTICK": "White",
-        "P1_DIAL": "Red"
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White",
+        "P1_PEDAL3": "White"
+    },
+    "thrilldab": {
+        "P1_COIN": "White",
+        "P1_START": "Green",
+        "P1_JOYSTICK": "White",
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White",
+        "P1_PEDAL3": "White",
+        "P2_PEDAL": "White"
+    },
+    "thrilldbab": {
+        "P1_COIN": "White",
+        "P1_START": "Green",
+        "P1_JOYSTICK": "White",
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White",
+        "P1_PEDAL3": "White",
+        "P2_PEDAL": "White"
+    },
+    "thrilldbe": {
+        "P1_COIN": "White",
+        "P1_START": "Green",
+        "P1_JOYSTICK": "White",
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White",
+        "P1_PEDAL3": "White",
+        "P2_PEDAL": "White"
+    },
+    "thrilldbja": {
+        "P1_COIN": "White",
+        "P1_START": "Green",
+        "P1_JOYSTICK": "White",
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White",
+        "P1_PEDAL3": "White",
+        "P2_PEDAL": "White"
+    },
+    "thrillde": {
+        "P1_COIN": "White",
+        "P1_START": "Green",
+        "P1_JOYSTICK": "White",
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White",
+        "P1_PEDAL3": "White",
+        "P2_PEDAL": "White"
+    },
+    "thrilldgej": {
+        "P1_COIN": "White",
+        "P1_START": "Green",
+        "P1_JOYSTICK": "White",
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White",
+        "P1_PEDAL3": "White",
+        "P2_PEDAL": "White"
+    },
+    "thrilldja": {
+        "P1_COIN": "White",
+        "P1_START": "Green",
+        "P1_JOYSTICK": "White",
+        "P1_DIAL": "Red",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White",
+        "P1_PEDAL3": "White",
+        "P2_PEDAL": "White"
     },
     "thunderj": {
         "P1_COIN": "White",
@@ -19939,21 +20286,19 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "White",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "topskatr": {
-        "P1_BUTTON1": "Lime",
-        "P1_BUTTON2": "Lime",
+        "P1_BUTTON1": "Blue",
+        "P1_BUTTON2": "Blue",
         "P1_BUTTON3": "Yellow",
-        "P1_BUTTON4": "Blue"
+        "P1_BUTTON4": "Yellow"
     },
     "topspeed": {
         "P1_COIN": "White",
@@ -19962,7 +20307,9 @@
         "P1_BUTTON2": "White",
         "P1_BUTTON3": "Red",
         "P1_BUTTON4": "White",
-        "P1_DIAL": "White"
+        "P1_DIAL": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "totcarn": {
         "P1_COIN": "Red",
@@ -20073,15 +20420,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "travrusa": {
@@ -20550,14 +20893,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "turtles": {
@@ -20573,15 +20914,11 @@
     "tutankhm": {
         "P1_COIN": "White",
         "P1_START": "White",
-        "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Red",
-        "P1_BUTTON3": "Red",
         "P1_JOYSTICK": "Red",
         "P2_COIN": "White",
         "P2_START": "White",
-        "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Red",
-        "P2_BUTTON3": "Red",
         "P2_JOYSTICK": "Red"
     },
     "tvcapcom": {
@@ -20637,15 +20974,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "twotigerc": {
@@ -20653,13 +20986,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "White",
-        "P1_BUTTON3": "Red",
         "P1_DIAL": "Red",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "White",
-        "P2_BUTTON3": "Red",
         "P2_DIAL": "Red"
     },
     "tws96": {
@@ -20693,14 +21024,14 @@
         "P1_BUTTON2": "White",
         "P1_BUTTON3": "Blue",
         "P1_BUTTON4": "Red",
-        "P1_BUTTON6": "Yellow",
         "P1_BUTTON5": "Blue",
+        "P1_BUTTON6": "Yellow",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "White",
         "P2_BUTTON3": "Blue",
         "P2_BUTTON4": "Red",
-        "P2_BUTTON6": "Yellow",
-        "P2_BUTTON5": "Blue"
+        "P2_BUTTON5": "Blue",
+        "P2_BUTTON6": "Yellow"
     },
     "undefeat": {
         "P1_BUTTON1": "Lime",
@@ -21079,8 +21410,6 @@
         "P1_BUTTON2": "Red",
         "P1_BUTTON3": "Red",
         "P1_BUTTON4": "Red",
-        "P1_BUTTON5": "Red",
-        "P1_BUTTON6": "Red",
         "P1_JOYSTICK": "Red",
         "P2_COIN": "White",
         "P2_START": "White",
@@ -21088,8 +21417,6 @@
         "P2_BUTTON2": "Red",
         "P2_BUTTON3": "Red",
         "P2_BUTTON4": "Red",
-        "P2_BUTTON5": "Red",
-        "P2_BUTTON6": "Red",
         "P2_JOYSTICK": "Red",
         "P3_COIN": "White",
         "P3_START": "White",
@@ -21128,16 +21455,14 @@
         "P1_COIN": "White",
         "P1_START": "Green",
         "P1_JOYSTICK": "White",
-        "P1_BUTTON1": "Yellow",
-        "P1_BUTTON2": "White",
         "P1_BUTTON3": "White",
         "P1_BUTTON4": "White",
         "P1_DIAL": "Red",
         "P2_COIN": "White",
         "P2_START": "Green",
         "P2_JOYSTICK": "White",
-        "P2_BUTTON1": "Yellow",
-        "P2_BUTTON2": "White"
+        "P1_PEDAL": "Yellow",
+        "P1_PEDAL2": "White"
     },
     "victory": {
         "P1_BUTTON1": "Red",
@@ -21198,15 +21523,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "vigilant": {
@@ -21350,14 +21671,17 @@
     },
     "vonot": {
         "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "Blue",
-        "P1_BUTTON3": "Cyan"
+        "P1_BUTTON2": "Blue"
     },
     "vr": {
         "P1_BUTTON3": "Red",
         "P1_BUTTON4": "Blue",
         "P1_BUTTON5": "Yellow",
-        "P1_BUTTON6": "Green"
+        "P1_BUTTON6": "Green",
+        "P1_BUTTON7": "White",
+        "P1_BUTTON8": "White",
+        "P1_PEDAL": "White",
+        "P1_PEDAL2": "White"
     },
     "vs2": {
         "P1_COIN": "Orange",
@@ -21481,12 +21805,10 @@
         "P1_COIN": "Blue",
         "P1_START": "Blue",
         "P1_BUTTON1": "Red",
-        "P1_BUTTON2": "White",
         "P1_LIGHTGUN": "White",
         "P2_COIN": "Lime",
         "P2_START": "Lime",
-        "P2_BUTTON1": "Red",
-        "P2_BUTTON2": "White"
+        "P2_BUTTON1": "Red"
     },
     "vsgradus": {
         "P1_COIN": "Blue",
@@ -21813,7 +22135,9 @@
     },
     "wb3": {
         "P1_BUTTON1": "Violet",
-        "P1_BUTTON2": "Blue"
+        "P1_BUTTON2": "Blue",
+        "P2_BUTTON1": "Violet",
+        "P2_BUTTON2": "Blue"
     },
     "wboy": {
         "P1_COIN": "White",
@@ -21874,11 +22198,10 @@
     "wecleman": {
         "P1_COIN": "Red",
         "P1_START": "Red",
-        "P1_BUTTON1": "White",
         "P1_BUTTON2": "White",
         "P1_BUTTON3": "White",
-        "P1_BUTTON4": "White",
-        "P1_DIAL": "White"
+        "P1_DIAL": "White",
+        "P1_PEDAL": "White"
     },
     "wfortune": {
         "P1_COIN": "White",
@@ -21907,21 +22230,18 @@
         "P2_BUTTON1": "Yellow",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Yellow",
-        "P2_BUTTON4": "Yellow",
         "P2_JOYSTICK": "Yellow",
         "P3_COIN": "Red",
         "P3_START": "Red",
         "P3_BUTTON1": "Red",
         "P3_BUTTON2": "Red",
         "P3_BUTTON3": "Red",
-        "P3_BUTTON4": "Red",
         "P3_JOYSTICK": "Red",
         "P4_COIN": "Green",
         "P4_START": "Green",
         "P4_BUTTON1": "Green",
         "P4_BUTTON2": "Green",
         "P4_BUTTON3": "Green",
-        "P4_BUTTON4": "Green",
         "P4_JOYSTICK": "Green"
     },
     "wh1": {
@@ -21930,14 +22250,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "wh2": {
@@ -21946,14 +22264,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "wh2j": {
@@ -21962,14 +22278,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "whodunit": {
@@ -22035,10 +22349,20 @@
         "P2_JOYSTICK": "Red"
     },
     "wingwar": {
-        "P1_BUTTON7": "Red",
+        "P1_BUTTON1": "Orange",
+        "P1_BUTTON2": "Orange",
+        "P1_BUTTON3": "White",
         "P1_BUTTON4": "Green",
         "P1_BUTTON5": "Yellow",
-        "P1_BUTTON6": "Blue"
+        "P1_BUTTON6": "Blue",
+        "P1_BUTTON7": "Red",
+        "P1_PEDAL": "White"
+    },
+    "wingwar360": {
+        "P1_BUTTON1": "Orange",
+        "P1_BUTTON2": "Orange",
+        "P1_BUTTON3": "White",
+        "P1_PEDAL": "White"
     },
     "wizdfire": {
         "P1_COIN": "White",
@@ -22057,15 +22381,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "wldkicks": {
@@ -22141,7 +22461,9 @@
         "P2_COIN": "White",
         "P2_START": "White",
         "P1_JOYSTICK": "White",
-        "P2_JOYSTICK": "White"
+        "P2_JOYSTICK": "White",
+        "P1_PEDAL": "White",
+        "P2_PEDAL": "White"
     },
     "wseries": {
         "P1_COIN": "White",
@@ -22469,6 +22791,20 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Blue",
+        "P1_BUTTON3": "Yellow",
+        "P1_JOYSTICK": "Red",
+        "P2_COIN": "White",
+        "P2_START": "White",
+        "P2_BUTTON1": "Red",
+        "P2_BUTTON2": "Blue",
+        "P2_BUTTON3": "Yellow",
+        "P2_JOYSTICK": "Red"
+    },
+    "yieartf": {
+        "P1_COIN": "White",
+        "P1_START": "White",
+        "P1_BUTTON1": "Red",
+        "P1_BUTTON2": "Blue",
         "P1_JOYSTICK": "Red",
         "P2_COIN": "White",
         "P2_START": "White",
@@ -22491,15 +22827,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "zerogu2": {
@@ -22580,14 +22912,12 @@
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
         "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "zombraid": {
@@ -22605,12 +22935,12 @@
     "zombrvn": {
         "P1_BUTTON1": "Lime",
         "P1_BUTTON2": "Lime",
-        "P1_BUTTON4": "Lime",
+        "P1_BUTTON3": "Lime",
         "P1_COIN": "White",
         "P1_START": "White",
         "P2_BUTTON1": "Lime",
         "P2_BUTTON2": "Lime",
-        "P2_BUTTON4": "Lime",
+        "P2_BUTTON3": "Lime",
         "P2_COIN": "White",
         "P2_START": "White",
         "P1_JOYSTICK": "White",
@@ -22631,15 +22961,11 @@
         "P1_START": "White",
         "P1_BUTTON1": "Red",
         "P1_BUTTON2": "Yellow",
-        "P1_BUTTON3": "Green",
-        "P1_BUTTON4": "Blue",
         "P1_JOYSTICK": "White",
         "P2_COIN": "White",
         "P2_START": "White",
         "P2_BUTTON1": "Red",
         "P2_BUTTON2": "Yellow",
-        "P2_BUTTON3": "Green",
-        "P2_BUTTON4": "Blue",
         "P2_JOYSTICK": "White"
     },
     "zwackery": {

@@ -1,10 +1,11 @@
 {
     "_meta": {
         "Source": "U-Shoot's game list",
-        "Generated": "2026-12-20",
-        "Rule": "A game's title, the name a game list shows in place of its rom, for every game U-Shoot v1.4 runs."
+        "Generated": "2026-12-31",
+        "Rule": "A game's title, the name a game list shows in place of its rom, for every game U-Shoot v1.5 runs."
     },
     "2spicy": "Too Spicy",
+    "aa": "Aliens : Armageddon",
     "ads": "Aliens Disco Safari",
     "akuma": "Akuma Mortis Immortal",
     "aliens": "Aliens : Extermination",
@@ -13,6 +14,7 @@
     "bbhr": "Big Buck Hunter Reloaded",
     "bbhut": "Big Buck Hunter : Ultimate Trophy",
     "bestate": "Blue Estate",
+    "bkbs": "Block King Ball Shooter",
     "bugbust": "Bug Busters",
     "bullseye": "Bullseye Crackshot",
     "cobrata": "Cobra the Arcade",
@@ -37,7 +39,7 @@
     "gsevo": "Ghost Squad Evolution",
     "gsoz": "Mobile Suit Gundam : Spirits of Zeon",
     "gunman": "Medaru No Gunman",
-    "halo": "Halo Fireteam Raven",
+    "halo": "Halo : Fireteam Raven",
     "hcv": "Castlevania  : The Arcade",
     "hfa": "Heavy Fire : Afghanistan",
     "hfss": "Heavy Fire : Shattered Spear",
@@ -55,6 +57,7 @@
     "hotdex": "The House of the Dead : EX",
     "hotdopc": "The House of the Dead Overkill",
     "hsfr": "Hot Shot Fire Rescue",
+    "jp": "Jurassic Park Arcade",
     "le3": "Lethal Enforcers 3",
     "lgi3d": "Let's Go Island 3D",
     "lgj": "Let's Go Jungle !",
@@ -96,7 +99,9 @@
     "topgun": "Top Gun",
     "topgun2": "Top Gun 2",
     "tra": "Tomb Raider Arcade",
+    "ts": "Terminator Salvation",
     "tsr": "Transformers Shadow Rising",
+    "ttg": "Target: Terror - GOLD",
     "vnight": "Vampire Night",
     "wd": "The Walking Dead",
     "wws": "Wild West Shootout",

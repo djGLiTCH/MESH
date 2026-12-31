@@ -18,6 +18,8 @@
 !/CONTRIBUTOR-TERMS.md
 !/imgs/banners/MESH_Banner_Dark.png
 !/imgs/banners/MESH_Banner_Light.png
+!/imgs/videos/mesh-reveal-trailer-thumbnail.jpg
+!/imgs/videos/mesh-showcase-reel-thumbnail.jpg
 !/data/**/*.json
 !/data/controls/README.txt
 !/docs/MESH-USER-MANUAL.md
@@ -38,6 +40,7 @@
 !/docs/ROADMAP-dark.pdf
 !/docs/linux/70-mesh-gp2040ce.rules
 !/docs/batocera/mesh
+!/docs/recalbox/mesh
 !/.gitignore
 !/.github/allowed-paths.txt
 !/.gitattributes

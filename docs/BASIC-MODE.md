@@ -1,6 +1,6 @@
 ﻿# Basic and Advanced mode
 
-*MESH v1.0.0, December 2026*  
+*MESH v1.0.1, December 2026*  
 *Author: Jacob Simpson (DJ GLiTCH)*  
 *Copyright 2026 Jacob Simpson*
 
@@ -131,7 +131,8 @@ These are some you may wonder about.
 
 - Every Diagnostics page, with the Device Monitor.
 - Emulators > TeknoParrot and every other page of Emulators, with the rest of Emulators > MAME.
-- **MESH Storage Mode**, **Control Labels**, Backup & Restore and the search on Settings.
+- **MESH Storage Mode**, **Corrected Manuals**, **Control Labels**, Backup & Restore and the search
+  on Settings.
 - **Lightgun Rapid-Fire Recoil Reduction**, **Lightgun Recoil Rate Ceiling** and **Empty Magazine
   Slide Hold** on Peripherals > Settings.
 - The list and buttons on Effect Stacks, and the rest of Lighting > Settings.

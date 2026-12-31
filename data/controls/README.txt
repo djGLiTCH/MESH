@@ -13,6 +13,9 @@ the files there.
 A file of yours has the same name as the one here, and holds only the games you changed. MESH uses
 your entry for a game in place of the whole entry here. Every other game follows these files.
 
+If you saved a game with names MESH has since corrected, and didn't change those names, you see the
+right ones. Darius Gaiden and Dragon Blaze keep yours. Your file stays as it is.
+
 What each file holds
 --------------------
   colours_<platform>.json    The colour of each control in that platform's games.
@@ -21,7 +24,17 @@ What each file holds
                              & Colours. An empty note of yours hides the one here.
   controls_<platform>.json   The controls each game has.
   inputtypes_mame.json       The MAME games with a control that MAME lists as another type, such as
-                             a mounted gun that it lists as a joystick.
+                             a mounted gun that it lists as a joystick. MESH doesn't read one of
+                             yours.
+  buttonnumbers_mame.json    The buttons a MAME game uses, where they aren't 1 up to the number MAME
+                             gives it. Final Fight uses two of its three, and Out Run's one button
+                             is 3. Asteroids turns with the stick, so three of its five are on
+                             buttons. It also has the buttons that a game gives only a keyboard key,
+                             such as the gears in F1 Exhaust Note. MESH also reads it to follow a
+                             button you remap in MAME. It doesn't read one of yours.
+  pedals_mame.json           The pedals a MAME game has, where that isn't one for each player. Out
+                             Run has two. MAME also works a pedal from a button, and MESH reads this
+                             file to light it. It doesn't read one of yours.
   players_mame.json          How many can play each MAME game, and whether they play together or take
                              turns.
   titles_<platform>.json     The title of each game.
@@ -32,7 +45,6 @@ What each file holds
                              MAME's own controller files.
   systems.json               The platforms MESH knows, with their names. MESH writes this file, and
                              doesn't read one of yours.
-  submitted                  Names that people have submitted for games that had none.
 
 Colours
 -------
@@ -56,7 +68,8 @@ your Global Default, then the Games Missing Colours setting.
 
 Where the names, notes and players come from
 --------------------------------------------
-The names and notes are from controls.dat 0.141.1, which its volunteers wrote.
+Most of the names and notes are from controls.dat 0.141.1, which its volunteers wrote. MESH adds
+names for games that controls.dat has none for, and corrects some that are wrong.
 
 players_mame.json is made from NPlayers by Nomax, (c) 2004-2025 Made Of Dreams Corp. (release
 0.278, 6 July 2025, http://nplayers.arcadebelgium.be), then from controls.dat, then from the players

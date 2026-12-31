@@ -8,6 +8,7 @@
         "Profile_Status": "Experimental",
         "Communication_Method": "Serial",
         "Baud_Rate": "9600",
+        "Restarts_On_Open": false,
         "Default_Network_Address": null,
         "VID": "0xF143",
         "PID_P1": "0x0001",

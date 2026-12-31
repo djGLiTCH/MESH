@@ -15,7 +15,12 @@
         "P1_BUTTON2": "Lateral"
     },
     "18w": {
-        "P1_BUTTON1": "View Change"
+        "P1_BUTTON2": "Brake",
+        "P1_BUTTON3": "Gear 1",
+        "P1_BUTTON4": "Gear 2",
+        "P1_BUTTON5": "Gear 3",
+        "P1_BUTTON6": "Reverse",
+        "P1_PEDAL": "Accelerate"
     },
     "18wheelr": {
         "P1_BUTTON1": "View Change"
@@ -83,6 +88,19 @@
         "P1_BUTTON1": "Shoot",
         "P1_BUTTON2": "Bomb"
     },
+    "2020bb": {
+        "P1_BUTTON1": "Swing / Pitch",
+        "P1_BUTTON2": "Steal Base",
+        "P1_BUTTON3": "Bunt",
+        "P1_BUTTON4": "Time Out",
+        "P2_BUTTON1": "Swing / Pitch",
+        "P2_BUTTON2": "Steal Base",
+        "P2_BUTTON3": "Bunt",
+        "P2_BUTTON4": "Time Out"
+    },
+    "280zzzap": {
+        "P1_PEDAL": "Accelerate"
+    },
     "39in1": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -91,6 +109,11 @@
         "P1_BUTTON1": "A",
         "P1_BUTTON2": "B",
         "P1_BUTTON3": "C"
+    },
+    "3countb": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Kick",
+        "P1_BUTTON3": "Jump"
     },
     "3stooges": {
         "P1_JOYSTICK_UP": "Up",
@@ -128,6 +151,10 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire"
     },
+    "500gp": {
+        "P1_PEDAL": "Throttle",
+        "P1_PEDAL2": "Brake"
+    },
     "64street": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -145,6 +172,11 @@
         "P1_BUTTON2": "Jump",
         "P1_BUTTON3": "Run"
     },
+    "8bpm": {
+        "P1_BUTTON1": "Start 1 / Button 1",
+        "P1_BUTTON2": "Start 2 / Button 1",
+        "P2_BUTTON1": "Button 1"
+    },
     "a51site4": {
         "P1_BUTTON1": "Fire"
     },
@@ -158,10 +190,15 @@
     "abaseb": {
         "P1_BUTTON1": "Action"
     },
+    "abcop": {
+        "P1_PEDAL": "Accelerate"
+    },
+    "ablpinb": {
+        "P1_PEDAL": "Plunger"
+    },
     "aburner2": {
-        "P1_BUTTON1": "Fire",
-        "P1_BUTTON2": "Vulcan",
-        "P1_BUTTON3": "Unknown"
+        "P1_BUTTON1": "Vulcan",
+        "P1_BUTTON2": "Missile"
     },
     "ace": {
         "P1_JOYSTICK_UP": "Speed Up",
@@ -169,6 +206,10 @@
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire"
+    },
+    "acedrive": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "acrobatm": {
         "P1_JOYSTICK_UP": "Up",
@@ -200,6 +241,18 @@
         "P2_BUTTON1": "Attack",
         "P2_BUTTON2": "Bomb"
     },
+    "afighterb": {
+        "P1_PEDAL": "Accelerate"
+    },
+    "afighterd": {
+        "P1_PEDAL": "Accelerate"
+    },
+    "afightere": {
+        "P1_PEDAL": "Accelerate"
+    },
+    "afighterf": {
+        "P1_PEDAL": "Accelerate"
+    },
     "airbustr": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -214,9 +267,7 @@
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Gun",
-        "P1_BUTTON2": "Guided Bomb",
-        "P1_BUTTON3": "Unknown",
-        "P1_BUTTON4": "Unknown"
+        "P1_BUTTON2": "Guided Bomb"
     },
     "airwolf": {
         "P1_JOYSTICK_UP": "Up",
@@ -241,8 +292,7 @@
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Attack",
-        "P1_BUTTON2": "Jump",
-        "P1_BUTTON3": "Unknown"
+        "P1_BUTTON2": "Jump"
     },
     "alibaba": {
         "P1_JOYSTICK_UP": "Up",
@@ -279,7 +329,16 @@
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Accelerate"
+        "P1_BUTTON1": "Accelerate",
+        "P1_BUTTON2": "Game Select"
+    },
+    "alpham2": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Armour Attack",
+        "P1_BUTTON3": "Menu",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Armour Attack",
+        "P2_BUTTON3": "Menu"
     },
     "alpine": {
         "P1_JOYSTICK": "Ski",
@@ -288,9 +347,8 @@
         "P1_BUTTON1": "Ski Faster"
     },
     "alpinerd": {
-        "P1_BUTTON1": "Decision",
-        "P1_BUTTON2": "Left (Select)",
-        "P1_BUTTON3": "Right (Select)"
+        "P1_JOYSTICK_LEFT": "Left (Select)",
+        "P1_JOYSTICK_RIGHT": "Right (Select)"
     },
     "altbeast": {
         "P1_JOYSTICK_UP": "Up",
@@ -322,6 +380,12 @@
     "amspdwy": {
         "P1_BUTTON1": "Accelerate"
     },
+    "androdun": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Change Weapon",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Change Weapon"
+    },
     "angelkds": {
         "P1_JOYSTICKLEFT_UP": "Up",
         "P1_JOYSTICKLEFT_DOWN": "Down",
@@ -347,9 +411,52 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Tongue Return"
     },
+    "aodk": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Kick",
+        "P1_BUTTON3": "Jump",
+        "P2_BUTTON1": "Punch",
+        "P2_BUTTON2": "Kick",
+        "P2_BUTTON3": "Jump"
+    },
+    "aof": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Kick",
+        "P1_BUTTON3": "Throw",
+        "P1_BUTTON4": "Taunt",
+        "P2_BUTTON1": "Punch",
+        "P2_BUTTON2": "Kick",
+        "P2_BUTTON3": "Throw",
+        "P2_BUTTON4": "Taunt"
+    },
+    "aof2": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Kick",
+        "P1_BUTTON3": "Throw",
+        "P1_BUTTON4": "Taunt",
+        "P2_BUTTON1": "Punch",
+        "P2_BUTTON2": "Kick",
+        "P2_BUTTON3": "Throw",
+        "P2_BUTTON4": "Taunt"
+    },
+    "aof3": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Kick",
+        "P1_BUTTON3": "Heavy Attack",
+        "P1_BUTTON4": "Taunt",
+        "P2_BUTTON1": "Punch",
+        "P2_BUTTON2": "Kick",
+        "P2_BUTTON3": "Heavy Attack",
+        "P2_BUTTON4": "Taunt"
+    },
+    "apache3": {
+        "P1_BUTTON1": "Trigger",
+        "P1_BUTTON2": "Missile",
+        "P1_BUTTON3": "Power"
+    },
     "apb": {
-        "P1_BUTTON1": "Siren / Start",
-        "P1_BUTTON2": "Fire"
+        "P1_BUTTON2": "Fire",
+        "P1_BUTTON3": "Siren / Start"
     },
     "aquajack": {
         "P1_JOYSTICK_UP": "Up",
@@ -449,8 +556,7 @@
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire",
-        "P1_BUTTON2": "Special",
-        "P1_BUTTON3": "Unknown"
+        "P1_BUTTON2": "Special"
     },
     "armora": {
         "P1_JOYSTICK_LEFT": "Left",
@@ -611,6 +717,9 @@
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Bomb"
     },
+    "atlantol": {
+        "P1_BUTTON1": "Run"
+    },
     "atomicp": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -707,9 +816,7 @@
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Rotate",
-        "P1_BUTTON2": "Unknown",
-        "P1_BUTTON3": "Unknown"
+        "P1_BUTTON1": "Rotate"
     },
     "balonfgt": {
         "P1_JOYSTICK_UP": "Up",
@@ -736,6 +843,14 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Throw"
     },
+    "bangbead": {
+        "P1_BUTTON1": "Hit",
+        "P1_BUTTON2": "Slide",
+        "P1_BUTTON3": "Miracle Swing",
+        "P2_BUTTON1": "Hit",
+        "P2_BUTTON2": "Slide",
+        "P2_BUTTON3": "Miracle Swing"
+    },
     "bankp": {
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
@@ -760,16 +875,26 @@
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
-        "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Beginner",
-        "P1_BUTTON2": "Intermediate",
-        "P1_BUTTON3": "Expert"
+        "P1_JOYSTICK_RIGHT": "Right"
     },
     "baryon": {
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Bomb",
+        "P1_BUTTON3": "Bomb",
         "P2_BUTTON1": "Fire",
-        "P2_BUTTON2": "Bomb"
+        "P2_BUTTON2": "Bomb",
+        "P2_BUTTON3": "Bomb"
+    },
+    "bassdx": {
+        "P1_PEDAL": "Reel"
+    },
+    "batlgear": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "batlgr2": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "batman": {
         "P1_JOYSTICK_UP": "Up",
@@ -782,8 +907,10 @@
     "batrider": {
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Bomb",
+        "P1_BUTTON3": "Character Select",
         "P2_BUTTON1": "Fire",
-        "P2_BUTTON2": "Bomb"
+        "P2_BUTTON2": "Bomb",
+        "P2_BUTTON3": "Character Select"
     },
     "batsugun": {
         "P1_JOYSTICK_UP": "Up",
@@ -791,7 +918,8 @@
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Shoot",
-        "P1_BUTTON2": "Bomb"
+        "P1_BUTTON2": "Bomb",
+        "P1_BUTTON3": "Name Entry"
     },
     "battlane": {
         "P1_JOYSTICK_UP": "Up",
@@ -830,7 +958,8 @@
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire",
-        "P1_BUTTON2": "Jump"
+        "P1_BUTTON2": "Jump",
+        "P1_BUTTON3": "Change Weapon"
     },
     "bbakraid": {
         "P1_BUTTON1": "Fire",
@@ -891,7 +1020,8 @@
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Fire"
+        "P1_BUTTON1": "Fire",
+        "P1_BUTTON2": "Change Formation"
     },
     "berzerk": {
         "P1_JOYSTICK_UP": "Up",
@@ -909,8 +1039,7 @@
         "P2_BUTTON3": "Select"
     },
     "bigevglf": {
-        "P1_BUTTON1": "Club Select",
-        "P1_BUTTON2": "Club Select (2P)"
+        "P1_BUTTON1": "Club Select"
     },
     "bigkarnk": {
         "P1_JOYSTICK_UP": "Up",
@@ -921,11 +1050,10 @@
         "P1_BUTTON2": "Jump"
     },
     "bigrun": {
-        "P1_BUTTON1": "Accelerate",
-        "P1_BUTTON2": "Brake",
-        "P1_BUTTON3": "Low",
-        "P1_BUTTON4": "High",
-        "P1_BUTTON5": "Horn"
+        "P1_BUTTON2": "Gear Shift",
+        "P1_BUTTON3": "Brake",
+        "P1_BUTTON4": "Horn",
+        "P1_PEDAL": "Accelerate"
     },
     "bigstrik": {
         "P1_JOYSTICK_UP": "Up",
@@ -994,9 +1122,19 @@
         "P1_BUTTON1": "Swing",
         "P1_BUTTON2": "Options"
     },
+    "bjourney": {
+        "P1_BUTTON1": "Throw",
+        "P1_BUTTON2": "Jump",
+        "P1_BUTTON3": "Change Size",
+        "P2_BUTTON1": "Throw",
+        "P2_BUTTON2": "Jump",
+        "P2_BUTTON3": "Change Size"
+    },
     "bjtwin": {
         "P1_BUTTON1": "Jump",
-        "P2_BUTTON1": "Jump"
+        "P1_BUTTON2": "Jump",
+        "P2_BUTTON1": "Jump",
+        "P2_BUTTON2": "Jump"
     },
     "bkraidj": {
         "P1_JOYSTICK_UP": "Up",
@@ -1038,7 +1176,7 @@
     "blaster": {
         "P1_BUTTON1": "Blast",
         "P1_BUTTON2": "Thrust",
-        "P1_BUTTON3": "Unknown"
+        "P1_BUTTON3": "Thrust"
     },
     "blasto": {
         "P1_JOYSTICK_UP": "Up",
@@ -1063,6 +1201,12 @@
         "P1_BUTTON1": "Normal Shot",
         "P1_BUTTON2": "Special Weapon / Attack"
     },
+    "blazstar": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Special",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Special"
+    },
     "bldyror2": {
         "P1_BUTTON1": "Punch",
         "P1_BUTTON2": "Kick",
@@ -1078,9 +1222,9 @@
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Turbo",
+        "P1_BUTTON1": "Pass/Change Player",
         "P1_BUTTON2": "Jump/Tackle",
-        "P1_BUTTON3": "Pass/Change Player"
+        "P1_BUTTON3": "Turbo"
     },
     "blkheart": {
         "P1_JOYSTICK_UP": "Up",
@@ -1141,7 +1285,9 @@
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Rotate"
+        "P1_BUTTON1": "Rotate",
+        "P1_BUTTON2": "Rotate",
+        "P1_BUTTON3": "Rotate"
     },
     "blstroid": {
         "P1_BUTTON1": "Fire",
@@ -1297,6 +1443,18 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire"
     },
+    "botss": {
+        "P1_BUTTON1": "Trigger",
+        "P1_BUTTON2": "Blaster",
+        "P1_BUTTON3": "Shield"
+    },
+    "botss11": {
+        "P1_BUTTON1": "Trigger",
+        "P1_BUTTON2": "Blaster",
+        "P1_BUTTON3": "Shield",
+        "P1_BUTTON4": "Throttle Up",
+        "P1_BUTTON5": "Throttle Down"
+    },
     "bottom9": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -1309,10 +1467,13 @@
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
-        "P1_JOYSTICK_RIGHT": "Right"
+        "P1_JOYSTICK_RIGHT": "Right",
+        "P1_BUTTON1": "Squeeze Diamond",
+        "P1_BUTTON2": "Escape"
     },
     "bowler": {
-        "P1_BUTTON1": "Straight/Hook"
+        "P1_BUTTON1": "Straight/Hook",
+        "P1_BUTTON2": "Game Select"
     },
     "boxingb": {
         "P1_BUTTON1": "Rocket",
@@ -1335,6 +1496,26 @@
         "P1_BUTTON2": "Jump",
         "P2_BUTTON1": "Attack",
         "P2_BUTTON2": "Jump"
+    },
+    "breakers": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
+    },
+    "breakrev": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
     },
     "brkthru": {
         "P1_JOYSTICK_UP": "Up",
@@ -1370,6 +1551,26 @@
         "P2_BUTTON1": "Shoot/Tackle",
         "P2_BUTTON2": "Pass",
         "P2_BUTTON3": "Lob"
+    },
+    "bstars": {
+        "P1_BUTTON1": "Swing / Throw",
+        "P1_BUTTON2": "Steal Base",
+        "P1_BUTTON3": "Bunt",
+        "P1_BUTTON4": "Time Out",
+        "P2_BUTTON1": "Swing / Throw",
+        "P2_BUTTON2": "Steal Base",
+        "P2_BUTTON3": "Bunt",
+        "P2_BUTTON4": "Time Out"
+    },
+    "bstars2": {
+        "P1_BUTTON1": "Swing / Pitch",
+        "P1_BUTTON2": "Steal Base",
+        "P1_BUTTON3": "Bunt",
+        "P1_BUTTON4": "Time Out",
+        "P2_BUTTON1": "Swing / Pitch",
+        "P2_BUTTON2": "Steal Base",
+        "P2_BUTTON3": "Bunt",
+        "P2_BUTTON4": "Time Out"
     },
     "btime": {
         "P1_JOYSTICK_UP": "Up",
@@ -1424,8 +1625,8 @@
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire",
-        "P1_BUTTON2": "Slow",
-        "P1_BUTTON3": "Fast"
+        "P1_BUTTON2": "Fast",
+        "P1_BUTTON3": "Slow"
     },
     "bucky": {
         "P1_BUTTON1": "Attack",
@@ -1435,9 +1636,21 @@
         "P2_BUTTON2": "Jump",
         "P2_BUTTON3": "Bomb"
     },
+    "buggyboy": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
     "buggychl": {
-        "P1_BUTTON1": "Accelerate",
-        "P1_BUTTON2": "H / L"
+        "P1_BUTTON2": "H / L",
+        "P1_PEDAL": "Accelerate"
+    },
+    "burningf": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Jump",
+        "P1_BUTTON3": "Kick",
+        "P2_BUTTON1": "Punch",
+        "P2_BUTTON2": "Jump",
+        "P2_BUTTON3": "Kick"
     },
     "bwidow": {
         "P1_JOYSTICKLEFT_UP": "Up",
@@ -1463,7 +1676,8 @@
     },
     "cabal": {
         "P1_BUTTON1": "Fire",
-        "P1_BUTTON2": "Grenade"
+        "P1_BUTTON2": "Grenade",
+        "P1_BUTTON3": "Roll"
     },
     "cadash": {
         "P1_JOYSTICK_UP": "Up",
@@ -1490,10 +1704,16 @@
         "P1_BUTTON2": "Grenade"
     },
     "calspeed": {
-        "P1_BUTTON1": "1",
-        "P1_BUTTON3": "3",
-        "P1_BUTTON5": "4",
-        "P1_BUTTON8": "2"
+        "P1_BUTTON3": "1st Gear",
+        "P1_BUTTON4": "2nd Gear",
+        "P1_BUTTON5": "3rd Gear",
+        "P1_BUTTON6": "4th Gear",
+        "P1_BUTTON7": "View 1",
+        "P1_BUTTON8": "View 2",
+        "P1_BUTTON9": "View 3",
+        "P1_BUTTON10": "Radio",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "cameltry": {
         "P1_BUTTON1": "Jump / Speedup"
@@ -1540,6 +1760,10 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Shoot"
     },
+    "cartfury": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
     "cavelon": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -1574,7 +1798,8 @@
         "P1_BUTTON3": "Pick Up"
     },
     "ccastles": {
-        "P1_BUTTON1": "Jump"
+        "P1_BUTTON1": "Jump",
+        "P1_BUTTON2": "Jump"
     },
     "cchasm": {
         "P1_BUTTON1": "Fire",
@@ -1604,6 +1829,9 @@
     "centiped": {
         "P1_BUTTON1": "Fire"
     },
+    "cgraplop": {
+        "P1_BUTTON2": "Turn Paddle"
+    },
     "challeng": {
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
@@ -1616,9 +1844,13 @@
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "A: Change Batter, Pitcher",
-        "P1_BUTTON2": "B: Bat, Extra Bases - Pitch, Throw Ball",
-        "P1_BUTTON3": "C: Steal, Run Back"
+        "P1_BUTTON1": "B: Bat, Extra Bases - Pitch, Throw Ball",
+        "P1_BUTTON2": "C: Steal, Run Back",
+        "P1_BUTTON3": "A: Change Batter, Pitcher"
+    },
+    "changela": {
+        "P1_BUTTON2": "Gear Shift",
+        "P1_PEDAL": "Accelerate"
     },
     "chaosbrk": {
         "P1_BUTTON1": "Weak Attack",
@@ -1629,6 +1861,10 @@
         "P2_BUTTON2": "Medium Attack",
         "P2_BUTTON3": "Strong Attack",
         "P2_BUTTON4": "Blow Attack"
+    },
+    "chasehq": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "checkman": {
         "P1_JOYSTICK_UP": "Up",
@@ -1667,6 +1903,9 @@
         "P1_BUTTON1": "Shoot",
         "P1_BUTTON2": "Special Weapon"
     },
+    "chqflag": {
+        "P1_PEDAL": "Accelerate"
+    },
     "circusc": {
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
@@ -1675,9 +1914,17 @@
     "cischeat": {
         "P1_BUTTON1": "Accelerate",
         "P1_BUTTON2": "Brake",
-        "P1_BUTTON3": "Low",
-        "P1_BUTTON4": "Hi",
-        "P1_BUTTON5": "Horn"
+        "P1_BUTTON3": "Gear Shift",
+        "P1_BUTTON4": "Horn"
+    },
+    "cityatta": {
+        "P1_JOYSTICK_LEFT": "Left",
+        "P1_JOYSTICK_RIGHT": "Right",
+        "P1_BUTTON1": "Fire",
+        "P1_BUTTON2": "Warp"
+    },
+    "citybomb": {
+        "P1_PEDAL": "Accelerate"
     },
     "citycon": {
         "P1_JOYSTICK_UP": "Up",
@@ -1734,6 +1981,10 @@
     "cocoloco": {
         "P1_BUTTON1": "Select Players / Speed-Up"
     },
+    "code1d": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
     "colony7": {
         "P1_JOYSTICK": "Control",
         "P1_JOYSTICK_UP": "Control Up",
@@ -1745,7 +1996,6 @@
         "P1_BUTTON3": "Eradicator"
     },
     "columns": {
-        "P1_JOYSTICK_UP": "(Not Used)",
         "P1_JOYSTICK_DOWN": "Drop",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
@@ -1797,6 +2047,10 @@
         "P1_JOYSTICK_RIGHT": "Right-Down",
         "P1_BUTTON1": "Jump"
     },
+    "contcirc": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
     "contra": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -1804,6 +2058,10 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Shoot",
         "P1_BUTTON2": "Jump"
+    },
+    "coolridr": {
+        "P1_PEDAL": "Throttle",
+        "P1_PEDAL2": "Brake"
     },
     "copsnrob": {
         "P1_BUTTON1": "Fire",
@@ -1878,6 +2136,12 @@
     "crossbow": {
         "P1_BUTTON1": "Fire"
     },
+    "crsword": {
+        "P1_BUTTON1": "Slash",
+        "P1_BUTTON2": "Thrust / Magic",
+        "P2_BUTTON1": "Slash",
+        "P2_BUTTON2": "Thrust / Magic"
+    },
     "crush": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -1888,13 +2152,27 @@
         "P1_BUTTON1": "Radio",
         "P1_BUTTON2": "View 1",
         "P1_BUTTON3": "View 2",
-        "P1_BUTTON4": "View 3"
+        "P1_BUTTON4": "View 3",
+        "P1_BUTTON5": "Gear 1",
+        "P1_BUTTON6": "Gear 2",
+        "P1_BUTTON7": "Gear 3",
+        "P1_BUTTON8": "Gear 4",
+        "P1_BUTTON9": "Neutral",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "crusnwld": {
         "P1_BUTTON1": "Radio",
         "P1_BUTTON2": "View 1",
         "P1_BUTTON3": "View 2",
-        "P1_BUTTON4": "View 3"
+        "P1_BUTTON4": "View 3",
+        "P1_BUTTON5": "Gear 1",
+        "P1_BUTTON6": "Gear 2",
+        "P1_BUTTON7": "Gear 3",
+        "P1_BUTTON8": "Gear 4",
+        "P1_BUTTON9": "Neutral",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "cryptklr": {
         "P1_BUTTON1": "Fire",
@@ -1920,6 +2198,20 @@
         "P1_BUTTON1": "B",
         "P1_BUTTON2": "A"
     },
+    "cterrani": {
+        "P1_BUTTON2": "Missile"
+    },
+    "ctomaday": {
+        "P1_BUTTON1": "Left Punch",
+        "P1_BUTTON2": "Right Punch",
+        "P1_BUTTON3": "Change Formation",
+        "P2_BUTTON1": "Left Punch",
+        "P2_BUTTON2": "Right Punch",
+        "P2_BUTTON3": "Change Formation"
+    },
+    "ctornado": {
+        "P1_BUTTON2": "Smart Bomb"
+    },
     "ctribe": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -1934,12 +2226,47 @@
         "P2_BUTTON1": "Left (Curve)",
         "P2_BUTTON2": "Right (Curve)"
     },
+    "cvs2": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Middle Punch",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Light Kick",
+        "P1_BUTTON5": "Middle Kick",
+        "P1_BUTTON6": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Middle Punch",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Light Kick",
+        "P2_BUTTON5": "Middle Kick",
+        "P2_BUTTON6": "Heavy Kick"
+    },
+    "cvsgd": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Hard Punch",
+        "P1_BUTTON4": "Light Kick",
+        "P1_BUTTON5": "Hard Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Hard Punch",
+        "P2_BUTTON4": "Light Kick",
+        "P2_BUTTON5": "Hard Kick"
+    },
     "cyberbal": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Action"
+    },
+    "cyberlip": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Jump",
+        "P1_BUTTON3": "Change Weapon",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Jump",
+        "P2_BUTTON3": "Change Weapon"
+    },
+    "cybertnk": {
+        "P1_PEDAL": "Accelerate"
     },
     "cybots": {
         "P1_JOYSTICK_UP": "Jump",
@@ -1959,11 +2286,14 @@
         "P2_BUTTON3": "Boost",
         "P2_BUTTON4": "Weapons"
     },
+    "cybrcycc": {
+        "P1_PEDAL": "Throttle",
+        "P1_PEDAL2": "Brake"
+    },
     "cybsled": {
-        "P1_BUTTON1": "Fire",
-        "P1_BUTTON2": "Missile",
-        "P1_BUTTON3": "View Point",
-        "P1_BUTTON4": "unknown"
+        "P1_BUTTON1": "Missile",
+        "P1_BUTTON2": "Gun",
+        "P1_BUTTON3": "View Point"
     },
     "cyclwarr": {
         "P1_BUTTON1": "Jump",
@@ -1976,8 +2306,10 @@
     "cyvern": {
         "P1_BUTTON1": "Attack",
         "P1_BUTTON2": "Bomb",
+        "P1_BUTTON3": "Special",
         "P2_BUTTON1": "Attack",
-        "P2_BUTTON2": "Bomb"
+        "P2_BUTTON2": "Bomb",
+        "P2_BUTTON3": "Special"
     },
     "daioh": {
         "P1_JOYSTICK_UP": "Up",
@@ -1999,6 +2331,10 @@
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Transform"
     },
+    "dangcurv": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
     "dangerz": {
         "P1_BUTTON1": "Machine Gun",
         "P1_BUTTON2": "Heat - Seaking Missile"
@@ -2006,10 +2342,8 @@
     "dariusg": {
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Special",
-        "P1_BUTTON3": "Fire 3",
         "P2_BUTTON1": "Fire",
-        "P2_BUTTON2": "Special",
-        "P2_BUTTON3": "Fire 3"
+        "P2_BUTTON2": "Special"
     },
     "darkplnt": {
         "P1_BUTTON1": "Fire",
@@ -2028,22 +2362,52 @@
         "P1_BUTTON1": "V1",
         "P1_BUTTON2": "V2",
         "P1_BUTTON3": "V3",
-        "P1_BUTTON7": "V4"
+        "P1_BUTTON4": "V4",
+        "P1_BUTTON5": "Shift 1",
+        "P1_BUTTON6": "Shift 2",
+        "P1_BUTTON7": "Shift 3",
+        "P1_BUTTON8": "Shift 4",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "daytona": {
-        "P1_BUTTON1": "V1",
-        "P1_BUTTON2": "V2",
-        "P1_BUTTON3": "V3",
-        "P1_BUTTON7": "V4"
+        "P1_BUTTON1": "Gear Neutral",
+        "P1_BUTTON2": "Gear 1",
+        "P1_BUTTON3": "Gear 2",
+        "P1_BUTTON4": "Gear 3",
+        "P1_BUTTON5": "Gear 4",
+        "P1_BUTTON6": "V1",
+        "P1_BUTTON7": "V2",
+        "P1_BUTTON8": "V3",
+        "P1_BUTTON9": "V4",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "daytona2": {
         "P1_BUTTON1": "V1",
         "P1_BUTTON2": "V2",
         "P1_BUTTON3": "V3",
-        "P1_BUTTON7": "V4"
+        "P1_BUTTON4": "V4",
+        "P1_BUTTON5": "Shift 1",
+        "P1_BUTTON6": "Shift 2",
+        "P1_BUTTON7": "Shift 3",
+        "P1_BUTTON8": "Shift 4",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "dbreed": {
         "P1_BUTTON1": "Fire"
+    },
+    "dcclub": {
+        "P1_PEDAL": "Swing"
+    },
+    "dcdev": {
+        "P1_PEDAL": "L",
+        "P1_PEDAL2": "R"
+    },
+    "dcjp": {
+        "P1_PEDAL": "L",
+        "P1_PEDAL2": "R"
     },
     "dday": {
         "P1_BUTTON1": "Distance"
@@ -2192,11 +2556,13 @@
         "P1_BUTTON2": "Fire Right Charge"
     },
     "desert": {
-        "P1_BUTTON1": "Accelerate",
-        "P1_BUTTON2": "Machine Gun",
+        "P1_BUTTON1": "Machine Gun",
+        "P1_BUTTON2": "Cannon",
         "P1_BUTTON3": "Shift",
-        "P1_BUTTON4": "Break",
-        "P1_BUTTON5": "Cannon"
+        "P1_BUTTON4": "VR1",
+        "P1_BUTTON5": "VR2",
+        "P1_BUTTON6": "VR3",
+        "P1_PEDAL": "Accelerate"
     },
     "desertbr": {
         "P1_BUTTON1": "Fire",
@@ -2289,8 +2655,25 @@
         "P1_BUTTON1": "Attack",
         "P1_BUTTON2": "Jump"
     },
+    "dirtdash": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
     "dirtdvls": {
-        "P1_BUTTON1": "View Change"
+        "P1_BUTTON1": "View 1",
+        "P1_BUTTON2": "View 2",
+        "P1_BUTTON3": "View 3",
+        "P1_BUTTON4": "View 4",
+        "P1_BUTTON5": "Shift 1",
+        "P1_BUTTON6": "Shift 2",
+        "P1_BUTTON7": "Shift 3",
+        "P1_BUTTON8": "Shift 4",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "dirtfoxj": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "dkong": {
         "P1_JOYSTICK_UP": "Climb Up Ladder",
@@ -2326,7 +2709,8 @@
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Fire"
+        "P1_BUTTON1": "Fire",
+        "P1_BUTTON2": "Hammer"
     },
     "domino": {
         "P1_JOYSTICK_UP": "Up",
@@ -2352,7 +2736,8 @@
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Fire"
+        "P1_BUTTON1": "Fire",
+        "P1_BUTTON2": "Fire"
     },
     "dotron": {
         "P1_JOYSTICK": "Move Tron",
@@ -2362,15 +2747,26 @@
         "P1_JOYSTICK_RIGHT": "Move Tron",
         "P1_BUTTON1": "Throw",
         "P1_BUTTON2": "Deflect",
-        "P1_BUTTON3": "Aim Up",
-        "P1_BUTTON4": "Aim Down"
+        "P1_BUTTON3": "Aim Down",
+        "P1_BUTTON4": "Aim Up"
+    },
+    "doubledr": {
+        "P1_BUTTON1": "Light Attack",
+        "P1_BUTTON2": "Medium Attack",
+        "P1_BUTTON3": "Heavy Attack",
+        "P1_BUTTON4": "Super Attack",
+        "P2_BUTTON1": "Light Attack",
+        "P2_BUTTON2": "Medium Attack",
+        "P2_BUTTON3": "Heavy Attack",
+        "P2_BUTTON4": "Super Attack"
     },
     "dowild": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Run"
+        "P1_BUTTON1": "Run",
+        "P1_BUTTON2": "Run"
     },
     "downtown": {
         "P1_JOYSTICK_UP": "Up",
@@ -2383,10 +2779,10 @@
     "dragnblz": {
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Special",
-        "P1_BUTTON3": "Fire 3",
+        "P1_BUTTON3": "Dragon Shot",
         "P2_BUTTON1": "Fire",
         "P2_BUTTON2": "Special",
-        "P2_BUTTON3": "Fire 3"
+        "P2_BUTTON3": "Dragon Shot"
     },
     "dragngun": {
         "P1_BUTTON1": "Fire",
@@ -2397,7 +2793,8 @@
         "P1_BUTTON2": "1",
         "P1_BUTTON3": "2",
         "P1_BUTTON4": "3",
-        "P1_BUTTON5": "4"
+        "P1_BUTTON5": "4",
+        "P1_BUTTON6": "Neutral"
     },
     "drgdance": {
         "P1_BUTTON1": "select"
@@ -2410,6 +2807,14 @@
         "P1_BUTTON1": "Attack",
         "P1_BUTTON2": "Jump",
         "P1_BUTTON3": "Shield"
+    },
+    "drivedge": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "driveyes": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "drmario": {
         "P1_JOYSTICK_UP": "Up",
@@ -2431,8 +2836,7 @@
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire",
-        "P1_BUTTON2": "Bomb",
-        "P1_BUTTON3": "Unknown"
+        "P1_BUTTON2": "Bomb"
     },
     "dstlk": {
         "P1_JOYSTICK_UP": "Up",
@@ -2447,22 +2851,27 @@
         "P1_BUTTON6": "Heavy Kick"
     },
     "duckhunt": {
-        "P1_JOYSTICK_UP": "Up",
-        "P1_JOYSTICK_DOWN": "Down",
-        "P1_JOYSTICK_LEFT": "Left",
-        "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "B",
-        "P1_BUTTON2": "A"
+        "P1_BUTTON1": "Fire"
+    },
+    "dx100": {
+        "P1_PEDAL": "Breath Controller"
     },
     "dyger": {
         "P1_BUTTON1": "Fire",
-        "P1_BUTTON2": "Bomb"
+        "P1_BUTTON2": "Bomb",
+        "P1_BUTTON3": "Bomb"
+    },
+    "dynabb": {
+        "P1_PEDAL": "Bat Swing",
+        "P2_PEDAL2": "Bat Swing"
     },
     "dynabb97": {
         "P1_BUTTON1": "Switch 1",
         "P1_BUTTON2": "Switch 2",
+        "P1_PEDAL": "Bat Swing",
         "P2_BUTTON1": "Switch 1",
-        "P2_BUTTON2": "Switch 2"
+        "P2_BUTTON2": "Switch 2",
+        "P2_PEDAL2": "Bat Swing"
     },
     "dynamcop": {
         "P1_JOYSTICK_UP": "Up",
@@ -2495,7 +2904,11 @@
         "P1_BUTTON2": "B-Bomb"
     },
     "eca": {
-        "P1_BUTTON1": "View"
+        "P1_BUTTON1": "View",
+        "P1_BUTTON2": "Shift Up",
+        "P1_BUTTON3": "Shift Down",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "ecofghtr": {
         "P1_JOYSTICK_UP": "Up",
@@ -2518,6 +2931,14 @@
         "P2_BUTTON2": "High Attack",
         "P2_BUTTON3": "Special Attack",
         "P2_BUTTON4": "Guard"
+    },
+    "eightman": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Jump",
+        "P1_BUTTON3": "Special",
+        "P2_BUTTON1": "Punch",
+        "P2_BUTTON2": "Jump",
+        "P2_BUTTON3": "Special"
     },
     "elecyoyo": {
         "P1_JOYSTICK_UP": "Up",
@@ -2544,6 +2965,10 @@
         "P1_BUTTON2": "Jump",
         "P2_BUTTON1": "Fire",
         "P2_BUTTON2": "Jump"
+    },
+    "enduror": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "enigma2": {
         "P1_JOYSTICK_LEFT": "Left",
@@ -2653,14 +3078,29 @@
         "P1_BUTTON2": "2nd Gear"
     },
     "f1en": {
-        "P1_BUTTON1": "Gear Down",
-        "P1_BUTTON2": "Gear Up"
+        "P1_BUTTON3": "Gear Up",
+        "P1_BUTTON4": "Gear Down",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P2_BUTTON1": "Gear Up",
+        "P2_BUTTON2": "Gear Down",
+        "P2_PEDAL": "Accelerate",
+        "P2_PEDAL2": "Brake"
     },
     "f1gpstar": {
-        "P1_BUTTON1": "Accelerate",
-        "P1_BUTTON2": "Brake",
-        "P1_BUTTON3": "Lo",
-        "P1_BUTTON4": "Hi"
+        "P1_BUTTON2": "Gear Shift",
+        "P1_BUTTON3": "Brake",
+        "P1_PEDAL": "Accelerate"
+    },
+    "f1gpstr2": {
+        "P1_PEDAL": "Accelerate"
+    },
+    "f1lap": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "f1superb": {
+        "P1_PEDAL": "Accelerate"
     },
     "fantasy": {
         "P1_JOYSTICK_UP": "Up",
@@ -2682,6 +3122,44 @@
         "P2_BUTTON1": "Throttle",
         "P2_BUTTON2": "Special"
     },
+    "fatfursp": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
+    },
+    "fatfury1": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Kick",
+        "P1_BUTTON3": "Throw",
+        "P2_BUTTON1": "Punch",
+        "P2_BUTTON2": "Kick",
+        "P2_BUTTON3": "Throw"
+    },
+    "fatfury2": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
+    },
+    "fatfury3": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
+    },
     "fax": {
         "P1_BUTTON1": "A",
         "P1_BUTTON2": "B",
@@ -2693,6 +3171,16 @@
         "P1_BUTTON2": "Detonate Bomb",
         "P2_BUTTON1": "Place Bomb",
         "P2_BUTTON2": "Detonate Bomb"
+    },
+    "fbfrenzy": {
+        "P1_BUTTON1": "Hike / Run",
+        "P1_BUTTON2": "Pass to B",
+        "P1_BUTTON3": "Pass to C",
+        "P1_BUTTON4": "Pass to D",
+        "P2_BUTTON1": "Hike / Run",
+        "P2_BUTTON2": "Pass to B",
+        "P2_BUTTON3": "Pass to C",
+        "P2_BUTTON4": "Pass to D"
     },
     "feversos": {
         "P1_BUTTON1": "Shot/Powerful Shot",
@@ -2722,8 +3210,28 @@
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Bomb"
     },
+    "fightfev": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
+    },
     "finalap2": {
-        "P1_BUTTON1": "High / Low"
+        "P1_BUTTON1": "High / Low",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "finalap3": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "finalapr": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "finalb": {
         "P1_JOYSTICK_UP": "Up",
@@ -2733,6 +3241,10 @@
         "P1_BUTTON1": "Weak",
         "P1_BUTTON2": "Medium Strength",
         "P1_BUTTON3": "Duck"
+    },
+    "finallap": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "firetrap": {
         "P1_JOYSTICKLEFT_UP": "Left Up",
@@ -2757,6 +3269,14 @@
         "P2_BUTTON1": "Shoot",
         "P2_BUTTON2": "Bomb"
     },
+    "flipshot": {
+        "P1_BUTTON1": "Special",
+        "P1_BUTTON2": "Slide",
+        "P1_BUTTON3": "Taunt",
+        "P2_BUTTON1": "Special",
+        "P2_BUTTON2": "Slide",
+        "P2_BUTTON3": "Taunt"
+    },
     "fnf": {
         "P1_BUTTON1": "View Change"
     },
@@ -2768,6 +3288,10 @@
         "P1_BUTTON2": "Pass / Rough Play",
         "P2_BUTTON1": "Shoot / Sliding Tackle",
         "P2_BUTTON2": "Pass / Rough Play"
+    },
+    "fordrace": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "forgottn": {
         "P1_JOYSTICK_UP": "Up",
@@ -2783,6 +3307,10 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Laser / Hold for Energy",
         "P1_BUTTON2": "Jump Button / Hold to Transform"
+    },
+    "fourtrax": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "freekick": {
         "P1_BUTTON1": "Kick"
@@ -2815,8 +3343,7 @@
     "frogs": {
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Tongue",
-        "P1_BUTTON2": "Jump"
+        "P1_BUTTON1": "Tongue"
     },
     "frontlin": {
         "P1_JOYSTICKLEFT": "Aim",
@@ -2847,7 +3374,9 @@
     },
     "ftspeed": {
         "P1_BUTTON1": "Accelerate",
-        "P1_BUTTON2": "Nitros"
+        "P1_BUTTON2": "Nitros",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "funkybee": {
         "P1_BUTTON1": "Stinger",
@@ -2926,6 +3455,16 @@
         "P1_JOYSTICK_RIGHT": "Control Right",
         "P1_BUTTON1": "Fire"
     },
+    "galaxyfg": {
+        "P1_BUTTON1": "Light Attack",
+        "P1_BUTTON2": "Medium Attack",
+        "P1_BUTTON3": "Heavy Attack",
+        "P1_BUTTON4": "Taunt",
+        "P2_BUTTON1": "Light Attack",
+        "P2_BUTTON2": "Medium Attack",
+        "P2_BUTTON3": "Heavy Attack",
+        "P2_BUTTON4": "Taunt"
+    },
     "galpani2": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -2953,12 +3492,30 @@
         "P2_BUTTON2": "Jump",
         "P2_BUTTON3": "Special"
     },
+    "ganryu": {
+        "P1_BUTTON1": "Sword",
+        "P1_BUTTON2": "Jump",
+        "P1_BUTTON3": "Chain",
+        "P2_BUTTON1": "Sword",
+        "P2_BUTTON2": "Jump",
+        "P2_BUTTON3": "Chain"
+    },
     "gaplus": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire"
+    },
+    "garou": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
     },
     "gaunt2": {
         "P1_JOYSTICK_UP": "Up",
@@ -3031,6 +3588,12 @@
         "P1_BUTTON1": "Shoot / Start",
         "P1_BUTTON2": "Beam"
     },
+    "ghostlop": {
+        "P1_BUTTON1": "Red Ball",
+        "P1_BUTTON2": "Blue Ball",
+        "P2_BUTTON1": "Red Ball",
+        "P2_BUTTON2": "Blue Ball"
+    },
     "ghostsev": {
         "P1_BUTTON1": "Action",
         "P2_BUTTON1": "Action"
@@ -3067,6 +3630,12 @@
         "P1_BUTTON1": "Stance",
         "P1_BUTTON2": "Shot"
     },
+    "glfgreatj": {
+        "P1_BUTTON1": "Stance Select",
+        "P1_BUTTON2": "Left",
+        "P1_BUTTON3": "Right",
+        "P1_BUTTON4": "Club Select"
+    },
     "gloc": {
         "P1_BUTTON1": "Vulcan - Gun",
         "P1_BUTTON2": "Missile",
@@ -3088,6 +3657,14 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Jump"
+    },
+    "goalx3": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Pass",
+        "P1_BUTTON3": "Short Kick",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Pass",
+        "P2_BUTTON3": "Short Kick"
     },
     "gogomile": {
         "P1_BUTTON1": "Return",
@@ -3141,6 +3718,30 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire"
     },
+    "gowcaizr": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
+    },
+    "gpilots": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Bomb",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Bomb"
+    },
+    "gprider": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "gpworld": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
     "gram2000": {
         "P1_BUTTON1": "Strike",
         "P1_BUTTON2": "Grapple",
@@ -3158,6 +3759,9 @@
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Thurst",
         "P1_BUTTON3": "Tractor/Shield"
+    },
+    "grchamp": {
+        "P1_PEDAL": "Accelerate"
     },
     "grdians": {
         "P1_BUTTON1": "Attack",
@@ -3220,16 +3824,42 @@
         "P1_BUTTON1": "Face Left",
         "P1_BUTTON2": "Face Right"
     },
+    "gtg2j": {
+        "P1_BUTTON1": "Swing"
+    },
+    "gtgt10": {
+        "P1_BUTTON1": "Face Left",
+        "P1_BUTTON2": "Face Right"
+    },
+    "gtgt20": {
+        "P1_BUTTON1": "Face Left",
+        "P1_BUTTON2": "Face Right"
+    },
+    "gtgt21": {
+        "P1_BUTTON1": "Face Left",
+        "P1_BUTTON2": "Face Right"
+    },
+    "gticlub": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake"
+    },
+    "gticlub2": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake"
+    },
     "gtmr": {
-        "P1_BUTTON1": "Accelerate"
+        "P1_BUTTON1": "Brake",
+        "P1_BUTTON2": "Accelerate"
     },
     "gtmr2": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Accelerate",
-        "P1_BUTTON2": "Brake"
+        "P1_BUTTON1": "Brake",
+        "P1_BUTTON2": "Accelerate"
     },
     "gtsers8": {
         "P1_BUTTON1": "1",
@@ -3255,7 +3885,8 @@
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire",
-        "P1_BUTTON2": "Bomb"
+        "P1_BUTTON2": "Bomb",
+        "P1_BUTTON3": "Auto Fire"
     },
     "gunbird2": {
         "P1_BUTTON1": "Fire",
@@ -3326,6 +3957,12 @@
         "P1_BUTTON4": "Left Strafe",
         "P1_BUTTON5": "Right Strafe"
     },
+    "gururin": {
+        "P1_BUTTON1": "Turn Left",
+        "P1_BUTTON2": "Turn Right",
+        "P2_BUTTON1": "Turn Left",
+        "P2_BUTTON2": "Turn Right"
+    },
     "guwange": {
         "P1_BUTTON1": "Shot/Spirit",
         "P1_BUTTON2": "Bomb",
@@ -3361,6 +3998,18 @@
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Warp"
     },
+    "hangon": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "hangonjr": {
+        "P1_PEDAL": "Accelerate"
+    },
+    "harddriv": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Clutch"
+    },
     "harddunk": {
         "P1_BUTTON1": "Turbo",
         "P1_BUTTON2": "Shoot",
@@ -3376,6 +4025,11 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Pass / Jump",
         "P1_BUTTON2": "Dive"
+    },
+    "harley": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Front Brake",
+        "P1_PEDAL3": "Back Brake"
     },
     "hatena": {
         "P1_BUTTON1": "1",
@@ -3405,6 +4059,13 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Attack",
         "P1_BUTTON2": "Jump"
+    },
+    "hcrash": {
+        "P1_PEDAL": "Accelerate"
+    },
+    "hdrivair": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "headon": {
         "P1_BUTTON1": "Accelerate"
@@ -3497,6 +4158,9 @@
         "P1_BUTTON1": "Angle",
         "P1_BUTTON2": "Grip"
     },
+    "hotchase": {
+        "P1_PEDAL": "Accelerate"
+    },
     "hotdogst": {
         "P1_BUTTON1": "Attack",
         "P1_BUTTON2": "Bomb",
@@ -3547,6 +4211,13 @@
         "P1_BUTTON1": "Go (Left)",
         "P1_BUTTON2": "Up",
         "P1_BUTTON3": "Go (Right)"
+    },
+    "hyprdriv": {
+        "P1_BUTTON3": "View 1",
+        "P1_BUTTON4": "View 2",
+        "P1_BUTTON5": "View 3",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "ibara": {
         "P1_BUTTON1": "Shot/Auto-Fire",
@@ -3603,6 +4274,10 @@
         "P1_BUTTON2": "Punch",
         "P1_BUTTON3": "Jump"
     },
+    "indy500": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
     "indyheat": {
         "P1_BUTTON1": "Turbo"
     },
@@ -3644,7 +4319,8 @@
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Fire / Gas"
+        "P1_BUTTON1": "Fire / Gas",
+        "P1_BUTTON2": "Game Select"
     },
     "invrvnge": {
         "P1_JOYSTICK": "Move",
@@ -3653,8 +4329,7 @@
         "P1_BUTTON1": "Fire"
     },
     "irobot": {
-        "P1_BUTTON1": "Fire",
-        "P1_BUTTON2": "??-not used-??"
+        "P1_BUTTON1": "Fire"
     },
     "jackal": {
         "P1_JOYSTICK_UP": "Up",
@@ -3683,16 +4358,42 @@
         "P1_BUTTON1": "B",
         "P1_BUTTON2": "A"
     },
+    "jak_capb": {
+        "P1_PEDAL": "Plunger"
+    },
     "jedi": {
         "P1_BUTTON1": "Fire / Rotate Left",
         "P1_BUTTON2": "Fire",
         "P1_BUTTON3": "Fire / Rotate Right"
+    },
+    "jetwave": {
+        "P1_PEDAL": "Accelerate"
     },
     "joemacr": {
         "P1_BUTTON1": "Attack",
         "P1_BUTTON2": "Jump",
         "P2_BUTTON1": "Attack",
         "P2_BUTTON2": "Jump"
+    },
+    "jojo": {
+        "P1_BUTTON1": "Light Attack",
+        "P1_BUTTON2": "Medium Attack",
+        "P1_BUTTON3": "Heavy Attack",
+        "P1_BUTTON4": "Stand",
+        "P2_BUTTON1": "Light Attack",
+        "P2_BUTTON2": "Medium Attack",
+        "P2_BUTTON3": "Heavy Attack",
+        "P2_BUTTON4": "Stand"
+    },
+    "jojoba": {
+        "P1_BUTTON1": "Light Attack",
+        "P1_BUTTON2": "Medium Attack",
+        "P1_BUTTON3": "Heavy Attack",
+        "P1_BUTTON4": "Stand",
+        "P2_BUTTON1": "Light Attack",
+        "P2_BUTTON2": "Medium Attack",
+        "P2_BUTTON3": "Heavy Attack",
+        "P2_BUTTON4": "Stand"
     },
     "journey": {
         "P1_JOYSTICK_UP": "Up",
@@ -3728,6 +4429,12 @@
         "P1_JOYSTICKRIGHT_LEFT": "Hand Left",
         "P1_JOYSTICKRIGHT_RIGHT": "Hand Right"
     },
+    "joyjoy": {
+        "P1_BUTTON1": "Turn Block",
+        "P1_BUTTON2": "L-Ball",
+        "P2_BUTTON1": "Turn Block",
+        "P2_BUTTON2": "L-Ball"
+    },
     "jpark": {
         "P1_BUTTON1": "Fire"
     },
@@ -3757,6 +4464,16 @@
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire"
+    },
+    "kabukikl": {
+        "P1_BUTTON1": "Light Slash",
+        "P1_BUTTON2": "Medium Slash",
+        "P1_BUTTON3": "Light Kick",
+        "P1_BUTTON4": "Medium Kick",
+        "P2_BUTTON1": "Light Slash",
+        "P2_BUTTON2": "Medium Slash",
+        "P2_BUTTON3": "Light Kick",
+        "P2_BUTTON4": "Medium Kick"
     },
     "kageki": {
         "P1_JOYSTICK_UP": "Up",
@@ -3793,10 +4510,24 @@
         "P1_BUTTON2": "Jump",
         "P1_BUTTON3": "Option"
     },
+    "karnovr": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Heavy Punch",
+        "P1_BUTTON3": "Light Kick",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Heavy Punch",
+        "P2_BUTTON3": "Light Kick",
+        "P2_BUTTON4": "Heavy Kick"
+    },
     "karous": {
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Sword",
         "P1_BUTTON3": "Shield"
+    },
+    "kartduel": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "kchamp": {
         "P1_JOYSTICKLEFT_UP": "Up",
@@ -3855,7 +4586,8 @@
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Punch",
-        "P1_BUTTON2": "Uppercut"
+        "P1_BUTTON2": "Uppercut",
+        "P1_BUTTON3": "Duck"
     },
     "kinst": {
         "P1_JOYSTICK_UP": "Jump",
@@ -3881,6 +4613,16 @@
         "P1_BUTTON5": "Medium (Low Attack)",
         "P1_BUTTON6": "Fierce (Low Attack)"
     },
+    "kizuna": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Kick",
+        "P1_BUTTON3": "Weapon",
+        "P1_BUTTON4": "Tag",
+        "P2_BUTTON1": "Punch",
+        "P2_BUTTON2": "Kick",
+        "P2_BUTTON3": "Weapon",
+        "P2_BUTTON4": "Tag"
+    },
     "klax": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -3896,6 +4638,36 @@
         "P1_BUTTON1": "Attack",
         "P1_BUTTON2": "Jump"
     },
+    "kof2000": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
+    },
+    "kof2001": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
+    },
+    "kof2002": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
+    },
     "kof2002um": {
         "P1_BUTTON1": "Weak Punch",
         "P1_BUTTON2": "Weak Kick",
@@ -3905,6 +4677,76 @@
         "P2_BUTTON2": "Weak Kick",
         "P2_BUTTON4": "Strong Punch",
         "P2_BUTTON5": "Strong Kick"
+    },
+    "kof2003": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
+    },
+    "kof94": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
+    },
+    "kof95": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
+    },
+    "kof96": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
+    },
+    "kof97": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
+    },
+    "kof98": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
+    },
+    "kof99": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
     },
     "kofskyst": {
         "P1_BUTTON1": "Fire",
@@ -3937,6 +4779,22 @@
         "P1_BUTTON1": "A",
         "P1_BUTTON2": "B",
         "P1_BUTTON3": "C"
+    },
+    "kotm": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Kick",
+        "P1_BUTTON3": "Run",
+        "P2_BUTTON1": "Punch",
+        "P2_BUTTON2": "Kick",
+        "P2_BUTTON3": "Run"
+    },
+    "kotm2": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Kick",
+        "P1_BUTTON3": "Jump",
+        "P2_BUTTON1": "Punch",
+        "P2_BUTTON2": "Kick",
+        "P2_BUTTON3": "Jump"
     },
     "kov": {
         "P1_BUTTON1": "Attack",
@@ -4075,7 +4933,28 @@
         "P1_JOYSTICK_RIGHT": "Right"
     },
     "lagunar": {
-        "P1_BUTTON1": "High / Low"
+        "P1_BUTTON2": "High / Low",
+        "P1_PEDAL": "Accelerate"
+    },
+    "lastblad": {
+        "P1_BUTTON1": "Light Slash",
+        "P1_BUTTON2": "Heavy Slash",
+        "P1_BUTTON3": "Kick",
+        "P1_BUTTON4": "Repel",
+        "P2_BUTTON1": "Light Slash",
+        "P2_BUTTON2": "Heavy Slash",
+        "P2_BUTTON3": "Kick",
+        "P2_BUTTON4": "Repel"
+    },
+    "lastbld2": {
+        "P1_BUTTON1": "Light Slash",
+        "P1_BUTTON2": "Heavy Slash",
+        "P1_BUTTON3": "Kick",
+        "P1_BUTTON4": "Repel",
+        "P2_BUTTON1": "Light Slash",
+        "P2_BUTTON2": "Heavy Slash",
+        "P2_BUTTON3": "Kick",
+        "P2_BUTTON4": "Repel"
     },
     "lastduel": {
         "P1_JOYSTICK_UP": "Up",
@@ -4084,6 +4963,10 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Button 1",
         "P1_BUTTON2": "Button 2"
+    },
+    "lbowling": {
+        "P1_BUTTON1": "Set Shot",
+        "P2_BUTTON1": "Set Shot"
     },
     "ldrun": {
         "P1_JOYSTICK_UP": "Up",
@@ -4103,11 +4986,23 @@
         "P2_BUTTON3": "Use Item",
         "P2_BUTTON4": "Select Item"
     },
+    "legendos": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Guard",
+        "P2_BUTTON1": "Punch",
+        "P2_BUTTON2": "Guard"
+    },
     "lemans24": {
         "P1_BUTTON1": "V1",
         "P1_BUTTON2": "V2",
         "P1_BUTTON3": "V3",
-        "P1_BUTTON7": "V4"
+        "P1_BUTTON4": "V4",
+        "P1_BUTTON5": "Shift 1",
+        "P1_BUTTON6": "Shift 2",
+        "P1_BUTTON7": "Shift 3",
+        "P1_BUTTON8": "Shift 4",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "lethalen": {
         "P1_BUTTON1": "Fire"
@@ -4148,7 +5043,8 @@
     "llander": {
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Abort"
+        "P1_BUTTON3": "Abort",
+        "P1_PEDAL": "Thrust"
     },
     "lnc": {
         "P1_JOYSTICK_UP": "Up",
@@ -4192,6 +5088,16 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire"
     },
+    "lresort": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Unit",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Unit"
+    },
+    "luckywld": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
     "lupin3": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -4217,13 +5123,35 @@
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Jump"
     },
+    "magdrop2": {
+        "P1_BUTTON1": "Catch",
+        "P1_BUTTON2": "Throw",
+        "P2_BUTTON1": "Catch",
+        "P2_BUTTON2": "Throw"
+    },
+    "magdrop3": {
+        "P1_BUTTON1": "Catch",
+        "P1_BUTTON2": "Throw",
+        "P1_BUTTON3": "Add Line",
+        "P2_BUTTON1": "Catch",
+        "P2_BUTTON2": "Throw",
+        "P2_BUTTON3": "Add Line"
+    },
+    "maglord": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Jump",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Jump"
+    },
     "magspot": {
         "P1_JOYSTICK_LEFT": "L",
         "P1_JOYSTICK_RIGHT": "R",
         "P1_BUTTON1": "Fire"
     },
     "magtruck": {
-        "P1_BUTTON1": "Pedal"
+        "P1_BUTTON1": "View Change",
+        "P1_BUTTON2": "Shift Up",
+        "P1_BUTTON3": "Shift Down"
     },
     "mainevt": {
         "P1_JOYSTICK_UP": "Up",
@@ -4242,7 +5170,11 @@
         "P1_BUTTON2": "Kick"
     },
     "manxtt": {
-        "P1_BUTTON1": "V1"
+        "P1_JOYSTICK": "Shift",
+        "P1_JOYSTICK_UP": "Shift Up",
+        "P1_JOYSTICK_DOWN": "Shift Down",
+        "P1_PEDAL": "Throttle",
+        "P1_PEDAL2": "Brake"
     },
     "mappy": {
         "P1_JOYSTICK_LEFT": "Left",
@@ -4273,16 +5205,29 @@
         "P1_BUTTON1": "Action Punch",
         "P1_BUTTON2": "Action Kick"
     },
+    "matrim": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
+    },
     "maxforce": {
         "P1_BUTTON1": "Fire"
     },
     "maxrpm": {
-        "P1_BUTTON1": "Shift Up",
-        "P1_BUTTON2": "Shift Down"
+        "P1_JOYSTICK": "Shift",
+        "P1_JOYSTICK_UP": "Shift Up",
+        "P1_JOYSTICK_DOWN": "Shift Down"
     },
     "maxspeed": {
         "P1_BUTTON1": "Accelerate",
-        "P1_BUTTON2": "Gear Up"
+        "P1_BUTTON2": "Gear Up",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "mayday": {
         "P1_JOYSTICK_UP": "Up",
@@ -4317,6 +5262,14 @@
     "mechatt": {
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Grenade"
+    },
+    "megaman": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Jump",
+        "P1_BUTTON3": "Weapon Change",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Jump",
+        "P2_BUTTON3": "Weapon Change"
     },
     "megaman2": {
         "P1_JOYSTICK_UP": "Up",
@@ -4373,6 +5326,10 @@
         "P1_BUTTON1": "Fire/Jump",
         "P1_BUTTON2": "Shield"
     },
+    "midnrun": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
     "midres": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -4380,6 +5337,12 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Shoot",
         "P1_BUTTON2": "Jump"
+    },
+    "miexchng": {
+        "P1_BUTTON1": "Catch",
+        "P1_BUTTON2": "Throw",
+        "P2_BUTTON1": "Catch",
+        "P2_BUTTON2": "Throw"
     },
     "mightybj": {
         "P1_JOYSTICK_UP": "Up",
@@ -4428,7 +5391,8 @@
         "P1_BUTTON2": "Block",
         "P1_BUTTON3": "High Kick",
         "P1_BUTTON4": "Low Punch",
-        "P1_BUTTON5": "Low Kick"
+        "P1_BUTTON5": "Low Kick",
+        "P1_BUTTON6": "Block"
     },
     "mk2": {
         "P1_JOYSTICK_UP": "Jump",
@@ -4439,7 +5403,8 @@
         "P1_BUTTON2": "Block",
         "P1_BUTTON3": "High Kick",
         "P1_BUTTON4": "Low Punch",
-        "P1_BUTTON5": "Low Kick"
+        "P1_BUTTON5": "Low Kick",
+        "P1_BUTTON6": "Block"
     },
     "mk3": {
         "P1_JOYSTICK_UP": "Jump",
@@ -4458,11 +5423,11 @@
         "P1_JOYSTICK_DOWN": "Duck",
         "P1_JOYSTICK_LEFT": "Move Left",
         "P1_JOYSTICK_RIGHT": "Move Right",
-        "P1_BUTTON1": "High Punch",
-        "P1_BUTTON2": "Block",
-        "P1_BUTTON3": "High Kick",
-        "P1_BUTTON4": "Low Punch",
-        "P1_BUTTON5": "Low Kick",
+        "P1_BUTTON1": "High Kick",
+        "P1_BUTTON2": "High Punch",
+        "P1_BUTTON3": "Block",
+        "P1_BUTTON4": "Low Kick",
+        "P1_BUTTON5": "Low Punch",
         "P1_BUTTON6": "Run"
     },
     "mmatrix": {
@@ -4470,8 +5435,7 @@
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Shoot",
-        "P1_BUTTON2": "Bomb"
+        "P1_BUTTON1": "Shoot"
     },
     "mmpork": {
         "P1_BUTTON1": "Shot/Auto-Fire",
@@ -4480,6 +5444,12 @@
         "P2_BUTTON1": "Shot/Auto-Fire",
         "P2_BUTTON2": "Lard Attack/Pierce Shot",
         "P2_BUTTON3": "Bomb"
+    },
+    "mocapb": {
+        "P1_PEDAL": "Left Glove Rear-Front",
+        "P1_PEDAL2": "Left Glove Left-Right",
+        "P2_PEDAL": "Right Glove Rear-Front",
+        "P2_PEDAL2": "Right Glove Left-Right"
     },
     "moguchan": {
         "P1_JOYSTICK_UP": "Up",
@@ -4543,7 +5513,19 @@
     "moonwar": {
         "P1_BUTTON1": "Fire Missile",
         "P1_BUTTON2": "Warp Drive",
-        "P1_BUTTON3": "Shields"
+        "P1_BUTTON3": "Shields",
+        "P1_BUTTON4": "Hyperflip"
+    },
+    "motofren": {
+        "P1_PEDAL": "Throttle"
+    },
+    "motoraid": {
+        "P1_PEDAL": "Throttle",
+        "P1_PEDAL2": "Brake"
+    },
+    "motoxgo": {
+        "P1_PEDAL": "Throttle",
+        "P1_PEDAL2": "Brake"
     },
     "mouser": {
         "P1_BUTTON1": "Jump"
@@ -4587,9 +5569,11 @@
         "P1_BUTTON1": "Shoot",
         "P1_BUTTON2": "Jump",
         "P1_BUTTON3": "Grenade",
+        "P1_BUTTON4": "Metal Slug Attack",
         "P2_BUTTON1": "Shoot",
         "P2_BUTTON2": "Jump",
-        "P2_BUTTON3": "Grenade"
+        "P2_BUTTON3": "Grenade",
+        "P2_BUTTON4": "Metal Slug Attack"
     },
     "ms5pcb": {
         "P1_BUTTON1": "Shoot",
@@ -4705,17 +5689,21 @@
         "P1_BUTTON1": "Shoot",
         "P1_BUTTON2": "Jump",
         "P1_BUTTON3": "Grenade",
+        "P1_BUTTON4": "Metal Slug Attack",
         "P2_BUTTON1": "Shoot",
         "P2_BUTTON2": "Jump",
-        "P2_BUTTON3": "Grenade"
+        "P2_BUTTON3": "Grenade",
+        "P2_BUTTON4": "Metal Slug Attack"
     },
     "mslug4h": {
         "P1_BUTTON1": "Shoot",
         "P1_BUTTON2": "Jump",
         "P1_BUTTON3": "Grenade",
+        "P1_BUTTON4": "Metal Slug Attack",
         "P2_BUTTON1": "Shoot",
         "P2_BUTTON2": "Jump",
-        "P2_BUTTON3": "Grenade"
+        "P2_BUTTON3": "Grenade",
+        "P2_BUTTON4": "Metal Slug Attack"
     },
     "mslug5": {
         "P1_BUTTON1": "Shoot",
@@ -4751,9 +5739,13 @@
         "P1_BUTTON1": "Shoot",
         "P1_BUTTON2": "Jump",
         "P1_BUTTON3": "Grenade",
+        "P1_BUTTON4": "Metal Slug Attack",
+        "P1_BUTTON5": "Switch Weapon",
         "P2_BUTTON1": "Shoot",
         "P2_BUTTON2": "Jump",
-        "P2_BUTTON3": "Grenade"
+        "P2_BUTTON3": "Grenade",
+        "P2_BUTTON4": "Metal Slug Attack",
+        "P2_BUTTON5": "Switch Weapon"
     },
     "mslugx": {
         "P1_BUTTON1": "Shoot",
@@ -4825,6 +5817,12 @@
         "P2_BUTTON1": "Button B",
         "P2_BUTTON2": "Button A"
     },
+    "mutnat": {
+        "P1_BUTTON1": "Attack",
+        "P1_BUTTON2": "Jump",
+        "P2_BUTTON1": "Attack",
+        "P2_BUTTON2": "Jump"
+    },
     "mvp": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -4845,6 +5843,20 @@
         "P1_BUTTON4": "Kick - Short",
         "P1_BUTTON5": "Kick - Forward",
         "P1_BUTTON6": "Kick - Round-House"
+    },
+    "mvsc2": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Heavy Punch",
+        "P1_BUTTON3": "Assist 1",
+        "P1_BUTTON4": "Light Kick",
+        "P1_BUTTON5": "Heavy Kick",
+        "P1_BUTTON6": "Assist 2",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Heavy Punch",
+        "P2_BUTTON3": "Assist 1",
+        "P2_BUTTON4": "Light Kick",
+        "P2_BUTTON5": "Heavy Kick",
+        "P2_BUTTON6": "Assist 2"
     },
     "mwalk": {
         "P1_JOYSTICK_UP": "Up",
@@ -4883,6 +5895,14 @@
         "P1_BUTTON1": "Shoot",
         "P1_BUTTON2": "Jump"
     },
+    "nam1975": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Grenade",
+        "P1_BUTTON3": "Run",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Grenade",
+        "P2_BUTTON3": "Run"
+    },
     "nametune": {
         "P1_BUTTON1": "1",
         "P1_BUTTON2": "2",
@@ -4896,8 +5916,8 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Jump",
-        "P1_BUTTON3": "Crouch",
-        "P1_BUTTON4": "Rocket Bomb"
+        "P1_BUTTON3": "Rocket Bomb",
+        "P1_BUTTON4": "Crouch"
     },
     "nastar": {
         "P1_JOYSTICK_UP": "Up",
@@ -4961,6 +5981,22 @@
         "P2_BUTTON1": "Attack",
         "P2_BUTTON2": "Jump"
     },
+    "ncombat": {
+        "P1_BUTTON1": "Attack",
+        "P1_BUTTON2": "Jump",
+        "P1_BUTTON3": "Special",
+        "P2_BUTTON1": "Attack",
+        "P2_BUTTON2": "Jump",
+        "P2_BUTTON3": "Special"
+    },
+    "ncommand": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Somersault",
+        "P1_BUTTON3": "Ninja Magic",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Somersault",
+        "P2_BUTTON3": "Ninja Magic"
+    },
     "nebulray": {
         "P1_BUTTON1": "Attack",
         "P1_BUTTON2": "Bomb",
@@ -4981,6 +6017,28 @@
         "P2_BUTTON1": "Attack",
         "P2_BUTTON2": "Jump"
     },
+    "neobombe": {
+        "P1_BUTTON1": "Bomb",
+        "P1_BUTTON2": "Special",
+        "P1_BUTTON3": "Stop Bomb",
+        "P2_BUTTON1": "Bomb",
+        "P2_BUTTON2": "Special",
+        "P2_BUTTON3": "Stop Bomb"
+    },
+    "neocup98": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "High Pass",
+        "P1_BUTTON3": "Short Pass",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "High Pass",
+        "P2_BUTTON3": "Short Pass"
+    },
+    "neodrift": {
+        "P1_BUTTON1": "Accelerate",
+        "P1_BUTTON2": "Brake",
+        "P2_BUTTON1": "Accelerate",
+        "P2_BUTTON2": "Brake"
+    },
     "neogeo": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -4990,6 +6048,10 @@
         "P1_BUTTON2": "B",
         "P1_BUTTON3": "C",
         "P1_BUTTON4": "D"
+    },
+    "neomrdo": {
+        "P1_BUTTON1": "Attack",
+        "P2_BUTTON1": "Attack"
     },
     "nibbler": {
         "P1_JOYSTICK_UP": "Up",
@@ -5003,6 +6065,16 @@
         "P2_BUTTON1": "Attack",
         "P2_BUTTON2": "Jump"
     },
+    "ninjamas": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Heavy Punch",
+        "P1_BUTTON3": "Light Kick",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Heavy Punch",
+        "P2_BUTTON3": "Light Kick",
+        "P2_BUTTON4": "Heavy Kick"
+    },
     "ninjaw": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -5010,6 +6082,14 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Dagger",
         "P1_BUTTON2": "Ninja Star"
+    },
+    "nitd": {
+        "P1_BUTTON1": "Attack",
+        "P1_BUTTON2": "Jump",
+        "P1_BUTTON3": "Attack",
+        "P2_BUTTON1": "Attack",
+        "P2_BUTTON2": "Jump",
+        "P2_BUTTON3": "Attack"
     },
     "nomnlnd": {
         "P1_JOYSTICK_UP": "Up",
@@ -5051,6 +6131,116 @@
         "P1_BUTTON5": "L",
         "P1_BUTTON6": "R"
     },
+    "nss_actr": {
+        "P1_BUTTON1": "B",
+        "P1_BUTTON2": "A",
+        "P1_BUTTON3": "R",
+        "P1_BUTTON4": "Y",
+        "P1_BUTTON5": "X",
+        "P1_BUTTON6": "L"
+    },
+    "nss_adam": {
+        "P1_BUTTON1": "B",
+        "P1_BUTTON2": "A",
+        "P1_BUTTON3": "R",
+        "P1_BUTTON4": "Y",
+        "P1_BUTTON5": "X",
+        "P1_BUTTON6": "L"
+    },
+    "nss_aten": {
+        "P1_BUTTON1": "B",
+        "P1_BUTTON2": "A",
+        "P1_BUTTON3": "R",
+        "P1_BUTTON4": "Y",
+        "P1_BUTTON5": "X",
+        "P1_BUTTON6": "L"
+    },
+    "nss_con3": {
+        "P1_BUTTON1": "B",
+        "P1_BUTTON2": "A",
+        "P1_BUTTON3": "R",
+        "P1_BUTTON4": "Y",
+        "P1_BUTTON5": "X",
+        "P1_BUTTON6": "L"
+    },
+    "nss_fzer": {
+        "P1_BUTTON1": "B",
+        "P1_BUTTON2": "A",
+        "P1_BUTTON3": "R",
+        "P1_BUTTON4": "Y",
+        "P1_BUTTON5": "X",
+        "P1_BUTTON6": "L"
+    },
+    "nss_lwep": {
+        "P1_BUTTON1": "B",
+        "P1_BUTTON2": "A",
+        "P1_BUTTON3": "R",
+        "P1_BUTTON4": "Y",
+        "P1_BUTTON5": "X",
+        "P1_BUTTON6": "L"
+    },
+    "nss_ncaa": {
+        "P1_BUTTON1": "B",
+        "P1_BUTTON2": "A",
+        "P1_BUTTON3": "R",
+        "P1_BUTTON4": "Y",
+        "P1_BUTTON5": "X",
+        "P1_BUTTON6": "L"
+    },
+    "nss_rob3": {
+        "P1_BUTTON1": "B",
+        "P1_BUTTON2": "A",
+        "P1_BUTTON3": "R",
+        "P1_BUTTON4": "Y",
+        "P1_BUTTON5": "X",
+        "P1_BUTTON6": "L"
+    },
+    "nss_skin": {
+        "P1_BUTTON1": "B",
+        "P1_BUTTON2": "A",
+        "P1_BUTTON3": "R",
+        "P1_BUTTON4": "Y",
+        "P1_BUTTON5": "X",
+        "P1_BUTTON6": "L"
+    },
+    "nss_smw": {
+        "P1_BUTTON1": "B",
+        "P1_BUTTON2": "A",
+        "P1_BUTTON3": "R",
+        "P1_BUTTON4": "Y",
+        "P1_BUTTON5": "X",
+        "P1_BUTTON6": "L"
+    },
+    "nss_ssoc": {
+        "P1_BUTTON1": "B",
+        "P1_BUTTON2": "A",
+        "P1_BUTTON3": "R",
+        "P1_BUTTON4": "Y",
+        "P1_BUTTON5": "X",
+        "P1_BUTTON6": "L"
+    },
+    "nss_sten": {
+        "P1_BUTTON1": "B",
+        "P1_BUTTON2": "A",
+        "P1_BUTTON3": "R",
+        "P1_BUTTON4": "Y",
+        "P1_BUTTON5": "X",
+        "P1_BUTTON6": "L"
+    },
+    "nwarr": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Middle Punch",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Light Kick",
+        "P1_BUTTON5": "Middle Kick",
+        "P1_BUTTON6": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Middle Punch",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Light Kick",
+        "P2_BUTTON5": "Middle Kick",
+        "P2_BUTTON6": "Heavy Kick"
+    },
     "nyny": {
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
@@ -5063,7 +6253,14 @@
         "P1_BUTTON1": "Radio",
         "P1_BUTTON2": "View 1",
         "P1_BUTTON3": "View 2",
-        "P1_BUTTON4": "View 3"
+        "P1_BUTTON4": "View 3",
+        "P1_BUTTON5": "Gear 1",
+        "P1_BUTTON6": "Gear 2",
+        "P1_BUTTON7": "Gear 3",
+        "P1_BUTTON8": "Gear 4",
+        "P1_BUTTON9": "Neutral",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "offroadt": {
         "P1_BUTTON1": "Nitro / Start"
@@ -5143,7 +6340,9 @@
         "P1_BUTTON1": "View Change"
     },
     "outrun": {
-        "P1_BUTTON1": "High / Low"
+        "P1_BUTTON3": "High / Low",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "outzone": {
         "P1_BUTTON1": "Fire",
@@ -5157,14 +6356,24 @@
         "P1_BUTTON3": "High / Low"
     },
     "overrev": {
-        "P1_BUTTON1": "View IN",
-        "P1_BUTTON2": "View OUT"
+        "P1_JOYSTICK": "Shift",
+        "P1_JOYSTICK_UP": "Shift Up",
+        "P1_JOYSTICK_DOWN": "Shift Down",
+        "P1_BUTTON3": "View IN",
+        "P1_BUTTON4": "View OUT",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "overtop": {
+        "P1_BUTTON1": "Accelerate",
+        "P1_BUTTON2": "Brake",
+        "P2_BUTTON1": "Accelerate",
+        "P2_BUTTON2": "Brake"
     },
     "pacland": {
-        "P1_JOYSTICK": "Run",
-        "P1_JOYSTICK_LEFT": "Run Left",
-        "P1_JOYSTICK_RIGHT": "Run Right",
-        "P1_BUTTON1": "Jump"
+        "P1_BUTTON1": "Left",
+        "P1_BUTTON2": "Right",
+        "P1_BUTTON3": "Jump"
     },
     "pacmania": {
         "P1_JOYSTICK_UP": "Up",
@@ -5206,6 +6415,10 @@
         "P1_BUTTON1": "Holing",
         "P1_BUTTON2": "Closing"
     },
+    "panicbom": {
+        "P1_BUTTON1": "Turn Bombs",
+        "P2_BUTTON1": "Turn Bombs"
+    },
     "paperboy": {
         "P1_BUTTON1": "Throw",
         "P1_BUTTON2": "Throw"
@@ -5220,6 +6433,13 @@
         "P1_BUTTON2": "Right Flipper Button",
         "P1_BUTTON3": "Shake and Start Button (Left)",
         "P1_BUTTON4": "Shake and Start Button (Right)"
+    },
+    "pbillian": {
+        "P1_PEDAL": "Plunger"
+    },
+    "pbobbl2n": {
+        "P1_BUTTON1": "Shoot",
+        "P2_BUTTON1": "Shoot"
     },
     "pbobble": {
         "P1_JOYSTICK_LEFT": "Left",
@@ -5240,6 +6460,25 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Shoot"
     },
+    "pbobblen": {
+        "P1_BUTTON1": "Shoot",
+        "P2_BUTTON1": "Shoot"
+    },
+    "pc_duckh": {
+        "P1_BUTTON1": "B",
+        "P1_BUTTON2": "A",
+        "P1_BUTTON3": "Gun Trigger"
+    },
+    "pc_hgaly": {
+        "P1_BUTTON1": "B",
+        "P1_BUTTON2": "A",
+        "P1_BUTTON3": "Gun Trigger"
+    },
+    "pc_wgnmn": {
+        "P1_BUTTON1": "B",
+        "P1_BUTTON2": "A",
+        "P1_BUTTON3": "Gun Trigger"
+    },
     "pclubj": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -5249,7 +6488,13 @@
         "P1_BUTTON2": "Cancel"
     },
     "pdrift": {
-        "P1_BUTTON1": "High / Low"
+        "P1_BUTTON3": "High / Low",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "pdriftl": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "pengo": {
         "P1_JOYSTICK_UP": "Up",
@@ -5277,6 +6522,16 @@
         "P1_BUTTON2": "Hard Attack",
         "P2_BUTTON1": "Light Attack",
         "P2_BUTTON2": "Hard Attack"
+    },
+    "pgoal": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Pass",
+        "P1_BUTTON3": "Trick",
+        "P1_BUTTON4": "Save",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Pass",
+        "P2_BUTTON3": "Trick",
+        "P2_BUTTON4": "Save"
     },
     "phelios": {
         "P1_BUTTON1": "Fire",
@@ -5318,7 +6573,8 @@
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Jump"
+        "P1_BUTTON1": "Jump",
+        "P1_BUTTON2": "Jump"
     },
     "pitfight": {
         "P1_JOYSTICK_UP": "Up",
@@ -5328,6 +6584,16 @@
         "P1_BUTTON1": "Punch",
         "P1_BUTTON2": "Kick",
         "P1_BUTTON3": "Start / Jump"
+    },
+    "pjustic": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Heavy Punch",
+        "P1_BUTTON4": "Light Kick",
+        "P1_BUTTON5": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Heavy Punch",
+        "P2_BUTTON4": "Light Kick",
+        "P2_BUTTON5": "Heavy Kick"
     },
     "platoon": {
         "P1_JOYSTICK_UP": "Up",
@@ -5351,7 +6617,54 @@
         "P2_BUTTON1": "A",
         "P2_BUTTON2": "B"
     },
+    "pleiadbl": {
+        "P1_JOYSTICK_LEFT": "Left",
+        "P1_JOYSTICK_RIGHT": "Right",
+        "P1_BUTTON1": "Fire",
+        "P1_BUTTON2": "Warp"
+    },
+    "pleiadce": {
+        "P1_JOYSTICK_LEFT": "Left",
+        "P1_JOYSTICK_RIGHT": "Right",
+        "P1_BUTTON1": "Fire",
+        "P1_BUTTON2": "Warp"
+    },
     "pleiads": {
+        "P1_JOYSTICK_LEFT": "Left",
+        "P1_JOYSTICK_RIGHT": "Right",
+        "P1_BUTTON1": "Fire"
+    },
+    "pleiadsgmp": {
+        "P1_JOYSTICK_LEFT": "Left",
+        "P1_JOYSTICK_RIGHT": "Right",
+        "P1_BUTTON1": "Fire",
+        "P1_BUTTON2": "Warp"
+    },
+    "pleiadsi": {
+        "P1_JOYSTICK_LEFT": "Left",
+        "P1_JOYSTICK_RIGHT": "Right",
+        "P1_BUTTON1": "Fire",
+        "P1_BUTTON2": "Warp"
+    },
+    "pleiadsia": {
+        "P1_JOYSTICK_LEFT": "Left",
+        "P1_JOYSTICK_RIGHT": "Right",
+        "P1_BUTTON1": "Fire",
+        "P1_BUTTON2": "Warp"
+    },
+    "pleiadsmm": {
+        "P1_JOYSTICK_LEFT": "Left",
+        "P1_JOYSTICK_RIGHT": "Right",
+        "P1_BUTTON1": "Fire",
+        "P1_BUTTON2": "Warp"
+    },
+    "pleiadsn": {
+        "P1_JOYSTICK_LEFT": "Left",
+        "P1_JOYSTICK_RIGHT": "Right",
+        "P1_BUTTON1": "Fire",
+        "P1_BUTTON2": "Warp"
+    },
+    "pleiadss": {
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire",
@@ -5386,6 +6699,14 @@
         "P2_BUTTON1": "Rotate Left",
         "P2_BUTTON2": "Rotate Right"
     },
+    "pnyaa": {
+        "P1_BUTTON1": "Turn Left",
+        "P1_BUTTON2": "Turn Right",
+        "P1_BUTTON3": "Change Nyan",
+        "P2_BUTTON1": "Turn Left",
+        "P2_BUTTON2": "Turn Right",
+        "P2_BUTTON3": "Change Nyan"
+    },
     "polaris": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -5394,10 +6715,14 @@
         "P1_BUTTON1": "Fire"
     },
     "polepos": {
-        "P1_BUTTON1": "High / Low"
+        "P1_BUTTON3": "High / Low",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "polepos2": {
-        "P1_BUTTON1": "High / Low"
+        "P1_BUTTON3": "High / Low",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "policetr": {
         "P1_BUTTON1": "Fire"
@@ -5451,10 +6776,22 @@
         "P1_BUTTON3": "Wheelie",
         "P1_BUTTON4": "2wd/4wd"
     },
+    "preisle2": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Bomb",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Bomb"
+    },
     "profpac": {
         "P1_BUTTON1": "A",
         "P1_BUTTON2": "B",
         "P1_BUTTON3": "C"
+    },
+    "pspikes2": {
+        "P1_BUTTON1": "Hit",
+        "P1_BUTTON2": "Toss / Hit",
+        "P2_BUTTON1": "Hit",
+        "P2_BUTTON2": "Toss / Hit"
     },
     "psychos": {
         "P1_JOYSTICK": "Move",
@@ -5484,6 +6821,12 @@
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire"
+    },
+    "pulstar": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Unit",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Unit"
     },
     "punchout": {
         "P1_JOYSTICK_UP": "Guard Up",
@@ -5523,6 +6866,10 @@
     "puzzldpr": {
         "P1_BUTTON1": "Fire",
         "P2_BUTTON1": "Fire"
+    },
+    "puzzledp": {
+        "P1_BUTTON1": "Shoot",
+        "P2_BUTTON1": "Shoot"
     },
     "pzloop2": {
         "P1_BUTTON1": "Shot",
@@ -5566,9 +6913,7 @@
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Action A",
-        "P1_BUTTON2": "Action B",
-        "P2_BUTTON1": "Action A",
-        "P2_BUTTON2": "Action B"
+        "P2_BUTTON1": "Action A"
     },
     "quartet": {
         "P1_JOYSTICK_UP": "Up",
@@ -5592,6 +6937,115 @@
         "P2_BUTTON2": "Bomb",
         "P2_BUTTON3": "Rapid Fire"
     },
+    "racedriv": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Clutch"
+    },
+    "raceon": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "rachero": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "racingj": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "racingj2": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "racingj2m": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake"
+    },
+    "racingj2ma": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake"
+    },
+    "racingj2me": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake"
+    },
+    "racingj2mj": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake"
+    },
+    "racingj2n": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake",
+        "P2_PEDAL": "Clutch"
+    },
+    "racingj2na": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake",
+        "P2_PEDAL": "Clutch"
+    },
+    "racingj2ne": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake",
+        "P2_PEDAL": "Clutch"
+    },
+    "racingj2nj": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake",
+        "P2_PEDAL": "Clutch"
+    },
+    "racingjm": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake"
+    },
+    "racingjma": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake"
+    },
+    "racingjme": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake"
+    },
+    "racingjmj": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake"
+    },
+    "racingjn": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake",
+        "P2_PEDAL": "Clutch"
+    },
+    "racingjna": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake",
+        "P2_PEDAL": "Clutch"
+    },
+    "racingjne": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake",
+        "P2_PEDAL": "Clutch"
+    },
+    "racingjnj": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake",
+        "P2_PEDAL": "Clutch"
+    },
     "radarscp": {
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
@@ -5610,7 +7064,18 @@
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Shoot"
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Jump"
+    },
+    "ragnagrd": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
     },
     "raiden3": {
         "P1_BUTTON1": "Attack",
@@ -5631,12 +7096,6 @@
         "P2_BUTTON1": "Fire",
         "P2_BUTTON2": "Bomb",
         "P2_BUTTON3": "Rapid Fire"
-    },
-    "rainbow": {
-        "P1_JOYSTICK_LEFT": "Left",
-        "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Rainbow",
-        "P1_BUTTON2": "Jump"
     },
     "rallyx": {
         "P1_JOYSTICK_UP": "Up",
@@ -5663,6 +7122,10 @@
         "P1_BUTTON1": "Place Piece/Fire/Start",
         "P1_BUTTON2": "Rotate Piece/Fire"
     },
+    "rangrmsn": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
     "rastan": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -5670,6 +7133,42 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Attack",
         "P1_BUTTON2": "Jump"
+    },
+    "raverace": {
+        "P1_BUTTON3": "Clutch",
+        "P1_BUTTON4": "View Change",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "rbff1": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Kick",
+        "P1_BUTTON3": "Power Attack",
+        "P1_BUTTON4": "Change Plane",
+        "P2_BUTTON1": "Punch",
+        "P2_BUTTON2": "Kick",
+        "P2_BUTTON3": "Power Attack",
+        "P2_BUTTON4": "Change Plane"
+    },
+    "rbff2": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Kick",
+        "P1_BUTTON3": "Power Attack",
+        "P1_BUTTON4": "Change Plane",
+        "P2_BUTTON1": "Punch",
+        "P2_BUTTON2": "Kick",
+        "P2_BUTTON3": "Power Attack",
+        "P2_BUTTON4": "Change Plane"
+    },
+    "rbffspec": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Kick",
+        "P1_BUTTON3": "Power Attack",
+        "P1_BUTTON4": "Change Plane",
+        "P2_BUTTON1": "Punch",
+        "P2_BUTTON2": "Kick",
+        "P2_BUTTON3": "Power Attack",
+        "P2_BUTTON4": "Change Plane"
     },
     "rbibb": {
         "P1_JOYSTICK_UP": "Up",
@@ -5761,6 +7260,40 @@
         "P2_BUTTON1": "B",
         "P2_BUTTON2": "A"
     },
+    "ridgera2": {
+        "P1_BUTTON3": "Clutch Pedal",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "ridgerac": {
+        "P1_BUTTON3": "Clutch Pedal",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "ridgeracf": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "ridhero": {
+        "P1_BUTTON1": "Accelerate",
+        "P1_BUTTON2": "Brake",
+        "P1_BUTTON3": "Turbo",
+        "P2_BUTTON1": "Accelerate",
+        "P2_BUTTON2": "Brake",
+        "P2_BUTTON3": "Turbo"
+    },
+    "ringdest": {
+        "P1_BUTTON1": "Grab",
+        "P1_BUTTON2": "Light Punch",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON5": "Light Kick",
+        "P1_BUTTON6": "Heavy Kick",
+        "P2_BUTTON1": "Grab",
+        "P2_BUTTON2": "Light Punch",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON5": "Light Kick",
+        "P2_BUTTON6": "Heavy Kick"
+    },
     "ringout": {
         "P1_BUTTON1": "Gas",
         "P1_BUTTON2": "Bump",
@@ -5797,8 +7330,15 @@
         "P1_BUTTON3": "Kick"
     },
     "roadblst": {
-        "P1_BUTTON1": "Fire Lasers",
-        "P1_BUTTON2": "Activate Special Weapon"
+        "P1_BUTTON2": "Fire Lasers",
+        "P1_BUTTON3": "Activate Special Weapon"
+    },
+    "roadburn": {
+        "P1_PEDAL": "Accelerate"
+    },
+    "roadedge": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "roadf": {
         "P1_JOYSTICK_UP": "Speed Up",
@@ -5810,8 +7350,7 @@
     },
     "roadrunn": {
         "P1_BUTTON1": "Hop",
-        "P1_BUTTON2": "??not used",
-        "P1_BUTTON3": "??not used"
+        "P1_BUTTON2": "Hop"
     },
     "robby": {
         "P1_JOYSTICK": "Move",
@@ -5820,6 +7359,14 @@
         "P1_JOYSTICK_LEFT": "Move Left",
         "P1_JOYSTICK_RIGHT": "Move Right",
         "P1_BUTTON1": "Magic"
+    },
+    "roboarmy": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Jump",
+        "P1_BUTTON3": "Kick",
+        "P2_BUTTON1": "Punch",
+        "P2_BUTTON2": "Jump",
+        "P2_BUTTON3": "Kick"
     },
     "robocop": {
         "P1_JOYSTICK_UP": "Up",
@@ -5882,6 +7429,16 @@
         "P1_BUTTON1": "Attack",
         "P1_BUTTON2": "Jump"
     },
+    "rotd": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
+    },
     "roundup": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -5918,7 +7475,9 @@
     },
     "rtypeleo": {
         "P1_BUTTON1": "Fire",
-        "P2_BUTTON1": "Fire"
+        "P1_BUTTON2": "Pods",
+        "P2_BUTTON1": "Fire",
+        "P2_BUTTON2": "Pods"
     },
     "runaway": {
         "P1_BUTTON1": "Switcher",
@@ -5934,13 +7493,24 @@
         "P1_BUTTON2": "B",
         "P1_BUTTON3": "C"
     },
+    "rvschool": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Heavy Punch",
+        "P1_BUTTON3": "Light Kick",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Heavy Punch",
+        "P2_BUTTON3": "Light Kick",
+        "P2_BUTTON4": "Heavy Kick"
+    },
     "s1945": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Shoot",
-        "P1_BUTTON2": "Bomb"
+        "P1_BUTTON2": "Bomb",
+        "P1_BUTTON3": "Auto Fire"
     },
     "s1945iii": {
         "P1_JOYSTICK_UP": "Up",
@@ -5950,6 +7520,12 @@
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Loop",
         "P1_BUTTON3": "Special"
+    },
+    "s1945p": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Bomb",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Bomb"
     },
     "sailormn": {
         "P1_BUTTON1": "Attack",
@@ -5967,11 +7543,73 @@
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Missile"
     },
+    "samsh5sp": {
+        "P1_BUTTON1": "Light Slash",
+        "P1_BUTTON2": "Medium Slash",
+        "P1_BUTTON3": "Kick",
+        "P1_BUTTON4": "Dodge",
+        "P2_BUTTON1": "Light Slash",
+        "P2_BUTTON2": "Medium Slash",
+        "P2_BUTTON3": "Kick",
+        "P2_BUTTON4": "Dodge"
+    },
+    "samsho": {
+        "P1_BUTTON1": "Light Slash",
+        "P1_BUTTON2": "Medium Slash",
+        "P1_BUTTON3": "Light Kick",
+        "P1_BUTTON4": "Medium Kick",
+        "P2_BUTTON1": "Light Slash",
+        "P2_BUTTON2": "Medium Slash",
+        "P2_BUTTON3": "Light Kick",
+        "P2_BUTTON4": "Medium Kick"
+    },
+    "samsho2": {
+        "P1_BUTTON1": "Light Slash",
+        "P1_BUTTON2": "Medium Slash",
+        "P1_BUTTON3": "Light Kick",
+        "P1_BUTTON4": "Medium Kick",
+        "P2_BUTTON1": "Light Slash",
+        "P2_BUTTON2": "Medium Slash",
+        "P2_BUTTON3": "Light Kick",
+        "P2_BUTTON4": "Medium Kick"
+    },
+    "samsho3": {
+        "P1_BUTTON1": "Light Slash",
+        "P1_BUTTON2": "Medium Slash",
+        "P1_BUTTON3": "Heavy Slash",
+        "P1_BUTTON4": "Kick",
+        "P2_BUTTON1": "Light Slash",
+        "P2_BUTTON2": "Medium Slash",
+        "P2_BUTTON3": "Heavy Slash",
+        "P2_BUTTON4": "Kick"
+    },
+    "samsho4": {
+        "P1_BUTTON1": "Light Slash",
+        "P1_BUTTON2": "Medium Slash",
+        "P1_BUTTON3": "Heavy Slash",
+        "P1_BUTTON4": "Kick",
+        "P2_BUTTON1": "Light Slash",
+        "P2_BUTTON2": "Medium Slash",
+        "P2_BUTTON3": "Heavy Slash",
+        "P2_BUTTON4": "Kick"
+    },
+    "samsho5": {
+        "P1_BUTTON1": "Light Slash",
+        "P1_BUTTON2": "Medium Slash",
+        "P1_BUTTON3": "Kick",
+        "P1_BUTTON4": "Dodge",
+        "P2_BUTTON1": "Light Slash",
+        "P2_BUTTON2": "Medium Slash",
+        "P2_BUTTON3": "Kick",
+        "P2_BUTTON4": "Dodge"
+    },
     "samuraia": {
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Bomb",
+        "P1_BUTTON3": "Auto Fire",
         "P2_BUTTON1": "Fire",
-        "P2_BUTTON2": "Bomb"
+        "P2_BUTTON2": "Bomb",
+        "P2_BUTTON3": "Auto Fire"
     },
     "sarge": {
         "P1_JOYSTICKLEFT_UP": "Left Tread Forward",
@@ -5987,6 +7625,16 @@
         "P1_BUTTON1": "Firing Button",
         "P1_BUTTON2": "Laser Beam"
     },
+    "savagere": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Kick",
+        "P1_BUTTON3": "Weapon",
+        "P1_BUTTON4": "Change Plane",
+        "P2_BUTTON1": "Punch",
+        "P2_BUTTON2": "Kick",
+        "P2_BUTTON3": "Weapon",
+        "P2_BUTTON4": "Change Plane"
+    },
     "sb2003": {
         "P1_BUTTON1": "Jump",
         "P1_BUTTON2": "Bubble",
@@ -5998,7 +7646,8 @@
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Action"
+        "P1_BUTTON1": "Action",
+        "P1_BUTTON2": "Start / Shoot"
     },
     "sbm": {
         "P1_JOYSTICK": "Aim",
@@ -6012,10 +7661,7 @@
         "P1_BUTTON4": "Sensor 4"
     },
     "sbrkout": {
-        "P1_BUTTON1": "Serve",
-        "P1_BUTTON2": "Progressive",
-        "P1_BUTTON3": "Double",
-        "P1_BUTTON4": "Cavity"
+        "P1_BUTTON1": "Serve"
     },
     "scobra": {
         "P1_JOYSTICK_UP": "Up",
@@ -6041,6 +7687,10 @@
         "P1_BUTTON1": "Laser",
         "P1_BUTTON2": "Bombs"
     },
+    "scud": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
     "sdi": {
         "P1_JOYSTICK": "Move",
         "P1_JOYSTICK_UP": "Move Up",
@@ -6048,6 +7698,16 @@
         "P1_JOYSTICK_LEFT": "Move Left",
         "P1_JOYSTICK_RIGHT": "Move Right",
         "P1_BUTTON1": "Fire"
+    },
+    "sdodgeb": {
+        "P1_BUTTON1": "Throw",
+        "P1_BUTTON2": "Pass",
+        "P1_BUTTON3": "Jump",
+        "P1_BUTTON4": "Fake",
+        "P2_BUTTON1": "Throw",
+        "P2_BUTTON2": "Pass",
+        "P2_BUTTON3": "Jump",
+        "P2_BUTTON4": "Fake"
     },
     "searchar": {
         "P1_JOYSTICK_UP": "Up",
@@ -6067,9 +7727,39 @@
         "P1_BUTTON1": "View"
     },
     "segawski": {
-        "P1_BUTTON1": "Set",
-        "P1_BUTTON2": "Pitch Left",
-        "P1_BUTTON3": "Pitch Right"
+        "P1_BUTTON1": "Pitch Left",
+        "P1_BUTTON2": "Pitch Right",
+        "P1_BUTTON3": "Select (Up)",
+        "P1_BUTTON4": "Set",
+        "P1_BUTTON5": "Select (Down)"
+    },
+    "sengoku": {
+        "P1_BUTTON1": "Attack",
+        "P1_BUTTON2": "Jump",
+        "P1_BUTTON3": "Change",
+        "P2_BUTTON1": "Attack",
+        "P2_BUTTON2": "Jump",
+        "P2_BUTTON3": "Change"
+    },
+    "sengoku2": {
+        "P1_BUTTON1": "Slice",
+        "P1_BUTTON2": "Sever",
+        "P1_BUTTON3": "Jump",
+        "P1_BUTTON4": "Change",
+        "P2_BUTTON1": "Slice",
+        "P2_BUTTON2": "Sever",
+        "P2_BUTTON3": "Jump",
+        "P2_BUTTON4": "Change"
+    },
+    "sengoku3": {
+        "P1_BUTTON1": "Weapon",
+        "P1_BUTTON2": "Bare Hands",
+        "P1_BUTTON3": "Jump",
+        "P1_BUTTON4": "Throw",
+        "P2_BUTTON1": "Weapon",
+        "P2_BUTTON2": "Bare Hands",
+        "P2_BUTTON3": "Jump",
+        "P2_BUTTON4": "Throw"
     },
     "sf": {
         "P1_JOYSTICK_UP": "Jump",
@@ -6094,6 +7784,39 @@
         "P1_BUTTON4": "Light Kick",
         "P1_BUTTON5": "Middle Kick",
         "P1_BUTTON6": "Heavy Kick"
+    },
+    "sf2049": {
+        "P1_BUTTON4": "1st Gear",
+        "P1_BUTTON5": "2nd Gear",
+        "P1_BUTTON6": "3rd Gear",
+        "P1_BUTTON7": "4th Gear",
+        "P1_BUTTON8": "Reverse",
+        "P1_BUTTON9": "View 1",
+        "P1_BUTTON10": "View 2",
+        "P1_BUTTON11": "View 3",
+        "P1_BUTTON12": "Music",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Clutch"
+    },
+    "sf2049se": {
+        "P1_BUTTON4": "1st Gear",
+        "P1_BUTTON5": "2nd Gear",
+        "P1_BUTTON6": "3rd Gear",
+        "P1_BUTTON7": "4th Gear",
+        "P1_BUTTON8": "Reverse",
+        "P1_BUTTON9": "View 1",
+        "P1_BUTTON10": "View 2",
+        "P1_BUTTON11": "View 3",
+        "P1_BUTTON12": "Music",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Clutch"
+    },
+    "sf2049te": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Clutch"
     },
     "sf2ce": {
         "P1_JOYSTICK_UP": "Jump",
@@ -6157,6 +7880,70 @@
         "P1_BUTTON5": "Strong Kick",
         "P1_BUTTON6": "Roundhouse Kick"
     },
+    "sfan": {
+        "P1_JOYSTICK_UP": "Jump",
+        "P1_JOYSTICK_DOWN": "Crouch",
+        "P1_JOYSTICK_LEFT": "Left",
+        "P1_JOYSTICK_RIGHT": "Right",
+        "P1_PEDAL": "Punch",
+        "P1_PEDAL2": "Kick"
+    },
+    "sfex": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Medium Punch",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Light Kick",
+        "P1_BUTTON5": "Medium Kick",
+        "P1_BUTTON6": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Medium Punch",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Light Kick",
+        "P2_BUTTON5": "Medium Kick",
+        "P2_BUTTON6": "Heavy Kick"
+    },
+    "sfex2": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Medium Punch",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Light Kick",
+        "P1_BUTTON5": "Medium Kick",
+        "P1_BUTTON6": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Medium Punch",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Light Kick",
+        "P2_BUTTON5": "Medium Kick",
+        "P2_BUTTON6": "Heavy Kick"
+    },
+    "sfex2p": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Middle Punch",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Light Kick",
+        "P1_BUTTON5": "Middle Kick",
+        "P1_BUTTON6": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Middle Punch",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Light Kick",
+        "P2_BUTTON5": "Middle Kick",
+        "P2_BUTTON6": "Heavy Kick"
+    },
+    "sfexp": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Medium Punch",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Light Kick",
+        "P1_BUTTON5": "Medium Kick",
+        "P1_BUTTON6": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Medium Punch",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Light Kick",
+        "P2_BUTTON5": "Medium Kick",
+        "P2_BUTTON6": "Heavy Kick"
+    },
     "sfiii": {
         "P1_JOYSTICK_UP": "Jump",
         "P1_JOYSTICK_DOWN": "Crouch",
@@ -6193,9 +7980,61 @@
         "P1_BUTTON5": "Strong Kick",
         "P1_BUTTON6": "Roundhouse Kick"
     },
+    "sfjan": {
+        "P1_JOYSTICK_UP": "Jump",
+        "P1_JOYSTICK_DOWN": "Crouch",
+        "P1_JOYSTICK_LEFT": "Left",
+        "P1_JOYSTICK_RIGHT": "Right",
+        "P1_PEDAL": "Punch",
+        "P1_PEDAL2": "Kick"
+    },
     "sfkick": {
         "P1_BUTTON1": "Kick Off",
         "P2_BUTTON1": "Kick Off"
+    },
+    "sfp": {
+        "P1_JOYSTICK_UP": "Jump",
+        "P1_JOYSTICK_DOWN": "Crouch",
+        "P1_JOYSTICK_LEFT": "Left",
+        "P1_JOYSTICK_RIGHT": "Right",
+        "P1_PEDAL": "Punch",
+        "P1_PEDAL2": "Kick"
+    },
+    "sfrush": {
+        "P1_BUTTON4": "1st Gear",
+        "P1_BUTTON5": "2nd Gear",
+        "P1_BUTTON6": "3rd Gear",
+        "P1_BUTTON7": "4th Gear",
+        "P1_BUTTON8": "View 1",
+        "P1_BUTTON9": "View 2",
+        "P1_BUTTON10": "View 3",
+        "P1_BUTTON11": "Reverse",
+        "P1_BUTTON12": "Music",
+        "P1_BUTTON13": "Track 1",
+        "P1_BUTTON14": "Track 2",
+        "P1_BUTTON15": "Track 3",
+        "P1_BUTTON16": "Track 4",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Clutch"
+    },
+    "sfrushrk": {
+        "P1_BUTTON4": "1st Gear",
+        "P1_BUTTON5": "2nd Gear",
+        "P1_BUTTON6": "3rd Gear",
+        "P1_BUTTON7": "4th Gear",
+        "P1_BUTTON8": "View 1",
+        "P1_BUTTON9": "View 2",
+        "P1_BUTTON10": "View 3",
+        "P1_BUTTON11": "Reverse",
+        "P1_BUTTON12": "Music",
+        "P1_BUTTON13": "Track 1",
+        "P1_BUTTON14": "Track 2",
+        "P1_BUTTON15": "Track 3",
+        "P1_BUTTON16": "Track 4",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Clutch"
     },
     "sftm": {
         "P1_JOYSTICK_UP": "Up",
@@ -6223,6 +8062,34 @@
         "P2_BUTTON5": "Medium Kick",
         "P2_BUTTON6": "Heavy Kick"
     },
+    "sfz3ugd": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Medium Punch",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Light Kick",
+        "P1_BUTTON5": "Medium Kick",
+        "P1_BUTTON6": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Medium Punch",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Light Kick",
+        "P2_BUTTON5": "Medium Kick",
+        "P2_BUTTON6": "Heavy Kick"
+    },
+    "sfzch": {
+        "P1_BUTTON1": "Jab Punch",
+        "P1_BUTTON2": "Strong Punch",
+        "P1_BUTTON3": "Fierce Punch",
+        "P1_BUTTON4": "Short Kick",
+        "P1_BUTTON5": "Strong Kick",
+        "P1_BUTTON6": "Roundhouse Kick",
+        "P2_BUTTON1": "Jab Punch",
+        "P2_BUTTON2": "Strong Punch",
+        "P2_BUTTON3": "Fierce Punch",
+        "P2_BUTTON4": "Short Kick",
+        "P2_BUTTON5": "Strong Kick",
+        "P2_BUTTON6": "Roundhouse Kick"
+    },
     "sgemf": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -6232,9 +8099,16 @@
         "P1_BUTTON2": "Kick",
         "P1_BUTTON3": "Special"
     },
+    "sgmast": {
+        "P1_PEDAL": "Swing"
+    },
     "sgt24h": {
-        "P1_BUTTON1": "V1",
-        "P1_BUTTON2": "V2"
+        "P1_JOYSTICK": "Shift",
+        "P1_JOYSTICK_UP": "Shift Up",
+        "P1_JOYSTICK_DOWN": "Shift Down",
+        "P1_BUTTON3": "V1",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "sgunner": {
         "P1_BUTTON1": "Fire",
@@ -6260,6 +8134,32 @@
         "P2_BUTTON1": "Knock",
         "P2_BUTTON2": "L-Shake",
         "P2_BUTTON3": "R-Shake"
+    },
+    "shangon": {
+        "P1_BUTTON4": "Supercharger",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "shangonho": {
+        "P1_BUTTON4": "Supercharger",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "shangonrb": {
+        "P1_BUTTON4": "Supercharger",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "shangonrb2": {
+        "P1_BUTTON4": "Supercharger",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "shangonro": {
+        "P1_BUTTON3": "Right Foot Switch",
+        "P1_BUTTON4": "Left Foot Switch",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "sharkatt": {
         "P1_JOYSTICK_UP": "Up",
@@ -6317,6 +8217,24 @@
         "P1_BUTTON2": "Jump",
         "P1_BUTTON3": "Ninja Magic"
     },
+    "shocktr2": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Bomb",
+        "P1_BUTTON3": "Jump",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Bomb",
+        "P2_BUTTON3": "Jump"
+    },
+    "shocktro": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Dodge",
+        "P1_BUTTON3": "Special",
+        "P1_BUTTON4": "Change Player",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Dodge",
+        "P2_BUTTON3": "Special",
+        "P2_BUTTON4": "Change Player"
+    },
     "shollow": {
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
@@ -6347,12 +8265,30 @@
         "P1_BUTTON2": "Fire Right",
         "P1_BUTTON3": "Power"
     },
+    "sidebs": {
+        "P1_BUTTON3": "View Switch",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "sidebs2": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
     "sidetrac": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Speed Up"
+    },
+    "silkwormb": {
+        "P1_BUTTON4": "Vehicle Swap"
+    },
+    "silkwormb2": {
+        "P1_BUTTON4": "Vehicle Swap"
+    },
+    "silkwormp": {
+        "P1_BUTTON4": "Vehicle Swap"
     },
     "simpsons": {
         "P1_JOYSTICK_UP": "Up",
@@ -6367,15 +8303,16 @@
         "P1_BUTTON2": "Sinibomb"
     },
     "skichamp": {
-        "P1_BUTTON1": "Select 1",
-        "P1_BUTTON2": "Select 2"
+        "P1_BUTTON1": "Pole Right",
+        "P1_BUTTON2": "Pole Left",
+        "P1_PEDAL": "Swing"
     },
     "skisuprg": {
-        "P1_BUTTON1": "Lean Left",
-        "P1_BUTTON2": "Lean Right",
-        "P1_BUTTON3": "Zoom in",
-        "P1_BUTTON4": "Select 1",
-        "P1_BUTTON5": "Select 2"
+        "P1_BUTTON1": "Select 1",
+        "P1_BUTTON2": "Select 2",
+        "P1_BUTTON3": "Select 3",
+        "P1_BUTTON4": "Zoom Out",
+        "P1_BUTTON5": "Zoom In"
     },
     "skullxbo": {
         "P1_JOYSTICK_UP": "Up",
@@ -6404,6 +8341,20 @@
         "P1_BUTTON2": "Missile",
         "P1_BUTTON3": "Change View"
     },
+    "slammast": {
+        "P1_BUTTON1": "Attack",
+        "P1_BUTTON2": "Jump",
+        "P1_BUTTON3": "Pin",
+        "P2_BUTTON1": "Attack",
+        "P2_BUTTON2": "Jump",
+        "P2_BUTTON3": "Pin",
+        "P3_BUTTON1": "Attack",
+        "P3_BUTTON2": "Jump",
+        "P3_BUTTON3": "Pin",
+        "P4_BUTTON1": "Attack",
+        "P4_BUTTON2": "Jump",
+        "P4_BUTTON3": "Pin"
+    },
     "slapfigh": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -6419,8 +8370,8 @@
         "P1_BUTTON4": "Strafe"
     },
     "slikshot": {
-        "P1_BUTTON1": "Yellow",
-        "P1_BUTTON2": "Green",
+        "P1_BUTTON1": "Green",
+        "P1_BUTTON2": "Yellow",
         "P1_BUTTON3": "Red"
     },
     "slither": {
@@ -6456,8 +8407,9 @@
         "P1_BUTTON2": "A"
     },
     "smgp": {
-        "P1_BUTTON1": "Shift Down",
-        "P1_BUTTON2": "Shift Up"
+        "P1_BUTTON5": "Shift Up",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "snakjack": {
         "P1_BUTTON1": "Sneeze Button"
@@ -6479,6 +8431,12 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Shoot and Kick Snowball",
         "P1_BUTTON2": "Jump"
+    },
+    "socbrawl": {
+        "P1_BUTTON1": "Kick",
+        "P1_BUTTON2": "Pass",
+        "P2_BUTTON1": "Kick",
+        "P2_BUTTON2": "Pass"
     },
     "soccerss": {
         "P1_BUTTON1": "Shoot, Volley, Tackle",
@@ -6509,6 +8467,18 @@
         "P1_BUTTON2": "Thrust",
         "P1_BUTTON3": "Hyper Space",
         "P1_BUTTON4": "Nova"
+    },
+    "sonicwi2": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Bomb",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Bomb"
+    },
+    "sonicwi3": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Bomb",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Bomb"
     },
     "soulclbr": {
         "P1_BUTTON1": "Horizontal Attack",
@@ -6563,7 +8533,10 @@
     "spacelnc": {
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Launch"
+        "P1_BUTTON1": "Launch",
+        "P1_BUTTON2": "Game A",
+        "P1_BUTTON3": "Game B",
+        "P1_BUTTON4": "Game C"
     },
     "spaceod": {
         "P1_JOYSTICK_UP": "Up",
@@ -6578,7 +8551,12 @@
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Fire"
+        "P1_BUTTON1": "Fire",
+        "P2_BUTTON1": "Fire",
+        "P2_BUTTON2": "Aim Up",
+        "P2_BUTTON3": "Aim Down",
+        "P2_BUTTON4": "Aim Left",
+        "P2_BUTTON5": "Aim Right"
     },
     "spacfury": {
         "P1_JOYSTICK": "Rotate",
@@ -6587,14 +8565,33 @@
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Thrust"
     },
+    "spawn": {
+        "P1_BUTTON1": "Attack",
+        "P1_BUTTON2": "Jump",
+        "P1_BUTTON3": "Change Weapon",
+        "P1_BUTTON4": "Adjust View",
+        "P2_BUTTON1": "Attack",
+        "P2_BUTTON2": "Jump",
+        "P2_BUTTON3": "Change Weapon",
+        "P2_BUTTON4": "Adjust View"
+    },
     "spbactn": {
         "P1_BUTTON1": "Left Flipper",
         "P1_BUTTON2": "Right Flipper",
-        "P1_BUTTON3": "Plunger"
+        "P1_BUTTON3": "Launch Ball / Shake Left",
+        "P1_BUTTON4": "Launch Ball / Shake Right"
+    },
+    "spbactnp": {
+        "P1_BUTTON1": "Left Flipper",
+        "P1_BUTTON2": "Right Flipper",
+        "P1_BUTTON3": "Launch Ball / Shake Left"
     },
     "spdcoin": {
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right"
+    },
+    "spdheat": {
+        "P1_PEDAL": "Accelerate"
     },
     "spdodgeb": {
         "P1_JOYSTICK_UP": "Up",
@@ -6617,9 +8614,11 @@
         "P1_BUTTON1": "Fire"
     },
     "speedrcr": {
-        "P1_BUTTON1": "A",
-        "P1_BUTTON2": "B",
-        "P1_BUTTON3": "C"
+        "P1_BUTTON3": "Start / Jump",
+        "P1_BUTTON5": "Weapon 1",
+        "P1_BUTTON6": "Weapon 2",
+        "P1_BUTTON7": "Weapon 3",
+        "P1_PEDAL": "Accelerate"
     },
     "spf2t": {
         "P1_BUTTON1": "Rotate Left",
@@ -6651,6 +8650,14 @@
         "P1_BUTTON3": "Jump",
         "P1_BUTTON4": "Shift"
     },
+    "spinmast": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Jump",
+        "P1_BUTTON3": "Super Attack",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Jump",
+        "P2_BUTTON3": "Super Attack"
+    },
     "spnchout": {
         "P1_JOYSTICK_UP": "Guard Up",
         "P1_JOYSTICK_DOWN": "Guard Down",
@@ -6658,7 +8665,8 @@
         "P1_JOYSTICK_RIGHT": "Dodge Right",
         "P1_BUTTON1": "Left Blow to Head/Body",
         "P1_BUTTON2": "Right Blow to Head/Body",
-        "P1_BUTTON3": "Uppercut / Hook / Knock Out Blow"
+        "P1_BUTTON3": "Uppercut / Hook / Knock Out Blow",
+        "P1_BUTTON4": "Duck"
     },
     "sprint1": {
         "P1_BUTTON1": "Accelerate",
@@ -6674,7 +8682,12 @@
         "P2_BUTTON2": "Button B"
     },
     "spyhunt": {
-        "P1_BUTTON1": "Accelerate"
+        "P1_BUTTON2": "Gear Shift",
+        "P1_BUTTON3": "Missiles",
+        "P1_BUTTON4": "Oil Slick",
+        "P1_BUTTON5": "Smoke Screen",
+        "P1_BUTTON6": "Machine Guns",
+        "P1_PEDAL": "Accelerate"
     },
     "sqbert": {
         "P1_JOYSTICK_UP": "Up+Right",
@@ -6688,6 +8701,15 @@
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Draw"
+    },
+    "srally2": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "srallyc": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake"
     },
     "srmdb": {
         "P1_BUTTON1": "Shoot",
@@ -6742,6 +8764,36 @@
     "sshooter": {
         "P1_BUTTON1": "Fire"
     },
+    "ssideki": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Pass",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Pass"
+    },
+    "ssideki2": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "High Pass",
+        "P1_BUTTON3": "Short Pass",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "High Pass",
+        "P2_BUTTON3": "Short Pass"
+    },
+    "ssideki3": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "High Pass",
+        "P1_BUTTON3": "Short Pass",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "High Pass",
+        "P2_BUTTON3": "Short Pass"
+    },
+    "ssideki4": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "High Pass",
+        "P1_BUTTON3": "Short Pass",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "High Pass",
+        "P2_BUTTON3": "Short Pass"
+    },
     "sslam": {
         "P1_BUTTON1": "Fast",
         "P1_BUTTON2": "Soft",
@@ -6768,8 +8820,22 @@
         "P1_BUTTON2": "Jump"
     },
     "sstrike": {
-        "P1_BUTTON1": "Right Hook",
-        "P1_BUTTON2": "Left Hook"
+        "P1_BUTTON1": "Left Hook",
+        "P1_BUTTON2": "Right Hook"
+    },
+    "stakwin": {
+        "P1_BUTTON1": "Speed Up",
+        "P1_BUTTON2": "Sprint",
+        "P2_BUTTON1": "Speed Up",
+        "P2_BUTTON2": "Sprint"
+    },
+    "stakwin2": {
+        "P1_BUTTON1": "Speed Up",
+        "P1_BUTTON2": "Sprint",
+        "P1_BUTTON3": "Special",
+        "P2_BUTTON1": "Speed Up",
+        "P2_BUTTON2": "Sprint",
+        "P2_BUTTON3": "Special"
     },
     "starcas": {
         "P1_JOYSTICK_LEFT": "Left",
@@ -6863,8 +8929,13 @@
         "P1_BUTTON4": "D"
     },
     "stcc": {
-        "P1_BUTTON1": "Zoom In",
-        "P1_BUTTON2": "Zoom Out"
+        "P1_JOYSTICK": "Shift",
+        "P1_JOYSTICK_UP": "Shift Up",
+        "P1_JOYSTICK_DOWN": "Shift Down",
+        "P1_BUTTON3": "Zoom In",
+        "P1_BUTTON4": "Zoom Out",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "stocker": {
         "P1_BUTTON1": "High / Low"
@@ -6881,6 +8952,12 @@
         "P1_BUTTON1": "Tank Fire",
         "P1_BUTTON2": "Turrent Rotate Left",
         "P1_BUTTON3": "Turrent Rotate Right"
+    },
+    "strhoop": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Pass",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Pass"
     },
     "strider": {
         "P1_JOYSTICK_UP": "Up",
@@ -6904,9 +8981,17 @@
         "P1_BUTTON2": "Fire",
         "P1_BUTTON3": "Weapon"
     },
+    "strtdriv": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
     "stunrun": {
         "P1_BUTTON1": "Fire (left)",
         "P1_BUTTON2": "Fire (right)"
+    },
+    "styphp": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "subs": {
         "P1_BUTTON1": "Fire Torpedo"
@@ -6916,6 +9001,9 @@
         "P1_BUTTON2": "Jump",
         "P2_BUTTON1": "Pepper",
         "P2_BUTTON2": "Jump"
+    },
+    "superchs": {
+        "P1_PEDAL": "Accelerate"
     },
     "superman": {
         "P1_JOYSTICK_UP": "Up",
@@ -6932,6 +9020,14 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Super Speed"
     },
+    "superspy": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Kick",
+        "P1_BUTTON3": "Change Weapon",
+        "P2_BUTTON1": "Punch",
+        "P2_BUTTON2": "Kick",
+        "P2_BUTTON3": "Change Weapon"
+    },
     "suprmrio": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -6947,6 +9043,37 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "B",
         "P1_BUTTON2": "A"
+    },
+    "suzuk8h2": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "suzuka8h": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "svc": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
+    },
+    "svcpcb": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Light Kick",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Light Kick",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Heavy Kick"
+    },
+    "swa": {
+        "P1_PEDAL": "Throttle"
     },
     "swimmer": {
         "P1_JOYSTICK_UP": "Up",
@@ -7044,6 +9171,20 @@
         "P3_BUTTON1": "Action",
         "P4_BUTTON1": "Action"
     },
+    "technodr": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "techromn": {
+        "P1_BUTTON1": "Attack A",
+        "P1_BUTTON2": "Attack B",
+        "P1_BUTTON3": "Jump",
+        "P1_BUTTON4": "Guard",
+        "P2_BUTTON1": "Attack A",
+        "P2_BUTTON2": "Attack B",
+        "P2_BUTTON3": "Jump",
+        "P2_BUTTON4": "Guard"
+    },
     "tehkanwc": {
         "P1_BUTTON1": "Kick"
     },
@@ -7087,7 +9228,8 @@
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire",
-        "P1_BUTTON2": "Bomb"
+        "P1_BUTTON2": "Bomb",
+        "P1_BUTTON3": "Auto Fire"
     },
     "term2": {
         "P1_BUTTON1": "Trigger",
@@ -7113,7 +9255,9 @@
         "P1_JOYSTICK_DOWN": "Drop",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Rotate"
+        "P1_BUTTON1": "Rotate",
+        "P1_BUTTON2": "Rotate",
+        "P1_BUTTON3": "Rotate"
     },
     "tetrisp": {
         "P1_JOYSTICK_UP": "Up",
@@ -7160,6 +9304,82 @@
     "thndrbld": {
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Grenade"
+    },
+    "thrild2": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "thrild2a": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake"
+    },
+    "thrild2j": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake"
+    },
+    "thrild3j": {
+        "P1_PEDAL": "Brake"
+    },
+    "thrilld": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake"
+    },
+    "thrilldab": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake",
+        "P2_PEDAL": "Clutch"
+    },
+    "thrilldbab": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake",
+        "P2_PEDAL": "Clutch"
+    },
+    "thrilldbe": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake",
+        "P2_PEDAL": "Clutch"
+    },
+    "thrilldbja": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake",
+        "P2_PEDAL": "Clutch"
+    },
+    "thrillde": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake",
+        "P2_PEDAL": "Clutch"
+    },
+    "thrilldgej": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake",
+        "P2_PEDAL": "Clutch"
+    },
+    "thrilldgeu": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "thrilldgkk": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "thrilldgpj": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "thrilldja": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake",
+        "P2_PEDAL": "Clutch"
     },
     "thunderj": {
         "P1_JOYSTICK_UP": "Up",
@@ -7303,6 +9523,10 @@
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Jump"
     },
+    "tokyowar": {
+        "P1_PEDAL": "Forward",
+        "P1_PEDAL2": "Backward"
+    },
     "tomahawk": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -7325,17 +9549,27 @@
         "P1_BUTTON1": "B",
         "P1_BUTTON2": "A"
     },
+    "tophuntr": {
+        "P1_BUTTON1": "Attack",
+        "P1_BUTTON2": "Jump",
+        "P1_BUTTON3": "Change Plane",
+        "P2_BUTTON1": "Attack",
+        "P2_BUTTON2": "Jump",
+        "P2_BUTTON3": "Change Plane"
+    },
     "topskatr": {
-        "P1_BUTTON1": "Slide Left",
-        "P1_BUTTON2": "Slide Right",
+        "P1_BUTTON1": "Jump Front",
+        "P1_BUTTON2": "Jump Tail",
         "P1_BUTTON3": "Select Left",
-        "P1_BUTTON4": "Jump Front"
+        "P1_BUTTON4": "Select Right"
     },
     "topspeed": {
         "P1_BUTTON1": "Accelerate",
         "P1_BUTTON2": "Brake",
         "P1_BUTTON3": "Nitro",
-        "P1_BUTTON4": "Hi / Lo"
+        "P1_BUTTON4": "Hi / Lo",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "totcarn": {
         "P1_JOYSTICKLEFT": "Move",
@@ -7362,8 +9596,10 @@
         "P2_BUTTON5": "Grab"
     },
     "toutrun": {
-        "P1_BUTTON1": "High / Low",
-        "P1_BUTTON2": "Turbo"
+        "P1_BUTTON3": "High / Low",
+        "P1_BUTTON4": "Turbo",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "toypop": {
         "P1_JOYSTICK_UP": "Up",
@@ -7372,10 +9608,21 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Shoot"
     },
+    "tpgolf": {
+        "P1_BUTTON1": "Shot",
+        "P1_BUTTON2": "Cancel",
+        "P1_BUTTON4": "Score Card"
+    },
     "trackfld": {
         "P1_BUTTON1": "Run",
         "P1_BUTTON2": "Jump/Throw",
         "P1_BUTTON3": "Run"
+    },
+    "trally": {
+        "P1_BUTTON1": "Accelerate",
+        "P1_BUTTON2": "Brake",
+        "P2_BUTTON1": "Accelerate",
+        "P2_BUTTON2": "Brake"
     },
     "tranqgun": {
         "P1_JOYSTICK_UP": "Up",
@@ -7431,6 +9678,10 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire"
     },
+    "truckk": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
     "truxton2": {
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Bomb",
@@ -7442,6 +9693,20 @@
         "P1_BUTTON2": "B",
         "P1_BUTTON3": "C",
         "P1_BUTTON4": "D"
+    },
+    "ts2": {
+        "P1_BUTTON1": "Escape In",
+        "P1_BUTTON2": "Light Weapon",
+        "P1_BUTTON3": "Heavy Weapon",
+        "P1_BUTTON4": "Escape Out",
+        "P1_BUTTON5": "Light Kick",
+        "P1_BUTTON6": "Heavy Kick",
+        "P2_BUTTON1": "Escape In",
+        "P2_BUTTON2": "Light Weapon",
+        "P2_BUTTON3": "Heavy Weapon",
+        "P2_BUTTON4": "Escape Out",
+        "P2_BUTTON5": "Light Kick",
+        "P2_BUTTON6": "Heavy Kick"
     },
     "tshoot": {
         "P1_BUTTON1": "Fire",
@@ -7460,9 +9725,8 @@
         "P1_BUTTON2": "Shield"
     },
     "turbo": {
-        "P1_BUTTON1": "Accelerate",
-        "P1_BUTTON2": "Lo",
-        "P1_BUTTON3": "Hi"
+        "P1_BUTTON3": "Gear Shift",
+        "P1_PEDAL": "Accelerate"
     },
     "turbofrc": {
         "P1_JOYSTICK_UP": "Up",
@@ -7471,14 +9735,20 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire"
     },
+    "turfmast": {
+        "P1_BUTTON1": "Shot",
+        "P1_BUTTON2": "Hook",
+        "P1_BUTTON3": "Slice",
+        "P2_BUTTON1": "Shot",
+        "P2_BUTTON2": "Hook",
+        "P2_BUTTON3": "Slice"
+    },
     "tutankhm": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "Fire Left",
-        "P1_BUTTON2": "Fire Right",
-        "P1_BUTTON3": "Flash"
+        "P1_BUTTON2": "Flash"
     },
     "tvcapcom": {
         "P1_BUTTON1": "Weak Attack",
@@ -7515,10 +9785,24 @@
         "P1_BUTTON1": "Missile",
         "P1_BUTTON2": "Bomb"
     },
+    "twinspri": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Bomb",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Bomb"
+    },
     "twotiger": {
         "P1_BUTTON1": "Shoot",
         "P1_BUTTON2": "Bomb",
         "P1_BUTTON3": "Speed"
+    },
+    "twotigerc": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Bomb"
+    },
+    "tx1": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "uccops": {
         "P1_BUTTON1": "Attack",
@@ -7537,14 +9821,14 @@
         "P1_BUTTON1": "High Punch",
         "P1_BUTTON2": "Block",
         "P1_BUTTON3": "High Kick",
-        "P1_BUTTON4": "Low Kick",
-        "P1_BUTTON5": "Low Punch",
+        "P1_BUTTON4": "Low Punch",
+        "P1_BUTTON5": "Low Kick",
         "P1_BUTTON6": "Run",
         "P2_BUTTON1": "High Punch",
         "P2_BUTTON2": "Block",
         "P2_BUTTON3": "High Kick",
-        "P2_BUTTON4": "Low Kick",
-        "P2_BUTTON5": "Low Punch",
+        "P2_BUTTON4": "Low Punch",
+        "P2_BUTTON5": "Low Kick",
         "P2_BUTTON6": "Run"
     },
     "undrfire": {
@@ -7698,6 +9982,26 @@
         "P2_BUTTON2": "Kick",
         "P2_BUTTON4": "Defend"
     },
+    "vhunt2": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Medium Punch",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Light Kick",
+        "P1_BUTTON5": "Medium Kick",
+        "P1_BUTTON6": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Medium Punch",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Light Kick",
+        "P2_BUTTON5": "Medium Kick",
+        "P2_BUTTON6": "Heavy Kick"
+    },
+    "victlap": {
+        "P1_BUTTON3": "View Change",
+        "P1_BUTTON4": "Motion-Stop",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
     "victory": {
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Thrust",
@@ -7717,6 +10021,12 @@
         "P1_BUTTON1": "Left Flipper",
         "P1_BUTTON2": "Right Flipper",
         "P1_BUTTON3": "Nudge"
+    },
+    "viewpoin": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Bomb",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Bomb"
     },
     "vigilant": {
         "P1_JOYSTICK_UP": "Jump",
@@ -7785,6 +10095,12 @@
         "P2_BUTTON1": "Pass/Steal",
         "P2_BUTTON2": "Shoot/Block Shot/Rebound"
     },
+    "vliner": {
+        "P1_BUTTON1": "View Payout Table / Big",
+        "P1_BUTTON2": "Bet / Small",
+        "P1_BUTTON3": "Stop / Double Up",
+        "P1_BUTTON4": "Start / Collect"
+    },
     "vonot": {
         "P1_BUTTON1": "Trigger Button",
         "P1_BUTTON2": "Turbo Button"
@@ -7793,7 +10109,11 @@
         "P1_BUTTON3": "1",
         "P1_BUTTON4": "2",
         "P1_BUTTON5": "3",
-        "P1_BUTTON6": "4"
+        "P1_BUTTON6": "4",
+        "P1_BUTTON7": "Shift Down",
+        "P1_BUTTON8": "Shift Up",
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "vs2_2k": {
         "P1_BUTTON1": "Short Pass/Sliding Tackle",
@@ -7802,6 +10122,34 @@
         "P2_BUTTON1": "Short Pass/Sliding Tackle",
         "P2_BUTTON2": "Long Pass",
         "P2_BUTTON3": "Shoot"
+    },
+    "vsav": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Medium Punch",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Light Kick",
+        "P1_BUTTON5": "Medium Kick",
+        "P1_BUTTON6": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Medium Punch",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Light Kick",
+        "P2_BUTTON5": "Medium Kick",
+        "P2_BUTTON6": "Heavy Kick"
+    },
+    "vsav2": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Medium Punch",
+        "P1_BUTTON3": "Heavy Punch",
+        "P1_BUTTON4": "Light Kick",
+        "P1_BUTTON5": "Medium Kick",
+        "P1_BUTTON6": "Heavy Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Medium Punch",
+        "P2_BUTTON3": "Heavy Punch",
+        "P2_BUTTON4": "Light Kick",
+        "P2_BUTTON5": "Medium Kick",
+        "P2_BUTTON6": "Heavy Kick"
     },
     "vsbball": {
         "P1_JOYSTICK_UP": "Up",
@@ -7812,12 +10160,7 @@
         "P1_BUTTON2": "A"
     },
     "vsfdf": {
-        "P1_JOYSTICK_UP": "Up",
-        "P1_JOYSTICK_DOWN": "Down",
-        "P1_JOYSTICK_LEFT": "Left",
-        "P1_JOYSTICK_RIGHT": "Right",
-        "P1_BUTTON1": "B",
-        "P1_BUTTON2": "A"
+        "P1_BUTTON1": "Fire"
     },
     "vsgongf": {
         "P1_JOYSTICK_UP": "Up",
@@ -7968,7 +10311,7 @@
         "P1_BUTTON1": "Sword"
     },
     "waverunr": {
-        "P1_BUTTON1": "Throttle Level"
+        "P1_BUTTON1": "View"
     },
     "wb3": {
         "P1_BUTTON1": "Attack",
@@ -7980,8 +10323,7 @@
         "P1_JOYSTICK_LEFT": "Left-Down",
         "P1_JOYSTICK_RIGHT": "Right-Up",
         "P1_BUTTON1": "Hit",
-        "P1_BUTTON2": "Jump",
-        "P1_BUTTON3": "Unknown"
+        "P1_BUTTON2": "Jump"
     },
     "wbml": {
         "P1_JOYSTICK_UP": "Up",
@@ -8006,18 +10348,55 @@
         "P1_BUTTON2": "Hook Right"
     },
     "wecleman": {
-        "P1_BUTTON1": "Accelerate",
         "P1_BUTTON2": "Brake",
-        "P1_BUTTON3": "Low Gear",
-        "P1_BUTTON4": "High Gear"
+        "P1_BUTTON3": "Low / High Gear",
+        "P1_PEDAL": "Accelerate"
     },
     "wfortune": {
         "P1_BUTTON1": "Select",
         "P2_BUTTON1": "Select",
         "P3_BUTTON1": "Select"
     },
+    "wh1": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Kick",
+        "P1_BUTTON3": "Throw",
+        "P2_BUTTON1": "Punch",
+        "P2_BUTTON2": "Kick",
+        "P2_BUTTON3": "Throw"
+    },
+    "wh2": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Kick",
+        "P1_BUTTON3": "Throw",
+        "P2_BUTTON1": "Punch",
+        "P2_BUTTON2": "Kick",
+        "P2_BUTTON3": "Throw"
+    },
+    "wh2j": {
+        "P1_BUTTON1": "Punch",
+        "P1_BUTTON2": "Kick",
+        "P1_BUTTON3": "Taunt",
+        "P2_BUTTON1": "Punch",
+        "P2_BUTTON2": "Kick",
+        "P2_BUTTON3": "Taunt"
+    },
+    "wheelfir": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
     "whodunit": {
         "P1_BUTTON1": "Fire"
+    },
+    "whp": {
+        "P1_BUTTON1": "Light Punch",
+        "P1_BUTTON2": "Medium Punch",
+        "P1_BUTTON3": "Light Kick",
+        "P1_BUTTON4": "Medium Kick",
+        "P2_BUTTON1": "Light Punch",
+        "P2_BUTTON2": "Medium Punch",
+        "P2_BUTTON3": "Light Kick",
+        "P2_BUTTON4": "Medium Kick"
     },
     "wildfang": {
         "P1_JOYSTICK_UP": "Up",
@@ -8036,11 +10415,37 @@
         "P1_BUTTON1": "Attack",
         "P1_BUTTON2": "Jump"
     },
+    "windheat": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
     "wingwar": {
-        "P1_BUTTON4": "2",
-        "P1_BUTTON5": "3",
-        "P1_BUTTON6": "4",
-        "P1_BUTTON7": "1"
+        "P1_BUTTON1": "Machine Gun",
+        "P1_BUTTON2": "Missile",
+        "P1_BUTTON3": "Smoke",
+        "P1_BUTTON4": "View 1",
+        "P1_BUTTON5": "View 2",
+        "P1_BUTTON6": "View 3",
+        "P1_BUTTON7": "View 4",
+        "P1_PEDAL": "Throttle"
+    },
+    "wingwar360": {
+        "P1_BUTTON1": "Machine Gun",
+        "P1_BUTTON2": "Missile",
+        "P1_BUTTON3": "Smoke",
+        "P1_PEDAL": "Throttle"
+    },
+    "winrun": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "winrun91": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
+    "winrungp": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
     },
     "wizdfire": {
         "P1_JOYSTICK_UP": "Up",
@@ -8049,6 +10454,12 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Attack",
         "P1_BUTTON2": "Magic"
+    },
+    "wjammers": {
+        "P1_BUTTON1": "Throw",
+        "P1_BUTTON2": "Lob",
+        "P2_BUTTON1": "Throw",
+        "P2_BUTTON2": "Lob"
     },
     "wldkicks": {
         "P1_BUTTON1": "Shoot/Change Player",
@@ -8191,6 +10602,10 @@
         "P1_BUTTON5": "Kick - Medium",
         "P1_BUTTON6": "Kick - Heavy"
     },
+    "xrally": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake"
+    },
     "xsleena": {
         "P1_JOYSTICK_UP": "Up",
         "P1_JOYSTICK_DOWN": "Down",
@@ -8198,6 +10613,11 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Jump"
+    },
+    "xtrial": {
+        "P1_PEDAL": "Accelerate",
+        "P1_PEDAL2": "Brake",
+        "P1_PEDAL3": "Handbrake"
     },
     "xybots": {
         "P1_JOYSTICK_UP": "Up",
@@ -8218,7 +10638,8 @@
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Punch",
-        "P1_BUTTON2": "Kick"
+        "P1_BUTTON2": "Kick",
+        "P1_BUTTON3": "Jump"
     },
     "yosakdon": {
         "P1_JOYSTICK_LEFT": "Left",
@@ -8237,6 +10658,12 @@
         "P1_JOYSTICK_LEFT": "Left",
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Fire"
+    },
+    "zedblade": {
+        "P1_BUTTON1": "Shoot",
+        "P1_BUTTON2": "Bomb",
+        "P2_BUTTON1": "Shoot",
+        "P2_BUTTON2": "Bomb"
     },
     "zerohour": {
         "P1_JOYSTICK_UP": "Up",
@@ -8287,6 +10714,14 @@
         "P1_BUTTON1": "Fire",
         "P1_BUTTON2": "Bomb"
     },
+    "zintrckb": {
+        "P1_BUTTON1": "Spin",
+        "P1_BUTTON2": "Shoot",
+        "P1_BUTTON3": "Special",
+        "P2_BUTTON1": "Spin",
+        "P2_BUTTON2": "Shoot",
+        "P2_BUTTON3": "Special"
+    },
     "zoar": {
         "P1_JOYSTICK_UP": "Gain Altitude",
         "P1_JOYSTICK_DOWN": "Lose Altitude",
@@ -8321,6 +10756,12 @@
         "P1_JOYSTICK_RIGHT": "Right",
         "P1_BUTTON1": "Attack",
         "P1_BUTTON2": "Special Attack"
+    },
+    "zupapa": {
+        "P1_BUTTON1": "Attack",
+        "P1_BUTTON2": "Jump",
+        "P2_BUTTON1": "Attack",
+        "P2_BUTTON2": "Jump"
     },
     "zwackery": {
         "P1_JOYSTICK_UP": "Up",

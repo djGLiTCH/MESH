@@ -205,7 +205,7 @@ the components below.
 --------------------------------------------------------------------------------
  8. controls.dat 0.141.1 (data, not code)
 --------------------------------------------------------------------------------
- The per-game control names MESH ships in data/controls/names_mame.json are
+ Most of the control names MESH ships in data/controls/names_mame.json are
  derived from controls.dat, the project that documents the controls and button
  labels of the arcade control panels of the games in MAME. Started by
  Kevin Jonas (SirPoonga) with the help of Howard Casto, and entered by many

@@ -1,0 +1,140 @@
+#!/bin/bash
+# MESH background service for Recalbox. It is Experimental, as it has been tried on
+# Recalbox 10.1.2 in a virtual machine alone.
+#
+# Install:
+#   1. Unpack the MESH portable bundle to /recalbox/share/mesh
+#      (MESH-linux-x64-portable.tar.gz on a 64-bit PC,
+#      MESH-linux-arm64-portable.tar.gz on a Raspberry Pi 4 or 5, an Odroid Go Advance or an Anbernic RG353,
+#      MESH-linux-arm-portable.tar.gz on a Raspberry Pi 3 or Zero 2, or an Odroid XU4).
+#      MESH can't run on a Raspberry Pi 1, 2 or Zero, or on a 32-bit PC.
+#   2. Copy this file to /recalbox/share/system and name it custom.sh, which Recalbox runs as it
+#      starts and as it shuts down. If you have a custom.sh already, keep it, copy this one to
+#      /recalbox/share/mesh as custom.sh and add this line to yours:
+#        bash /recalbox/share/mesh/custom.sh "$@"
+#   3. On the PC you set MESH up on, turn on Recalbox on Settings > MESH > Frontend.
+#   4. There too, make /recalbox/share/system/configs/retroarch your first folder on
+#      Emulators > RetroArch.
+#   5. Export your settings there, on Settings > MESH > Backup & Restore.
+#   6. Bring them in here:
+#        bash /recalbox/share/system/custom.sh run -importsettings <the zip>
+#   7. Put MESH's event script in Recalbox's userscripts folder, so it tells the service each game
+#      you highlight, launch and quit, then restart Recalbox:
+#        bash /recalbox/share/system/custom.sh run -installfrontendscripts recalbox
+#
+# The service starts MESH's display-free mode as Recalbox starts and stops it with the safe
+# hardware shutdown (lights black out, guns release, ports close). Service output goes to
+# /recalbox/share/mesh/mesh-service.log. MESH's own service log is headless.log in the Logs folder
+# beside it.
+#
+# To replace MESH with a newer one, unpack its download over the one in /recalbox/share/mesh and
+# restart Recalbox. Your settings stay as they are.
+
+MESH_DIR=/recalbox/share/mesh
+COPY_DIR=/overlay/mesh
+LOG=$MESH_DIR/mesh-service.log
+# There from a stop until the next start, so a MESH still being copied as Recalbox shuts down isn't started.
+STOPPED=$MESH_DIR/mesh-service.stop
+
+# The home folder Recalbox gives its own user. It starts this file with none that can be written.
+export HOME=/recalbox/share/system
+
+# Recalbox's share is usually exFAT, where no program can be started, though libraries load from it, as
+# Recalbox doesn't mount it noexec. MESH then runs from a copy on Recalbox's own disk, taken again each
+# time the one in the share is another. A link beside the copy leads it back to its settings and data in
+# the share. $PROGRAM is the one to run.
+PROGRAM=$MESH_DIR/MESH
+if [ ! -x "$PROGRAM" ]; then
+    PROGRAM=$COPY_DIR/MESH
+    export XDG_CONFIG_HOME=$COPY_DIR/config
+fi
+
+# Whether the MESH at $1 starts here, with the reason where it does not.
+starts() {
+    local told code why
+    told=$("$1" -help 2>&1 > /dev/null) && return
+    code=$?
+    case "$code:$told" in
+        132:*) why="It needs a newer processor than this one." ;;
+        *GLIBC_*) why="This Recalbox is too old for it." ;;
+        126:*|127:*) why="It is the download for other hardware." ;;
+        *) why="It ended with code $code." ;;
+    esac
+    echo "MESH can't start on this Recalbox. $why"
+    [ -n "$told" ] && echo "$told"
+    return 1
+}
+
+make_ready() {
+    [ "$PROGRAM" = "$MESH_DIR/MESH" ] && return
+    [ -s "$MESH_DIR/MESH" ] || { echo "There is no MESH in $MESH_DIR."; return 1; }
+    local sum new at
+    # MESH looks for some programs' settings where it finds its own, so each is linked beside the copy too.
+    mkdir -p "$COPY_DIR/config" 2> /dev/null
+    for at in "$HOME/.config"/*; do
+        [ ! -e "$at" ] || [ -e "$COPY_DIR/config/${at##*/}" ] || ln -s "$at" "$COPY_DIR/config/"
+    done
+    sum=$(cksum < "$MESH_DIR/MESH")
+    [ -x "$PROGRAM" ] && [ "$sum" = "$(cat "$COPY_DIR/taken" 2> /dev/null)" ] && keep_update "$sum" && return
+    new=$COPY_DIR/MESH.$$
+    if ! { ln -sfn "$MESH_DIR" "$COPY_DIR/config/MESH" && cp "$MESH_DIR/MESH" "$new" && chmod 755 "$new"; }; then
+        echo "MESH could not be copied to $COPY_DIR."
+    elif starts "$new"; then
+        # The manuals an update put beside the copy before, which would replace those of this one.
+        rm -rf "$COPY_DIR/Docs"
+        mv -f "$new" "$PROGRAM" && echo "$sum" > "$COPY_DIR/taken" && return
+    fi
+    rm -f "$new"
+    return 1
+}
+
+# MESH updates the copy it runs from, so a copy that has changed since it was taken goes back to the
+# share. One that doesn't start, as after a power cut, stays where it is, and this fails so that
+# MESH is copied again. $1 is the sum of the one in the share, where it is known.
+keep_update() {
+    [ -f "$COPY_DIR/taken" ] || return 0
+    local sum=${1:-$(cksum < "$MESH_DIR/MESH")}
+    [ "$sum" = "$(cat "$COPY_DIR/taken")" ] || return 0
+    [ "$(cksum < "$COPY_DIR/MESH")" = "$sum" ] && return
+    [ -s "$COPY_DIR/MESH" ] && "$COPY_DIR/MESH" -help > /dev/null 2>&1 || return
+    if cp "$COPY_DIR/MESH" "$MESH_DIR/MESH.new" && sync && mv -f "$MESH_DIR/MESH.new" "$MESH_DIR/MESH"; then
+        cksum < "$MESH_DIR/MESH" > "$COPY_DIR/taken"
+    else
+        rm -f "$MESH_DIR/MESH.new"
+        echo "MESH's update could not be copied to $MESH_DIR."
+    fi
+}
+
+case "$1" in
+    start)
+        # In the background, so Recalbox does not wait for the copy. A part of one, left where the power
+        # was cut, is cleared first.
+        rm -f "$STOPPED"
+        {
+            rm -f "$COPY_DIR"/MESH.*
+            make_ready && { [ "$PROGRAM" != "$MESH_DIR/MESH" ] || starts "$PROGRAM"; } && [ ! -e "$STOPPED" ] && exec "$PROGRAM" -headless
+        } >> "$LOG" 2>&1 &
+        ;;
+    stop)
+        # The clean stop: the running service tears hardware down, then exits. A MESH that does not
+        # take -shutdown is sent the stop signal, which closes it the same way. Either returns as
+        # that begins, so this waits up to 30 seconds for it before Recalbox goes on.
+        echo > "$STOPPED"
+        if pidof MESH > /dev/null 2>&1; then
+            "$PROGRAM" -shutdown >> "$LOG" 2>&1 || kill -TERM $(pidof MESH) 2> /dev/null
+            for _ in $(seq 30); do
+                pidof MESH > /dev/null 2>&1 || break
+                sleep 1
+            done
+            if pidof MESH > /dev/null 2>&1; then
+                echo "MESH was still running after 30 seconds." >> "$LOG"
+            fi
+        fi
+        keep_update >> "$LOG" 2>&1
+        ;;
+    run|-*)
+        # Any other MESH command, such as run -checkhealth.
+        [ "$1" = run ] && shift
+        make_ready && "$PROGRAM" "$@"
+        ;;
+esac

@@ -8,3 +8,7 @@ data/controls/names_mame.json eol=crlf
 data/controls/parents_mame.json eol=crlf
 data/controls/systems.json eol=crlf
 data/controls/submitted/names_mame.json eol=crlf
+
+# The sample service scripts a person copies to Batocera or Recalbox, which can't run one with CRLF.
+docs/batocera/mesh eol=lf
+docs/recalbox/mesh eol=lf

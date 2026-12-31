@@ -35,6 +35,26 @@ MESH runs on Windows and Linux. You tell it once which emulators and frontend yo
 what your cabinet has, and the Setup Wizard walks you through it. From then on MESH installs,
 updates, checks and drives your whole setup from one place.
 
+<table align="left"><tr><td>
+
+[<img src="imgs/videos/mesh-reveal-trailer-thumbnail.jpg" width="370" alt="The MESH Reveal Trailer, with four arcade cabinets lit in colour, one with a steering wheel and a driving seat.">](https://youtu.be/VP63UrgsR3U)
+
+[MESH Reveal Trailer](https://youtu.be/VP63UrgsR3U)
+
+</td></tr></table>
+<table align="left"><tr><td>
+
+[<img src="imgs/videos/mesh-showcase-reel-thumbnail.jpg" width="370" alt="The MESH Showcase Reel, with a lightgun, a lit control panel, a driving seat and two arcade cabinets lit in colour.">][showcase-reel]
+
+[MESH Showcase Reel][showcase-reel]
+
+</td></tr></table>
+<br clear="both">
+
+Both videos are on YouTube and contain flashing lights.
+
+[showcase-reel]: https://youtu.be/-8NworGVZ94
+
 ---
 
 ## What MESH drives
@@ -50,7 +70,7 @@ and Pixelcade, which need their own software running too.
 | **LED strips and smart lights** | WLED, ESPHome, Art-Net and DMX, Adalight, Philips Hue, Nanoleaf and Home Assistant |
 | **Marquees** | Pixelcade marquees, with their Pulse lighting |
 
-The user manual says what MESH can do with each
+The user manual explains what MESH can do with each
 [lightgun](https://github.com/djGLiTCH/MESH/wiki/The-Peripherals-tab#devices) and each [LED
 controller](https://github.com/djGLiTCH/MESH/wiki/LED-Controllers).
 
@@ -61,16 +81,25 @@ their ammo. They run in MAME, TeknoParrot, U-Shoot, DemulShooter, Dolphin, DuckS
 others. [Outputs by Emulator](https://github.com/djGLiTCH/MESH/wiki/Outputs-by-Emulator) lists what each game
 gives, racing games included.
 
+**TeknoParrot games.** MESH needs another program to give it a TeknoParrot game's outputs. For racing and
+other games, that is OutputBlaster, TeknoParrot's output plugin, and MESH can turn its outputs on for you.
+Lightgun games need U-Shoot, which starts the game itself, or DemulShooter, which runs with TeknoParrot.
+OutputBlaster works in nine lightgun games too, most of them with fewer outputs. The user manual lists
+[what each game needs](https://github.com/djGLiTCH/MESH/wiki/The-Emulators-tab#teknoparrot).
+
+FFBlaster, TeknoParrot's own force feedback, is locked behind a paid subscription and has no public
+documentation. For that reason, its compatibility with MESH can't be confirmed, but it should work.
+
 **Real panel colours.** MESH lights your buttons, joysticks, trackballs and other controls in the
 colours of the game's own panel, for more than 1,750 MAME games and their clones, and for gun cabinets
 in U-Shoot and DemulShooter.
 
-**Real control names.** MESH knows what each control does in about 1,200 MAME games and their clones,
+**Real control names.** MESH knows what each control does in about 1,350 MAME games and their clones,
 such as Jump or Fire. The [Panel View](https://github.com/djGLiTCH/MESH/wiki/The-Settings-tab#panel-view) shows the names over the
 game, on a picture of your own panel. It works whether or not your controls have lights.
 
-**The game you pick.** Frontends such as LaunchBox, BigBox, RetroFE, HyperSpin, Batocera, ES-DE,
-RetroBat and Attract-Mode tell MESH the game you pick, once you have [set yours
+**The game you pick.** Frontends such as LaunchBox, BigBox, RetroFE, HyperSpin, Batocera, Recalbox,
+ES-DE, RetroBat and Attract-Mode tell MESH the game you pick, once you have [set yours
 up](https://github.com/djGLiTCH/MESH/wiki/The-command-line#setting-up-your-frontend).
 
 ## MESH and hooker programs
@@ -90,10 +119,11 @@ Hook Of The Reaper reads only part of the MAMEhooker INI format, so MESH gives i
 instead.
 
 Please back up the hooker program's folder first, as MESH writes its files there. [Working with external
-hooker programs](https://github.com/djGLiTCH/MESH/wiki/Working-with-external-hooker-programs) says how to share your
+hooker programs](https://github.com/djGLiTCH/MESH/wiki/Working-with-external-hooker-programs) explains how to share your
 devices between the two.
 
-The [Hooker Program Compatibility Matrix](docs/HOOKER-COMPATIBILITY-MATRIX.md) lists what each program
+The [Hooker Program Compatibility
+Matrix](https://github.com/djGLiTCH/MESH/wiki/Hooker-Program-Compatibility-Matrix) lists what each program
 runs, and the few INI commands that still need a hooker program.
 
 ## MESH and the MSOP Plugin
@@ -120,10 +150,10 @@ Each release is a native build for each system below, with no .NET to install fi
 Each has a portable bundle too, with `-portable` in its name. It is everything in one folder with the MSOP
 Plugin's downloads, so a cabinet can be set up with no internet connection.
 
-macOS and Windows on Arm have no build yet, and the [Roadmap](docs/ROADMAP.md) says what is planned. The
+macOS and Windows on Arm have no build yet, and the [Roadmap](docs/ROADMAP.md) shows what is planned. The
 user manual's [Platforms](https://github.com/djGLiTCH/MESH/wiki/Updates-storage-and-platforms#platforms) section has what a Linux PC needs.
 
-MESH updates itself, once you say yes to a new version. Help > About names the build you have.
+MESH updates itself, once you agree to a new version. Help > About names the build you have.
 
 ## Getting started
 
@@ -137,22 +167,24 @@ If you would like help along the way, please visit [Quick Setup](https://github.
 on the MESH wiki, which takes you through each step.
 
 **For MAME games,** please use standalone MAME, best with the MSOP Plugin. Recoil, rumble and lights that
-react as you play need the game's outputs, and RetroArch's cores send none, except for the Flycast core.
+react as you play need the game's outputs, and RetroArch's cores send none, except for the Flycast core
+and Recalbox's `mame0278` core.
 
 ## The documents
 
-You can read the User Manual, Basic Mode and Command Line on the [MESH wiki](https://github.com/djGLiTCH/MESH/wiki).
-Every download also comes with all five documents as PDFs, with light or dark pages, and with the User
-Manual as web pages, so that you can read them without an internet connection. To open them, please go to
-Help > Manuals.
+You can read the User Manual, Basic Mode, Command Line and the Hooker Program Compatibility Matrix on the
+[MESH wiki](https://github.com/djGLiTCH/MESH/wiki). Every download also comes with all five documents as
+PDFs, with light or dark pages, so that you can read them without an internet connection. To open them,
+please go to Help > Manuals. **Open in Browser** beside the User Manual opens it as web pages, with the
+Hooker Program Compatibility Matrix among them.
 
 | Document | What it has |
 | :-- | :-- |
 | **[User Manual](https://github.com/djGLiTCH/MESH/wiki)** | Every page and setting in MESH, starting with Quick Setup |
 | **[Basic Mode](https://github.com/djGLiTCH/MESH/wiki/Appendix-A-Basic-and-Advanced-quick-reference)** | Which controls Basic mode hides on each page |
-| **[Command Line](https://github.com/djGLiTCH/MESH/wiki/The-command-line)** | Everything MESH can do from a script, a frontend or a terminal, headless runs on Batocera included |
-| **[Hooker Program Compatibility Matrix](docs/HOOKER-COMPATIBILITY-MATRIX.md)** | The commands an INI file can hold, and which hooker programs run them |
-| **[Roadmap](docs/ROADMAP.md)** | What is planned for MESH after v1.0.0 |
+| **[Command Line](https://github.com/djGLiTCH/MESH/wiki/The-command-line)** | Everything MESH can do from a script, a frontend or a terminal, headless runs on Batocera and Recalbox included |
+| **[Hooker Program Compatibility Matrix](https://github.com/djGLiTCH/MESH/wiki/Hooker-Program-Compatibility-Matrix)** | The commands an INI file can hold, and which hooker programs run them |
+| **[Roadmap](docs/ROADMAP.md)** | What is planned for MESH next |
 
 ---
 
@@ -228,7 +260,7 @@ To report a bug, suggest an idea or share data, open the **Issues** tab on GitHu
 | **Data Submission** | The game colours, controls and profiles you made ([Share what you make](#share-what-you-make)) |
 | **Sponsored Feature Request** | A feature or a hardware integration you would like to back with a tip |
 
-MESH takes contributions of data and no pull requests to its code. [CONTRIBUTING.md](CONTRIBUTING.md) says how to help, and the [MESH Contributor and Data Terms](CONTRIBUTOR-TERMS.md) cover the data you offer.
+MESH takes contributions of data and no pull requests to its code. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to help, and the [MESH Contributor and Data Terms](CONTRIBUTOR-TERMS.md) cover the data you offer.
 
 To ask a question or talk about MESH with other users, join [MESH's Discord server](https://discord.gg/eXpTvEVh8F).
 
@@ -257,10 +289,10 @@ Every feature works the same in every edition. A key adds some extras, and MESH 
 
 ### How it differs from the Standard Edition
 
-MESH with no key is the Standard Edition, and its footer says so. A supporter key adds these extras.
+MESH with no key is the Standard Edition, as its footer shows. A supporter key adds these extras.
 
 * MESH wears a gold mark in its title bar, taskbar, tray, footer and Help > About, and a gold banner on Home. Logo Theme on Settings > MESH > Application picks RGB in place of the gold.
-* MESH's title and About say Supporter Edition, and the footer names it in gold that shimmers every few seconds.
+* MESH's title and About show Supporter Edition, and the footer names it in gold that shimmers every few seconds.
 * Help > About thanks you, by name unless you ask to stay unnamed, with your supporter number, your tier, the date you first supported MESH and the Original Crew and Supplier marks your key carries.
 * Your key carries your alias and your name, and Supporter Name on Settings > MESH > Application picks which MESH thanks you by, Alias by default.
 * Credits in Help > About names you where you ask to be listed, under your tier, the Original Crew or the suppliers, in every copy of MESH.
@@ -274,7 +306,7 @@ MESH with no key is the Standard Edition, and its footer says so. A supporter ke
 
 The Commercial Edition is MESH with a Commercial key added, for a seller who builds MESH into a product, an installer who sets it up or a venue that runs it under a MESH Commercial Licence.
 
-The Commercial Edition keeps MESH's own mark and colours, and About says who the copy is licensed to. It brings no gold, thank-you or Supporter Special.
+The Commercial Edition keeps MESH's own mark and colours, and About shows who the copy is licensed to. It brings no gold, thank-you or Supporter Special.
 
 A supporter key leaves MESH's licence for personal use as it is. With both keys MESH is the Supporter Edition, and About shows both.
 
@@ -291,9 +323,9 @@ MESH checks the key itself at every start, with no connection needed, and keeps 
 
 With a key, Add Supporter Key reads Change Supporter Key and swaps in a newer key, asking first. The red bin beside it removes the key, and MESH is the Standard Edition again.
 
-A key MESH cannot accept says why, such as one changed since it was made, one withdrawn or one made for another version of MESH, with what to do.
+If MESH cannot accept a key, it tells you why and what to do. The key may have been changed since it was made, withdrawn or made for another version of MESH.
 
-The [Supporter Edition](https://github.com/djGLiTCH/MESH/wiki/The-Supporter-Edition) page of the user manual says the same.
+The [Supporter Edition](https://github.com/djGLiTCH/MESH/wiki/The-Supporter-Edition) page of the user manual has the same details.
 
 ---
 
@@ -325,7 +357,7 @@ Thanks also to the authors of the ecosystem MESH interoperates with:
 - **[QMamehook](https://github.com/SeongGino/QMamehook)** (SeongGino)
 - **[Hook Of The Reaper](https://github.com/6Bolt/Hook-Of-The-Reaper)** (6Bolt)
 - **[LEDBlinky](https://www.ledblinky.net)** (Arzoo), with control and colour files MESH reads and writes so both programs can share the same arcade cabinet.
-- **[controls.dat](https://controls.arcadecontrols.com/)** (Kevin Jonas / SirPoonga, Howard Casto and its volunteers), the project that documents the labels arcade games carried on their own control panels, which MESH ships as the name behind each control in the MAME games it covers, and, after NPlayers, how many play a game.
+- **[controls.dat](https://controls.arcadecontrols.com/)** (Kevin Jonas / SirPoonga, Howard Casto and its volunteers), the project that documents the labels arcade games carried on their own control panels. Most of MESH's control names for MAME games come from it, and so does the number of players where NPlayers has none for a game.
 - **[NPlayers](http://nplayers.arcadebelgium.be)** (Nomax, (c) 2004-2025 Made Of Dreams Corp.), the list of how many play each MAME game and whether together or in turns, from which MESH ships `data/controls/players_mame.json` under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 - The **[MAME Development Team](https://www.mamedev.org)**, for the emulator that makes all of this possible.
 - **Aaron Giles**, **Vas Crabb**, **Miodrag Milanovic** and **Nicola Salmoria**, the authors of the MAME output code MESH both reads and speaks. Aaron Giles wrote the Win32 output protocol (`win32_output.cpp`), which MESH speaks to serve hooker programs that read Windows messages. Vas Crabb wrote the network output module (`network.cpp`), and MESH serves its wire format on port 8000. Miodrag Milanovic wrote the console and output module framework, and the core output manager (`emu/output.cpp`) is the work of Nicola Salmoria, Aaron Giles and Vas Crabb. Every hooker program listed above depends on their work as much as MESH does.

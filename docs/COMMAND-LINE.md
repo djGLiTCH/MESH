@@ -1,6 +1,6 @@
 ﻿# The command line
 
-*MESH v1.0.0, December 2026*  
+*MESH v1.0.1, December 2026*  
 *Author: Jacob Simpson (DJ GLiTCH)*  
 *Copyright 2026 Jacob Simpson*
 
@@ -22,7 +22,7 @@ folder, type `MESH.exe`, then a command. On Linux and macOS, type `./MESH`. For 
 **Examples**
 
 ```
-MESH.exe -pause peripherals             free the guns for another program, for this session
+MESH.exe -pause                         free your devices for another program, for this session
 MESH.exe -resume                        take everything back
 MESH.exe -disable lighting              turn the lights off until you enable them again
 MESH.exe -event P2_Damage pulse         flash player 2's damage effect once
@@ -33,7 +33,7 @@ MESH.exe -uninstallmsop                 take the MSOP Plugin out of every MAME
 MESH.exe -checkhealth health.txt        check the cabinet and keep the report
 MESH.exe -exportsettings cab.zip        save the whole setup in one file
 MESH.exe -exportsupport report.zip      save the logs and settings for a bug report
-./MESH -headless                        run with no window, on Linux or macOS
+./MESH -headless                        run as a service with no window
 ```
 
 **How to type a command**
@@ -54,21 +54,57 @@ MESH.exe -exportsupport report.zip      save the logs and settings for a bug rep
 | 0 | It worked |
 | 1 | It finished with warnings |
 | 2 | It failed, or MESH refused it |
-| 3 | The open MESH didn't answer a live command within 2 seconds |
+| 3 | The open MESH didn't answer within 2 seconds |
+| 4 | An update is replacing MESH, or a maintenance command is running. Please try again in a few minutes |
 
 **More detail**
 
 - **To wait for the exit code,** use `Start-Process -Wait -PassThru` in PowerShell, or `start /wait`
-  at a Command Prompt. Neither waits for MESH by itself. A batch file does.
+  at a Command Prompt. Neither waits for MESH by itself. A batch file does, and so does a shell on
+  Linux or macOS.
 - **If you mistype a command,** MESH opens its window as usual, so a frontend that adds its own
   words isn't left with no window. If there is a good command before the wrong word, MESH runs that.
   If a command takes only certain words and you give another, it is refused, with the whole list.
 - **Don't leave out the `-`,** or MESH takes the word for a game that is starting.
 - **If you start MESH while it is open,** the open window comes to the front, and the new one ends
   with 0.
-- **If MESH ends before its window shows,** `Logs/launch.log` says why, or `Logs/crash.log` where a
-  library is missing. A maintenance command's report is in `Logs/headless-last-run.txt`, except for
-  the board scans, `-ffbtest` and the two frontend script commands.
+- **If the open MESH is still starting,** the new one waits up to a minute for its window. If that
+  window hasn't opened by then, the new one ends with 2.
+- **If the open MESH is closing,** the new one waits up to a minute for it, then opens as usual.
+  `-headless` and a maintenance command wait for it too, but for `-scangp2040ce` and the two
+  frontend script commands, which run beside it.
+- **If the open MESH is restarting,** the new one waits up to a minute for the next MESH, which then
+  comes to the front. `-headless` and the commands that wait end with 2 then, as MESH is open again.
+- **If an update is replacing MESH,** the new one ends with 4, so the update can finish. With
+  `-update`, that lasts until the MSOP Plugin is updated too. Please start MESH or run your command
+  again in a few minutes.
+- **If a maintenance command is running,** the new one waits up to a minute for it, then opens as
+  usual. `-headless` and a second maintenance command wait for it too. If the first one takes
+  longer, they end with 4, so please try again in a few minutes. `-scangp2040ce` and the two
+  frontend script commands run beside another one, so they don't wait.
+- **If `-shutdown` ends a maintenance command,** a start or a `-headless` that was waiting for it
+  ends with 0, and MESH doesn't open. A second maintenance command still runs.
+- **If the open MESH can't show its window,** the new one gives the reason and ends with 2. That
+  MESH has no window, as with `-headless` or a maintenance command of a MESH in another folder, or
+  it is still closing or restarting after a minute.
+- **If the open MESH doesn't answer within 2 seconds,** the new one ends with 3. That MESH may be
+  busy, or another program has its port, 8017. A maintenance command of a MESH in another folder may
+  not answer either.
+- **On Linux with no display,** or one it can't use, MESH can't open its window. If no MESH is open
+  already, it tells you why and ends with 2. Please start it with `-headless` there. The User
+  Manual's chapter Updates, storage and platforms explains
+  what a Wayland desktop needs.
+- **If MESH can't make its `Logs` folder,** it names the folder it can't write to and ends with 2. A
+  start with a window tells you in a message first, but one from a frontend doesn't, so that no
+  message opens over a game. The help, the live control commands, the board scans, `-ffbtest` and
+  the two frontend script commands work without that folder.
+- **If MESH can't save your settings,** as in a folder you have locked, it runs on the settings it
+  has. `-headless` names what it can't write to in the console, and so does the report of
+  `-checkhealth`, which then ends with 1.
+- **If MESH ends before its window shows for any other reason,** `Logs/launch.log` or
+  `Logs/crash.log` gives the reason. A maintenance command's report is in
+  `Logs/headless-last-run.txt`, except for the board scans, `-ffbtest` and the two frontend script
+  commands.
 
 ## Contents
 
@@ -91,7 +127,9 @@ MESH.exe -exportsupport report.zip      save the logs and settings for a bug rep
   - [What MESH has heard](#what-mesh-has-heard)
 - [Control channel (UDP 8017)](#control-channel-udp-8017)
 - [Headless service mode (Batocera and other appliance systems)](#headless-service-mode-batocera-and-other-appliance-systems)
+  - [A voice for the service](#a-voice-for-the-service)
   - [Batocera](#batocera)
+  - [Recalbox](#recalbox)
 - [Debug mode](#debug-mode)
   - [Simulated devices](#simulated-devices)
 
@@ -131,8 +169,24 @@ you want to keep.
   either.
 - **MESH answers before your devices are released,** so give `-pause` a moment before you open the
   other program.
-- If an engine is still switching, MESH answers at once and waits up to 30 seconds for it. A
-  notification says if that wasn't enough.
+- **`-pause peripherals` keeps your lights on.** If Native LED Control also lights one of your guns,
+  MESH keeps that gun's COM port and no other program can use the gun. To free it, please send
+  `-pause` on its own, which pauses your lights too. MESH shows a notification if your hooker
+  program can't use a gun because of this.
+- **If you change your lights or peripherals during a pause,** such as on Lighting > LED
+  Controllers, on Peripherals > Devices or with `-profile`, they stay paused. MESH uses the change
+  once the pause ends.
+- **If you send several commands,** MESH answers each one at once. It then carries out the ones for
+  your lights in the order they reach it, and does the same with the ones for your peripherals. In a
+  script, please wait for each one to end before you send the next, as a later command can otherwise
+  reach MESH first. Please see **To wait for the exit code** above.
+- **If a change takes more than 30 seconds,** MESH drops the next command waiting for it and shows a
+  notification. If MESH runs as a service, you can read this in `headless.log` in the Logs folder
+  instead.
+- **What you choose in MESH's window comes first.** If you turn your lights or peripherals on or off
+  there, MESH drops any command still waiting for them. If you change Hardware Control or finish the
+  Setup Wizard, it drops any command still waiting for either. A command you send while MESH makes
+  that change waits until it's done.
 
 ### Other commands
 
@@ -174,6 +228,9 @@ you want to keep.
   until MESH closes.
 - **An animation's name** can be in capitals or not, or be its file name. If MESH doesn't have it,
   it gives you the nearest ones.
+- **If your lights are paused or turned off,** MESH doesn't play the animation. If they are paused,
+  its answer tells you how to end the pause. If they are still starting, such as right after
+  `-resume`, the animation plays when they are ready.
 - **When an animation ends.** `-animation stop` ends it, as do another `-animation`, a game's start
   or end, a frontend's event 11, and the lights being paused or turned off.
 - **What an animation plays over.** It plays over the idle look, attract and a game. It waits for a
@@ -184,13 +241,23 @@ you want to keep.
 - **A theme with the Setup Wizard open.** Cancel there puts back the theme it opened with. Finish
   keeps the one picked in it.
 - **`-shutdown` ends as MESH starts to close,** so in a script, please wait for MESH to close before
-  you run a maintenance command or turn the PC off. It closes any open question or Setup Wizard
-  without a change. `Logs/shutdown.log` says how each device was left and what wasn't saved.
+  you turn the PC off. A maintenance command waits for it by itself, up to a minute. `-shutdown`
+  closes any open question or Setup Wizard without a change. `Logs/shutdown.log` shows how each
+  device was left and what wasn't saved.
+- **On Windows, `taskkill` closes MESH safely too.** Use `taskkill /im MESH.exe`, and please leave
+  out `/f`, as that ends MESH at once. MESH asks you about any changes you haven't
+  saved. If another MESH window is open, such
+  as the Setup Wizard, only that window closes. In a script, please use `-shutdown` instead, as it
+  asks nothing.
+- **On Linux and macOS, you can close MESH safely from a terminal.** Press Ctrl+C in the terminal
+  MESH runs in, or send MESH SIGTERM, SIGQUIT or SIGHUP. MESH asks nothing, so any changes you
+  haven't saved are lost.
 - **What `-shutdown` does to your devices.** The lights go out first, then the guns are released.
   Lights that can report how they were are put back as they
   were.
 - **While MESH is starting,** it may not answer in 2 seconds. The command then ends with 3, and MESH
-  does it once it can.
+  does it once it can. If you send a command as you start MESH, it can end with 2, as MESH isn't
+  open yet. Please send it again.
 - **While MESH waits for you to accept its
   licence,** it refuses all but
   `-show` and `-shutdown`.
@@ -201,6 +268,10 @@ These do one job with no window, and end. They work on a machine with no display
 MESH first, as they are refused with exit code 2 while it is open. `-scangp2040ce` and the two
 frontend script commands also run with it open.
 
+If you run one while another is running, it waits up to a minute for it, and ends with 4 if that one
+takes longer. `-scangp2040ce` and the two frontend script commands don't wait. While an update
+replaces MESH, every one of them ends with 4.
+
 ### Updates and the MSOP Plugin
 
 | Command | What it does |
@@ -209,15 +280,22 @@ frontend script commands also run with it open.
 | `-updatemesh` | Updates MESH only. If there is a newer one, it opens when it is done |
 | `-updatemsop [stable\|beta]` | Installs or updates the MSOP Plugin in every MAME that has it on. A channel is saved as your choice |
 | `-uninstallmsop` | Takes the MSOP Plugin out of every MAME, without asking |
-| `-fetchcontent` | Downloads MESH's data and lists, and installs nothing |
+| `-fetchcontent` | Downloads MESH's data and lists, and any correction to your manuals. It installs nothing |
 | `-verifyinstall [file]` | Checks the plugin and its files in each MAME. It ends with 1 if one is wrong |
 
 **More detail**
 
 - **If `-update` or `-updatemesh` finds a newer MESH,** the command ends with 0 before MESH is
-  replaced. After `-updatemesh`, the new MESH opens. After `-update`, it installs the plugin with no
-  window and ends, and `Logs/headless-last-run.txt` has that result. Please put no other command on
-  that line.
+  replaced. After `-updatemesh`, the new MESH opens. On Linux with no display it can't, so please
+  start it with `-headless`. After `-update`, it installs the plugin with no window and ends, and
+  `Logs/headless-last-run.txt` has that result. Please put no other command on that line.
+- **If MESH can't look for an update or finish it,** such as with no internet, `-update` and
+  `-updatemesh` give you the reason and end with 2. `-fetchcontent` does the same if MESH couldn't
+  download, save or use one of its files, and it names each one.
+- **If your script runs `-update` or `-updatemesh` before it starts MESH,** please have it start
+  MESH whatever the exit code is, as both end with 2 on a cabinet with no internet. In a batch file,
+  please don't join the two with `&&`. If MESH then ends with 4, the update is still going on, so
+  please have your script try again each minute until MESH starts.
 - `-updatemsop` uses your saved channel if you name none, which is Stable to start with. A MAME with
   the plugin turned off has it taken out. The command fetches MESH's lists each time, so it works on
   a new copy of MESH too.
@@ -226,6 +304,13 @@ frontend script commands also run with it open.
 - It asks nothing. If a MAME reads its `mame.ini` or `plugin.ini` from another folder, MESH leaves
   that file alone, names it and ends with 2. It ends with 2 as well if it couldn't change a file for
   any other reason, or couldn't fetch a list or a package it needs and has no copy of it.
+- **If you have no MAME set up,** `-updatemsop` tells you and ends with 2. `-update` doesn't count
+  that as a failure, and neither does `-updatemesh` with `-updatemsop` on one line.
+- **If MESH can't use any MAME you have set up for the plugin,** such as with its drive unplugged,
+  `-updatemsop` and `-update` both end with 2. If every MAME is off or has the plugin off, that
+  isn't a failure.
+- **If MESH can't use one of several,** it names that MAME with the reason and updates the rest. That
+  isn't a failure.
 - **INI files you changed** in a hooker program's folder are copied to `Backups\Hooker Files` before
   `-updatemsop` or `-compileinis` replaces or removes them. A read-only one is left as it is and
   named, which doesn't count as a failure. `-compileinis` treats one of your own that the program
@@ -238,7 +323,8 @@ frontend script commands also run with it open.
 
 ### Checks and board scans
 
-Each prints what it finds. Name a file to save that too. On Linux and macOS, a file at the top of
+Each prints what it finds. Name a file to save that too. If `-checkhealth` or `-verifyinstall` can't
+save it, the command tells you and ends with at least 1. On Linux and macOS, a file at the top of
 the disk needs an ending, such as `/report.txt`, as MESH reads `/report` as a command. So does the
 file after `-verifyinstall`.
 
@@ -279,9 +365,9 @@ them changes a board.
 |---|---|
 | `-exportsettings <zip>` | Saves your whole setup, as Export MESH Settings Bundle does |
 | `-importsettings <zip>` | Replaces your settings with those in a bundle, from any platform |
-| `-resetsettings [zip]` | Puts MESH's settings back to their defaults, after saving a bundle of yours |
+| `-resetsettings [zip] [replace]` | Puts MESH's settings back to their defaults, after saving a bundle of yours |
 | `-exportsupport <zip>` | Saves the logs and settings for a bug report, as Export MESH Logs and Settings does |
-| `-installfrontendscripts <frontend> [folder] [replace]` | Puts MESH's script or plug-in in `batocera`, `es-de`, `retrobat` or `attract-mode` |
+| `-installfrontendscripts <frontend> [folder] [replace]` | Puts MESH's script or plug-in in `batocera`, `recalbox`, `es-de`, `retrobat` or `attract-mode` |
 | `-removefrontendscripts <frontend> [folder]` | Takes it out again. It leaves a file that isn't MESH's |
 | `-extracttools <folder>` | Saves a copy of the stand-in LEDBlinky.exe and the State Output Simulator, which the Windows build has inside it |
 | `-headless` | Runs MESH with no window ([Headless service mode](#headless-service-mode-batocera-and-other-appliance-systems)) |
@@ -297,10 +383,17 @@ them changes a board.
 - **After an import,** MESH says which keys this PC doesn't have, and which programs still have to
   be set up. It changes no other program's settings. Finish Setting
   Up asks about them when you next open
-  MESH's window.
+  MESH's window. MESH may then ask about new recommended
+  settings too.
 - **A reset** takes out your LED controllers, devices and lighting changes. What you made in your
   `User` folder stays, and the Setup Wizard doesn't open afterwards. If the bundle can't be saved,
   nothing is reset.
+- **If a reset's bundle has the name of a file already there,** nothing is saved or reset, and the
+  command ends with 2. Give the bundle another name, or add `replace` to save it in that file's
+  place.
+- **If a reset can't change one of your settings files,** such as one another program has open for
+  over 10 seconds, MESH names it with the reason and the command ends with 2. Your old settings are
+  in the bundle, so give the next one another name.
 - **To undo a reset,** import its bundle. If you name no file, it is saved beside the Settings
   folder, as `MESH-settings-before-reset-` with the date and time. If your settings had no
   `mesh.json`, MESH says the bundle can't be imported, so copy its files back into the Settings
@@ -334,14 +427,18 @@ data.
 **More detail**
 
 - **`-compileinis`** ends with 2 if it made no files, or couldn't write one for any reason but its
-  being read-only or your own.
+  being read-only or your own. It waits up to 10 seconds for your MAME folders, as the files depend
+  on which MSOP Plugin you have. If it can't tell, it names the one the files are for.
 - **`-compilenames`** takes `controls.xml` or `controls.ini`, and writes `names_mame.json` and
   `details_mame.json`. If the folder has a `submitted/names_mame.json`, it adds the names for games
-  that controls.dat doesn't have.
+  that controls.dat has none for. It also corrects some names and notes that controls.dat has
+  wrong, and names some buttons it leaves out.
 - **`-compilecontrols`** takes a list you saved from MAME's `-listxml`, or MAME itself. It writes
   `controls_mame.json`, `parents_mame.json`, `titles_mame.json`, `bios_mame.json` and
   `sources_mame.json`. The folder's `inputtypes_mame.json` names games with a gun or rotary joystick
-  that MAME calls something else.
+  that MAME calls something else. Its `buttonnumbers_mame.json` lists the buttons a game uses,
+  where they aren't 1 up to the number of buttons MAME gives it. Its `pedals_mame.json` gives
+  the pedals of each game with more than one, or with none that works.
 - **`-compileplayers`** writes `players_mame.json`. It goes by NPlayers first, then controls.dat,
   then the controls MAME gives each player. A clone goes by its parent. It needs the files that
   `-compilecontrols` makes, which runs first if you give both.
@@ -362,7 +459,7 @@ number and means the same.
 | Event | What happened | What MESH does |
 |---|---|---|
 | 1 | The frontend started | Plays the Startup animation, if Also Play When Your Frontend Starts is on |
-| 2 | The frontend closed | Closes MESH too, unless you turn off Close MESH When the Frontend Closes |
+| 2 | The frontend closed | Turns your lights off until your frontend is back or a game starts. MESH stays open, unless you turn on Close MESH When the Frontend Closes |
 | 3 | A game is starting | Lights the game's colours, plays the Game Launch Animation and loads its output profile |
 | 4 | A game closed | Ends the game, with the Game Exit Animation |
 | 5 | The screensaver started | Plays the Attract Animation, or the idle look if that is off |
@@ -371,9 +468,9 @@ number and means the same.
 | 8 | A menu or a list opened | The same as 7, or as 9 if it names a game |
 | 9 | You highlighted a game | Shows that game's colours on your panel as you browse |
 | 11 | Stop the animation | Stops one that `-animation` started |
-| 10, 12, 13, 14 | Others LEDBlinky has | Nothing, except that a game kept lit after its launcher closed ends |
+| 10, 12, 13, 14 | Others LEDBlinky has | Nothing, except that a game kept lit after its launcher closed ends, and a launched game no longer waits for another one to stop |
 | 15 | Show a game's colours | Lights them until you highlight or start another, a game ends or the screensaver starts. With no game named, it is the last one launched. It plays no launch animation, and the game doesn't count as started |
-| 16 and 17 | A game paused, or went on | Plays the Game Paused animation until it goes on. Panel View can show too. With no game running, it does nothing |
+| 16 and 17 | A game paused, or went on | Plays the Game Paused animation until it goes on, or turns the lights off if you picked that. It turns your peripherals off too if Turn Peripherals Off While a Game Is Paused is on. Panel View can show as well. With no game running, it does nothing |
 
 **How long a highlighted game stays lit** is Frontend Preview Time on Lighting >
 Settings. 5 seconds by default. You can pick No browse
@@ -384,19 +481,36 @@ previews, or Until replaced.
 - **With MESH closed,** an event opens it, except 16 and 17. MESH then does what the event asked
   once it is ready, so your first game lights too. A 2 isn't kept, nor is a game sent with no number
   and no emulator. It does the ones sent while it starts in the order they came.
+- **As MESH closes,** an event that can open MESH waits up to a minute for it, then opens it again.
+  A 2 and a game you only highlight don't wait, nor does any event on Linux with no display. If more
+  than one event waits, they can arrive in any order. If MESH is restarting, they go to the new one.
+- **While an update replaces MESH,** an event does nothing.
+- **On Linux with no display,** an event still reaches an open MESH, such as one you started with
+  `-headless`. If none is open, MESH tells you why it can't open its window, and ends with 2. For
+  16 and 17, it does nothing and ends with 0.
 - **Which platform's colours.** The emulator, or the platform's name, decides. Arcade emulators
   share MAME's. If an event has neither, MESH uses the last one your frontend named, then MAME.
 - **1** plays nothing if it is what started MESH.
-- **2** doesn't close MESH while it starts or the Setup Wizard is open. If MESH stays open, it plays
-  the Shutdown animation if Also Play When Your Frontend Quits is on. It then turns the lights off
-  until your frontend does something else or a game starts, or keeps the idle look if When the
-  Frontend Closes is Keep Lit.
+- **2** plays the Shutdown animation if Also Play When Your Frontend Quits is on. It then turns the
+  lights off until your frontend does something else or a game starts, or keeps the idle look if When
+  the Frontend Closes is Keep Lit. With Close MESH When the Frontend Closes on, it closes MESH
+  instead. It doesn't while the Setup Wizard is open, or if you started MESH with `-headless`. If your
+  frontend opened MESH and closes while MESH is still starting, MESH closes once it's ready.
 - **3 on its own** means the last game highlighted. If the game sends its own start, as MAME does
   with the MSOP Plugin, MESH goes by that from then on, and the launch animation doesn't play again.
   DemulShooter sends a stop before its start, and that doesn't end the game.
+- **3 while another program's game is running** leaves that game its colours and output profile
+  until it stops, or until the launched game sends its own start. The launched game then has its
+  own, unless your frontend has done something else since. A screensaver, a pause or a launcher's
+  quit doesn't count. A table that DOF's log started ends
+  at the launch, and so does a Flycast game your frontend has already
+  quit.
+- **3 less than 30 seconds after another program's game began** means that game. MESH takes the two
+  for one, and shows the idle look once it stops.
 - **4** ends only a game the frontend started. If it comes within 5 seconds of the launch, MESH
   takes it for a launcher that passed the game on, and keeps the lights until your frontend does
-  something else. A screensaver or a pause doesn't count.
+  something else. A screensaver or a pause doesn't count. A game that sent its own outputs and has
+  stopped them ends at once.
 - **A Steam game on Windows** stays lit until Steam says it closed, or your frontend does something
   else, as above. One that Steam may still be starting stays lit for up to 30 seconds after its
   launch. **Keep Games Running When Their Launcher Closes**, on Settings >
@@ -440,16 +554,16 @@ Frontend and in Help > Guides > Frontend.
 | **LaunchBox and BigBox** | Press **Set Up** in MESH ([more](#launchbox-and-bigbox)) |
 | **RetroFE**, **CoinOps** | Press **Set Up** in MESH ([more](#retrofe-and-coinops)) |
 | **HyperSpin** | Press **Set Up** in MESH for 1.5 and older. For 2.0, set it in HyperHQ ([more](#hyperspin)) |
-| **Batocera**, **ES-DE**, **RetroBat**, **Attract-Mode**, **Attract-Mode Plus** | Press **Install** in MESH ([more](#event-scripts-and-the-attract-mode-plug-in)) |
+| **Batocera**, **Recalbox**, **ES-DE**, **RetroBat**, **Attract-Mode**, **Attract-Mode Plus** | Press **Install** in MESH ([more](#event-scripts-and-the-attract-mode-plug-in)) |
 | **Maximus Arcade** | Turn LEDBlinky on for each emulator, and set its path to `MESH.exe` |
 | **PinballX**, **GameEx**, **MaLa**, **AtomicFE** | Add a command before each game and one after ([more](#four-ways-in)) |
 
 LaunchBox and BigBox are tested with MESH. The rest are Experimental, as their steps come from their
 own documentation.
 
-Closing the frontend closes MESH too, unless you turn off **Close MESH When the Frontend Closes**.
-PinballX, GameEx, MaLa and AtomicFE don't tell MESH that they closed. If LEDBlinky also lights your
-cabinet, please keep [Pass Frontend Events to LEDBlinky](#if-you-use-ledblinky-too) on.
+MESH stays open when you close the frontend, unless you turn on **Close MESH When the Frontend
+Closes**. PinballX, GameEx, MaLa and AtomicFE don't tell MESH that they closed. If LEDBlinky also
+lights your cabinet, please keep [Pass Frontend Events to LEDBlinky](#if-you-use-ledblinky-too) on.
 
 ### Four ways in
 
@@ -458,7 +572,7 @@ cabinet, please keep [Pass Frontend Events to LEDBlinky](#if-you-use-ledblinky-t
 | **A program path** | LaunchBox, BigBox, Maximus Arcade | You set `MESH.exe` as the LEDBlinky program |
 | **A folder** | HyperSpin, RetroFE, CoinOps | You give them MESH's `Frontend` folder. It has a small LEDBlinky.exe of MESH's own, which passes each call on |
 | **Commands around each game** | PinballX, GameEx, MaLa, AtomicFE | The frontend runs MESH before and after a game. Games light as they start, but not as you browse |
-| **A script or plug-in** | Batocera, ES-DE, RetroBat, Attract-Mode | The frontend runs MESH's own script at each event |
+| **A script or plug-in** | Batocera, Recalbox, ES-DE, RetroBat, Attract-Mode | The frontend runs MESH's own script at each event |
 
 The first three are for Windows, as those frontends are. So is RetroBat. MESH greys the ones your
 platform doesn't have.
@@ -490,13 +604,13 @@ own list.
 | Label | What it means |
 |---|---|
 | **Suggested** | MESH picked it from the platform's name |
-| **Yours** | You picked it, here or on Home |
+| **Yours** | You picked it, here or on Home, or MESH kept it as you had made something for it |
 | **Unknown** | MESH doesn't know the name, so please pick one |
 
 **More detail on platforms**
 
-- **Its Own Platform (Custom)**, first in every list, gives the platform's games colours of their
-  own.
+- **Its Own Platform (Custom)** gives the platform's games colours of their own. It is first in each
+  list, except for a platform MESH has by the same name, such as Windows.
 - **Arcade boards,** such as Sega Naomi or Capcom CPS-2, take MAME's colours. Sega Lindbergh, Sega
   RingEdge, Namco System ES3 and Raw Thrills take TeknoParrot's.
 - **LaserDisc** is for platforms named Daphne, Hypseus, Singe, LaserDisc or American Laser Games.
@@ -586,15 +700,17 @@ MESH's file out.
 | Frontend | What else to do |
 |---|---|
 | **Batocera** | Start MESH as a service ([Batocera](#batocera)) |
+| **Recalbox** | Restart Recalbox, and start MESH as a service ([Recalbox](#recalbox)) |
 | **ES-DE** | In Other Settings, turn on Enable Custom Event Scripts, and Browsing Custom Events to light games as you browse |
 | **RetroBat** | Nothing |
 | **Attract-Mode**, **Attract-Mode Plus** | Turn MESH on in Configure > Plug-ins. If its LEDBlinky plug-in runs `MESH.exe`, turn that off |
 
 **More detail**
 
-- **Which folder to pick.** Batocera's is `/userdata/system/configs/emulationstation`. ES-DE's is
-  the `ES-DE` folder in your home folder. Attract-Mode's has `attract.cfg` in it, and is `.attract`
-  in your home folder on Linux and macOS. RetroBat's is its main folder, such as `C:\RetroBat`.
+- **Which folder to pick.** Batocera's is `/userdata/system/configs/emulationstation`. Recalbox's is
+  its share, `/recalbox/share`, or the same share opened over your network. ES-DE's is the `ES-DE`
+  folder in your home folder. Attract-Mode's has `attract.cfg` in it, and is `.attract` in your home
+  folder on Linux and macOS. RetroBat's is its main folder, such as `C:\RetroBat`.
 - **On Linux and macOS,** please start MESH first, as the script reaches only an open one. On
   Windows, it starts MESH.
 - **If MESH's script is from an older version,** Install brings it up to date.
@@ -604,7 +720,9 @@ MESH's file out.
   screensaver, and the platforms and games you browse.
 - **Where the files go.** The script is `mesh-events.sh`, or `mesh-events.bat` on Windows. Batocera
   and RetroBat have one, in EmulationStation's `scripts` folder. ES-DE has one in a folder for each
-  event. The plug-in is `MESH.nut`, in the `plugins` folder beside `attract.cfg`.
+  event. Recalbox has one in its share's `userscripts` folder, with a name that starts with `MESH`
+  and lists the events it takes, so please don't rename it. The plug-in is `MESH.nut`, in the
+  `plugins` folder beside `attract.cfg`.
 - **If there is a file of that name that isn't MESH's,** MESH leaves it alone. **Replace It** keeps
   a copy of it in the frontend's folder, such as `mesh-events.sh.mesh-backup-` with the date and
   time, then puts MESH's there. If it can't keep a copy, it replaces nothing.
@@ -630,7 +748,7 @@ port 8017 of the same computer. Your own program can send them too, without star
 User Manual's chapter The control port says how to send a command, what MESH
 answers and who can send one.
 
-**Frontend events** go to the same port. MESH doesn't answer them, and ignores a message that isn't
+**Frontend events** go to the same port. MESH doesn't answer them, and ignores an event that isn't
 one of these.
 
 | Message | What it is |
@@ -651,8 +769,9 @@ one of these.
 
 ## Headless service mode (Batocera and other appliance systems)
 
-`-headless` runs MESH with no window, for a machine with no screen or desktop. Your devices, lights
-and the MSOP Plugin's outputs work as usual.
+`-headless` runs MESH with no window, for a machine with no screen or desktop. MESH starts as it
+does with a window. Your devices, lights, companion software and the MSOP Plugin's
+outputs work as usual, and it downloads new content.
 
 **To set one up:**
 
@@ -663,35 +782,147 @@ and the MSOP Plugin's outputs work as usual.
 4. Run `./MESH -headless -checkhealth` to check it.
 5. Run `./MESH -headless` to start it.
 
-To stop it, run `./MESH -shutdown`. It closes safely, as it does if your system stops the service or
-you press Ctrl+C. SIGTERM, SIGINT and SIGHUP all do it.
+To stop it, run `./MESH -shutdown`. It closes safely and asks nothing. On Linux and macOS,
+Ctrl+C, SIGTERM, SIGQUIT and SIGHUP do it too, so your system can stop the service.
+
+On Windows, it also closes safely if you close the terminal you started it from, shut down or sign
+out. MESH then leaves out your shutdown animation, or cuts it short, as Windows gives it only a few
+seconds.
 
 **More detail**
 
-- It starts your companion software and downloads new content, as MESH does with a window.
 - Live commands and frontend events work with it, except `-show`, and `-panelview` to show the view.
-- MESH can't ask you anything, so it writes each question to `headless.log` in its Logs folder. On
-  Windows, it writes each notification there too, and has no tray icon.
+- **If a maintenance command is running,** it waits up to a minute for it, then starts. If the
+  command takes longer, it ends with 4. If `-shutdown` ends the command, it ends with 0.
+- **While an update replaces MESH,** it ends with 4. If your system starts a failed service again, it
+  tries again by itself. Please have it wait a minute between tries, as some systems give up after a
+  few quick ones.
+- **When your frontend closes,** it stays open, even with Close MESH When the Frontend Closes on.
+  Your lights play the shutdown animation, then stay dark until your frontend is back or a game
+  starts. They stay lit if When the Frontend Closes is Keep
+  Lit.
+- **It reads aloud** as MESH with a window does, apart from the Read Again Hotkey, if the machine
+  [has a voice](#a-voice-for-the-service). That is
+  your games' controls and your
+  Spoken Events, whichever you turned on in your settings.
+- **While it starts,** it keeps a frontend event until your devices and lights are ready. If you
+  send `-pause`, they stay off until you send `-resume`. If you stop it, MESH starts nothing more
+  and closes.
+- **Ctrl+C on Windows** stops it in the terminal you started it from, even if you press it to stop
+  another command there. PowerShell takes the key itself at its own prompt, so MESH keeps running
+  then. In Command Prompt, Ctrl+Break stops it too.
+- **If another program has port 8017,** or your system refuses it, live commands, frontend events
+  and `-shutdown` don't reach MESH. It tells you as it starts, and each other way to stop it still
+  closes it safely.
+- **If your version's manuals were corrected,** it downloads the correction after it starts, and
+  puts it in the `Docs` folder of its settings folder. If you don't want this, please turn off
+  **Corrected Manuals** on Settings > MESH > Application before you export your settings.
+- **If MESH now recommends a different value for a setting,** it changes nothing, and names the
+  setting in `headless.log` each time it starts. Open MESH with its window to choose. If this
+  PC has no screen, choose on the PC you set MESH up on, then import its settings again.
+- **If there is a newer Piper, or a newer model of the voice you use,** it downloads neither, and
+  names each in `headless.log` each time it starts. Open MESH with its window to update them.
+- **If Home would ask about a platform,** such as one MESH doesn't know, it writes the question in
+  `headless.log` the first time you launch a game from it, and each time MESH starts. Open MESH with
+  its window to answer. If this PC has no screen, stop MESH and save its settings with
+  `-exportsettings`. Import them on the PC you set MESH up on and answer on Home. That replaces the
+  settings there, so export those first if you want them back. Then import that PC's settings here
+  and start MESH again.
+- **If it has no settings,** it runs with MESH's defaults. Please stop it, import yours, then start
+  it again.
+- **If it doesn't work as you expect,** read what it printed as it started, then `headless.log` in
+  its Logs folder. If MESH is already open, it tells you and ends with 2.
+- MESH can't ask you anything, so it writes each question to `headless.log`. On Windows, it writes
+  each notification there too, and has no tray icon.
+
+### A voice for the service
+
+On Windows and macOS, the service has the voices that MESH with a window has. On Linux, what the
+machine needs depends on the Voice Engine in your settings.
+
+| Voice Engine | What the machine needs |
+|---|---|
+| System Voices | `spd-say`, from speech-dispatcher |
+| Piper AI Voices | `aplay` or `paplay`, and Piper itself |
+| Another Program | `aplay` or `paplay`, and the program your command line names |
+
+**To put Piper there,** download it for the machine from [MESHpiper's
+releases](https://github.com/djGLiTCH/MESHpiper/releases), and unpack it into
+`Voices/Piper/Program` in MESH's settings folder. MESH doesn't tell you of a newer release for a
+Piper you put there yourself, or of a newer model of its voice.
+
+| The machine | Its download |
+|---|---|
+| A PC with Linux | `MESH-Piper-linux-x64.tar.gz` |
+| An Arm board with a 64-bit system, such as a Raspberry Pi | `MESH-Piper-linux-arm64.tar.gz` |
+| An Arm board with a 32-bit system | `MESH-Piper-linux-arm.tar.gz` |
+
+Before you export your settings for a machine with another operating system, please check these on
+Settings > MESH > Voice Speech.
+
+- **With Piper AI Voices,** leave **Piper Program** and **Voice Models Folder** blank. MESH then
+  looks in its settings folder on each machine, and the settings bundle brings your voice models.
+- **With System Voices,** pick **System Default**, as each operating system has its own voices.
+- **With Another Program,** type the command line that the other machine runs.
+
+If the service doesn't read as you expect, `read-aloud.log` in its Logs folder has each line it
+read, and why a reading failed if MESH knows the reason.
 
 ### Batocera
 
-1. **Copy MESH there.** Unpack the portable download to `/userdata/system/mesh`. Take
-   `MESH-linux-arm64-portable.tar.gz` for a Pi-class board, `MESH-linux-arm-portable.tar.gz` for one
-   with a 32-bit Batocera, or `MESH-linux-x64-portable.tar.gz` for a PC.
-2. **Import your settings,** as above.
-3. **Add the service.** Copy the sample script from `docs/batocera/mesh` in the MESH repository to
+MESH can run on Batocera as a service, with no window. It starts and stops with Batocera, and
+follows each game you pick, launch and quit. It is Experimental, as it has been tried on Batocera 44
+in a virtual machine alone. [Batocera's own documentation](https://wiki.batocera.org) has more on its
+folders and services.
+
+The download to take depends on what Batocera runs on.
+
+| Batocera on | Download |
+|---|---|
+| A 64-bit PC | `MESH-linux-x64-portable.tar.gz` |
+| An Arm board with a 64-bit Batocera, such as a Raspberry Pi 3, 4, 5 or Zero 2 | `MESH-linux-arm64-portable.tar.gz` |
+| An Arm board with a 32-bit Batocera, such as a Raspberry Pi 2 | `MESH-linux-arm-portable.tar.gz` |
+| Raspberry Pi 1 or Zero, a 32-bit PC, or a RISC-V board | None, as MESH isn't made for their processors |
+| Anything with Batocera 36 or older | None, as that Batocera is too old for MESH |
+
+Some boards never had a Batocera newer than 36, such as the PS5000 and PS7000 handhelds, the
+PowKiddy A13 and some TV boxes.
+
+1. **Copy MESH there.** Unpack the portable download to `/userdata/system/mesh`.
+2. **Turn on Batocera** on the PC you set MESH up on. It is on Settings > MESH > Frontend.
+3. **Add its RetroArch folder** on that PC. On Emulators > RetroArch, make
+   `/userdata/system/configs/retroarch` your first folder.
+4. **Add its MAME** on that PC, if you play MAME games. [MAME on Batocera](#mame-on-batocera) has
+   what to put in each box.
+5. **Export your settings** from that PC, as above.
+6. **Import them on Batocera** with `/userdata/system/mesh/MESH -importsettings <the zip>`.
+7. **Add the service.** Make the folder `/userdata/system/services`, as a new Batocera has none.
+   Copy the sample script from `docs/batocera/mesh` in the MESH repository to
    `/userdata/system/services/mesh`, and make it executable. Turn it on in EmulationStation, under
    System Settings > Services.
-4. **Add the frontend events.** Run `/userdata/system/mesh/MESH -installfrontendscripts batocera`
+8. **Add the frontend events.** Run `/userdata/system/mesh/MESH -installfrontendscripts batocera`
    once.
-5. **Add the MSOP Plugin,** if you use MAME. Before you export your settings, point a MAME on
-   Emulators > MAME at Batocera's MAME folder under `/userdata`. With the service stopped, run
-   `-updatemsop`, then `-verifyinstall`, which shows each folder it looked in.
+9. **Restart Batocera.** It starts MESH.
 
 **More detail**
 
-- Only `/userdata` is kept on Batocera, so MESH has to be there.
+- **As the service stops,** its script waits up to 30 seconds for MESH to release your lights and
+  devices. If MESH is still running after that, the script's log tells you.
+- **The script's log** is `/userdata/system/logs/mesh-service.log`. It also has what MESH printed as
+  it started, so please read it first if your devices don't work.
+- **To replace MESH with a newer one,** stop the service with `batocera-services stop mesh`. Unpack
+  the new download over the one in `/userdata/system/mesh`, then restart Batocera. Your settings
+  stay as they are.
+- **To have MESH update itself,** stop the service the same way, then run
+  `/userdata/system/mesh/MESH -headless -updatemesh`. MESH is replaced once the command has ended,
+  so please wait a minute before you restart Batocera.
+- **If you edit the script on Windows,** save it with Unix line ends, or Batocera can't run it.
+- Only `/userdata` is kept on Batocera, so MESH has to be there. It can be on any kind of drive
+  that Batocera offers for it.
 - Batocera needs no permissions set up for serial and USB devices.
+- **For a voice,** Batocera has `aplay`, and a voice program named `espeak`. To use it, pick Another
+  Program as the Voice Engine before you export your settings, with the command line
+  `espeak -w {output} {text}`.
 
 **Sinden guns on Batocera.** Your other devices and your lights work as usual there. Batocera runs
 Sinden's own software to aim, and that has no way for MESH to reach the gun's recoil. Pick the
@@ -702,6 +933,89 @@ it.
   them until you turn it off, or the Sinden software sends its own.
 - On Windows, please use one of the other Sinden profiles, as the Sinden software has the port
   there.
+
+#### MAME on Batocera
+
+Batocera plays MAME games with a RetroArch core unless you choose another, and its MAME cores send
+MESH no outputs. In Batocera, choose the standalone MAME as the emulator for your MAME games.
+
+On the PC you set MESH up on, add a MAME on Emulators > MAME. Set its Directory Structure to
+**Custom**, and type these in its boxes. MESH can't find them on that PC, as they are Batocera's, so
+you can leave the lines it shows under them. If you set MESH up on Batocera itself, please type the
+same paths there, as **Search** leaves this MAME out.
+
+| Box | What to type |
+|---|---|
+| mame.exe File | `/usr/bin/mame/mame` |
+| mame.ini File | `/userdata/system/configs/mame/mame.ini` |
+| plugin.ini File | `/userdata/system/configs/mame/plugin.ini` |
+| ini Folder | `/userdata/system/configs/mame/ini` |
+| plugins Folder | `/userdata/saves/mame/plugins` |
+
+Once your settings are on Batocera, add the MSOP Plugin there.
+
+1. Play one MAME game and quit it. Batocera makes MAME's folders as the first one starts.
+2. Stop the service with `batocera-services stop mesh`.
+3. Run `/userdata/system/mesh/MESH -headless -updatemsop`.
+4. Run `/userdata/system/mesh/MESH -headless -verifyinstall`, which shows each folder it looked in.
+5. Start the service again with `batocera-services start mesh`.
+
+### Recalbox
+
+MESH can run on Recalbox as a service, with no window. It starts and stops with Recalbox, and
+follows each game you pick, launch and quit. It is Experimental, as it has been tried on Recalbox
+10.1.2 in a virtual machine alone. [Recalbox's own documentation](https://wiki.recalbox.com) has
+more on its share and its scripts.
+
+The download to take depends on what Recalbox runs on.
+
+| Recalbox on | Download |
+|---|---|
+| A 64-bit PC | `MESH-linux-x64-portable.tar.gz` |
+| Raspberry Pi 4 or 5, Odroid Go Advance, Anbernic RG353 | `MESH-linux-arm64-portable.tar.gz` |
+| Raspberry Pi 3 or Zero 2, Odroid XU4 | `MESH-linux-arm-portable.tar.gz` |
+| Raspberry Pi 1 or Zero, or a 32-bit PC | None, as MESH isn't made for their processors |
+| Raspberry Pi 2 | None, as its Recalbox is too old for MESH |
+
+1. **Copy MESH there.** Unpack the portable download to `/recalbox/share/mesh`.
+2. **Add the service.** Copy the sample script from `docs/recalbox/mesh` in the MESH repository to
+   `/recalbox/share/system/custom.sh`. Recalbox runs a file of that name as it starts and as it
+   shuts down.
+3. **Turn on Recalbox** on the PC you set MESH up on. It is on Settings > MESH > Frontend.
+4. **Add its RetroArch folder** on that PC. On Emulators > RetroArch, make
+   `/recalbox/share/system/configs/retroarch` your first folder.
+5. **Export your settings** from that PC, as above.
+6. **Import them on Recalbox** with
+   `bash /recalbox/share/system/custom.sh run -importsettings <the zip>`.
+7. **Add the frontend events.** Run
+   `bash /recalbox/share/system/custom.sh run -installfrontendscripts recalbox` once.
+8. **Restart Recalbox.** It starts MESH, and finds the event script.
+
+**More detail**
+
+- **Run each MESH command through the script,** with `run` before it. Recalbox's share is usually an
+  exFAT drive, where no program can be started. The script copies MESH to `/overlay/mesh` on
+  Recalbox's own disk, which takes about 120 MB there, and runs it from that copy. Your settings
+  stay in `/recalbox/share/mesh`.
+- **If you have a `custom.sh` already,** keep yours. Copy the sample to
+  `/recalbox/share/mesh/custom.sh`, and add `bash /recalbox/share/mesh/custom.sh "$@"` to yours as a
+  line of its own. Then use that path in the steps above.
+- **If you edit the script on Windows,** save it with Unix line ends, or Recalbox can't run it.
+- **To replace MESH with a newer one,** unpack its download over the one in `/recalbox/share/mesh`,
+  then restart Recalbox. Your settings stay as they are. If MESH updates itself, the script puts the
+  new one in the share as MESH stops.
+- **As Recalbox shuts down,** the script waits up to 30 seconds for MESH to release your lights and
+  devices. If MESH is still running after that, the script's log tells you.
+- **The script's log** is `/recalbox/share/mesh/mesh-service.log`. It has what MESH printed as it
+  started, or the reason if MESH can't start on your Recalbox. Please read it first if your devices
+  don't work.
+- **You can add the event script from another PC too.** On Settings > MESH > Frontend, turn on
+  Recalbox, press Install and pick its share on your network. Restart Recalbox after.
+- **For a voice,** MESH has nothing to use on Recalbox yet. Recalbox has no voice program, and one
+  put in its share usually can't be started.
+- **For MAME games,** choose the `mame0278` core in Recalbox, which its PC, Pi 4 and Pi 5 versions
+  have. It sends MAME's outputs to MESH with nothing to set up. Recalbox's other MAME cores send
+  none, and no core can use the MSOP Plugin.
 
 ## Debug mode
 

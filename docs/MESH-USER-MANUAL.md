@@ -1,6 +1,6 @@
 ﻿# MESH User Manual
 
-*MESH v1.0.0, December 2026*  
+*MESH v1.0.1, December 2026*  
 *Author: Jacob Simpson (DJ GLiTCH)*  
 *Copyright 2026 Jacob Simpson*  
 *MESH: [github.com/djGLiTCH/MESH](https://github.com/djGLiTCH/MESH)*  
@@ -28,6 +28,14 @@ Two things to know before you start.
   running.
 - **MESH is for Windows and Linux.** macOS and Windows on Arm have no build yet, and a later
   version brings one.
+
+[MESH Reveal Trailer](https://youtu.be/VP63UrgsR3U)
+
+[MESH Showcase Reel][showcase-reel]
+
+Both videos are on YouTube and contain flashing lights.
+
+[showcase-reel]: https://youtu.be/-8NworGVZ94
 
 ## Where to start
 
@@ -480,7 +488,8 @@ If a game your frontend named then sends outputs, MESH follows the game from the
 
 If nobody tells MESH, it can't see the game. Your cabinet stays on its idle look and nothing reacts.
 That is how it is for a RetroArch game with no frontend set up, as RetroArch's cores send no
-outputs. The Flycast core is the one exception.
+outputs. The exceptions are the Flycast core and [Recalbox's `mame0278`
+core](#recalbox).
 
 Home's Game Monitor names the game MESH thinks is running. Its Source row says how MESH heard of it,
 and reads Frontend if only your frontend has named it ([Game
@@ -556,7 +565,7 @@ for you.
 | Sega Naomi, Naomi 2 and Atomiswave | [Flycast](#198-flycast), or its core in RetroArch | Broadcast Digital Outputs, with Set Up, for the start lamps and Ninja Assault's recoil |
 | Naomi lightgun games [MESH reads](#lightgun-outputs-on-flycast) | Flycast, or its core in RetroArch, on Windows or Linux | Nothing in Flycast. MESH reads the shots, ammo, life and damage |
 | Naomi lightgun games in Demul | DemulShooter. It gives recoil in the same six games, and rumble in Brave Firefighters | Its outputs |
-| PC-based arcade games | [TeknoParrot](#1913-teknoparrot) | Enable Outputs in each game, with Set Up |
+| PC-based arcade games | [TeknoParrot](#1913-teknoparrot), with OutputBlaster, its output plugin | Enable Outputs in each game, with Set Up |
 | PC-based arcade lightgun games | U-Shoot, or DemulShooter for a game U-Shoot doesn't support | The outputs in that program |
 | Sega Model 2 lightgun games in the Model 2 Emulator | DemulShooter | Its outputs |
 | PlayStation lightgun games | [DuckStation (Nixxou)](#197-duckstation), on Windows | Its recoil option for MAMEhooker, with Set Up |
@@ -569,8 +578,8 @@ for you.
 
 **U-Shoot and DemulShooter.** U-Shoot is DemulShooter's successor, so please use it wherever it
 supports your game. It starts the game itself. DemulShooter still works, and runs beside the game.
-You need it for Demul, the Model 2 Emulator, Chihiro games and games run in TeknoParrot. MESH has
-profiles for both, as their output names differ ([U-Shoot and
+You need it for Demul, the Model 2 Emulator, Chihiro games and lightgun games run in TeknoParrot.
+MESH has profiles for both, as their output names differ ([U-Shoot and
 DemulShooter](#u-shoot-and-demulshooter)).
 
 **Nixxou's builds** of PCSX2, DuckStation and Dolphin run on Windows alone, and aren't updated any
@@ -608,7 +617,7 @@ you play.
 
 | What you run | Why | What to do |
 |---|---|---|
-| RetroArch's cores, apart from Flycast's | They send no outputs. The MAME cores can't open MAME's network output | Use standalone MAME for arcade games |
+| RetroArch's cores, apart from Flycast's | They send no outputs. The MAME cores can't open MAME's network output, apart from [Recalbox's `mame0278`](#recalbox) | Use standalone MAME for arcade games |
 | Mainline DuckStation | It sends no outputs | Use Nixxou's build, on Windows |
 | Mainline Dolphin or PCSX2, in a game MESH doesn't read | They send no outputs. PCSX2 still tells MESH when a game pauses | Use Nixxou's build, on Windows. In PCSX2 (Nixxou), the gun then kicks on each trigger pull and nothing else reacts |
 | Any other lightgun game in Flycast, such as Sega Clay Challenge or Ranger Mission | No program sends its recoil. Flycast can send its start lamps | |
@@ -681,7 +690,7 @@ game. Each column after it is a tool that can give MESH those outputs.
 
 | Tool | What it is |
 |---|---|
-| MESH | Nothing else has to run. The emulator sends its outputs itself once they are turned on, or MESH reads the game's memory in [PCSX2](#lightgun-outputs-on-pcsx2), PCSX2x6, [Dolphin](#lightgun-outputs-on-dolphin) or [Flycast](#lightgun-outputs-on-flycast) |
+| MESH | Nothing else has to run. The emulator sends its outputs itself once they are turned on, or MESH reads the game's memory in [PCSX2](#lightgun-outputs-on-pcsx2), PCSX2x6, [Dolphin](#lightgun-outputs-on-dolphin) or [Flycast](#lightgun-outputs-on-flycast). TeknoParrot's outputs come from OutputBlaster, its output plugin |
 | MSOP Plugin | The [MSOP Plugin](#msop-plugin) in MAME |
 | U-Shoot | U-Shoot, which starts the game itself. Its ticks are for a game started from U-Shoot, and not for one run in TeknoParrot |
 | DemulShooter | DemulShooter, which runs beside the game. It is the one to use with Demul |
@@ -727,7 +736,7 @@ that MAME or the plugin gives outputs for.
 | Flycast | 6 | 6 | 6 | 6 |  |
 | Demul | 7 |  |  | 7 |  |
 | Cxbx-Reloaded (Chihiro) | 3 |  |  | 3 |  |
-| TeknoParrot and PC-based lightgun games | 93 | 9 | 77 | 82 |  |
+| TeknoParrot and PC-based lightgun games | 93 | 9 | 82 | 82 |  |
 | TeknoParrot's racing and other games | 45 | 45 |  |  |  |
 | RPCS3 (System 357) | 4 |  | 3 | 4 |  |
 | PCSX2 | 14 | 14 |  |  | 14 |
@@ -760,7 +769,7 @@ Each number is how many games have that output from that tool. A game that two t
 | Emulator | Games | Recoil | Ammo | Life | Damage | Rumble | Start Lamps | Other Lamps |
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | Flycast | 6 | 6 | 6 | 6 | 6 |  | 6 |  |
-| TeknoParrot and PC-based lightgun games | 77 | 71 | 41 | 52 | 59 | 28 | 58 | 3 |
+| TeknoParrot and PC-based lightgun games | 82 | 75 | 45 | 56 | 63 | 29 | 63 | 3 |
 | RPCS3 (System 357) | 3 | 3 |  |  |  | 3 | 3 |  |
 | PCSX2x6 (System 246 and 256) | 4 | 4 | 4 | 4 | 4 |  |  | 1 |
 
@@ -806,7 +815,7 @@ MESH's output profiles were last checked on these versions, and another version 
 | Dolphin | Not recorded |  |
 | Dolphin (Nixxou) | V1.3b | 22 December 2026 |
 | MSOP Plugin | v9.4.5 | 24 December 2026 |
-| U-Shoot | v1.4 | 24 December 2026 |
+| U-Shoot | v1.5 | 31 December 2026 |
 | DemulShooter | v17.10 | 22 December 2026 |
 
 ## 4.5 MAME
@@ -1032,7 +1041,7 @@ These games need only MESH and the emulator.
 
 ## 4.10 Flycast
 
-Checked on Flycast v2.7, U-Shoot v1.4 and DemulShooter v17.10.
+Checked on Flycast v2.7, U-Shoot v1.5 and DemulShooter v17.10.
 
 | Game | Outputs | MESH | U&#8209;Shoot | DemulShooter |
 |:---|:---|:---:|:---:|:---:|
@@ -1073,19 +1082,19 @@ These games need DemulShooter.
 
 ## 4.13 TeknoParrot and PC-based lightgun games
 
-Checked on TeknoParrot's OutputBlaster v0.28, U-Shoot v1.4 and DemulShooter v17.10.
+Checked on TeknoParrot's OutputBlaster v0.28, U-Shoot v1.5 and DemulShooter v17.10.
 
 | Game | Outputs | MESH | U&#8209;Shoot | DemulShooter |
 |:---|:---|:---:|:---:|:---:|
 | Akuma Mortis Immortal | Recoil, Life, Damage, Start&nbsp;Lamps |  | ✓ | ✓ |
-| Aliens Armageddon | Recoil, Ammo, Life, Damage, Rumble, Start&nbsp;Lamps |  |  | ✓ |
+| Aliens: Armageddon | Recoil, Ammo, Life, Damage, Rumble, Start&nbsp;Lamps |  | ✓ | ✓ |
 | Aliens Disco Safari | Recoil, Ammo, Rumble |  | ✓ | ✓ |
 | Aliens: Extermination | Recoil, Ammo, Life, Damage, Start&nbsp;Lamps | ✓<br><small>no Damage or Start&nbsp;Lamps</small> | ✓ | ✓ |
 | Art Is Dead | Recoil |  | ✓ |  |
 | Big Buck HD Wild | Recoil, Ammo, Life, Damage, Start&nbsp;Lamps |  | ✓ |  |
 | Big Buck Hunter Reloaded | Recoil, Ammo, Life, Damage, Start&nbsp;Lamps |  | ✓ |  |
 | Big Buck Hunter: Ultimate Trophy | Recoil |  | ✓ | ✓ |
-| Block King Ball Shooter | Start&nbsp;Lamps |  |  | ✓ |
+| Block King Ball Shooter | Start&nbsp;Lamps |  | ✓ | ✓ |
 | Blue Estate | Recoil, Ammo, Life, Damage |  | ✓ |  |
 | Bug Busters | Ammo, Life, Damage, Rumble, Start&nbsp;Lamps |  | ✓ | ✓ |
 | Bullseye Crackshot | Recoil, Start&nbsp;Lamps |  | ✓ |  |
@@ -1107,7 +1116,7 @@ Checked on TeknoParrot's OutputBlaster v0.28, U-Shoot v1.4 and DemulShooter v17.
 | Gashaaaan Refills | Start&nbsp;Lamps |  | ✓ | ✓ |
 | Ghost Squad Evolution | Recoil, Life, Damage, Start&nbsp;Lamps, Other&nbsp;Lamps | ✓<br><small>no Life or Damage</small> | ✓<br><small>no Other&nbsp;Lamps</small> | ✓<br><small>no Other&nbsp;Lamps</small> |
 | Ghostbusters | Recoil |  |  | ✓ |
-| Halo Fireteam Raven | Recoil, Ammo, Life, Damage, Start&nbsp;Lamps |  | ✓ | ✓ |
+| Halo: Fireteam Raven | Recoil, Ammo, Life, Damage, Start&nbsp;Lamps |  | ✓ | ✓ |
 | Haunted Museum | Recoil, Life, Damage, Rumble, Start&nbsp;Lamps |  | ✓ | ✓ |
 | Haunted Museum 2 | Recoil, Ammo, Life, Damage, Rumble, Start&nbsp;Lamps |  | ✓ | ✓ |
 | Heavy Fire: Afghanistan | Recoil, Ammo, Damage |  | ✓ | ✓ |
@@ -1121,7 +1130,7 @@ Checked on TeknoParrot's OutputBlaster v0.28, U-Shoot v1.4 and DemulShooter v17.
 | The House of the Dead Overkill | Recoil, Ammo, Life, Damage |  | ✓ | ✓ |
 | House of the Dead Remake - Arcade Mod | Recoil, Ammo, Life, Damage, Start&nbsp;Lamps |  |  | ✓ |
 | House of the Dead: Scarlet Dawn | Recoil, Ammo, Life, Damage, Start&nbsp;Lamps, Other&nbsp;Lamps |  | ✓ | ✓<br><small>no Other&nbsp;Lamps</small> |
-| Jurassic Park | Recoil, Ammo, Life, Damage, Start&nbsp;Lamps, Other&nbsp;Lamps | ✓<br><small>Start&nbsp;Lamps and Other&nbsp;Lamps only</small> |  | ✓<br><small>no Other&nbsp;Lamps</small> |
+| Jurassic Park Arcade | Recoil, Ammo, Life, Damage, Start&nbsp;Lamps, Other&nbsp;Lamps | ✓<br><small>Start&nbsp;Lamps and Other&nbsp;Lamps only</small> | ✓<br><small>no Other&nbsp;Lamps</small> | ✓<br><small>no Other&nbsp;Lamps</small> |
 | Lethal Enforcers 3 | Recoil, Ammo, Life, Damage, Rumble, Start&nbsp;Lamps |  | ✓ | ✓<br><small>no Rumble</small> |
 | Let's Go Island 3D | Recoil, Life, Damage, Rumble, Start&nbsp;Lamps, Other&nbsp;Lamps | ✓<br><small>no Life, Damage or Rumble</small> | ✓<br><small>no Other&nbsp;Lamps</small> | ✓<br><small>no Other&nbsp;Lamps</small> |
 | Let's Go Island: Lost on the Island of Tropics | Recoil, Life, Damage, Rumble, Start&nbsp;Lamps | ✓<br><small>no Life or Damage</small> |  | ✓ |
@@ -1156,8 +1165,8 @@ Checked on TeknoParrot's OutputBlaster v0.28, U-Shoot v1.4 and DemulShooter v17.
 | Silent Hill Arcade | Recoil, Life, Damage, Start&nbsp;Lamps |  | ✓ | ✓<br><small>no Life or Damage</small> |
 | Skull of Shadow | Recoil, Ammo, Life, Damage, Rumble |  | ✓ | ✓ |
 | Target BRAVO | Recoil, Start&nbsp;Lamps |  | ✓ | ✓ |
-| Target: Terror Gold | Recoil, Ammo, Life, Damage, Start&nbsp;Lamps |  |  | ✓ |
-| Terminator Salvation | Recoil, Ammo, Life, Damage, Start&nbsp;Lamps |  |  | ✓ |
+| Target: Terror - GOLD | Recoil, Ammo, Life, Damage, Start&nbsp;Lamps |  | ✓ | ✓ |
+| Terminator Salvation | Recoil, Ammo, Life, Damage, Start&nbsp;Lamps |  | ✓ | ✓ |
 | Time Crisis 5 | Recoil, Ammo, Life, Damage |  |  | ✓ |
 | Tomb Raider Arcade | Recoil, Ammo, Life, Damage, Start&nbsp;Lamps |  | ✓ | ✓ |
 | Too Spicy | Recoil, Ammo, Life, Damage, Start&nbsp;Lamps |  | ✓<br><small>no Ammo</small> | ✓ |
@@ -1227,7 +1236,7 @@ These games need only MESH and the emulator.
 
 ## 4.15 RPCS3 (System 357)
 
-Checked on RPCS3 v0.0.27, U-Shoot v1.4 and DemulShooter v17.10.
+Checked on RPCS3 v0.0.27, U-Shoot v1.5 and DemulShooter v17.10.
 
 | Game | Outputs | U&#8209;Shoot | DemulShooter |
 |:---|:---|:---:|:---:|
@@ -1259,7 +1268,7 @@ Checked on PCSX2 (Nixxou) V1.1. The version of PCSX2 is not recorded.
 
 ## 4.17 PCSX2x6 (System 246 and 256)
 
-Checked on PCSX2x6 v0.2.22 and U-Shoot v1.4.
+Checked on PCSX2x6 v0.2.22 and U-Shoot v1.5.
 
 | Game | Outputs | MESH | U&#8209;Shoot |
 |:---|:---|:---:|:---:|
@@ -1445,8 +1454,12 @@ without accepting.
 
 MESH takes the place of the MSOP Configurator, and doesn't carry its settings over. If MESH finds
 the Configurator's settings folder, `MSOPsettings`, it deletes the folder and says so once MESH has
-started, after the wizard if that opens. On Windows, it also deletes the Configurator itself from
-MESH's own folder.
+started, after the wizard if that opens. If it can't delete the folder, it tries again each time it
+starts. On Windows, it also deletes the Configurator itself from MESH's own folder.
+
+On Windows, if you put MESH in the Configurator's folder and `MSOPsettings` is there too, MESH
+starts in [Portable storage](#294-storage-modes), unless you have set
+MESH up as Standard on this PC or it can't write to the Configurator's folder.
 
 ## 5.2 The wizard, step by step
 
@@ -1475,6 +1488,7 @@ If something holds **Next**, a line beside it says what. Most programs a step as
 
 If you are new to MESH, press **Next**.
 
+- **Discord** opens MESH's Discord server, for questions.
 - **If you have used MESH before,** bring its settings in with **Import MESH Settings Bundle** or
   **Import from a MESH Folder**. It asks before it replaces this MESH's settings, then closes MESH,
   so open it again. These are the same imports as in [Backup &
@@ -1482,7 +1496,6 @@ If you are new to MESH, press **Next**.
 - **If you support MESH,** add the key from your email with **Paste Supporter Key** or **Open Key
   File** ([The Supporter Edition](#24-the-supporter-edition)). With a key added, you have **Change
   Supporter Key** and a red bin that removes it, after asking.
-- **Discord** opens MESH's Discord server, for questions.
 
 ![The Setup Wizard's Welcome to MESH step.](manual/images/wizard-welcome.png)
 
@@ -1535,7 +1548,8 @@ takes a row out of this setup, and asks first if it has a folder. The first row 
 **More detail**
 
 - **Search for MAME** finds MAME on its own and the MAME a frontend carries, such as RetroBat's. It
-  always finds one that is running.
+  always finds one that is running, except for Batocera's own ([MAME on
+  Batocera](#mame-on-batocera)).
 - **A MAME folder that isn't right** holds Next until you fix, clear or remove it. MAME has to be
   v0.200 or higher. A folder that isn't RetroArch's holds Next too. If RetroArch hasn't made its
   `retroarch.cfg` yet, you can still go on. The other emulators' folders are optional and never do.
@@ -1711,13 +1725,14 @@ starts. It is off by default.
 | **Read Again Hotkey** | A key that reads them again | None |
 
 **For Piper AI Voices,** press **Set Up Piper** if it shows. It downloads Piper and a voice model
-for your computer's language, then picks it. If Piper is there with no voice model, press **Download
-a Voice Model** to pick one.
+to start with, then picks it. If Piper is there with no voice model, press
+**Download a Voice Model** to pick one.
 
 **More detail**
 
 - **The downloads** start at once, and the button shows the size. The line under it shows how far it
   has got. Next waits for them while Piper AI Voices is picked.
+- **If Piper can't read with the voice you picked,** a line under Voice gives the reason.
 - **Piper's folders, Another Program and Voice Speed** are on Settings > MESH > Voice Speech ([Voice
   Speech](#voice-speech-1)).
 
@@ -1734,7 +1749,7 @@ each one.
 
 | Setting | What it does | Default |
 |---|---|---|
-| **Close MESH When the Frontend Closes** | Closes MESH along with your frontend | On |
+| **Close MESH When the Frontend Closes** | Closes MESH along with your frontend | Off |
 | **Keep Games Running When Their Launcher Closes** | Keeps a game's outputs and lights going if the program that started it closes first | On |
 | **Show Panel View** | Shows a picture of your panel over a game | On |
 | **Panel View Hotkey** | The key that shows it, and hides it again | None |
@@ -1765,6 +1780,9 @@ These say when MESH starts and where it stays.
 
 MESH recommends Keep MESH Running in the Background and Show MESH Notifications. With the first one
 off, Start MESH Minimised starts it on the taskbar, and closing the window closes MESH.
+
+If your Linux desktop has no tray, MESH goes to the taskbar instead. [Background
+Services](#background-services) tells you how to close it there.
 
 ### Final Settings
 
@@ -1831,9 +1849,10 @@ Once you press **Finish**, this happens in order.
    opens on the first step left. On a first setup that is usually Describe Panel, where you say what
    each player's panel has. Nothing lights until you press a step's button ([Set Up
    Panel](#10-set-up-panel)).
-4. **The Setup Health Check** says how your setup stands, then what Finish did to each program. If
-   Set Up Panel opens, the check waits until you close it with every step done, and you see what
-   Finish did first. Home's Getting started list shows the same checks meanwhile.
+4. **The Setup Health Check** shows how your setup stands, then what Finish did to each program and
+   whether it ended a pause of your peripherals. If Set Up Panel opens, the check waits until you
+   close it with every step done, and you see what Finish did first. Home's Getting started list
+   shows the same checks meanwhile.
 
 From then on, Home's [Getting started](#71-getting-started) list is your guide. To try
 your setup, see [Check it works](#14-check-it-works).
@@ -1898,7 +1917,7 @@ if the settings you imported use them.
 - **It asks once for each version,** at the first start with the window open. A start in the tray or
   minimised leaves it to the next one. A list still open as MESH closes shows again.
 - **If everything is set up already,** the list is skipped. After an import you then see the health
-  check alone, and after an update nothing.
+  check alone.
 - **After an update,** a program you said no to before has no row. A row still left from an import
   is there too. Sinden's row changes only what stops the recoil or fires it twice, so a strength you
   lowered stays. If an import left that row, or it was waiting for the Sinden software to close, it
@@ -1906,6 +1925,8 @@ if the settings you imported use them.
 - **Browse** is there for RetroArch, PCSX2, the Sinden software, frontends and the MSOP Plugin. For
   another emulator, set the folder on its own page. The list's other buttons wait while it runs.
 - **As the list opens,** a line covers the window while MESH reads each program.
+- **Once the list closes or is skipped,** MESH may ask about [new recommended
+  settings](#new-recommended-settings).
 - **Starting MESH on login** is only turned on here, never off. If the system doesn't answer in
   time, MESH says so, and sets it once it does.
 - **If a step of Set Up Panel is left,** Set Up shows what it did, then opens Set Up Panel. The
@@ -2096,6 +2117,18 @@ ships until you file it under a platform MESH knows.
 With LaunchBox, you can file every platform at once on Settings > MESH > Frontend
 ([Frontend](#frontend-1)).
 
+A newer MESH knows more platforms. If you made something of your own for one before MESH knew it,
+such as its games' colours or control names, it stays a platform of its own and its games still use
+what you made. The box then asks once where to file it.
+
+A newer MESH can also put right a platform it took for another one, such as Batocera's `neogeocd`
+folder, which it read as MAME. Its games then go to their own platform. If you had made something
+under the other one, the box tells you when you next launch a game from that folder. What you made
+stays where it is. [Shared Data](#shared-data) lists these platforms.
+
+- **File It Under...** opens on the other platform. Pick it and those games use what you made there.
+- **Don't Ask Again** keeps them on their own platform.
+
 **Games with no colours of their own.** You have played games that have no control colours. They
 light from a Default row, or as **Games Missing Colours** on Lighting > Settings says. **Show Them**
 opens [Game Controls & Colours](#11-game-controls--colours) on them, with the last one you played
@@ -2143,7 +2176,7 @@ changes as you play.
 | Green | Ready | It works |
 | Amber | Check | It needs a look |
 | Red | Problem | It is set up and can't work |
-| Grey | Not Set Up, Off or Idle | Nothing is wrong |
+| Grey | Not Set Up, Off, Paused or Idle | Nothing is wrong |
 
 ### MAME and MSOP
 
@@ -2165,6 +2198,8 @@ Automatic Updates.
   MESH kept.
 - **If no MAME has the plugin on,** it reads **Uninstall** where the plugin is still installed.
   Otherwise, **Install** opens Emulators > MAME for you to turn it on.
+- **If the Plugin row shows MAME not usable,** MESH can't use any MAME you have the plugin on for,
+  such as with its drive unplugged. **Install** then opens Emulators > MAME, which shows why.
 - **If you change the release channel,** it reads **Update**, so that you get that channel's
   version.
 - **Conflict** means a MAME's Output Mode needs settling on Emulators > MAME first. **Not
@@ -2199,9 +2234,9 @@ With no game running, Status says one of these, and the other rows but Frontend 
 
 ### LED Controllers and Peripherals
 
-Each starts with a **MESH** row. It says whether MESH is lighting your LED controllers, or driving
+Each starts with a **MESH** row. It shows whether MESH is lighting your LED controllers, or driving
 your peripherals, as you chose on [Hardware Control](#211-hardware-controller). If it
-isn't, it says why.
+isn't, it gives the reason. During a [pause](#engine-control) it shows Paused.
 
 - **LED Controllers** then shows how many you have, how many have lights mapped, and whether each
   player's controls all have a light.
@@ -2248,15 +2283,19 @@ have a light.
 and forward buttons work too. To turn those off, give Back a key or hide it, visit Settings > MESH >
 Application ([Navigation](#navigation)).
 
+**More below** and **More above** show when a page is longer than the window. Press one to move down
+or up the page.
+
 **The footer** holds these.
 
 | Part | What it is for |
 |---|---|
 | The version and edition | Standard Edition, or Supporter Edition in shimmering gold with a [supporter key](#24-the-supporter-edition). A commercial key makes it the Commercial Edition |
+| Two lights | What MESH hears |
 | **Fetch Updates** | Looks for updates ([Updates, storage and platforms](#29-updates-storage-and-platforms)) |
 | The window icon | Puts the window back to its default size |
+| The Discord icon | Opens MESH's Discord server, for questions |
 | **Basic Mode** | Opens Settings > MESH, where you change to Advanced. It shows in Basic |
-| Two lights | What MESH hears |
 
 ![The footer with a game's outputs live and the frontend connected.](manual/images/home-footer.png)
 
@@ -2265,13 +2304,13 @@ Application ([Navigation](#navigation)).
 | Colour | What it means |
 |---|---|
 | Grey | MESH is waiting for a game |
-| Blue | A game's outputs are arriving, or the emulator that sends them is still connected. It says Relay, Network, Windows or Memory. Memory means MESH is reading the game from PCSX2, Dolphin or Flycast |
+| Blue | A game's outputs are arriving, or the emulator that sends them is still connected. Its tooltip names the ways they arrive, which can be Relay, Network, Windows and Memory. Memory means MESH is reading the game from PCSX2, Dolphin or Flycast |
 | Green | The MSOP Plugin is connected and running a MAME game. When the game ends, the light goes back to blue or grey |
 
-**The frontend light** says Waiting for Frontend once you have set one up ([Setting up your
-frontend](#274-setting-up-your-frontend)). It turns green and says Connected to
-Frontend once MESH hears from it, with its name if MESH can tell. It is hidden until then if you
-have no frontend set up.
+**The frontend light** reads Waiting for Frontend once you have set one up ([Setting up your
+frontend](#274-setting-up-your-frontend)). It turns green once MESH hears from it,
+and names it if MESH can tell, such as Connected to LaunchBox. It is hidden until then if you have
+no frontend set up.
 
 **More detail**
 
@@ -2295,6 +2334,8 @@ change what an output does, or to set up a game MESH doesn't know yet.
 | [Output Profiles](#84-output-profiles) | Which game event each output of a game is | Basic and Advanced |
 | [Game Events](#83-game-events) | What each game event sets off | Advanced |
 | [Fallback Aliases](#85-fallback-aliases) | The outputs MESH knows by name when a profile doesn't say | Advanced |
+
+**More Information** on each page explains what the page is for and how to use it.
 
 Each game's controls and colours are on Control Panel > [Game Controls &
 Colours](#11-game-controls--colours).
@@ -2453,6 +2494,9 @@ window, so that you can keep it beside another tab.
 - **+ Add Game Event** asks first if the page has unsaved changes. If you choose Discard Changes
   there, the saved events are back even if you then cancel the new one.
 - A game that takes its commands from a hooker program's INI file keeps that file's commands.
+- **If MESH can't read all of your Game Events file,** such as one with a letter saved in an older
+  encoding, the page opens with editing off. A line on the page names the file, gives the reason and
+  tells you what to do. Once you have put it right, open the page again and editing is back on.
 
 ## 8.4 Output Profiles
 
@@ -2529,7 +2573,7 @@ Each output the game sends has a row, with a **Game Event** to pick.
 
 | Game Event | What MESH does with the output |
 |---|---|
-| **Not Set** | Nothing. If its name means something to the lights, they still react to it |
+| **Not Set** | Nothing. Your lights and force feedback devices still react to it if they know its name |
 | **Off** | Nothing at all, for lights or peripherals |
 | A game event | What that event sets off. The whole game's events are listed first, then the output's own player's, then the other players' |
 
@@ -2693,9 +2737,9 @@ This is what happens to your profiles, and to your copies of MESH's.
 
 Your copy of one of MESH's profiles, labelled EDITED, can be compared with it and put back.
 
-- **Show Official**, at the right of the title, shows MESH's own profile, greyed. A dot marks each
-  output or setting where yours differs, and its tooltip gives yours. Turn it off and yours comes
-  back as it was, with any unsaved changes. Nothing is saved or lost.
+- **Show Official**, at the right under the game's buttons, shows MESH's own profile, greyed. A dot
+  marks each output or setting where yours differs, and its tooltip gives yours. Turn it off and
+  yours comes back as it was, with any unsaved changes. Nothing is saved or lost.
 - **Use Official**, at the left of the buttons at the foot, asks first, then puts MESH's profile
   back in use. MESH keeps yours.
 - **Restore My Copy** shows before Save Output Profile while MESH is keeping yours. It puts your
@@ -2715,7 +2759,7 @@ Your copy of one of MESH's profiles, labelled EDITED, can be compared with it an
 
 Some games have a profile in more than one platform's folder, such as L.A. Machineguns in Keisho's
 and Supermodel's. MESH usually works out which program is running and loads that one's. **Pin This
-Folder**, before Show Official, picks the one to load when nothing proves which program is sending
+Folder**, under the game's name, picks the one to load when nothing proves which program is sending
 ([Which profile a game loads](#which-profile-a-game-loads)).
 
 On, it pins the game to the folder of the profile you have open, in place of any other. Off, it
@@ -2735,7 +2779,7 @@ takes the pin away. A running game follows the change the next time it starts.
 
 ### Game Controls & Colours ▸
 
-This button, beside the game's name, opens the same game's [controls and
+This button, under the game's name, opens the same game's [controls and
 colours](#11-game-controls--colours). It is greyed, with the reason in its tooltip, in these
 cases.
 
@@ -2773,6 +2817,8 @@ profile drive your lights and guns, and fills in an output that a profile leaves
 - In a game with a profile, an alias drives a gun only if none of the profile's own outputs do, and
   the profile doesn't list that output. It never does with Hold Devices at Wheels or None, or if
   Player Seats moves a player.
+- **Your own Alias Exclusions are in your Game Events file.** If MESH can't read all of it, you can't
+  add or remove one until you have put it right, and a line on the page tells you how.
 - An output with the name of a game event, such as `P1_Clip` or `P1_Credits`, reaches your devices
   too, so a gun with a display shows that game's gauge.
 - A name that clashes goes to the event that more than half of those games use. It is left out if no
@@ -4077,10 +4123,14 @@ the rows, turn Game Colours off or import from [Import / Export](#117-import--ex
 - **Remove Game** is for a game or Default row that MESH ships no colours or names for, or a game
   with its Game Colours off. For any other, press [Use Official](#113-show-official).
 - **If you take every colour out of a game** and save it, its [Game Colours](#112-game-colours) go off.
+- **If MESH can't write to one of your files,** such as one that is read-only or that another program
+  is using, Save Game and Remove Game tell you why and what to do. Once you have put it right, press
+  the same button again. Save Game saves nothing if it can't save the names. If it can't save the
+  colours, they stay on the page as unsaved.
 
 ## 11.2 Game Colours
 
-The green **Game Colours** switch beside a game's name turns that game's colours off and on. On by
+The green **Game Colours** switch under a game's name turns that game's colours off and on. On by
 default. It saves as you click it.
 
 **Off,** the game's controls are dark while it runs, and your effects still play as [Lights on
@@ -4098,10 +4148,10 @@ Your lights show the game dark while you have it open here too.
   Paint the clone to give it colours of its own. If you turn on a clone that has none, a line says
   which game's colours it uses.
 - **For a new game that needs no lights,** press + Add Game and turn its Game Colours off.
-- **MESH may suggest it.** For a MAME game with no colours, a line beside the switch says if none of
-  its controls has a light on your panel, or only Coin and Start. For a lightgun game, it leaves out
-  the joystick and buttons while No Joystick or Button Colours in Lightgun Games is on. There is no
-  such line if a default palette lights the game. MESH never turns a game off by itself.
+- **MESH may suggest it.** For a MAME game with no colours, a line under its name tells you if none
+  of its controls has a light on your panel, or only Coin and Start. For a lightgun game, it leaves
+  out the joystick and buttons while No Joystick or Button Colours in Lightgun Games is on. There is
+  no such line if a default palette lights the game. MESH never turns a game off by itself.
 - **A Default row** has no switch, as it is for many games at once.
 - Your colours are in the `off` folder of the folder that **Open Folder** opens.
 
@@ -4109,9 +4159,9 @@ Your lights show the game dark while you have it open here too.
 
 These show if you have changed a game that MESH ships colours or names for.
 
-- **Show Official,** beside the game's name, shows MESH's own colours and names in the table and on
-  your lights, to read only. A dot marks each control where yours is different. Point at it for
-  yours. Turn it off to go back to yours, with any changes you hadn't saved.
+- **Show Official,** at the right under the game's buttons, shows MESH's own colours and names in
+  the table and on your lights, to read only. A dot marks each control where yours is different.
+  Point at it for yours. Turn it off to go back to yours, with any changes you hadn't saved.
 - **Use Official** puts MESH's own back in use. It asks first and keeps a copy of yours.
 - **Restore My Copy** brings yours back, and the copy is then gone. It shows beside Save Game while
   MESH has a copy and you haven't changed the game since. If you have unsaved changes, it asks
@@ -4122,6 +4172,8 @@ These show if you have changed a game that MESH ships colours or names for.
 **More detail**
 
 - A control that only yours has is named on a line under the title.
+- Colours you saved stay on the buttons you saved them for. If MESH has since moved a game's
+  buttons, press Use Official to get the new ones.
 - Show Official is off each time you open a game.
 - MESH keeps one copy of each game, in the `kept` folder of the folder that **Open Folder** opens.
   If you press Use Official again, it replaces the copy, and says so when it asks.
@@ -4155,20 +4207,22 @@ greyed.
 
 ## 11.5 Names and notes
 
-**Name** says what a control does in the game, such as Jump. MESH ships names for about 1,200 MAME
-games. They come from controls.dat, a project that records the labels on arcade games' own panels
-([controls.arcadecontrols.com](https://controls.arcadecontrols.com/)). To change one, type your own
-and press Save Game. The [Panel View](#panel-view) shows the names over your game,
-whether or not your controls have lights.
+**Name** is what a control does in the game, such as Jump. MESH ships names for about 1,350 MAME
+games and their clones. Most come from controls.dat, a project that records the labels on arcade
+games' own panels ([controls.arcadecontrols.com](https://controls.arcadecontrols.com/)). To change
+one, type your own and press Save Game. The [Panel View](#panel-view) shows the
+names over your game, whether or not your controls have lights.
 
 - **A greyed name** comes from the game's parent or its platform's Default row. Point at it to see
   which. Saving the game makes it yours.
 - **To take a name away,** empty its box and save. If you remove the row, MESH keeps the name you
   gave it for when you add the control again.
+- **If you saved a game with names MESH has since corrected,** and didn't change those names, MESH
+  shows the right ones. Darius Gaiden and Dragon Blaze keep yours until you press Use Official.
 - **▸ Control Notes** under the game's name has what the project's volunteers wrote about the game.
   A clone shows its parent's if it has none, and says so.
 
-**On the game's title line**
+**The buttons under the game's name**
 
 - **Combos (n) ▾** lists the game's combos, or its parent's if it has none. Pick one to open it in
   the [Combo Editor](#127-the-combo-editor), or press **+ New Combo**, which stands there
@@ -4253,7 +4307,8 @@ To skip a Default row, remove all its colours and save it.
 
 MAME has many versions of some games, called clones, of one parent. A clone with no colours of its
 own uses its parent's, if it has any of the controls they colour. So when you paint the parent, you
-paint every clone that has none of its own.
+paint every clone that has none of its own. If a clone lacks some or all of its parent's buttons,
+those stay unused.
 
 - **To paint a clone by itself,** press **+ Add Game** and type its ROM name. It opens with its
   parent's colours, and a note says which game they are from. Save it to give it its own.
@@ -4343,17 +4398,30 @@ and controller modes as that software does.
 
 **Import controls.dat** takes either form the project publishes, `controls.xml` or `controls.ini`.
 Tick the names and notes you want. A control or a game the file doesn't mention stays as it is, and
-a clone keeps its parent's names for those. MESH already has the current release, so importing that
-changes nothing.
+a clone keeps its parent's names for those. MESH corrects some names and notes that controls.dat
+has wrong. MESH already has the current release, so importing that changes nothing.
 
 **Import MAME Machine List** asks your MAME what each machine has, or reads a `-listxml` file you
 saved. It brings in no colours. Tick the parts you want, which are machine controls, clone families,
 BIOS sets and source files. A machine it doesn't mention keeps what it has, and one it does takes
 its new list whole.
 
-MESH puts two things right as it reads the list. A gun that MAME describes as a stick, as in Alien3,
-comes in as a gun. The twist of a rotary joystick, as in Ikari Warriors, comes in as a Rotary
-Joystick.
+MESH puts seven things right as it reads the list. If you imported a list before v1.0.1, import it
+again to get them all.
+
+- **A gun that MAME describes as a stick.** The guns in Alien3 come in as guns.
+- **The twist of a rotary joystick.** In Ikari Warriors it comes in as a Rotary Joystick.
+- **Buttons with other numbers.** MAME's list gives how many buttons a game has, and not which
+  ones. Out Run's gear is button 3, so it comes in as 3.
+- **Buttons a game doesn't use.** MAME gives Final Fight three buttons, and the game uses two, so
+  two come in.
+- **Buttons that MAME's own keys put elsewhere.** MAME gives Asteroids five buttons. Its keys put
+  turning on the stick and Fire on button 1, so the stick and buttons 1 to 3 come in.
+- **Buttons that MAME counts on a pedal.** MAME lists the four buttons of Golfing Greats (Japan) on
+  its pedal, and they come in as buttons 1 to 4.
+- **Pedals.** MAME's list gives a player a pedal, and not how many. Out Run comes in with two, which
+  are Accelerate and Brake. MESH lights [the button that works each
+  one](#pedals).
 
 ## 11.8 Game colours beside lighting effects
 
@@ -4588,7 +4656,7 @@ These are on [Lighting > Settings](#combos), under During Play.
 ## 12.7 The Combo Editor
 
 The Combo Editor makes a combo or changes one. Open it with **Edit**, **+ New** or **Duplicate** on
-Combo Trial. On Game Controls & Colours, **Combos (n) ▾** beside a game's name lists its combos,
+Combo Trial. On Game Controls & Colours, **Combos (n) ▾** under a game's name lists its combos,
 with **+ New Combo** to start one for that game.
 
 ![The Combo Editor open on the Hadouken.](manual/images/combo-editor.png)
@@ -4948,7 +5016,8 @@ leaves it temporary.
   Restore Factory Defaults and a port's Undo end them, and so does closing MESH.
 - **Closing MESH** asks the same without Save Changes Temporarily. **Cancel** keeps MESH open, with
   the changes unsaved. `MESH.exe -shutdown` asks nothing and drops the changes, and
-  `Logs\shutdown.log` in your settings folder says so.
+  `Logs\shutdown.log` in your settings folder names what was left unsaved. If your system shuts
+  down or you sign out, they are dropped too, and MESH names the board the next time it starts.
 - **What else asks.** Starting Identify Lights or Map Lights to Controls, as each reloads the board
   when it ends. Each has all four answers, and Cancel leaves it unstarted. Apply Behaviour, Restore
   Snapshot and Change Permanently ask about that board alone.
@@ -5077,6 +5146,12 @@ restarts the lighting.
 | **Timeout (ms)** | How long the board waits, once MESH stops sending, before its own animations return. From 500 to 10000, or 0 for the firmware's own | 2000 |
 | **Use the board's own brightness as MESH's 100%** | Makes Board Brightness the brightest MESH can go | Off |
 | **While MESH is connected, set the board's brightness to** | Uses a brightness step of its own while MESH is connected. It saves nothing on the board, and the saved brightness comes back when MESH releases the lights | Off |
+
+In **Overlay**, the board's animations show on a light with no colour, on one set to black, and on
+one that a repeating animation leaves dark. They stay hidden while MESH fades a light from one colour
+to another, and after a flash until the light's own colour returns. They also stay hidden through a
+Startup, Shutdown, Game Launch or Game Exit animation, and one that a command plays once. On a light
+coloured LED by LED, such as a case ring, they stay hidden while an animation travels across it.
 
 Please leave **Use the board's own brightness as MESH's 100%** off for full colours, so that only
 MESH's settings dim them. With it on, Brightness (%) and Global Brightness dim from there. A board
@@ -5384,8 +5459,8 @@ Click a device's heading to open its box. Closed, it still shows the model and t
   commands](#271-live-control-commands-run-while-mesh-is-open)).
 - **The Baud Rate** is the one in the gun's profile, or 115200 if that has none. One you pick on the
   box stays until you pick another or change Model. Pick the profile's own rate to have the gun
-  follow its profile again. If you change the rate in Peripheral Models, press **Save Custom
-  Peripheral Profile** to have MESH use it.
+  follow its profile again. If you change the rate in [Peripheral Models](#143-peripheral-models), MESH
+  uses it once you save, press **Copy From Baseline**, open another profile or close the window.
 - **A new COM port or Baud Rate** is used at once between games, whether you pick it, Detect finds
   it or you change the profile's. In a game it waits for the end, unless [Apply Peripheral Changes
   During a Game](#device-behaviour) is on. A gun that MESH only lights takes it at once, even in a
@@ -5541,7 +5616,7 @@ after your last one, or when the game ends.
 | **Released for** a game | The game has it |
 | **Opening...** | MESH is connecting |
 | **No address** | It has no COM port or address |
-| **Engine off** | Native Peripheral Control is off |
+| **Engine off** | Native Peripheral Control is off or paused |
 | **No match** | No device fits the profile, its Device Index is past the last one that fits, or MESH couldn't open the one that does, as another program may have it |
 | **Not started** | Its profile is missing |
 | **Linked · no gun** | The gun's software is running with no gun attached. Check it is plugged in and pull the trigger once |
@@ -5558,9 +5633,10 @@ These say how MESH treats your devices in a game and between games. They are on 
 Peripherals too. The line at the top says who drives your devices now, and **Hardware Control ▸**
 changes it.
 
-If another program drives them, most of these do nothing, and the two recoil ones are greyed and say
-why. Under **MESH runs your Hooker INI files**, MESH also runs the board, sound, display, udp, hpr
-and app commands in your files. It leaves the gun and wheel ones until a player has a device set up.
+If another program drives them, most of these do nothing. The two recoil ones and Turn Peripherals
+Off While a Game Is Paused are greyed, with the reason under each. Under **MESH runs your Hooker
+INI files**, MESH also runs the board, sound, display, udp, hpr and app commands in your files. It
+leaves the gun and wheel ones until a player has a device set up.
 
 ### Device Behaviour
 
@@ -5576,11 +5652,12 @@ and app commands in your files. It leaves the gun and wheel ones until a player 
 | **MESH Controls All Lightguns Together** | If a game uses one gun, MESH has them all, so an unused one stays quiet. Off, an unused gun is left to itself, and may recoil when you pull its trigger | On |
 | **Apply Peripheral Changes During a Game** | Uses a change to a device 10 seconds after you make it, while you play. Off, it waits for the game to end | Off |
 
-**As a game starts and ends**
+**As a game starts, pauses and ends**
 
 | Setting | What it does | Default |
 |---|---|---|
 | **Confirm Connection at Game Start and End** | Each gun the game uses rumbles, then recoils, so you can feel that MESH has it | On |
+| **Turn Peripherals Off While a Game Is Paused** | Recoil, rumble, force feedback and the rest stop as a game pauses. What is still on starts again as the game goes on | Off |
 | **Game Start Settings by Platform** | The aspect ratio, input mode and off-screen mode a gun is set to for each platform. **Show Platforms** opens the list | 4:3 for MAME, Leave As-Is for the rest |
 | **Game Start Settings by Game** | How many games have settings of your own. You set them on [Games > Output Profiles](#your-settings-for-this-game) | |
 | **Aspect Ratio After a Lightgun Game** | What each gun is set to afterwards, so it aims true on your menu. Leave As-Is, 16:9 or 4:3 | 16:9 |
@@ -5637,12 +5714,38 @@ games and each game's own settings stay.
 **More detail on starts and ends**
 
 - **Confirm Connection.** A gun with only one of the two does that one. In a game with no output
-  profile, only the end has it, unless you press **Hold the Guns** on Games > Output Profiles.
+  profile, only the end has it, unless you press **Hold the Guns** on Games > Output Profiles. If
+  you pause before it comes, with Turn Peripherals Off While a Game Is Paused on, it is left out.
 - **Which start setting wins.** Your own for the game does, then the game's output profile, then the
   platform's ([The sequence of
   mappings](#251-the-sequence-of-mappings)).
 - **If a gun has no command for the mode you picked for afterwards,** MESH doesn't change its mode
   for a game either, as it couldn't put it back.
+
+**More detail on a pause**
+
+- **Which pauses MESH hears** is in the table under [Launch, Pause &
+  Exit](#launch-pause--exit). Dolphin needs your frontend to tell MESH.
+- **A gun doesn't kick as soon as the game goes on.** It kicks when the game next fires. In a game
+  with [Recoil While Held](#game-start-settings) on, a recoil the game still holds
+  starts again a moment later. A slide held open is released, and is held again the next time the
+  magazine runs out.
+- **Ammo and other counts** stay on your displays. If one changed during the pause, it shows the new
+  number as the game goes on.
+- **A wheel** goes slack, apart from **Auto-Centre** if you have it on.
+- **Lights a gun profile or an INI file turns on** go off too. For every other light, please pick
+  **Lights Off** on [Game Paused Animation](#launch-pause--exit).
+- **What MESH can't cut short** finishes by itself, such as a one-second rumble that a gun has
+  begun. So does a line or an `rfs` script from an INI file that is already running.
+- **RetroArch and PCSX2** don't tell MESH of a pause, so MESH asks them. A pause can take a quarter
+  of a second to be heard. A shot in the first moment after the game goes on may not kick.
+- **If you close a paused game from RetroArch's or PCSX2's own menu,** or load another game over it,
+  your devices stay off until you go back to that game or start one from your frontend. If you
+  change the disc in PCSX2, they come back once the game plays on.
+- **If you use the switch during a pause,** it takes effect at once. Turned on, it also turns off
+  what an `OnPause` line in an INI file turned on, until the game goes on. The [Hooker Program
+  Compatibility Matrix](HOOKER-COMPATIBILITY-MATRIX.md#how-an-ini-file-is-laid-out) explains
+  how the two work together.
 
 **More detail on recoil**
 
@@ -5679,8 +5782,9 @@ device MESH doesn't know or to change how one works.
 4. Change what you need, and try it with **Preview & Test**.
 5. Press **Save Custom Peripheral Profile**, and pick your profile as the device's Model.
 
-MESH's own profiles never change. If you open one and change it, MESH makes a copy that is yours,
-and the box you came from uses it.
+MESH's own profiles never change. If you open one and change it, MESH makes a copy that is yours.
+The box you came from uses it once you press **Save Custom Peripheral Profile** or **Copy From
+Baseline**, open another profile or close the window.
 
 | Part | What it is for |
 |---|---|
@@ -5691,15 +5795,26 @@ and the box you came from uses it.
 **More detail**
 
 - **If you change the Device Type,** you see and save only that type's parts. The others stay in the
-  file as they were.
-- **Each change is saved** as you leave its box. Save Custom Peripheral Profile also has MESH use it
-  now.
+  file as they were. If you opened one of MESH's profiles from a box and made it another kind of
+  device, that box keeps its old model.
+- **What you type is saved** as you leave its box, and a list or switch as you change it.
+- **A new Baud Rate or USB ID, or a change between serial, network and USB HID,** in your own
+  profile is saved once you press **Save Custom Peripheral Profile** or **Copy From Baseline**, open
+  another profile or close the window. A box already on the profile takes it then, and keeps an
+  address it has. Commands are saved as you change them, so finish the connection and the commands
+  before you start a game.
+- **A Device Type changed on its own** is saved as you open another profile or close the window, and
+  MESH tells you. Copy From Baseline doesn't save it. In a new profile or one of MESH's own, it is
+  saved only once you change something else too.
+- **Save Custom Peripheral Profile** saves everything and has MESH use it now.
 - **If MESH can't read a value,** such as a force of `30%`, a line under Baseline names it and says
   what MESH does. For your own profiles, Health Checks does too.
-- **Testing a gun.** Pick the **Command**, and in **Test On** pick a gun, a COM port or an
-  address. A USB HID gun has one for each player, or Gun 1 and Gun 2 if they share a USB ID. MESH
-  sends to a gun at the Baud Rate on its box, and to a COM port at the one in this window. If a game
-  has the gun, nothing is sent.
+- **Testing a gun.** Pick the **Command**, and in **Test On** pick a gun, a COM port or an address.
+  A USB HID gun has one for each player, or Gun 1 and Gun 2 if they share a USB ID. MESH sends to a
+  gun at the Baud Rate on its box, and to a COM port at the one in this window. If a game has the
+  gun, nothing is sent. During a game, nothing is sent to a USB HID gun that no player has. One you
+  pick then waits for the game's end too, unless [Apply Peripheral Changes During a
+  Game](#device-behaviour) is on.
 - **A greyed test** has a line that says what is missing. Both tests are also greyed while one runs.
 - **Testing a wheel or gamepad.** **Test Pulse** moves it as Identify does. If several fit the
   profile, its Device Index says which. With a Gamepad profile the pulse is always a rumble, as it
@@ -5745,6 +5860,10 @@ values, with the one for 0 first.
 - **Air jets.** `Air_Front_Trigger` and `Air_Rear_Trigger` blow air in front of the player and
   behind. Give each an off command, a `|` and an on command. Please put the off command in
   `Connection_Close` too, so a jet stops if you leave the game.
+- **A gun's board may restart as its COM port opens,** so MESH waits 1.5 seconds before the gun's
+  first command. If you are sure that yours doesn't restart, set `Restarts_On_Open` to `false` under
+  `Metadata` in your profile's file. If you don't know, please leave it `true`, as a gun that does
+  restart would miss its first commands.
 - **One player's own command.** **Show Per-Player Commands** gives a player a different one. Blank
   uses the shared one, and `false` sends none.
 - **Which player the gun is.** **Player Query** is what to ask the gun, and **Reply** is its answer,
@@ -6187,7 +6306,9 @@ closes too, but can't save them from that question.
   your changes as they were. If it has a question open, answer that first.
 - If your lights are on, they use a model as soon as you save it.
 - Your models are in the `ledcontrollers` folder of your `User` folder. If you change a file there
-  by hand, MESH uses it the next time Health Checks runs or the lights start.
+  by hand, MESH uses it the next time Health Checks runs, the lights start or you open LED
+  Controller Models. If that model is open in the window already, pick another model and then yours
+  again before you save, as a save writes what the window shows.
 - If MESH can't read a file there, Health Checks names it. MESH uses its own model of that name, if
   it has one, until you put yours right. If it can read the file but not use the model in it, each
   controller on that model says why.
@@ -6300,7 +6421,9 @@ is wired to.
 2. Press the button it is on, or click that control on the picture.
 3. Carry on until every light is done. The last page lists any control with no light, under
    **Controls With No Light**.
-4. Press **Save**. Nothing is written until then, and **Cancel** leaves your lights as they were.
+4. Press **Save**. Nothing is written until then. If you press **Cancel** or close the window
+   instead, MESH asks what to do with your answers first. It doesn't ask if you have only skipped
+   lights and picked nothing on the last page.
 
 If you can't press it, use one of these.
 
@@ -6947,9 +7070,9 @@ lighting whether MESH closes or stops.
   colour, to stay within WLED's own realtime timeout. Please leave that at its usual 2.5 seconds,
   over Art-Net too. Under about 1.2 seconds, the lights drop out between two sends. ESPHome on E1.31
   has no such limit.
-- If you light a WLED controller from the Hardware Test window, MESH puts it back as that window
-  closes, even with a Control Handover. If MESH is lighting it by then, or the window is still open
-  as MESH disconnects, it is put back at the end.
+- If you light a WLED controller from the Device Test Command Console, MESH puts it back as that
+  window closes, even with a Control Handover. If MESH is lighting it by then, or the window is
+  still open as MESH disconnects, it is put back at the end.
 
 **More detail about the others**
 
@@ -6999,8 +7122,11 @@ between two to share the height.
 
 **More detail**
 
+- **The height of each part.** The pin map and the panel fit again as you resize the window, and the
+  table keeps at least two rows in view where there is room for them. Once you drag a handle between
+  them, they keep the heights you gave them for as long as the window has room.
 - **A Pulse strip's parts.** The panel's part opens tall enough for them and the first row of
-  players, if there is room. It fits again as you resize the window, until you drag the handle.
+  players, if there is room.
 - **The picture's zoom.** Use the bar above it, or Ctrl with the mouse wheel, plus or minus. Ctrl+0
   is full size. Drag the picture's background to move it. It fits the width until you zoom, but is
   never larger than full size, and **Zoom to Fit** has it fit again. **More below** and **More
@@ -7387,7 +7513,8 @@ Controls & Colours does the same for colours.
 ## 17.2 The effects list
 
 This holds every effect by name. Each says Official or Custom, and where it is used, such as "3
-lights, 2 games". The tooltip names those places. Type in the box above the list to narrow it.
+lights, 2 games". The tooltip gives its whole name, what it does and those places. Type in the box
+above the list to narrow it.
 
 | Button | What it does |
 |---|---|
@@ -8099,7 +8226,7 @@ colours behave.
 | [Lighting Engine](#181-lighting-engine) | The brightness of every light, and how often they update |
 | [Startup & Shutdown](#182-startup--shutdown) | What the lights do as MESH and your frontend open and close |
 | [Idle & Attract](#183-idle--attract) | What shows between games |
-| [During Play](#184-during-play) | Which games light, for which players, and the animations as a game starts, pauses and ends |
+| [During Play](#184-during-play) | Which games light, for which players, and what every light does as a game starts, pauses and ends |
 | [Game Colours](#185-game-colours) | How a game's colours show, and what the other lights do |
 | [Lighting Groups](#186-lighting-groups) | Which way a moving effect travels, and what each group of controls does |
 
@@ -8176,10 +8303,10 @@ lit.
 
 **More detail**
 
-- **If MESH closes with your frontend.** [Close MESH When the Frontend
-  Closes](#frontend-1) is on by default, so MESH closes too and its shutdown
-  animation plays. Also Play When Your Frontend Quits and When the Frontend Closes do something only
-  once you turn that off.
+- **If you want MESH to close with your frontend,** turn on [Close MESH When the Frontend
+  Closes](#frontend-1). MESH's shutdown animation then plays as it closes. Also Play
+  When Your Frontend Quits and When the Frontend Closes do nothing then, unless you started MESH with
+  `-headless`, which stays open.
 - **The two frontend switches** need a frontend that tells MESH as it starts and quits, events 1 and
   2 ([Frontend events](#273-frontend-events-ledblinky-style)). They play only between
   games, and never while a start-up, shutdown, launch or exit animation is playing. If your
@@ -8381,7 +8508,7 @@ default it is dark at rest, and effects such as a flash still play on it.
 
 ### Launch, Pause & Exit
 
-These play an animation on every light as a game starts, pauses and ends. All are on by default.
+These set what every light does as a game starts, pauses and ends. All are on by default.
 
 | Animation | When it plays | Default |
 |---|---|---|
@@ -8389,18 +8516,23 @@ These play an animation on every light as a game starts, pauses and ends. All ar
 | **Game Paused Animation** | For as long as the game is paused | Game Colour Breathe, which breathes each light in its game colour, down to a quarter and back over 3 seconds |
 | **Game Exit Animation** | As a game ends, before the idle look returns | Fade Out Red, which rises to red and fades to dark |
 
-**Plays**, on Game Paused Animation, has two choices.
+**Plays**, on Game Paused Animation, has three choices.
 
 - **One Animation** plays the one you pick, at the Speed you set and the Direction if it has one.
   This is the default.
 - **The Attract Rotation** plays the animations switched on in Attract Animation's list, by its Each
   Plays For and Order. An **Idle & Attract ▸** button opens the list, which shows even while attract
   is off. Fade is then the only other setting on the row.
+- **Lights Off** turns every light off until the game goes on, a gun's own light too if MESH lights
+  it. Fade is the only other setting here as well. A Pixelcade marquee keeps its own pause effect.
 
 Its **Fade** is the change in and out, through dark. It has the same choices, default and shortest
 time as Attract Animation's.
 
 With Game Paused Animation off, a pause leaves the lights as they are.
+
+Your peripherals have a switch of their own, [Turn Peripherals Off While a Game Is
+Paused](#device-behaviour).
 
 MESH hears of a pause from any of these.
 
@@ -8855,6 +8987,8 @@ own. Clear it to have the folder's name again.
 | Your Desktop and Downloads folders, except for MAME and RetroArch | |
 
 On Linux and macOS, MAME's Search looks only for a running copy and in MAME's usual install folders.
+It leaves out Batocera's own MAME. [MAME on Batocera](#mame-on-batocera) shows
+how to add it.
 RetroArch's and PCSX2's look only in the folders where those keep their settings. The Setup Wizard's
 Search does the same as each page's.
 
@@ -9029,6 +9163,8 @@ folder, and uses it for **Play** on Games > MSOP Games.
   `mame.exe` in your RetroBat folder, that isn't done yet.
 - An update of RetroBat or its MAME can overwrite MESH's changes. If it does, press Update or
   Reinstall on Home.
+- For Batocera's MAME, choose Custom and type the paths in
+  [MAME on Batocera](#mame-on-batocera).
 - The layout you pick stays until you change the folder. Custom's paths are kept if you move to
   another. Search never fills a box set to Custom.
 - An `ini` folder is optional. MESH makes one when a setting needs it. If Custom's ini folder is
@@ -9358,14 +9494,15 @@ Once you press **Set Up**, it follows their pauses too, and a game's remap on it
 |---|---|
 | RetroArch's playlists | Each game's platform, so console games get the right colours |
 | Its remap files | Colours that follow the controls you have remapped in a core ([Control Remap Following](#control-remap-following)) |
-| Its answer when MESH asks if a game is paused | The Panel View and Game Paused lighting, and a game's remap on its first play ([Game Pause on RetroArch](#game-pause-on-retroarch)) |
+| Its answer when MESH asks if a game is paused | The Panel View, Game Paused lighting, Turn Peripherals Off While a Game Is Paused, and a game's remap on its first play ([Game Pause on RetroArch](#game-pause-on-retroarch)) |
 | The Flycast core's outputs, and its lightgun games from its memory | Recoil and lights that react to the game ([Flycast](#198-flycast)) |
 
-RetroArch's other cores send no outputs. For recoil, rumble and lights that react to a MAME game,
-use standalone MAME with the MSOP Plugin.
+RetroArch's other cores send no outputs, apart from [Recalbox's `mame0278`
+core](#recalbox). For recoil, rumble and lights that react to a MAME game, use
+standalone MAME with the MSOP Plugin.
 
 **RetroArch folders** lists each copy of RetroArch you have. The folder is the one that holds
-`retroarch.cfg`, or `retroarchcustom.cfg` on Batocera.
+`retroarch.cfg`, or `retroarchcustom.cfg` on Batocera and Recalbox.
 
 | System | Where it usually is |
 |---|---|
@@ -9373,6 +9510,7 @@ use standalone MAME with the MSOP Plugin.
 | Linux | `~/.config/retroarch` |
 | macOS | `~/Library/Application Support/RetroArch/config` |
 | Batocera | `/userdata/system/configs/retroarch` |
+| Recalbox | `/recalbox/share/system/configs/retroarch` |
 
 The lines under each row say what MESH found, such as remap files and playlists, and where it read
 the remaps from. After you change a remap in RetroArch, press **Re-check Folders** to read them
@@ -9388,6 +9526,8 @@ again. It shows once MESH can read a folder.
   tells it the core. If you turned RetroArch's history off, only a playlist does. **Follow
   RetroArch's Control Remaps** has to be on too, which it is by default.
 - On Windows, Search counts a running RetroArch only if `retroarch.cfg` is beside it.
+- Batocera's or Recalbox's folder has to read here as it does in the table above. If yours
+  begins with a drive, such as `C:\userdata`, please type it again.
 - MESH changes RetroArch's own files in three places, each time only when you ask and with a copy
   kept first. They are Network Commands below, the Flycast core's outputs from Set Up on the
   [Flycast](#198-flycast) page, and Reset RetroArch's Remaps in [The Standard
@@ -9395,7 +9535,8 @@ again. It shows once MESH can read a folder.
 
 ### Game Pause on RetroArch
 
-MESH can follow a RetroArch game's pause, for the Panel View and Game Paused lighting. For that,
+MESH can follow a RetroArch game's pause, for the Panel View, Game Paused lighting and [Turn
+Peripherals Off While a Game Is Paused](#device-behaviour). For that,
 RetroArch's own **Network Commands** has to be on. It is off by default, and **Set Up** turns it on
 in your first folder alone.
 
@@ -9413,13 +9554,15 @@ Network Commands lets other devices on your local network send RetroArch command
   Wizard has it too, as **Turn On RetroArch's Network Commands** ([After the
   wizard](#53-after-the-wizard)).
 - MESH asks RetroArch four times a second while a game runs that your frontend launched through it,
-  or a Flycast core game that MESH hears by itself.
+  or a Flycast core game that MESH hears by itself. With Turn Peripherals Off While a Game Is Paused
+  on, it asks 20 times a second while the game is paused, so your devices come back sooner.
 - RetroArch doesn't count its menu as a pause. It pauses when another window takes its focus if its
   own **Pause Content When Not Active** is on.
 - Set Up is greyed if another file that `retroarch.cfg` includes sets Network Commands, as MESH
   doesn't change that file.
 - On Batocera, please put `global.retroarch.network_cmd_enable=true` in `batocera.conf`, as Batocera
-  writes RetroArch's file again at each launch. The box names that setting.
+  writes RetroArch's file again at each launch. The box names that setting. Recalbox's own settings
+  for RetroArch have Network Commands on already.
 - Each change in RetroArch's answer is a line on the Frontend Monitor.
 
 ## 19.6 Dolphin
@@ -9505,7 +9648,8 @@ so a shot kicks once. It still sends the ammo.
 
 - In Big Buck Hunter Pro, a shot is the count of shots rising by one, two or three.
 - In Attack of the Movies 3-D, MESH reads the weapon too, so a change of weapon there never kicks.
-- Dolphin doesn't tell MESH of a pause, so the Panel View and Game Paused lighting don't follow one.
+- Dolphin doesn't tell MESH of a pause, so the Panel View, Game Paused lighting and your peripherals
+  follow one only if your frontend sends it.
 
 **More detail on how a game starts**
 
@@ -9553,7 +9697,9 @@ them, and any player with a trigger MESH can't hear.
 
 - MESH reads only these discs. Rayman Raving Rabbids 2 is the European one.
 - MESH can't tell when Dolphin is paused or another program is in front, so a pull kicks then too.
-  Gunblade keeps firing while its trigger is held.
+  If your frontend tells MESH about the pause, [Turn Peripherals Off While a Game Is
+  Paused](#device-behaviour) stops it.
+- Gunblade keeps firing while its trigger is held.
 - In Link's Crossbow Training, a shot taken as you release the trigger kicks nothing.
 - Dolphin (Nixxou) sends the recoil of these games itself once its outputs are on, and MESH leaves
   them to it.
@@ -9726,7 +9872,8 @@ programs there by name.
 
 With **PCSX2 Integration** on, MESH does two things with your PlayStation 2 games.
 
-- **Game Pause.** The Panel View and Game Paused lighting follow a game's pause.
+- **Game Pause.** The Panel View, Game Paused lighting and [Turn Peripherals Off While a Game Is
+  Paused](#device-behaviour) follow a game's pause.
 - **Lightgun Outputs.** Your guns and lights react to each shot and to the ammo count in the
   lightgun games MESH knows ([Lightgun Outputs on PCSX2](#lightgun-outputs-on-pcsx2)).
 
@@ -9760,9 +9907,10 @@ data folder named PCSX2x6.
 
 ### Game Pause on PCSX2
 
-MESH asks PCSX2 four times a second whether the game is paused. PCSX2 answers only while **PINE** is
-on, and it is off by default. **Set Up** turns it on in each `PCSX2.ini` that has it off. The Setup
-Wizard has the same step, as **Turn On PCSX2's PINE**.
+MESH asks PCSX2 four times a second whether the game is paused, or 20 times while it is paused with
+Turn Peripherals Off While a Game Is Paused on. PCSX2 answers only while **PINE** is on, and it is
+off by default. **Set Up** turns it on in each `PCSX2.ini` that has it off. The Setup Wizard has the
+same step, as **Turn On PCSX2's PINE**.
 
 The **Game Pause and Lightgun Outputs** box says whether PINE is on in each `PCSX2.ini` and, while
 it is, on which "Slot". That is 28011 unless you changed it. Game Pause has no switch of its own.
@@ -9782,14 +9930,16 @@ Two things to know before you turn PINE on:
 - RetroAchievements' hardcore mode turns PINE off while it is on. The box can still say that PINE is
   on, as the file hasn't changed.
 - MESH follows a game your frontend launched through PCSX2 or as a PlayStation 2 game, by its disc's
-  serial or title. If the launch gives neither, it follows the first disc PCSX2 runs and no later
-  one. If you start a game by hand, MESH follows it only if it is one of the lightgun games below
-  and Lightgun Outputs is on.
+  serial or title. If the launch gives neither, it follows the first disc PCSX2 runs. If you start a
+  game by hand, MESH follows it only if it is one of the lightgun games below and Lightgun Outputs
+  is on.
+- If you change the disc during a game your frontend launched, MESH follows the new disc as the same
+  game.
 - PCSX2's quick menu reads as a pause, unless you have turned off PCSX2's setting to pause for it.
 - The PCSX2 you are running may use none of the files MESH reads, such as a portable copy you
   haven't added. The box then asks you to add its folder. It also names a folder that doesn't answer
   in time, and reads it once it does.
-- Each change in PCSX2's answer, and the serial MESH follows, is a line on the Frontend Monitor.
+- Each change in PCSX2's answer, and each serial MESH follows, is a line on the Frontend Monitor.
 
 ### Lightgun Outputs on PCSX2
 
@@ -9917,9 +10067,20 @@ otherwise `win` on Windows.
 A TeknoParrot game sends MESH nothing until **Enable Outputs** is on for it in TeknoParrot, and it
 is off by default. **Set Up** turns it on for you, in each game you have set up there.
 
-MESH is all you need for TeknoParrot's racing and other games. For its lightgun games, please start
-the game from U-Shoot, or run DemulShooter with TeknoParrot for a game U-Shoot doesn't support, as
-MESH gives some outputs for only a few of them.
+MESH needs another program to give it a TeknoParrot game's outputs. Which one depends on the game.
+
+| Games | What gives MESH the outputs | What you do |
+|---|---|---|
+| Racing and other games | OutputBlaster, TeknoParrot's output plugin, which runs inside the game | Press **Set Up**, as below. Nothing else has to run |
+| Lightgun games | U-Shoot | Start the game from U-Shoot, and not from TeknoParrot |
+| Lightgun games U-Shoot doesn't support | DemulShooter | Run DemulShooter with TeknoParrot |
+
+OutputBlaster works in nine lightgun games too, most of them with fewer outputs than U-Shoot or
+DemulShooter gives. [Outputs by Emulator](#413-teknoparrot-and-pc-based-lightgun-games)
+lists them.
+
+FFBlaster, TeknoParrot's own force feedback, is locked behind a paid subscription and has no public
+documentation. For that reason, its compatibility with MESH can't be confirmed, but it should work.
 
 1. Set your games up in TeknoParrot first, then turn on **TeknoParrot Integration**, which is off by
    default.
@@ -10003,18 +10164,23 @@ It never changes MESH Storage Mode, Start MESH Automatically on Login or the fro
 Basic is the default. This section's Revert to Defaults puts it back to Basic too.
 
 **Fetch Updates**, beside **Manual Update Check**, checks for a newer MESH and downloads MSOP's
-files and MESH's data. A list then marks each file. Rest the pointer on one to see whether it was
-downloaded, already up to date, taken from the cache or failed, and why ([Fetch
-Updates](#fetch-updates)).
+files, MESH's data and any correction to your manuals. A list then marks each file. Rest the pointer
+on one to see whether it was downloaded, already up to date, taken from the cache or failed, and why
+([Fetch Updates](#fetch-updates)).
 
 **MESH Storage Mode** is where MESH keeps its settings folder.
 
 - **Standard** keeps it in your user account. This is the default.
-- **Portable** keeps it beside MESH, so that the two move together. The portable download starts
-  this way. To use Standard with it, please move MESH out of its `MESH` folder first.
+- **Portable** keeps it with MESH, so that the two move together. The portable download starts
+  this way, and [Storage modes](#294-storage-modes) has the steps to use
+  Standard with it.
 
 Switching takes your data across and restarts MESH, after asking you ([Storage
 modes](#294-storage-modes)).
+
+**Corrected Manuals** downloads a manual that was corrected after your version of MESH came out. On
+by default. You may want it off on a slow or limited connection ([Corrected
+manuals](#corrected-manuals)).
 
 **MESH Theme Mode** is **Match System**, the default, which follows your desktop as it changes, or
 **Dark** or **Light**, which stay as you set them.
@@ -10205,7 +10371,9 @@ A settings bundle is one .zip that holds your setup.
 - **Export MESH Settings Bundle** makes one, in a folder you choose.
 - **Import MESH Settings Bundle** replaces your settings with one.
 - **Import from a MESH Folder** does the same from the folder another MESH keeps its settings in.
-  For a portable MESH, pick the folder MESH is in.
+  For a portable MESH, pick the folder MESH is in. If there is a `MESH` folder beside it too, pick
+  the one with the settings you want ([Storage
+  modes](#294-storage-modes)).
 
 Each first shows a list called **Contents**, with a line on what each group holds. Untick a group to
 leave it out of the bundle, or to keep yours on an import.
@@ -10264,6 +10432,8 @@ frontends and other programs MESH should set up on this PC.
   Finish Setting Up shows if the wizard is finished and you brought in MESH Itself, Emulators or
   External Software. An import never turns on Start MESH Automatically on Login, and Finish Setting
   Up offers it if the other PC had it on.
+- The settings you bring in can hold older values, so MESH may then ask about [new recommended
+  settings](#new-recommended-settings) among them.
 - If the other PC had a supporter key and this one has none, MESH says so.
 - Import from a MESH Folder refuses the folder this MESH is using.
 
@@ -10321,6 +10491,9 @@ beside it opens the MESH Contributor and Data Terms.
 
 **More detail on an import**
 
+- **If MESH can't write to one of your files,** such as one that is read-only or that another program
+  is using, it imports everything else. It then names each item it couldn't import, gives the reason
+  and tells you what to do.
 - MESH names each item it leaves out. It takes only a JSON object, or a game's note, that belongs in
   one of its own folders and that it can read in full. A panel layout's `Id` has to be the same as
   its file name, and a peripheral profile has to name a `Device_Type`.
@@ -10328,6 +10501,15 @@ beside it opens the MESH Contributor and Data Terms.
   name of another animation, the file name of one of MESH's own, fewer than two colour stops or a
   cycle MESH doesn't play.
 - An item over 4 MB is left out, as is anything past 2,000 items.
+- An older file can name a platform by its folder, such as `fds`. If MESH now knows that platform,
+  its games go to it, so games under `fds` go to the Nintendo Entertainment System. They stay under
+  `fds` if you keep that as a platform of its own. A platform you filed yourself is read the same way.
+- If such a file has a game for both platforms, MESH names and leaves out the one under `fds`. It also
+  leaves out the Default for `fds`, as that would light your other games too.
+- A file made before v1.0.1 has games from Batocera's `neogeocd` folder under MAME, and they go there.
+  Games you launch from that folder don't use them, unless you filed it under MAME. The same goes for
+  `arcademodern` under MAME, `camplynx` under the Atari Lynx, `dragon64` under the Nintendo 64,
+  `switch2` under the Nintendo Switch and `xboxseries` under the Xbox.
 - MESH finds a peripheral profile by its name, so one from another subfolder replaces yours of the
   same name.
 - MESH compares an output profile with the one it uses for that game in the same platform folder,
@@ -10400,7 +10582,8 @@ It needs no administrator rights. If you move MESH to another folder, please tur
 again.
 
 **Start MESH Minimised** opens MESH out of sight. Off by default. It goes to the tray if Keep MESH
-Running in the Background is on, or else to the taskbar.
+Running in the Background is on, or else to the taskbar. [Background Services](#background-services)
+explains what happens on a Linux desktop with no tray.
 
 **Startup Display** is the display MESH opens on, for a cabinet with more than one.
 
@@ -10426,19 +10609,25 @@ minimise it. On by default.
 default, and it needs the tray icon. To close MESH, use **Exit MESH** on the tray icon's menu.
 
 **The tray icon.** On Windows, click it to open MESH, or right-click it for its menu. On Linux and
-macOS, use Open MESH Window on its menu.
+macOS, use Open MESH Window on its menu. On macOS you can also click MESH in the Dock.
 
 | On the menu | What it does |
 |---|---|
 | Open MESH Window | Opens MESH |
 | Open MESH on Specific Display | Opens MESH on the display you pick, in the same place on it, and leaves Startup Display as it is |
 | Show Panel View | Shows the [Panel View](#panel-view). Greyed while its switch is off |
-| Pause MESH Control | Releases every gun, wheel and light until you untick it, or until MESH closes. `-pause` does the same |
+| Pause MESH Control | Releases every gun, wheel and light until you untick it, run `-resume` or close MESH. `-pause` does the same. Turning an engine on again with `-enable` or on Hardware Control ends its pause too |
 | Start MESH Automatically on Login, Start MESH Minimised, Keep MESH Running in the Background, Closing MESH Hides it to the Tray, Show MESH Notifications | The same switches as in Settings |
 | Donate / Tip | Opens the MESH developer's Ko-fi page. A tip helps to pay for the tools and equipment needed to develop MESH |
+| Discord | Opens MESH's Discord server, for questions |
 | GitHub / Latest Release | Opens the newest MESH release on GitHub |
 | Restart MESH | Closes MESH safely and starts it again |
 | Exit MESH | Closes MESH safely |
+
+**If your Linux desktop has no tray,** MESH goes to the taskbar when you minimise it, and when you
+close it with Closing MESH Hides it to the Tray on. It keeps running there. To close it, please run
+`./MESH -shutdown`, or turn Closing MESH Hides it to the Tray off and close its window. Start MESH
+Minimised puts it on the taskbar there too.
 
 **If MESH has a question for you** while its window is minimised or in the tray, the question waits
 until you open MESH. The tray icon has a red dot until then, as does the taskbar button on Windows.
@@ -10448,8 +10637,8 @@ come back with MESH, where they were.
 **More detail**
 
 - With Closing MESH Hides it to the Tray on, MESH still closes when your system shuts down or you
-  sign out. On Windows it also closes when another program asks it to, such as a Stream Deck's close
-  action.
+  sign out ([What a close asks](#what-a-close-asks)). On Windows it
+  also closes when another program asks it to, such as a Stream Deck's close action.
 - A Stream Deck's close action reaches only a window it can see. To close MESH from the tray, give
   the button an Open action that runs `MESH.exe -shutdown`.
 - If you turn Keep MESH Running in the Background off on the tray icon's menu, MESH's window opens
@@ -10516,10 +10705,10 @@ switch, the hotkey, both pause settings and Show Game Colours on Unlit Controls.
 
 - Its heading has the game's name, its platform, and Playing, Paused, or Selected for the game
   highlighted in your frontend. With no game it says "No game running".
-- If the game names only some of a player's buttons, the rest have no name, and are dimmed while
-  their lights are off.
+- If the game names only some of a player's buttons, any other button it uses keeps its usual name.
+  The rest have no name, and are dimmed while their lights are off.
 - If a MAME game names its controls for player 1 alone, every other player who plays has the same
-  names.
+  names, for the buttons they have.
 - If MESH has no names for the game, each control shows its usual one.
 
 **Players who sit a game out**
@@ -10559,16 +10748,21 @@ rested there either. Both are in [Lighting Settings](#184-during-play).
   are refused. If [Read Again Hotkey](#reading-aloud) has the same keys, Panel View gets them.
 - A keyboard encoder's shifted button or a Stream Deck's Hotkey action can send it.
 - On a Wayland desktop it goes through the desktop's Global Shortcuts portal, which recent KDE
-  Plasma and GNOME have. The desktop asks you to confirm it, and may offer other keys. If yours has
-  no portal, the row is greyed. Please set a shortcut in the desktop itself that runs `MESH
-  -panelview`.
+  Plasma and GNOME have. The desktop asks you to confirm it once, together with Read Again Hotkey if
+  you set both, and may offer other keys.
+- A Wayland desktop asks again when you pick new keys, and may ask when you turn **Show Panel View**
+  back on. If you turn it down, a line under the box tells you and MESH doesn't ask for those keys
+  at its next start. Please pick other keys.
+- On KDE you can also change the keys later in the desktop's shortcut settings.
+- If your Wayland desktop has no portal, the row is greyed. If it won't give MESH a hotkey, a line
+  under the box tells you. Please set a shortcut in the desktop itself that runs `MESH -panelview`.
 
 ### Frontend
 
 A frontend is the program you pick games from. It tells MESH which game is running, even one that
 sends no outputs of its own ([What MESH needs from a game](#3-what-mesh-needs-from-a-game)).
 
-**Which frontend do you use?** Turn on each one you use, from the thirteen listed. None is on by
+**Which frontend do you use?** Turn on each one you use, from the fourteen listed. None is on by
 default. If you use none, turn one on and off again, or Health Checks goes on asking. Each says
 **Official** if it is tested with MESH, as LaunchBox and BigBox are, or **Experimental** if its
 steps come from its own documentation.
@@ -10586,16 +10780,18 @@ frontend](#274-setting-up-your-frontend) takes each in turn.
 | Frontend | What this section gives you |
 |---|---|
 | LaunchBox and BigBox, HyperSpin, RetroFE, CoinOps | **Set Up** and **Remove**, which change the frontend's own settings and keep a copy of them. The path to copy is there too, if you would rather set it yourself |
-| Attract-Mode, Batocera, ES-DE, RetroBat | **Install** and **Remove**, for the files the frontend runs. Attract-Mode and ES-DE then need a switch or two of their own turned on, which their steps give |
+| Attract-Mode, Batocera, Recalbox, ES-DE, RetroBat | **Install** and **Remove**, for the files the frontend runs. After Install, Recalbox needs a restart. Attract-Mode and ES-DE need a switch or two of their own turned on, which their steps give |
 | PinballX, GameEx, MaLa, AtomicFE | A command for before each game and one for after, each with a button that copies it |
 | Maximus Arcade | MESH's path, with a button that copies it |
 
 Please close the frontend before you press Set Up or Remove. HyperSpin's Set Up is for version 1.5
 and older. For HyperSpin 2.0, please set the path in HyperHQ, as its steps show.
 
-**Close MESH When the Frontend Closes** closes MESH safely as you quit your frontend. On by default.
-Turn it off if MESH starts with your cabinet and should stay open after the frontend closes.
-PinballX, GameEx, MaLa and AtomicFE don't tell MESH that they have closed, so MESH keeps running.
+**Close MESH When the Frontend Closes** closes MESH safely as you quit your frontend. Off by default,
+so MESH stays open, ready for when you start your frontend again. [When the Frontend
+Closes](#182-startup--shutdown) sets what your lights do until then. MESH stays open
+with it on too if you started it with `-headless`, or if your frontend is PinballX, GameEx, MaLa or
+AtomicFE, as those don't tell MESH that they have closed.
 
 **Keep Games Running When Their Launcher Closes** is for games that start through a launcher, such
 as Steam's. On by default. The launcher closes once the real game starts, so your frontend says the
@@ -10608,22 +10804,32 @@ colours and output profile.
 
 - LaunchBox also has a list of your platforms, with the MESH platform that each takes its colours
   from.
-- On Linux and macOS, only Attract-Mode, Batocera and ES-DE can be turned on, as the rest are
-  Windows programs.
+- On Linux and macOS, only Attract-Mode, Batocera, Recalbox and ES-DE can be turned on, as the rest
+  are Windows programs.
 - The Setup Wizard's Frontend step has the same steps. So does Help > Guides > Frontend, without the
   buttons and the lines on each one's state.
 - A change is saved at once. Each time MESH opens, it checks that the frontends it set up still run
   this MESH, and notifies you if one doesn't ([A program no longer set up for
   MESH](#a-program-no-longer-set-up-for-mesh)).
-- A frontend's quit doesn't close MESH while MESH is starting or the Setup Wizard is open.
+- A frontend's quit doesn't close MESH while the Setup Wizard is open. If your frontend opened MESH
+  and closes while MESH is still starting, MESH closes once it's ready.
 - A game kept running this way ends at the next thing your frontend tells MESH, apart from its
   screensaver or a pause.
 - On Windows, this switch also has MESH read which game Steam is running, if Steam is on your PC. It
-  does so for a game on your frontend's Steam, Windows, PC Games, Epic Games, MUGEN, OpenBOR, Linux,
-  Mac OS or Web Browser platform. The game then ends as it closes in Steam, with its Game Exit
-  Animation. Steam has up to 30 seconds from the launch to start it.
-- A game that ran in Steam for less than 30 seconds stays lit until your frontend's next event, as a
-  game's own launcher can close that soon.
+  does so for a game on your frontend's Steam, Windows, PC Games, Epic Games, U-Shoot, MUGEN,
+  OpenBOR, Linux, Mac OS or Web Browser platform. A platform of your own filed under Windows or
+  U-Shoot counts too. The game then ends as it closes in Steam, with its Game Exit Animation. Steam
+  has up to 30 seconds from the launch to start it.
+- A game on those platforms that Steam didn't start can keep its colours too, if it sends no outputs
+  and closes between 5 and 30 seconds after its launch. They stay until your frontend's next event,
+  or until the 30 seconds are over.
+- A game that sends its own outputs, as U-Shoot's do, keeps its colours until those stop, even if it
+  closes in Steam first. If they stop before your frontend reports the game's end, the game ends at
+  that report, however soon after the launch it comes.
+- A game that ran in Steam for less than 30 seconds doesn't end as it closes there, as a game's own
+  launcher can close that soon. It stays lit until your frontend's next event. If your frontend
+  reported its end more than 5 seconds after the launch, it also ends by itself once 30 seconds have
+  passed since the launch.
 
 ### Notifications
 
@@ -10640,8 +10846,8 @@ switch of its own too, and a **Test** button that sends a sample. All are on by 
 | Engines Hooking | MAME connected, or MESH started driving your peripherals or lights |
 | Problems Detected | Something needs your attention, such as a device MESH couldn't open or a port another program holds |
 | Question Waiting | MESH has a question while its window is minimised or in the tray |
-| Update Available | There is a newer MESH, MSOP Plugin or plugin database |
-| Install / Update Completed | An install or update of the MSOP Plugin has finished, one run from the command line included |
+| Update Available | There is a newer MESH, MSOP Plugin, plugin database, [Piper](#piper-set-up) or model of the voice you use. For Piper and its voice it is sent only if MESH's window is minimised or in the tray, as MESH asks otherwise |
+| Install / Update Completed | An install or update of the MSOP Plugin has finished, one run from the command line included, or MESH has updated Piper or your voice model. For those two it is sent only if MESH's window is minimised or in the tray |
 
 **Persistent Notifications** keeps each one on screen until you click it away. Off by default. Up to
 six stay at once, and a seventh takes the place of the oldest.
@@ -10651,6 +10857,7 @@ six stay at once, and a seventh takes the place of the oldest.
 - Game Has No Control Colours Yet opens Game Controls & Colours on that game.
 - A board that has moved to another player opens Lighting > LED Controllers on that board.
 - A device MESH skipped opens Peripherals > Devices on that device.
+- An update of Piper or your voice model opens Settings > MESH > Voice Speech.
 - One that has no page, such as Question Waiting, opens MESH's window.
 
 **More detail**
@@ -10736,9 +10943,9 @@ read again. If Jump is player 1's Button 1 and player 2's Button 3, it is read o
 
 **What stops a reading**
 
-- You press a button on your panel. A keyboard panel's keys count while a game is in front only if
-  [Read Button Presses Outside MESH](#button-presses) is on, and a group of controls reacts to a
-  press or a combo is watched.
+- You press a button on your panel. While a game is in front, keys and mouse buttons count only with
+  [Read Button Presses Outside MESH](#button-presses) on. For those, a group of controls must also
+  react to a press, or MESH must be watching for a combo.
 - You pause or end the game. A reading you asked for with the hotkey goes on through a pause.
 - On Windows, one of the game's INI file commands plays a sound, as MESH plays one sound at a time
   there.
@@ -10749,9 +10956,9 @@ read again. If Jump is player 1's Button 1 and player 2's Button 3, it is read o
   game does. On Windows it also waits for a sound an INI file is playing.
 - A pinball table is never read at its launch, but the hotkey reads one. [Game
   Colours](#185-game-colours) says which games MESH treats as tables.
-- If MESH isn't lighting the game, the voice says so first and reads the controls with no lights
+- If MESH isn't lighting the game, the voice tells you first and reads the controls with no lights
   flashing. It names LEDBlinky, the hooker program or DOFLinx if one of them lights the game, and
-  says if MESH's lighting is off.
+  tells you if MESH's lighting is off or paused.
 - If MESH gives a game's buttons to DOFLinx, or its LED controllers to LEDBlinky during play, it
   keeps them until the reading ends or is stopped, or for 20 seconds after the game starts. With
   Read Each Game Once Per Session on, that wait comes only at a game's first launch.
@@ -10759,9 +10966,13 @@ read again. If Jump is player 1's Button 1 and player 2's Button 3, it is read o
   games, so they flash as they are read.
 - If DOFLinx or LEDBlinky has the lights by the time you press the hotkey, the voice names it first
   and no lights flash.
-- A reading you ask for doesn't count as the game's reading after its launch. Nor does a game
-  stopped before its first line, so it is read at its next launch.
+- A reading you ask for doesn't count as the game's reading after its launch. Nor does one stopped
+  before its first line, or one where the voice failed on that line, so the game is read at its next
+  launch.
 - Keys that the Panel View hotkey already has stay with it, and the row says so.
+- MESH running as a service with `-headless` reads your games too, if the machine it runs on [has a
+  voice](#a-voice-for-the-service). The Read Again Hotkey doesn't work there, as
+  it needs MESH's window.
 - `Logs\read-aloud.log` has each line read, and why a reading stopped.
 
 #### Spoken Events
@@ -10772,14 +10983,15 @@ words and a **Test** button.
 | Moment | Its words by default | When it is said |
 |---|---|---|
 | **MESH Starts** | MESH is ready. | Once MESH and its engines have started, but not after a restart, an update or a move of the settings folder |
-| **MESH Closes** | Goodbye. | As MESH closes, which waits up to 3 seconds more for it to end. It isn't said as MESH hides to the tray or restarts |
+| **MESH Closes** | Goodbye. | As MESH closes, which waits up to 3 seconds more for it to end, once any reading has stopped. MESH stays silent as it hides to the tray or restarts |
 | **A Game Starts** | Launching {game}. | Once as each game starts. The reading of its controls waits for it |
 | **A Game Ends** | Closing {game}. | As the game ends |
 
 A game's words can hold `{game}`, `{platform}` and `{emulator}`. `{game}` is the game's name without
-the versions and regions in its brackets. MESH leaves out one it doesn't know, with the small word
-before it, such as "on", or the brackets around it. An empty box says nothing, and a box takes up to
-300 characters.
+the versions and regions in its brackets. Its short forms are spoken as words, so "vs." is spoken as
+"versus". MESH leaves out any of the three it doesn't know, with the small word before it, such as
+"on", or the brackets around it. If you empty a box, MESH stays silent at that moment. A box takes
+up to 300 characters.
 
 `{emulator}` can be MAME, RetroArch, Dolphin, DuckStation, Flycast, Keisho, Namco 2x Systems, PCSX2,
 Supermodel or TeknoParrot. MESH knows it from the game's outputs, your frontend and its settings, or
@@ -10808,9 +11020,11 @@ than the size in its box. Off by default. The size is 100 MB unless you change i
 **More detail on making the lines**
 
 - MESH's own two lines are made as you turn their switch on. A game's are made the first time it
-  starts or ends, which takes about a second with a Piper voice. After that each is said at once.
-- After you change the voice or its speed, press Prepare Game Lines Ahead again. MESH makes its own
-  two lines again by itself. Your games' lines in the old voice stay until you clear them.
+  starts or ends, which takes longest with a high quality Piper voice. After that each is spoken at
+  once.
+- After you change the voice or its speed, or update Piper or the voice model, MESH makes its own
+  two lines again by itself. If you had prepared your games' lines ahead, [it asks](#speech-lines)
+  whether to prepare them again. If not, their old lines stay until you clear them.
 - If you change a moment's words, its kept lines are deleted. MESH's own are made again at once, and
   a game's the next time it is said.
 - Prepare Game Lines Ahead is greyed while A Game Starts and A Game Ends are both off. It waits
@@ -10831,8 +11045,9 @@ than the size in its box. Off by default. The size is 100 MB unless you change i
 - If neither your frontend nor its settings name the emulator, the line for a game's start can leave
   `{emulator}` out. The line for its end can have it, once the game's outputs show which emulator
   runs it.
-- MESH running as a service with `-headless` says them too. Commands that end once they are done
-  never do.
+- MESH running as a service with `-headless` speaks them too, if the machine it runs on [has a
+  voice](#a-voice-for-the-service). Commands that end once they are done never
+  do.
 - `Logs\read-aloud.log` has each line said, or why one wasn't.
 
 #### Voice
@@ -10845,8 +11060,8 @@ than the size in its box. Off by default. The size is 100 MB unless you change i
 - **Another Program** runs a voice program you name, once for each line.
 
 If you pick Piper AI Voices before you have Piper, **Set Up Piper** shows, with the size of the
-download. One press downloads Piper and a voice model for your language, and picks that voice. The
-line under it shows the progress, or why it failed.
+download. One press downloads Piper and a voice model to start with, and picks that voice. In
+English that is Cori, a high quality voice. The line under it shows the progress, or why it failed.
 
 **Voice** is the voice itself.
 
@@ -10881,15 +11096,24 @@ the command line, Voice Volume and Voice Speed.
 
 **More detail**
 
-- A voice that can't speak says nothing, and MESH never uses another in its place. The page says
-  why. For a system voice, press Test to see the reason.
+- A voice that can't speak stays silent, and MESH never uses another in its place. The page gives
+  the reason. For a system voice, a Piper that can't run on your computer, or a Linux system with no
+  `aplay` or `paplay`, press Test to see it.
 - On Windows, System Voices are both its SAPI voices and its newer ones. On macOS they are the
   voices of `say`. On Linux they are speech-dispatcher's, which MESH uses through `spd-say`.
-- Set Up Piper looks for a medium quality voice in your language and country, then for the nearest
-  it can find. If there is none in your language, it takes Alba. If you pick another engine while it
-  downloads, the voice model is still kept for Piper.
-- Piper's voice list reads the folder again each time you open it. The line under it says if the
-  voice model you chose is gone, or needs a newer Piper than Piper's 2023 release.
+- Set Up Piper gives you Cori if your computer is set to English, whatever the country. In most
+  other languages it looks for a medium quality voice in your language and country, then for the
+  nearest it can find. If Piper has none that reads your language well, you get Cori too.
+- If the voice model you chose is still in your voice models folder, Set Up Piper keeps it and
+  downloads only Piper. If you pick another engine while it downloads, the voice model is still kept
+  for Piper.
+- A high quality voice like Cori takes about three times as long to make a line as a medium one. If
+  your PC is slow to read a game's controls, please try Cori at medium quality, from **Download a
+  Voice Model**.
+- Piper's voice list reads the folder again each time you open it. The line under it tells you if
+  the voice model you chose is gone, needs a newer Piper than Piper's 2023 release, or is for a
+  language Piper can't read with it yet. On Windows it also tells you if Piper can't open it,
+  because its file name or a folder's name has an accent or another script.
 - MESH refuses a command line without `{text}` or `{output}`, and one that runs a `.bat` file, a
   `.cmd` file or `cmd`, as Windows would read the words as commands. The line under the box says so.
   MESH uses no shell, so the words reach the program as they are.
@@ -10908,12 +11132,14 @@ green line says so, and the rows start folded behind **Show Set-Up ▸**.
 `Voices\Piper\Program` in MESH's settings folder. The line under the box says whether Piper was
 found.
 
-- **Download Piper** fetches it into MESH's own folder. It shows while the box is blank and there is
-  no Piper in that folder. It is about 14 MB on Windows, 17 MB on Linux and 20 MB on macOS.
-- **Update Piper** takes its place when there is a newer release.
+- **Download Piper** fetches the one made for your computer into MESH's own folder. It shows while
+  the box is blank and there is no Piper in that folder. It is 14 to 20 MB.
+- **Update Piper** takes its place when there is a newer release. While Piper AI Voices is your
+  Voice Engine, MESH also asks you once about each new release ([Piper and your voice
+  model](#piper-and-your-voice-model)).
 - **Browse** picks a Piper you keep elsewhere, and **Open Folder** opens its folder.
-- **Releases** opens [MESH-Piper's releases](https://github.com/djGLiTCH/MESH-Piper/releases) in
-  your browser.
+- **Releases** opens [MESHpiper's releases](https://github.com/djGLiTCH/MESHpiper/releases) in
+  your browser. If you download one yourself, take the one named for your system and processor.
 
 **Voice Models Folder** is the folder that holds your voice models. Leave it blank to use MESH's
 own, `Voices\Piper\Models` in MESH's settings folder.
@@ -10928,11 +11154,15 @@ own, `Voices\Piper\Models` in MESH's settings folder.
 **Download a Voice Model** lists the voice models from Piper's own list, as this version of MESH
 carries it. They are under a heading for each language, with each one's quality and size. Type part
 of a name or a language to narrow it. Downloaded shows in green beside those you have, and Not
-Downloaded in red beside the rest.
+Downloaded in red beside the rest. **Update Ready** shows in amber beside one you have if Piper's
+list has a newer model of it.
 
 - **Voice Model Page** opens the page of the one you picked, with its licence. Each has a licence of
   its own, and some are for non-commercial use only, so please read it before you download.
 - **Download Voice Model** fetches it into your voice models folder. Each is 20 to 140 MB.
+- **Update Voice Model** takes its place for one that is Update Ready. It puts the newer model where
+  the old one is, so a voice you chose stays chosen. MESH asks you once about a newer model of the
+  voice you use, as it does about Piper.
 
 **More detail**
 
@@ -10946,14 +11176,26 @@ Downloaded in red beside the rest.
   release beside the program. It learns of a newer one as it checks for its own updates, and never
   downloads Piper by itself.
 - Update Piper replaces the program folder whole and leaves your voice models alone. MESH never
-  offers to update a Piper you browsed to.
-- A folder you browse to can hold `piper_exe` from MESH-Piper or `piper` from Piper's 2023 release.
+  offers to update a Piper you browsed to, and doesn't ask about it or its voices.
+- If Piper is still reading once an update has downloaded, MESH waits for it to finish. After a
+  minute it stops waiting and tells you that nothing was replaced. Your next press uses the file
+  already downloaded, unless you close MESH first.
+- With MESH running as a service with `-headless`, `headless.log` names a newer Piper or voice
+  model, as MESH can't ask.
+- The download list leaves out the voice models Piper can't speak with yet, such as those in Hebrew,
+  Japanese and Thai.
+- A folder you browse to can hold `piper_exe` from MESHpiper or `piper` from Piper's 2023 release.
+  With the 2023 one, a download never replaces a voice model you have, as Piper may not read with
+  a newer one.
 - MESH won't download Piper if your voice models folder is inside the program folder.
 - Any voice model made for Piper works. It is an `.onnx` file with its `.onnx.json` beside it, in
   the folder or in a folder inside it. The list takes its name from the `.onnx.json`. Import refuses
   one without its `.onnx.json`, and asks before it replaces one of the same name.
-- A voice model you download is picked for you if you have none chosen, or if the chosen one's file
-  is gone. Pick one you import from Voice yourself.
+- Piper on Windows can't open a file with an accent in its name. On Windows, Import Voice Model
+  takes the accents out of the name as it copies. It refuses a name in another script, such as
+  Greek, and asks you to rename it first.
+- A voice model you download is picked for you if you have none chosen, if the chosen one's file is
+  gone, or if Piper can't open it. Pick one you import from Voice yourself.
 - Open Folder makes MESH's own folder if it isn't there yet. It can't open one of yours that is
   missing.
 - In portable mode, a folder inside MESH's own is still found if you move MESH.
@@ -10975,12 +11217,12 @@ first. **Stop Preparing** keeps the lines made so far.
 **Clear Speech Lines** deletes every line kept, in every voice. The line beside it says how many
 there are, the room they take, the room your Piper voice models take, and the two together.
 
-**Delete Other Voices' Speech Lines** deletes the lines of every voice and speed but the one chosen
-now.
+**Delete Other Voices' Speech Lines** deletes every line the voice chosen now doesn't use. They are
+the lines of other voices and speeds, and those from before an update.
 
 **Delete Other Voice Models** deletes every Piper voice model in your voice models folder but the
 one chosen now. If you have none chosen, it deletes them all. Each one's `.onnx.json` goes with it.
-You can download one of Piper's own again, but one of yours is gone for good.
+You can download one in MESH's download list again, but any other is gone for good.
 
 The last three ask you first, and say how many files there are and how much room they take. They are
 greyed while MESH is preparing lines, and when there is nothing to delete. Delete Other Voices'
@@ -10989,23 +11231,31 @@ voice's.
 
 **When you change the voice or its speed,** the lines have to be made again. If you have lines in
 other voices and games to prepare, MESH asks you once what to do, a few seconds after your last
-change.
+change. The start and end lines of [Spoken Events](#spoken-events) are part of the same question if
+you had prepared them ahead.
 
-- **Delete Others and Prepare** deletes the other voices' lines, then prepares your games in the new
-  voice.
+- **Delete Others and Prepare** deletes the lines the new voice doesn't use, then prepares your
+  games in it. Your games' start and end lines in other voices are deleted too.
 - **Keep Others and Prepare** keeps them, and prepares the new voice's beside them.
 - **Not Now** changes nothing. Each line is made in the new voice as it is needed.
 
+**After an update** of Piper, of the voice model you chose or of MESH itself, the same voice may
+read a line differently. The lines made before it are then no longer used, and MESH asks you the
+same question, once every download has ended. Not Now leaves them on your drive, and each line is
+made again as it is needed. The same goes if you change between MESH's own Piper and one you browse
+to, or replace the voice model with Import Voice Model.
+
 **More detail on preparing**
 
-- MESH reads LaunchBox's library, the `gamelist.xml` files of ES-DE, RetroBat and Batocera,
-  Attract-Mode's romlists with its stats and favourites, and HyperSpin's databases with their
-  favourites. A game in two libraries is prepared once, and a line that two games share is made
-  once. Games you have hidden in LaunchBox or in a `gamelist.xml` are left out, and so is a game
-  with no lit control. MESH can't read any other frontend's library, so those games are prepared
-  once MESH has seen them start.
+- MESH reads LaunchBox's library, the `gamelist.xml` files of ES-DE, RetroBat, Batocera and
+  Recalbox, Attract-Mode's romlists with its stats and favourites, and HyperSpin's databases with
+  their favourites. A game in two libraries is prepared once, and a line that two games share is
+  made once. Games you have hidden in LaunchBox or in a `gamelist.xml` are left out, and so is a
+  game with no lit control. MESH can't read any other frontend's library, so those games are
+  prepared once MESH has seen them start.
 - ES-DE, RetroBat and Batocera list only the games they have scraped, played or edited. Any other
-  game's lines are made as they are needed.
+  game's lines are made as they are needed. Recalbox lists every game it finds, and MESH reads all
+  its lists but those of its ports.
 - The lines that belong to no one game are made first, such as Test's and those said when MESH isn't
   lighting a game. Next come the games MESH has seen launched, the most launched first. Your
   favourites follow, then the games your frontend says you have played, the most played first and
@@ -11017,8 +11267,8 @@ change.
   already had are counted. If you stop it, the line says where.
 - When it finishes, the line says how many lines were made, for how many games, how much room they
   take and which libraries they came from. From the next time you run MESH, it gives the day, how
-  many lines are ready and which libraries they came from. A new voice or speed, or Clear Speech
-  Lines, makes the voice unprepared again.
+  many lines are ready and which libraries they came from. A new voice or speed, an update, or
+  Clear Speech Lines, makes the voice unprepared again.
 - System Voices on Linux say each line as it comes and keep none, so there is nothing to prepare,
   here or in Spoken Events.
 - In a simulated run, MESH makes nothing and says how many lines your games need and about how much
@@ -11026,7 +11276,8 @@ change.
 
 **More detail on the files**
 
-- They are in `Cache\Spoken Labels`, in a folder for each voice at each speed.
+- They are in `Cache\Spoken Labels`, in a folder for each voice at each speed. An update that
+  changes how a voice reads starts a new one.
 - The lines of a speed you no longer use are kept, and used again if you go back to it.
 - Piper makes all of a game's lines in one run, so it loads the voice model only once.
 - They are kept at full volume, so a new Voice Volume makes none of them again and asks you nothing.
@@ -11036,8 +11287,8 @@ change.
   say so. Try again once it ends.
 - Delete Other Voices' Speech Lines deletes nothing if the voice chosen now can't speak or keeps no
   lines, as MESH can't tell which lines are its own.
-- The question after a change of voice also says how many lines you have, how much room they take
-  and, if MESH has prepared before, about how long that many takes.
+- The question after a change of voice or an update also gives how many lines you have, how much room
+  they take and, if MESH has prepared before, about how long that many takes.
 - If Piper or another program can't make a line, its own last words are in `Logs\read-aloud.log`.
 
 ## 20.2 Hardware Control
@@ -11228,10 +11479,10 @@ are greyed until MESH recognises the program.
   update.
 - Once you have pressed Hooker INI Game Files, or a game has started with Auto-Compile on, MESH
   keeps the files right by itself. It writes them again when you change a setting they are made
-  from, such as a gun's COM port, or plug a gun in or take one out. If a game is running, it waits
-  for it to end. It may not notice a gun that is only a COM port until your next change, the end of
-  a game or a **Refresh** in Health Checks. To have it noticed at once, press **Hooker INI Game
-  Files**.
+  from, such as a gun's COM port. It also does so when you plug a gun in or take one out, and when
+  you change between the Stable and the Beta MSOP Plugin. If a game is running, it waits for it to
+  end. It may not notice a gun that is only a COM port until your next change, the end of a game or
+  a **Refresh** in Health Checks. To have it noticed at once, press **Hooker INI Game Files**.
 - **QMamehook** normally reads INI files from a folder of its own, so MESH starts it with `-p` and
   the `ini` folder beside it. If it is running already, please close it, then restart MESH with its
   Auto-Launch on. One you start yourself reads its own folder, unless you give it the same `-p`. If
@@ -11269,8 +11520,9 @@ in the program's folder.
 | The program is no longer the one you chose | Takes back the INI files a rebuild wrote, bar any you have edited. The next install or update deletes the INI file of each MSOP game from the `ini` folder and the folders inside it. For Hook Of The Reaper, it deletes `MAME_LUA` too |
 
 A file you changed is copied first, to `Backups\Hooker Files` in MESH's settings folder. It is in a
-folder named after the program, then the date and time. If MESH can't make the zip or the copy, it
-leaves the file as it was and tells you.
+folder named after the program, then the date and time. If a link puts the file in more than one
+folder, MESH copies it once, so its copy may be in the folder there for `GamesExportINI` or another
+program. If MESH can't make the zip or the copy, it leaves the file as it was and tells you.
 
 - MESH knows its own files by `MESH-ini-files.json` in the program's folder. If you delete that,
   MESH takes the files the program opens as yours, and leaves them. To have MESH's again, delete
@@ -11295,14 +11547,24 @@ Two programs driving one device get in each other's way, so MESH looks for them.
 
 | What MESH finds | What you see |
 |---|---|
-| A hooker program is running that this page doesn't name | A **Possible hardware conflict** notification after you change your choice or a live control command turns Native Peripheral Control on, and an amber row in Diagnostics > Health Checks |
+| A hooker program is running that this page doesn't name | A **Possible hardware conflict** notification after you change your choice, after a live control command turns Native Peripheral Control on, or after a pause of your peripherals ends. There is also an amber row in Diagnostics > Health Checks |
 | A second hooker program is running beside the one you named | An amber row in Health Checks |
+| A hooker program is running while [only your peripherals are paused](#engine-control), and MESH still lights one of your guns | A notification and an amber row in Health Checks, as that program can't use the gun |
+| A hooker program is running while only your peripherals are paused, and MESH still lights an LED controller that program could light too | A blue row in Health Checks with what to do if your lights flicker |
 | The program you named isn't running | A red row in Health Checks |
-| LEDBlinky is running when it isn't its turn to light the LED controllers | An amber row in Health Checks |
+| LEDBlinky is running when it isn't its turn to light the LED controllers | An amber row in Health Checks. Where MESH alone lights your LED controllers, there is also a **Possible LED conflict** notification after a live control command turns Native LED Control on or a pause of your lights ends |
+| Pixelcade's React to Sound lights your Pulse strips while MESH lights them too | An amber row in Health Checks, and a warning under [Who Lights Your Pulse Strips](#who-lights-your-pulse-strips) |
+| Pixelcade's Smart Lights is on for a kind of light that MESH lights too | A blue row in Health Checks, and a line under Test in the Pixelcade section ([Smart Lights](#smart-lights)) |
 
-The notification doesn't come while an external program is your choice. While a program is named,
-the [live control command](#271-live-control-commands-run-while-mesh-is-open) that
-turns Native Peripheral Control on is refused, and its answer says why.
+While you [pause](#engine-control) MESH, it doesn't warn you of a hooker program,
+LEDBlinky or the RPEG software using the devices you paused. While your lights are paused, it doesn't
+tell you of Pixelcade's React to Sound or Smart Lights either. It still tells you about a device it
+keeps using.
+
+The **Possible hardware conflict** notification doesn't come while an external program is your
+choice. While a program is named, the [live control
+command](#271-live-control-commands-run-while-mesh-is-open) that turns Native
+Peripheral Control on is refused, and its answer gives the reason.
 
 ## 21.2 Output Routing
 
@@ -11406,9 +11668,15 @@ there turns it on in every game that has it. Please close TeknoParrot first. Set
 MESH isn't listening for Windows messages. With **TeknoParrot Integration** on, Health Checks names
 the games that still have it off, apart from any that Home already names.
 
-The outputs come from OutputBlaster, TeknoParrot's open-source output plugin. TeknoParrot's own
-force feedback comes from FFBlaster, which is closed source and only for TeknoParrot VIP
-subscribers.
+The outputs come from OutputBlaster, TeknoParrot's open-source output plugin, and MESH needs it for
+them. If a game sends nothing with Enable Outputs on, please check that `OutputBlaster.dll` is in the
+game's folder, as [OutputBlaster's page](https://github.com/Boomslangnz/OutputBlaster) explains. Most
+lightgun games need U-Shoot or DemulShooter instead ([what each game
+needs](#1913-teknoparrot)).
+
+TeknoParrot's own force feedback comes from FFBlaster. It is closed source, locked behind a paid
+TeknoParrot subscription, and has no public documentation. For that reason, its compatibility with
+MESH can't be confirmed, but it should work.
 
 **Colour lamps.** Many of these cabinets have lamps that change colour.
 
@@ -11695,9 +11963,12 @@ game later.
 
 - Auto-Compile skips a game with no output profile, a profile that uses no devices, and a pinball
   table. [Game Colours](#185-game-colours) says which games MESH treats as tables.
-- MESH's own copies, in GamesExportINI, always keep the LED-Wiz and Ultimarc commands, which MESH
-  can leave out of the copies in the program's folder ([Using an external
-  program](#using-an-external-program)).
+- **Hooker INI Game Files** waits up to 10 seconds for your MAME folders, as the files depend on
+  which MSOP Plugin you have. If MESH can't tell, it names the one the files are for.
+- MESH's own copies, in GamesExportINI, keep the LED-Wiz and Ultimarc commands, which MESH can leave
+  out of the copies in the program's folder ([Using an external
+  program](#using-an-external-program)). Where a link makes the two folders one, there is one copy
+  of each file, and MESH can leave those commands out of it.
 
 ## 21.4 LEDBlinky
 
@@ -12489,6 +12760,42 @@ is 2 by default. The game's artwork then comes back.
 - Companion's Disable Pulse Effects During Gameplay turns the strips off as each game starts. With
   **MESH at All Times**, MESH lights them again straight away. With **Pixelcade in Games, MESH
   Between Games**, they stay off until the game ends.
+- Pixelcade's React to Sound lights the strips from the computer's sound, even while MESH lights
+  them. If MESH lights your strips, turn it off in Companion, under Pixelcade Pulse > React to
+  Sound. With **Pixelcade in Games, MESH Between Games**, you can leave it on In game only.
+- While React to Sound and MESH both light the strips, MESH warns you under this setting, in
+  **Test**'s answer and in Health Checks. The warning is for Pixelcade's software up to version
+  8.3.1.
+- Pixelcade's clock starts an effect of its own on the strips. If MESH lights them and shows the
+  clock in your screensaver, it ends that effect about a second later. The clock stays on the
+  marquee.
+- If another program starts one of Pixelcade's effects on strips that MESH lights, MESH ends it soon
+  after you stop on a game in your frontend, or a game starts or ends. The game's own effects play
+  on with **Pixelcade in Games, MESH Between Games**, and so do DOFLinx's in the games it lights.
+- While DOFLinx runs with **DOFLinx Lights Its Own Games** on, and is set up for Pixelcade, it lights
+  the strips in each MAME game it has a file for. With **Games Without a DOFLinx File** on DOFLinx
+  Lights Them, it lights them in every MAME game ([DOFLinx](#215-doflinx)).
+
+### Smart Lights
+
+Smart Lights, in Pixelcade's Companion, shows a game's colours on your other lights as it starts. It
+can use the same WLED, GP2040-CE, Philips Hue and Home Assistant lights that MESH can. If both
+programs light the same one, each draws over the other.
+
+Pixelcade tells MESH which kinds of light it uses, but not which lights. While Smart Lights is on
+for a kind that MESH lights too, a line under **Test** tells you, and a blue row in Health Checks
+names the kind. MESH looks for this while the Pixelcade switch is on, or while MESH lights a Pulse
+strip.
+
+**More detail**
+
+- If MESH controls all of the lights you chose for Smart Lights, please turn Smart Lights off in
+  Pixelcade's Companion, under Settings > Smart Lights. MESH also changes those lights with what
+  happens during the game.
+- If Smart Lights has some that MESH doesn't control, keep it on for those alone. On the same page,
+  take out the ones that both programs light.
+- If MESH controls none of them, there is nothing to change. The line and the row stay, as MESH
+  can't tell the difference.
 
 ### Console Names
 
@@ -12739,6 +13046,8 @@ The Output, Device, Input and Frontend Monitors work the same way.
 - **Exports** save the log as a text file. Each starts with the MESH version and its release date,
   when it was made and which part of the session it covers. A log from a game names the game too.
 - The list shows the newest 500 lines, the newest first. An export has more.
+- If you scroll down, new lines don't move the ones you are reading. A line leaves the list once
+  there are 500 newer ones.
 - **Wrap Text**, on by default, puts a long line on more than one row. Off, point at a line to read
   it whole. The Output Monitor doesn't have it.
 
@@ -12773,12 +13082,12 @@ what each one leaves out.
 
 | Part of your setup | What it looks for |
 |---|---|
-| **MESH itself** | Game data, missing manuals, the [engines](#engines), the control port, and any settings file, output profile or file of yours that MESH couldn't read. It also says which SDL MESH uses to read controllers and drive force feedback |
+| **MESH itself** | Game data, missing manuals, the [engines](#engines), the control port, and any settings file, output profile or file of yours that MESH couldn't read. It names a second folder with settings MESH doesn't use, and what MESH can't write to if it can't save your settings. It also names the SDL that MESH uses to read controllers and drive force feedback |
 | **Your computer** | On Linux, the helper programs, libraries and permissions MESH needs. On macOS, notifications turned off |
 | **Players and devices** | A player with no device, address or profile, a Sinden gun that isn't attached, and Sinden settings that would stop recoil |
 | **Panel and lights** | Lights that aren't on a control, controls with no light, two buttons that send one key, presses that don't match an Input Map, and presses MESH can't hear during a game. **Game Fit** lists the controls a game needs that your panel can't show |
 | **LED controllers and encoders** | A board that can't be reached, or has the wrong firmware or permission. Which program lights each gun's LEDs, and the Brook x RPEG's handover |
-| **Other programs** | A hooker program, LEDBlinky, DOFLinx, Visual Pinball or PinballX that could drive the same devices as MESH, and whether [Outputs From DOF](#216-dof-outputs) is working |
+| **Other programs** | A hooker program, LEDBlinky, DOFLinx, Pixelcade, Visual Pinball or PinballX that could drive the same devices as MESH, and whether [Outputs From DOF](#216-dof-outputs) is working |
 | **Emulators** | Whether each one sends its outputs, and whether MESH can read the games it reads from memory |
 | **Your frontend** | Whether it has called MESH since MESH started. On Windows, whether LaunchBox points at this MESH |
 | **Programs MESH sets up** | One that is turned on in MESH but isn't set up, or no longer is |
@@ -12802,6 +13111,13 @@ Settings and User folders. The row gives its date.
   each program](#lightguns-in-each-program)).
 - [LEDBlinky](#ledblinky-2) running while MESH alone has the LED controllers is a
   warning. If the two share them, it is a warning if LEDBlinky runs while MESH is lighting them.
+- MESH warns you while Pixelcade's React to Sound and MESH both light your Pulse strips ([Who Lights
+  Your Pulse Strips](#who-lights-your-pulse-strips)).
+- A blue row tells you if Pixelcade's Smart Lights is on for a kind of light MESH lights too, as
+  MESH can't tell whether they are the same lights ([Smart
+  Lights](#smart-lights)).
+- Some of these warnings don't come while you pause MESH, as [Hardware
+  Control](#when-another-program-is-running) explains.
 - [DOFLinx](#what-health-checks-warns-of) has its own table on Hardware Control.
   Its rows show once its folder is set.
 
@@ -12946,7 +13262,9 @@ The Device Monitor shows every command MESH sends to your
 [peripherals](#peripheral) and [LED
 controllers](#led-controller), and how long each device took. **Show Devices ▼**
 opens a box for each device, with its connection, what was sent, its errors, the last command and a
-**Connect** button.
+**Connect** button. While your lights are on, an LED controller you connect again there gets its
+lights back, and is sent its model's [Init Commands](#a-text-command-controller)
+first if it has any.
 
 ![The Device Monitor with a lightgun's and an LED controller's commands.](manual/images/device-monitor.png)
 
@@ -12965,7 +13283,7 @@ opens a box for each device, with its connection, what was sent, its errors, the
 
 | Line | What it means |
 |---|---|
-| A blue row | A game started or ended, a device connected or closed, or how fast a device replies |
+| A blue row | A game started or ended, a device connected or closed, or how fast a device replies. It also shows MESH taking or releasing your peripherals for a game, and turning them off and back on for its pause |
 | A red row | A command or a connection failed, and the row says why |
 | **(dropped, not connected)**, in red | The first command sent while the device was away. MESH has no row for the ones after it, and keeps none for later. The next **(connected)** row says how many were dropped |
 | **(released)** | MESH released a lightgun. The row says how many commands the gun didn't take, if any |
@@ -13103,9 +13421,10 @@ It records from when MESH starts. You can also see whether your frontend's pause
 Pause and Game Unpause (16 and 17), and whether your marquee was sent each game. **Frontend ▸**
 opens Settings > MESH > Frontend.
 
-Each line has the time, who sent it, the call as it came, such as `3 sf2 MAME`, and what MESH did
-with it. If a call named no game, or a pause came with no game running, the line says so. The line
-at the top counts the calls, and the sources they came from.
+Each line has its time, who sent it, the call as it came, such as `3 sf2 MAME`, and what MESH did
+with it. A call's time is when it came. If a call named no game, or a pause came with no game
+running, the line tells you. The line above the list counts the calls, and the sources they came
+from.
 
 ![The Frontend Monitor with a game launched, paused and closed.](manual/images/frontend-monitor.png)
 
@@ -13118,7 +13437,7 @@ at the top counts the calls, and the sources they came from.
 | **MESH** | Each game LEDBlinky didn't start for, and why. With Pass Frontend Events to LEDBlinky on, also each call it passed on to LEDBlinky |
 | **RetroArch**, **PCSX2** | Each change in whether a game is paused, playing or not loaded, or the emulator doesn't answer |
 | **PCSX2**, **Dolphin**, **Flycast** | When MESH starts and stops reading a lightgun game's memory, and why if it sends nothing for that game |
-| **Steam** | A game your frontend started through Steam, with its number there, and when it closed |
+| **Steam** | A game your frontend started through Steam, with its number there, when it closed, and why MESH ended one that Steam isn't running |
 | **Pixelcade Marquee** | Each marquee MESH sent, and Pixelcade's answer |
 | **DOFLinx** | Where MESH found DOFLinx.INI, whether MESH shares with DOFLinx, each command and its answer, and which of them lights each MAME game |
 
@@ -13135,6 +13454,8 @@ at the top counts the calls, and the sources they came from.
   also stays quiet if U-Shoot sends the game's outputs, and in Flycast if DemulShooter does. It
   waits another 10 seconds after that program stops the game.
 - If a game stays lit after the program that started it closes, a line says so.
+- If a game is launched while another program's game runs, its line shows whether it waits for that
+  game to stop or is taken for the one already running.
 - If DOFLinx was left on hold when MESH last closed, a line says that MESH took the hold up again.
 
 ## 22.7 Live Tests
@@ -13173,7 +13494,7 @@ why nothing was, such as a profile without that command.
 
 | Test | What it does |
 |---|---|
-| **Device Test Command Console** | Sends one device the exact commands you type, with no game involved |
+| **Device Test Command Console** | Sends one device the exact commands you type, with no game involved. As in the [Device Monitor](#224-device-monitor), an LED controller you connect again there gets its lights back |
 | **Custom Output** | Sends an output by name, such as `P1_CtmRecoil` or `Credits`, if the running game's profile reads it. A value of 1 pulses a trigger, a number sets a value such as Ammo, and 0 clears it |
 | **Rumble** | Buzzes a gun's rumble motor or a rumble pad |
 | **Start Lamp** | Flashes the start button, if a light is on it |
@@ -13242,9 +13563,9 @@ You add a supporter or Commercial key here too.
 Each page but Manuals lists its topics on the left, under **Sections**.
 
 **To open this manual at the right place,** press **Offline Manual** on the tab row. It opens the
-chapter for the topic you are reading in your browser, from the copy that comes with MESH, so it
-needs no internet. A topic with no chapter of its own, such as Credits, opens the front page.
-**Online Manual** does the same with the newest copy on GitHub, which goes online with MESH v1.0.0.
+chapter for the topic you are reading in your browser, from the copy MESH keeps, so it needs no
+internet. A topic with no chapter of its own, such as Credits, opens the front page.
+**Online Manual** does the same with the newest copy on GitHub.
 
 **To search,** press the magnifying glass and type two letters or more. Help goes to the first place
 that has them, marks the words, and dims the parts of each topic that don't. Clear the box to see
@@ -13273,12 +13594,12 @@ The line under it describes your copy, such as Windows x64 · Native · Portable
 |---|---|
 | **Native** | The build every release has |
 | **Test Build** | A build made for testing |
-| **Portable**, **Standard** | Where your settings are, beside MESH or in your user profile ([Storage modes](#294-storage-modes)) |
+| **Portable**, **Standard** | Where your settings are, with MESH or in your user profile ([Storage modes](#294-storage-modes)) |
 
 **Developer**, below it, names who made MESH and has buttons for MESH's **Discord** server, where
-you can ask a question, and for the **GitHub** pages of MESH and the [MSOP
-Plugin](#msop-plugin). A short tour of MESH and what it needs is at the end of the
-topic.
+you can ask a question, for MESH's Showcase Reel on **YouTube**, and for the **GitHub** pages of
+MESH and the [MSOP Plugin](#msop-plugin). A short tour of MESH and what it needs is
+at the end of the topic.
 
 ### Support MESH
 
@@ -13346,13 +13667,15 @@ Each manual is a PDF, with **Open Light** and **Open Dark** for light or dark pa
 
 | Manual | What it covers |
 |---|---|
-| **User Manual** | This manual. **Open in Browser** opens it as web pages, with a switch between light and dark at the top of each |
+| **User Manual** | This manual. **Open in Browser** opens it as web pages, with a switch between light and dark at the top of each. The Hooker Program Compatibility Matrix is among them |
 | **Basic Mode** | Which controls Basic hides on each page |
 | **Command Line** | Everything MESH can do from a script, a frontend or a terminal |
-| **Hooker Program Compatibility Matrix** | The commands an INI file can hold, and which [hooker programs](#hooker-program) run them |
-| **Roadmap** | What is planned for MESH after v1.0.0 |
+| **[Hooker Program Compatibility Matrix](HOOKER-COMPATIBILITY-MATRIX.md)** | The commands an INI file can hold, and which [hooker programs](#hooker-program) run them |
+| **Roadmap** | What is planned for MESH next |
 
-Each one names the version of MESH it is for, its date and the commit it was made from.
+Each one names the version of MESH it is for, its date and the commit it was made from. If any were
+corrected after that version came out, a line at the top of the page shows the date ([Corrected
+manuals](#corrected-manuals)).
 
 **Open Folder** opens the `Docs` folder in MESH's settings folder. The PDFs are in `Manual`, and the
 web pages are in `Wiki`, where `MESH Wiki.html` is the front page. MESH comes with them in a `Docs`
@@ -13489,8 +13812,9 @@ MESH checks the key as it starts, with no internet needed. The key is kept throu
 `supporter.meshkey` in the `Settings` folder of [MESH's settings
 folder](#292-where-the-data-lives).
 
-If MESH can't accept a key, it says why and what to do. The key may have been changed since it was
-made, withdrawn, or made for another version of MESH.
+If MESH can't accept a key, it tells you why and what to do. The key may have been changed since it
+was made, withdrawn, or made for another version of MESH. It may also need replacing, if MESH no
+longer uses the signing key that made it.
 
 A supporter key is for the person it names. By MESH's licence, one can be withdrawn if it was shared
 or altered, or if its payment was later charged back.
@@ -13719,6 +14043,9 @@ MAME's Input Assignments, lights each of them.
   other.
 - A controller file's remap table, which swaps one key or stick button for another in MAME's
   defaults, is followed too.
+- Asteroids, Asteroids Deluxe and their clones have keys of their own for Fire, Thrust and Hyper
+  Space or Shields. In MAME, only a binding made for the game moves those, so the same is true of
+  their colours. Turning is on the stick, so a button you bind it to takes no colour.
 - Game buttons 1 to 16 follow, which are the eight main buttons and any more you declare in Misc
   Buttons. On an XInput gamepad, A, B, X, Y, LB, RB and the two triggers follow, as those are the
   same on every one. The stick clicks do too, if your panel has Buttons 9 and 10. With an Input Map
@@ -13862,10 +14189,42 @@ gamepad's button of the same number.
 | An XInput arcade stick | A, B, X, Y, LT, RT | Buttons 7 and 8 are LB and RB |
 
 - The stick clicks light Buttons 9 and 10 where your panel has them. Otherwise they keep their own
-  buttons, and Button 5 comes first on LB.
+  buttons, unless something else in the game is on those, such as Button 5 on LB.
 - MESH uses these only if it knows the player has an XInput gamepad. It knows that from their Input
   Mode, which an Xbox gamepad's Input Map sets on Linux and macOS, or from a gamepad plugged in for
   them. Otherwise each button stays in its standard place.
+
+#### Pedals
+
+MAME also works each pedal in a game from a button, so you can drive with no pedals. MESH lights
+that button in the pedal's colour, and names it for what the pedal does, such as Accelerate or
+Brake.
+
+| The player's device | Pedal 1 | Pedal 2 | Pedal 3 |
+|---|---|---|---|
+| A keyboard encoder, or a gamepad or board in DirectInput | Button 1 | Button 2 | Button 3 |
+| An XInput gamepad or board | RT, which is Button 6 | LT, which is Button 8 | A, which is Button 4 |
+| A gamepad in the PlayStation order | Button 1 | Button 4 | Button 5 |
+| An XInput arcade stick | None | None | A, which is Button 4 |
+
+- **If the game has that button too,** the button keeps its own colour and shows both names, such as
+  Shift / Accelerate. The spoken tour reads that as Shift and Accelerate.
+- **An XInput arcade stick** may have no button for the first two pedals in MAME 0.289, so MESH
+  lights none for them.
+- **An XInput gamepad with `joystickprovider` set to `sdljoy`** has its pedals on A, B and X, which
+  are Buttons 4, 5 and 1. With `dinput`, the triggers work the first two as well.
+- **A pedal with a light of its own** takes the pedal's colour as well.
+- **In RetroArch,** pedals are on the same buttons as in DirectInput, and a core remap moves them.
+- **A few games give a pedal or a button only a key,** such as the pedal in Grand Champion and the
+  gears in F1 Exhaust Note. On a keyboard encoder it is on the button with that key. On a gamepad,
+  or in RetroArch, no button works it, so none lights. An XInput trigger still works its pedal.
+  Where the key is another player's, as for Shift Down in Super Monaco GP, MESH doesn't light its
+  button.
+- **With Follow MAME's Control Remaps off,** or on a gamepad MESH isn't sure of, each pedal is on
+  the button of its number, such as pedal 1 on Button 1.
+- **A pedal you remap in MAME's menus** isn't followed. Its colour stays on the button in the table.
+- **In other emulators,** such as Supermodel, MESH doesn't know which button works a pedal, so none
+  is lit for one.
 
 #### Keys, and other players' controls
 
@@ -13950,7 +14309,10 @@ Arcade, MESH works out the emulator from your frontend's settings.
 |---|---|
 | LaunchBox | The game's own if you set one. Otherwise it is the emulator that most of the platform's games use |
 | Batocera, RetroBat and ES-DE, with MESH's event script | The game's own if you set one, from its next launch. Otherwise it is the emulator its platform runs on |
+| Recalbox, with MESH's event script | The game's own if you set one, in the game's options or a `.recalbox.conf` file. Otherwise, a MAME game goes by its folder, if that is named for a MAME core or AdvanceMAME. Any other game goes by the emulator its platform runs on |
 | Attract-Mode, with MESH's plug-in | The emulator the game has in its romlist |
+
+If you add a `.recalbox.conf` file, please restart Recalbox so MESH finds it.
 
 A game follows neither remap if it runs in Dolphin, DuckStation, Flycast, Keisho, Namco 2x Systems,
 PCSX2, Supermodel or TeknoParrot. If neither your frontend nor its settings name that emulator, an
@@ -13972,21 +14334,21 @@ RetroArch's Network Commands.
   so MESH follows that one from then on.
 - **ES-DE,** if it is set to save its gamelists on exit, saves a change as you close it. MESH
   follows the change from then on.
-- **Batocera over the network.** MESH can't tell which emulator a platform uses if you haven't
-  chosen one for it. Choose one in Batocera if you want MESH to know it.
+- **Batocera or Recalbox over the network.** MESH can't tell which emulator a platform uses if you
+  haven't chosen one for it. Choose one in Batocera or Recalbox if you want MESH to know it.
 - **Game Fit** counts each game in your LaunchBox library by the emulator that runs it, if only one
-  does. For Batocera, RetroBat and ES-DE it does so only for a game you gave its own emulator. It
-  counts every other game with MAME's remap, or with RetroArch's if RetroArch runs all your arcade
-  platforms.
+  does. For Batocera, Recalbox, RetroBat and ES-DE it does so only for a game you gave its own
+  emulator. It counts every other game with MAME's remap, or with RetroArch's if RetroArch runs all
+  your arcade platforms.
 
 ### One control on several buttons
 
 A game control on several buttons, such as Donkey Kong's Jump on Ctrl, A and Q, lights every one of
 them in its colour, as any of them presses it. The Panel View names each one Jump.
 
-A button can show only one game control. If a remap puts several on one button, it shows the first
-in MAME's own order, whether a control was moved there or was its own. RetroArch's remaps go by the
-same order.
+A button can show only one colour. If a remap puts several controls on one button, it has the names
+of them all, such as Light Kick / Heavy Kick. Its colour is the first one's in MAME's own order,
+whether a control was moved there or was its own. RetroArch's remaps go by the same order.
 
 1. Player 1's before player 2's.
 2. The lowest button number.
@@ -14063,7 +14425,13 @@ other guns still work.
 
 **More detail**
 
-- **OutputHooker** takes COM ports up to 49.
+- **OutputHooker** takes COM1 to COM49, and **MAMEhooker** takes COM1 to COM9. If your gun's port is
+  higher, please give it a number in that range in Windows Device Manager. Then choose that port on
+  Peripherals > Devices.
+- **MAMEhooker** waits 1.5 seconds as a game starts, once your guns' COM ports are open, as a gun's
+  board may restart then and miss its first commands. OpenFIRE guns don't need the wait. The other
+  programs have no way to wait, so please let MESH drive a gun that misses the start of a game in
+  one of them.
 - **QMamehook** tells guns apart by product ID, so each one needs its own. Please turn your guns on
   before you start a game, as it numbers the ones that are plugged in. If you plug one in or take
   one out during a game, close the emulator before the next one.
@@ -14071,8 +14439,9 @@ other guns still work.
   Health Checks names the second one if so.
 - **Lightgun Recoil Rate Ceiling** doesn't hold a gun's recoils back in any of these programs. It
   protects a gun's solenoid, so please let MESH drive a gun that needs it.
-- **Some games have a profile for two emulators,** and the program gets the file of one. Hooker
-  Program Compatibility Matrix on Help > Manuals lists them.
+- **Some games have a profile for two emulators,** and the program gets the file of one. [Hooker
+  Program Compatibility Matrix](HOOKER-COMPATIBILITY-MATRIX.md#games-with-two-profiles) on Help >
+  Manuals lists them.
 
 ### What a device loses
 
@@ -14080,7 +14449,7 @@ While another program drives a device, it doesn't have what MESH adds.
 
 | Device | What it does without |
 |---|---|
-| **Guns and wheels** | Your profiles as you edit them. A change reaches the program once its INI files are made again |
+| **Guns and wheels** | Your profiles as you edit them. A change reaches the program once its INI files are made again. They also go without Turn Peripherals Off While a Game Is Paused, though MAMEhooker turns its outputs off on a pause by itself |
 | **Guns** | Rapid-Fire Recoil Reduction, the Recoil Rate Ceiling, each gun's gap between commands, Empty Magazine Slide Hold and an empty magazine cue, such as a Sinden's click |
 | **LED controllers** | MESH's effects, game colours, gauges, idle animations and overrides. MESH doesn't put them out or release them as it closes |
 
@@ -14098,10 +14467,11 @@ took.
   from memory](#193-games-mesh-reads-from-memory)). It gets none if Windows is your
   Preferred Method, if a MAME with the MSOP Plugin on is set to Windows output, or while any other
   MAME that sends Windows messages is open.
-- **If you write INI files,** Hooker Program Compatibility Matrix on Help > Manuals lists each
-  command and value, and which program understands it. It also has the commands only MESH reads, how
-  each program connects and how the files are laid out. It covers MAMEhooker 5.1, OutputHooker 1.7,
-  QMamehook 2.2 and Hook Of The Reaper 1.3.1.
+- **If you write INI files,** [Hooker Program Compatibility
+  Matrix](HOOKER-COMPATIBILITY-MATRIX.md) on Help > Manuals lists each command and value, and
+  which program understands it. It also has the commands only MESH reads, how each program connects
+  and how the files are laid out. It covers MAMEhooker 5.1, OutputHooker 1.7, QMamehook 2.2 and Hook
+  Of The Reaper 1.3.6C.
 
 ---
 
@@ -14125,7 +14495,7 @@ folder, type `MESH.exe`, then a command. On Linux and macOS, type `./MESH`. For 
 **Examples**
 
 ```
-MESH.exe -pause peripherals             free the guns for another program, for this session
+MESH.exe -pause                         free your devices for another program, for this session
 MESH.exe -resume                        take everything back
 MESH.exe -disable lighting              turn the lights off until you enable them again
 MESH.exe -event P2_Damage pulse         flash player 2's damage effect once
@@ -14136,7 +14506,7 @@ MESH.exe -uninstallmsop                 take the MSOP Plugin out of every MAME
 MESH.exe -checkhealth health.txt        check the cabinet and keep the report
 MESH.exe -exportsettings cab.zip        save the whole setup in one file
 MESH.exe -exportsupport report.zip      save the logs and settings for a bug report
-./MESH -headless                        run with no window, on Linux or macOS
+./MESH -headless                        run as a service with no window
 ```
 
 **How to type a command**
@@ -14157,21 +14527,57 @@ MESH.exe -exportsupport report.zip      save the logs and settings for a bug rep
 | 0 | It worked |
 | 1 | It finished with warnings |
 | 2 | It failed, or MESH refused it |
-| 3 | The open MESH didn't answer a live command within 2 seconds |
+| 3 | The open MESH didn't answer within 2 seconds |
+| 4 | An update is replacing MESH, or a maintenance command is running. Please try again in a few minutes |
 
 **More detail**
 
 - **To wait for the exit code,** use `Start-Process -Wait -PassThru` in PowerShell, or `start /wait`
-  at a Command Prompt. Neither waits for MESH by itself. A batch file does.
+  at a Command Prompt. Neither waits for MESH by itself. A batch file does, and so does a shell on
+  Linux or macOS.
 - **If you mistype a command,** MESH opens its window as usual, so a frontend that adds its own
   words isn't left with no window. If there is a good command before the wrong word, MESH runs that.
   If a command takes only certain words and you give another, it is refused, with the whole list.
 - **Don't leave out the `-`,** or MESH takes the word for a game that is starting.
 - **If you start MESH while it is open,** the open window comes to the front, and the new one ends
   with 0.
-- **If MESH ends before its window shows,** `Logs/launch.log` says why, or `Logs/crash.log` where a
-  library is missing. A maintenance command's report is in `Logs/headless-last-run.txt`, except for
-  the board scans, `-ffbtest` and the two frontend script commands.
+- **If the open MESH is still starting,** the new one waits up to a minute for its window. If that
+  window hasn't opened by then, the new one ends with 2.
+- **If the open MESH is closing,** the new one waits up to a minute for it, then opens as usual.
+  `-headless` and a maintenance command wait for it too, but for `-scangp2040ce` and the two
+  frontend script commands, which run beside it.
+- **If the open MESH is restarting,** the new one waits up to a minute for the next MESH, which then
+  comes to the front. `-headless` and the commands that wait end with 2 then, as MESH is open again.
+- **If an update is replacing MESH,** the new one ends with 4, so the update can finish. With
+  `-update`, that lasts until the MSOP Plugin is updated too. Please start MESH or run your command
+  again in a few minutes.
+- **If a maintenance command is running,** the new one waits up to a minute for it, then opens as
+  usual. `-headless` and a second maintenance command wait for it too. If the first one takes
+  longer, they end with 4, so please try again in a few minutes. `-scangp2040ce` and the two
+  frontend script commands run beside another one, so they don't wait.
+- **If `-shutdown` ends a maintenance command,** a start or a `-headless` that was waiting for it
+  ends with 0, and MESH doesn't open. A second maintenance command still runs.
+- **If the open MESH can't show its window,** the new one gives the reason and ends with 2. That
+  MESH has no window, as with `-headless` or a maintenance command of a MESH in another folder, or
+  it is still closing or restarting after a minute.
+- **If the open MESH doesn't answer within 2 seconds,** the new one ends with 3. That MESH may be
+  busy, or another program has its port, 8017. A maintenance command of a MESH in another folder may
+  not answer either.
+- **On Linux with no display,** or one it can't use, MESH can't open its window. If no MESH is open
+  already, it tells you why and ends with 2. Please start it with `-headless` there. The User
+  Manual's chapter [Updates, storage and platforms](#linux) explains
+  what a Wayland desktop needs.
+- **If MESH can't make its `Logs` folder,** it names the folder it can't write to and ends with 2. A
+  start with a window tells you in a message first, but one from a frontend doesn't, so that no
+  message opens over a game. The help, the live control commands, the board scans, `-ffbtest` and
+  the two frontend script commands work without that folder.
+- **If MESH can't save your settings,** as in a folder you have locked, it runs on the settings it
+  has. `-headless` names what it can't write to in the console, and so does the report of
+  `-checkhealth`, which then ends with 1.
+- **If MESH ends before its window shows for any other reason,** `Logs/launch.log` or
+  `Logs/crash.log` gives the reason. A maintenance command's report is in
+  `Logs/headless-last-run.txt`, except for the board scans, `-ffbtest` and the two frontend script
+  commands.
 
 ## 27.1 Live control commands (run while MESH is open)
 
@@ -14207,8 +14613,24 @@ you want to keep.
   either.
 - **MESH answers before your devices are released,** so give `-pause` a moment before you open the
   other program.
-- If an engine is still switching, MESH answers at once and waits up to 30 seconds for it. A
-  notification says if that wasn't enough.
+- **`-pause peripherals` keeps your lights on.** If Native LED Control also lights one of your guns,
+  MESH keeps that gun's COM port and no other program can use the gun. To free it, please send
+  `-pause` on its own, which pauses your lights too. MESH shows a notification if your hooker
+  program can't use a gun because of this.
+- **If you change your lights or peripherals during a pause,** such as on Lighting > LED
+  Controllers, on Peripherals > Devices or with `-profile`, they stay paused. MESH uses the change
+  once the pause ends.
+- **If you send several commands,** MESH answers each one at once. It then carries out the ones for
+  your lights in the order they reach it, and does the same with the ones for your peripherals. In a
+  script, please wait for each one to end before you send the next, as a later command can otherwise
+  reach MESH first. Please see **To wait for the exit code** above.
+- **If a change takes more than 30 seconds,** MESH drops the next command waiting for it and shows a
+  notification. If MESH runs as a service, you can read this in `headless.log` in the Logs folder
+  instead.
+- **What you choose in MESH's window comes first.** If you turn your lights or peripherals on or off
+  there, MESH drops any command still waiting for them. If you change Hardware Control or finish the
+  Setup Wizard, it drops any command still waiting for either. A command you send while MESH makes
+  that change waits until it's done.
 
 ### Other commands
 
@@ -14250,6 +14672,9 @@ you want to keep.
   until MESH closes.
 - **An animation's name** can be in capitals or not, or be its file name. If MESH doesn't have it,
   it gives you the nearest ones.
+- **If your lights are paused or turned off,** MESH doesn't play the animation. If they are paused,
+  its answer tells you how to end the pause. If they are still starting, such as right after
+  `-resume`, the animation plays when they are ready.
 - **When an animation ends.** `-animation stop` ends it, as do another `-animation`, a game's start
   or end, a frontend's event 11, and the lights being paused or turned off.
 - **What an animation plays over.** It plays over the idle look, attract and a game. It waits for a
@@ -14260,13 +14685,23 @@ you want to keep.
 - **A theme with the Setup Wizard open.** Cancel there puts back the theme it opened with. Finish
   keeps the one picked in it.
 - **`-shutdown` ends as MESH starts to close,** so in a script, please wait for MESH to close before
-  you run a maintenance command or turn the PC off. It closes any open question or Setup Wizard
-  without a change. `Logs/shutdown.log` says how each device was left and what wasn't saved.
+  you turn the PC off. A maintenance command waits for it by itself, up to a minute. `-shutdown`
+  closes any open question or Setup Wizard without a change. `Logs/shutdown.log` shows how each
+  device was left and what wasn't saved.
+- **On Windows, `taskkill` closes MESH safely too.** Use `taskkill /im MESH.exe`, and please leave
+  out `/f`, as that ends MESH at once. MESH asks you about [any changes you haven't
+  saved](#what-a-close-asks). If another MESH window is open, such
+  as the Setup Wizard, only that window closes. In a script, please use `-shutdown` instead, as it
+  asks nothing.
+- **On Linux and macOS, you can close MESH safely from a terminal.** Press Ctrl+C in the terminal
+  MESH runs in, or send MESH SIGTERM, SIGQUIT or SIGHUP. MESH asks nothing, so any changes you
+  haven't saved are lost.
 - **What `-shutdown` does to your devices.** The lights go out first, then the guns are released.
   Lights that can report how they were are [put back as they
   were](#164-lights-put-back).
 - **While MESH is starting,** it may not answer in 2 seconds. The command then ends with 3, and MESH
-  does it once it can.
+  does it once it can. If you send a command as you start MESH, it can end with 2, as MESH isn't
+  open yet. Please send it again.
 - **While MESH waits for you to [accept its
   licence](#accepting-the-licence),** it refuses all but
   `-show` and `-shutdown`.
@@ -14277,6 +14712,10 @@ These do one job with no window, and end. They work on a machine with no display
 MESH first, as they are refused with exit code 2 while it is open. `-scangp2040ce` and the two
 frontend script commands also run with it open.
 
+If you run one while another is running, it waits up to a minute for it, and ends with 4 if that one
+takes longer. `-scangp2040ce` and the two frontend script commands don't wait. While an update
+replaces MESH, every one of them ends with 4.
+
 ### Updates and the MSOP Plugin
 
 | Command | What it does |
@@ -14285,15 +14724,22 @@ frontend script commands also run with it open.
 | `-updatemesh` | Updates MESH only. If there is a newer one, it opens when it is done |
 | `-updatemsop [stable\|beta]` | Installs or updates the MSOP Plugin in every MAME that has it on. A channel is saved as your choice |
 | `-uninstallmsop` | Takes the MSOP Plugin out of every MAME, without asking |
-| `-fetchcontent` | Downloads MESH's data and lists, and installs nothing |
+| `-fetchcontent` | Downloads MESH's data and lists, and any [correction to your manuals](#corrected-manuals). It installs nothing |
 | `-verifyinstall [file]` | Checks the plugin and its files in each MAME. It ends with 1 if one is wrong |
 
 **More detail**
 
 - **If `-update` or `-updatemesh` finds a newer MESH,** the command ends with 0 before MESH is
-  replaced. After `-updatemesh`, the new MESH opens. After `-update`, it installs the plugin with no
-  window and ends, and `Logs/headless-last-run.txt` has that result. Please put no other command on
-  that line.
+  replaced. After `-updatemesh`, the new MESH opens. On Linux with no display it can't, so please
+  start it with `-headless`. After `-update`, it installs the plugin with no window and ends, and
+  `Logs/headless-last-run.txt` has that result. Please put no other command on that line.
+- **If MESH can't look for an update or finish it,** such as with no internet, `-update` and
+  `-updatemesh` give you the reason and end with 2. `-fetchcontent` does the same if MESH couldn't
+  download, save or use one of its files, and it names each one.
+- **If your script runs `-update` or `-updatemesh` before it starts MESH,** please have it start
+  MESH whatever the exit code is, as both end with 2 on a cabinet with no internet. In a batch file,
+  please don't join the two with `&&`. If MESH then ends with 4, the update is still going on, so
+  please have your script try again each minute until MESH starts.
 - `-updatemsop` uses your saved channel if you name none, which is Stable to start with. A MAME with
   the plugin turned off has it taken out. The command fetches MESH's lists each time, so it works on
   a new copy of MESH too.
@@ -14302,6 +14748,13 @@ frontend script commands also run with it open.
 - It asks nothing. If a MAME reads its `mame.ini` or `plugin.ini` from another folder, MESH leaves
   that file alone, names it and ends with 2. It ends with 2 as well if it couldn't change a file for
   any other reason, or couldn't fetch a list or a package it needs and has no copy of it.
+- **If you have no MAME set up,** `-updatemsop` tells you and ends with 2. `-update` doesn't count
+  that as a failure, and neither does `-updatemesh` with `-updatemsop` on one line.
+- **If MESH can't use any MAME you have set up for the plugin,** such as with its drive unplugged,
+  `-updatemsop` and `-update` both end with 2. If every MAME is off or has the plugin off, that
+  isn't a failure.
+- **If MESH can't use one of several,** it names that MAME with the reason and updates the rest. That
+  isn't a failure.
 - **INI files you changed** in a hooker program's folder are copied to `Backups\Hooker Files` before
   `-updatemsop` or `-compileinis` replaces or removes them. A read-only one is left as it is and
   named, which doesn't count as a failure. `-compileinis` treats one of your own that the program
@@ -14314,7 +14767,8 @@ frontend script commands also run with it open.
 
 ### Checks and board scans
 
-Each prints what it finds. Name a file to save that too. On Linux and macOS, a file at the top of
+Each prints what it finds. Name a file to save that too. If `-checkhealth` or `-verifyinstall` can't
+save it, the command tells you and ends with at least 1. On Linux and macOS, a file at the top of
 the disk needs an ending, such as `/report.txt`, as MESH reads `/report` as a command. So does the
 file after `-verifyinstall`.
 
@@ -14355,9 +14809,9 @@ them changes a board.
 |---|---|
 | `-exportsettings <zip>` | Saves your whole setup, as [Export MESH Settings Bundle](#backup--restore) does |
 | `-importsettings <zip>` | Replaces your settings with those in a bundle, from any platform |
-| `-resetsettings [zip]` | Puts MESH's settings back to their defaults, after saving a bundle of yours |
+| `-resetsettings [zip] [replace]` | Puts MESH's settings back to their defaults, after saving a bundle of yours |
 | `-exportsupport <zip>` | Saves the logs and settings for a bug report, as Export MESH Logs and Settings does |
-| `-installfrontendscripts <frontend> [folder] [replace]` | Puts MESH's script or plug-in in `batocera`, `es-de`, `retrobat` or `attract-mode` |
+| `-installfrontendscripts <frontend> [folder] [replace]` | Puts MESH's script or plug-in in `batocera`, `recalbox`, `es-de`, `retrobat` or `attract-mode` |
 | `-removefrontendscripts <frontend> [folder]` | Takes it out again. It leaves a file that isn't MESH's |
 | `-extracttools <folder>` | Saves a copy of the stand-in LEDBlinky.exe and the State Output Simulator, which the Windows build has inside it |
 | `-headless` | Runs MESH with no window ([Headless service mode](#276-headless-service-mode-batocera-and-other-appliance-systems)) |
@@ -14373,10 +14827,17 @@ them changes a board.
 - **After an import,** MESH says which keys this PC doesn't have, and which programs still have to
   be set up. It changes no other program's settings. [Finish Setting
   Up](#54-finish-setting-up) asks about them when you next open
-  MESH's window.
+  MESH's window. MESH may then ask about [new recommended
+  settings](#new-recommended-settings) too.
 - **A reset** takes out your LED controllers, devices and lighting changes. What you made in your
   `User` folder stays, and the Setup Wizard doesn't open afterwards. If the bundle can't be saved,
   nothing is reset.
+- **If a reset's bundle has the name of a file already there,** nothing is saved or reset, and the
+  command ends with 2. Give the bundle another name, or add `replace` to save it in that file's
+  place.
+- **If a reset can't change one of your settings files,** such as one another program has open for
+  over 10 seconds, MESH names it with the reason and the command ends with 2. Your old settings are
+  in the bundle, so give the next one another name.
 - **To undo a reset,** import its bundle. If you name no file, it is saved beside the Settings
   folder, as `MESH-settings-before-reset-` with the date and time. If your settings had no
   `mesh.json`, MESH says the bundle can't be imported, so copy its files back into the Settings
@@ -14410,14 +14871,18 @@ data.
 **More detail**
 
 - **`-compileinis`** ends with 2 if it made no files, or couldn't write one for any reason but its
-  being read-only or your own.
+  being read-only or your own. It waits up to 10 seconds for your MAME folders, as the files depend
+  on which MSOP Plugin you have. If it can't tell, it names the one the files are for.
 - **`-compilenames`** takes `controls.xml` or `controls.ini`, and writes `names_mame.json` and
   `details_mame.json`. If the folder has a `submitted/names_mame.json`, it adds the names for games
-  that controls.dat doesn't have.
+  that controls.dat has none for. It also corrects some names and notes that controls.dat has
+  wrong, and names some buttons it leaves out.
 - **`-compilecontrols`** takes a list you saved from MAME's `-listxml`, or MAME itself. It writes
   `controls_mame.json`, `parents_mame.json`, `titles_mame.json`, `bios_mame.json` and
   `sources_mame.json`. The folder's `inputtypes_mame.json` names games with a gun or rotary joystick
-  that MAME calls something else.
+  that MAME calls something else. Its `buttonnumbers_mame.json` lists the buttons a game uses,
+  where they aren't 1 up to the number of buttons MAME gives it. Its `pedals_mame.json` gives
+  the pedals of each game with more than one, or with none that works.
 - **`-compileplayers`** writes `players_mame.json`. It goes by NPlayers first, then controls.dat,
   then the controls MAME gives each player. A clone goes by its parent. It needs the files that
   `-compilecontrols` makes, which runs first if you give both.
@@ -14438,7 +14903,7 @@ number and means the same.
 | Event | What happened | What MESH does |
 |---|---|---|
 | 1 | The frontend started | Plays the Startup animation, if Also Play When Your Frontend Starts is on |
-| 2 | The frontend closed | Closes MESH too, unless you turn off [Close MESH When the Frontend Closes](#frontend-1) |
+| 2 | The frontend closed | Turns your lights off until your frontend is back or a game starts. MESH stays open, unless you turn on [Close MESH When the Frontend Closes](#frontend-1) |
 | 3 | A game is starting | Lights the game's colours, plays the Game Launch Animation and loads its output profile |
 | 4 | A game closed | Ends the game, with the Game Exit Animation |
 | 5 | The screensaver started | Plays the [Attract Animation](#attract-animation), or the idle look if that is off |
@@ -14447,9 +14912,9 @@ number and means the same.
 | 8 | A menu or a list opened | The same as 7, or as 9 if it names a game |
 | 9 | You highlighted a game | Shows that game's colours on your panel as you browse |
 | 11 | Stop the animation | Stops one that `-animation` started |
-| 10, 12, 13, 14 | Others LEDBlinky has | Nothing, except that a game kept lit after its launcher closed ends |
+| 10, 12, 13, 14 | Others LEDBlinky has | Nothing, except that a game kept lit after its launcher closed ends, and a launched game no longer waits for another one to stop |
 | 15 | Show a game's colours | Lights them until you highlight or start another, a game ends or the screensaver starts. With no game named, it is the last one launched. It plays no launch animation, and the game doesn't count as started |
-| 16 and 17 | A game paused, or went on | Plays the [Game Paused animation](#launch-pause--exit) until it goes on. Panel View can show too. With no game running, it does nothing |
+| 16 and 17 | A game paused, or went on | Plays the [Game Paused animation](#launch-pause--exit) until it goes on, or turns the lights off if you picked that. It turns your peripherals off too if [Turn Peripherals Off While a Game Is Paused](#device-behaviour) is on. Panel View can show as well. With no game running, it does nothing |
 
 **How long a highlighted game stays lit** is Frontend Preview Time on [Lighting >
 Settings](#frontend-preview-time). 5 seconds by default. You can pick No browse
@@ -14460,19 +14925,36 @@ previews, or Until replaced.
 - **With MESH closed,** an event opens it, except 16 and 17. MESH then does what the event asked
   once it is ready, so your first game lights too. A 2 isn't kept, nor is a game sent with no number
   and no emulator. It does the ones sent while it starts in the order they came.
+- **As MESH closes,** an event that can open MESH waits up to a minute for it, then opens it again.
+  A 2 and a game you only highlight don't wait, nor does any event on Linux with no display. If more
+  than one event waits, they can arrive in any order. If MESH is restarting, they go to the new one.
+- **While an update replaces MESH,** an event does nothing.
+- **On Linux with no display,** an event still reaches an open MESH, such as one you started with
+  `-headless`. If none is open, MESH tells you why it can't open its window, and ends with 2. For
+  16 and 17, it does nothing and ends with 0.
 - **Which platform's colours.** The emulator, or the platform's name, decides. Arcade emulators
   share MAME's. If an event has neither, MESH uses the last one your frontend named, then MAME.
 - **1** plays nothing if it is what started MESH.
-- **2** doesn't close MESH while it starts or the Setup Wizard is open. If MESH stays open, it plays
-  the Shutdown animation if Also Play When Your Frontend Quits is on. It then turns the lights off
-  until your frontend does something else or a game starts, or keeps the idle look if When the
-  Frontend Closes is Keep Lit.
+- **2** plays the Shutdown animation if Also Play When Your Frontend Quits is on. It then turns the
+  lights off until your frontend does something else or a game starts, or keeps the idle look if When
+  the Frontend Closes is Keep Lit. With Close MESH When the Frontend Closes on, it closes MESH
+  instead. It doesn't while the Setup Wizard is open, or if you started MESH with `-headless`. If your
+  frontend opened MESH and closes while MESH is still starting, MESH closes once it's ready.
 - **3 on its own** means the last game highlighted. If the game sends its own start, as MAME does
   with the MSOP Plugin, MESH goes by that from then on, and the launch animation doesn't play again.
   DemulShooter sends a stop before its start, and that doesn't end the game.
+- **3 while another program's game is running** leaves that game its colours and output profile
+  until it stops, or until the launched game sends its own start. The launched game then has its
+  own, unless your frontend has done something else since. A screensaver, a pause or a launcher's
+  quit doesn't count. [A table that DOF's log started](#a-table-as-a-game) ends
+  at the launch, and so does a [Flycast game](#flycast) your frontend has already
+  quit.
+- **3 less than 30 seconds after another program's game began** means that game. MESH takes the two
+  for one, and shows the idle look once it stops.
 - **4** ends only a game the frontend started. If it comes within 5 seconds of the launch, MESH
   takes it for a launcher that passed the game on, and keeps the lights until your frontend does
-  something else. A screensaver or a pause doesn't count.
+  something else. A screensaver or a pause doesn't count. A game that sent its own outputs and has
+  stopped them ends at once.
 - **A Steam game on Windows** stays lit until Steam says it closed, or your frontend does something
   else, as above. One that Steam may still be starting stays lit for up to 30 seconds after its
   launch. **Keep Games Running When Their Launcher Closes**, on [Settings >
@@ -14516,16 +14998,16 @@ The steps for each frontend are in MESH too, in the Setup Wizard, on Settings > 
 | **LaunchBox and BigBox** | Press **Set Up** in MESH ([more](#launchbox-and-bigbox)) |
 | **RetroFE**, **CoinOps** | Press **Set Up** in MESH ([more](#retrofe-and-coinops)) |
 | **HyperSpin** | Press **Set Up** in MESH for 1.5 and older. For 2.0, set it in HyperHQ ([more](#hyperspin)) |
-| **Batocera**, **ES-DE**, **RetroBat**, **Attract-Mode**, **Attract-Mode Plus** | Press **Install** in MESH ([more](#event-scripts-and-the-attract-mode-plug-in)) |
+| **Batocera**, **Recalbox**, **ES-DE**, **RetroBat**, **Attract-Mode**, **Attract-Mode Plus** | Press **Install** in MESH ([more](#event-scripts-and-the-attract-mode-plug-in)) |
 | **Maximus Arcade** | Turn LEDBlinky on for each emulator, and set its path to `MESH.exe` |
 | **PinballX**, **GameEx**, **MaLa**, **AtomicFE** | Add a command before each game and one after ([more](#four-ways-in)) |
 
 LaunchBox and BigBox are tested with MESH. The rest are Experimental, as their steps come from their
 own documentation.
 
-Closing the frontend closes MESH too, unless you turn off **Close MESH When the Frontend Closes**.
-PinballX, GameEx, MaLa and AtomicFE don't tell MESH that they closed. If LEDBlinky also lights your
-cabinet, please keep [Pass Frontend Events to LEDBlinky](#if-you-use-ledblinky-too) on.
+MESH stays open when you close the frontend, unless you turn on **Close MESH When the Frontend
+Closes**. PinballX, GameEx, MaLa and AtomicFE don't tell MESH that they closed. If LEDBlinky also
+lights your cabinet, please keep [Pass Frontend Events to LEDBlinky](#if-you-use-ledblinky-too) on.
 
 ### Four ways in
 
@@ -14534,7 +15016,7 @@ cabinet, please keep [Pass Frontend Events to LEDBlinky](#if-you-use-ledblinky-t
 | **A program path** | LaunchBox, BigBox, Maximus Arcade | You set `MESH.exe` as the LEDBlinky program |
 | **A folder** | HyperSpin, RetroFE, CoinOps | You give them MESH's `Frontend` folder. It has a small LEDBlinky.exe of MESH's own, which passes each call on |
 | **Commands around each game** | PinballX, GameEx, MaLa, AtomicFE | The frontend runs MESH before and after a game. Games light as they start, but not as you browse |
-| **A script or plug-in** | Batocera, ES-DE, RetroBat, Attract-Mode | The frontend runs MESH's own script at each event |
+| **A script or plug-in** | Batocera, Recalbox, ES-DE, RetroBat, Attract-Mode | The frontend runs MESH's own script at each event |
 
 The first three are for Windows, as those frontends are. So is RetroBat. MESH greys the ones your
 platform doesn't have.
@@ -14566,13 +15048,13 @@ own list.
 | Label | What it means |
 |---|---|
 | **Suggested** | MESH picked it from the platform's name |
-| **Yours** | You picked it, here or on Home |
+| **Yours** | You picked it, here or on Home, or MESH kept it as you had made something for it |
 | **Unknown** | MESH doesn't know the name, so please pick one |
 
 **More detail on platforms**
 
-- **Its Own Platform (Custom)**, first in every list, gives the platform's games colours of their
-  own.
+- **Its Own Platform (Custom)** gives the platform's games colours of their own. It is first in each
+  list, except for a platform MESH has by the same name, such as Windows.
 - **Arcade boards,** such as Sega Naomi or Capcom CPS-2, take MAME's colours. Sega Lindbergh, Sega
   RingEdge, Namco System ES3 and Raw Thrills take TeknoParrot's.
 - **LaserDisc** is for platforms named Daphne, Hypseus, Singe, LaserDisc or American Laser Games.
@@ -14662,15 +15144,17 @@ MESH's file out.
 | Frontend | What else to do |
 |---|---|
 | **Batocera** | Start MESH as a service ([Batocera](#batocera)) |
+| **Recalbox** | Restart Recalbox, and start MESH as a service ([Recalbox](#recalbox)) |
 | **ES-DE** | In Other Settings, turn on Enable Custom Event Scripts, and Browsing Custom Events to light games as you browse |
 | **RetroBat** | Nothing |
 | **Attract-Mode**, **Attract-Mode Plus** | Turn MESH on in Configure > Plug-ins. If its LEDBlinky plug-in runs `MESH.exe`, turn that off |
 
 **More detail**
 
-- **Which folder to pick.** Batocera's is `/userdata/system/configs/emulationstation`. ES-DE's is
-  the `ES-DE` folder in your home folder. Attract-Mode's has `attract.cfg` in it, and is `.attract`
-  in your home folder on Linux and macOS. RetroBat's is its main folder, such as `C:\RetroBat`.
+- **Which folder to pick.** Batocera's is `/userdata/system/configs/emulationstation`. Recalbox's is
+  its share, `/recalbox/share`, or the same share opened over your network. ES-DE's is the `ES-DE`
+  folder in your home folder. Attract-Mode's has `attract.cfg` in it, and is `.attract` in your home
+  folder on Linux and macOS. RetroBat's is its main folder, such as `C:\RetroBat`.
 - **On Linux and macOS,** please start MESH first, as the script reaches only an open one. On
   Windows, it starts MESH.
 - **If MESH's script is from an older version,** Install brings it up to date.
@@ -14680,7 +15164,9 @@ MESH's file out.
   screensaver, and the platforms and games you browse.
 - **Where the files go.** The script is `mesh-events.sh`, or `mesh-events.bat` on Windows. Batocera
   and RetroBat have one, in EmulationStation's `scripts` folder. ES-DE has one in a folder for each
-  event. The plug-in is `MESH.nut`, in the `plugins` folder beside `attract.cfg`.
+  event. Recalbox has one in its share's `userscripts` folder, with a name that starts with `MESH`
+  and lists the events it takes, so please don't rename it. The plug-in is `MESH.nut`, in the
+  `plugins` folder beside `attract.cfg`.
 - **If there is a file of that name that isn't MESH's,** MESH leaves it alone. **Replace It** keeps
   a copy of it in the frontend's folder, such as `mesh-events.sh.mesh-backup-` with the date and
   time, then puts MESH's there. If it can't keep a copy, it replaces nothing.
@@ -14706,7 +15192,7 @@ port 8017 of the same computer. Your own program can send them too, without star
 User Manual's chapter [The control port](#28-the-control-port) says how to send a command, what MESH
 answers and who can send one.
 
-**Frontend events** go to the same port. MESH doesn't answer them, and ignores a message that isn't
+**Frontend events** go to the same port. MESH doesn't answer them, and ignores an event that isn't
 one of these.
 
 | Message | What it is |
@@ -14727,8 +15213,9 @@ one of these.
 
 ## 27.6 Headless service mode (Batocera and other appliance systems)
 
-`-headless` runs MESH with no window, for a machine with no screen or desktop. Your devices, lights
-and the MSOP Plugin's [outputs](#outputs) work as usual.
+`-headless` runs MESH with no window, for a machine with no screen or desktop. MESH starts as it
+does with a window. Your devices, lights, companion software and the MSOP Plugin's
+[outputs](#outputs) work as usual, and it downloads new content.
 
 **To set one up:**
 
@@ -14739,35 +15226,147 @@ and the MSOP Plugin's [outputs](#outputs) work as usual.
 4. Run `./MESH -headless -checkhealth` to check it.
 5. Run `./MESH -headless` to start it.
 
-To stop it, run `./MESH -shutdown`. It closes safely, as it does if your system stops the service or
-you press Ctrl+C. SIGTERM, SIGINT and SIGHUP all do it.
+To stop it, run `./MESH -shutdown`. It closes safely and asks nothing. On Linux and macOS,
+Ctrl+C, SIGTERM, SIGQUIT and SIGHUP do it too, so your system can stop the service.
+
+On Windows, it also closes safely if you close the terminal you started it from, shut down or sign
+out. MESH then leaves out your shutdown animation, or cuts it short, as Windows gives it only a few
+seconds.
 
 **More detail**
 
-- It starts your companion software and downloads new content, as MESH does with a window.
 - Live commands and frontend events work with it, except `-show`, and `-panelview` to show the view.
-- MESH can't ask you anything, so it writes each question to `headless.log` in its Logs folder. On
-  Windows, it writes each notification there too, and has no tray icon.
+- **If a maintenance command is running,** it waits up to a minute for it, then starts. If the
+  command takes longer, it ends with 4. If `-shutdown` ends the command, it ends with 0.
+- **While an update replaces MESH,** it ends with 4. If your system starts a failed service again, it
+  tries again by itself. Please have it wait a minute between tries, as some systems give up after a
+  few quick ones.
+- **When your frontend closes,** it stays open, even with Close MESH When the Frontend Closes on.
+  Your lights play the shutdown animation, then stay dark until your frontend is back or a game
+  starts. They stay lit if [When the Frontend Closes](#182-startup--shutdown) is Keep
+  Lit.
+- **It reads aloud** as MESH with a window does, apart from the Read Again Hotkey, if the machine
+  [has a voice](#a-voice-for-the-service). That is
+  [your games' controls](#reading-aloud) and your
+  [Spoken Events](#spoken-events), whichever you turned on in your settings.
+- **While it starts,** it keeps a frontend event until your devices and lights are ready. If you
+  send `-pause`, they stay off until you send `-resume`. If you stop it, MESH starts nothing more
+  and closes.
+- **Ctrl+C on Windows** stops it in the terminal you started it from, even if you press it to stop
+  another command there. PowerShell takes the key itself at its own prompt, so MESH keeps running
+  then. In Command Prompt, Ctrl+Break stops it too.
+- **If another program has port 8017,** or your system refuses it, live commands, frontend events
+  and `-shutdown` don't reach MESH. It tells you as it starts, and each other way to stop it still
+  closes it safely.
+- **If your version's manuals were corrected,** it downloads the correction after it starts, and
+  puts it in the `Docs` folder of its settings folder. If you don't want this, please turn off
+  **Corrected Manuals** on Settings > MESH > Application before you export your settings.
+- **If MESH now recommends a different value for a setting,** it changes nothing, and names the
+  setting in `headless.log` each time it starts. Open MESH with its window to choose. If this
+  PC has no screen, choose on the PC you set MESH up on, then import its settings again.
+- **If there is a newer Piper, or a newer model of the voice you use,** it downloads neither, and
+  names each in `headless.log` each time it starts. Open MESH with its window to update them.
+- **If Home would ask about a platform,** such as one MESH doesn't know, it writes the question in
+  `headless.log` the first time you launch a game from it, and each time MESH starts. Open MESH with
+  its window to answer. If this PC has no screen, stop MESH and save its settings with
+  `-exportsettings`. Import them on the PC you set MESH up on and answer on Home. That replaces the
+  settings there, so export those first if you want them back. Then import that PC's settings here
+  and start MESH again.
+- **If it has no settings,** it runs with MESH's defaults. Please stop it, import yours, then start
+  it again.
+- **If it doesn't work as you expect,** read what it printed as it started, then `headless.log` in
+  its Logs folder. If MESH is already open, it tells you and ends with 2.
+- MESH can't ask you anything, so it writes each question to `headless.log`. On Windows, it writes
+  each notification there too, and has no tray icon.
+
+### A voice for the service
+
+On Windows and macOS, the service has the voices that MESH with a window has. On Linux, what the
+machine needs depends on the [Voice Engine](#voice) in your settings.
+
+| Voice Engine | What the machine needs |
+|---|---|
+| System Voices | `spd-say`, from speech-dispatcher |
+| Piper AI Voices | `aplay` or `paplay`, and Piper itself |
+| Another Program | `aplay` or `paplay`, and the program your command line names |
+
+**To put Piper there,** download it for the machine from [MESHpiper's
+releases](https://github.com/djGLiTCH/MESHpiper/releases), and unpack it into
+`Voices/Piper/Program` in MESH's settings folder. MESH doesn't tell you of a newer release for a
+Piper you put there yourself, or of a newer model of its voice.
+
+| The machine | Its download |
+|---|---|
+| A PC with Linux | `MESH-Piper-linux-x64.tar.gz` |
+| An Arm board with a 64-bit system, such as a Raspberry Pi | `MESH-Piper-linux-arm64.tar.gz` |
+| An Arm board with a 32-bit system | `MESH-Piper-linux-arm.tar.gz` |
+
+Before you export your settings for a machine with another operating system, please check these on
+Settings > MESH > Voice Speech.
+
+- **With Piper AI Voices,** leave **Piper Program** and **Voice Models Folder** blank. MESH then
+  looks in its settings folder on each machine, and the settings bundle brings your voice models.
+- **With System Voices,** pick **System Default**, as each operating system has its own voices.
+- **With Another Program,** type the command line that the other machine runs.
+
+If the service doesn't read as you expect, `read-aloud.log` in its Logs folder has each line it
+read, and why a reading failed if MESH knows the reason.
 
 ### Batocera
 
-1. **Copy MESH there.** Unpack the portable download to `/userdata/system/mesh`. Take
-   `MESH-linux-arm64-portable.tar.gz` for a Pi-class board, `MESH-linux-arm-portable.tar.gz` for one
-   with a 32-bit Batocera, or `MESH-linux-x64-portable.tar.gz` for a PC.
-2. **Import your settings,** as above.
-3. **Add the service.** Copy the sample script from `docs/batocera/mesh` in the MESH repository to
+MESH can run on Batocera as a service, with no window. It starts and stops with Batocera, and
+follows each game you pick, launch and quit. It is Experimental, as it has been tried on Batocera 44
+in a virtual machine alone. [Batocera's own documentation](https://wiki.batocera.org) has more on its
+folders and services.
+
+The download to take depends on what Batocera runs on.
+
+| Batocera on | Download |
+|---|---|
+| A 64-bit PC | `MESH-linux-x64-portable.tar.gz` |
+| An Arm board with a 64-bit Batocera, such as a Raspberry Pi 3, 4, 5 or Zero 2 | `MESH-linux-arm64-portable.tar.gz` |
+| An Arm board with a 32-bit Batocera, such as a Raspberry Pi 2 | `MESH-linux-arm-portable.tar.gz` |
+| Raspberry Pi 1 or Zero, a 32-bit PC, or a RISC-V board | None, as MESH isn't made for their processors |
+| Anything with Batocera 36 or older | None, as that Batocera is too old for MESH |
+
+Some boards never had a Batocera newer than 36, such as the PS5000 and PS7000 handhelds, the
+PowKiddy A13 and some TV boxes.
+
+1. **Copy MESH there.** Unpack the portable download to `/userdata/system/mesh`.
+2. **Turn on Batocera** on the PC you set MESH up on. It is on Settings > MESH > Frontend.
+3. **Add its RetroArch folder** on that PC. On Emulators > RetroArch, make
+   `/userdata/system/configs/retroarch` your first folder.
+4. **Add its MAME** on that PC, if you play MAME games. [MAME on Batocera](#mame-on-batocera) has
+   what to put in each box.
+5. **Export your settings** from that PC, as above.
+6. **Import them on Batocera** with `/userdata/system/mesh/MESH -importsettings <the zip>`.
+7. **Add the service.** Make the folder `/userdata/system/services`, as a new Batocera has none.
+   Copy the sample script from `docs/batocera/mesh` in the MESH repository to
    `/userdata/system/services/mesh`, and make it executable. Turn it on in EmulationStation, under
    System Settings > Services.
-4. **Add the frontend events.** Run `/userdata/system/mesh/MESH -installfrontendscripts batocera`
+8. **Add the frontend events.** Run `/userdata/system/mesh/MESH -installfrontendscripts batocera`
    once.
-5. **Add the MSOP Plugin,** if you use MAME. Before you export your settings, point a MAME on
-   Emulators > MAME at Batocera's MAME folder under `/userdata`. With the service stopped, run
-   `-updatemsop`, then `-verifyinstall`, which shows each folder it looked in.
+9. **Restart Batocera.** It starts MESH.
 
 **More detail**
 
-- Only `/userdata` is kept on Batocera, so MESH has to be there.
+- **As the service stops,** its script waits up to 30 seconds for MESH to release your lights and
+  devices. If MESH is still running after that, the script's log tells you.
+- **The script's log** is `/userdata/system/logs/mesh-service.log`. It also has what MESH printed as
+  it started, so please read it first if your devices don't work.
+- **To replace MESH with a newer one,** stop the service with `batocera-services stop mesh`. Unpack
+  the new download over the one in `/userdata/system/mesh`, then restart Batocera. Your settings
+  stay as they are.
+- **To have MESH update itself,** stop the service the same way, then run
+  `/userdata/system/mesh/MESH -headless -updatemesh`. MESH is replaced once the command has ended,
+  so please wait a minute before you restart Batocera.
+- **If you edit the script on Windows,** save it with Unix line ends, or Batocera can't run it.
+- Only `/userdata` is kept on Batocera, so MESH has to be there. It can be on any kind of drive
+  that Batocera offers for it.
 - Batocera needs no permissions set up for serial and USB devices.
+- **For a voice,** Batocera has `aplay`, and a voice program named `espeak`. To use it, pick Another
+  Program as the Voice Engine before you export your settings, with the command line
+  `espeak -w {output} {text}`.
 
 **Sinden guns on Batocera.** Your other devices and your lights work as usual there. Batocera runs
 Sinden's own software to aim, and that has no way for MESH to reach the gun's recoil. Pick the
@@ -14778,6 +15377,89 @@ it.
   them until you turn it off, or the Sinden software sends its own.
 - On Windows, please use one of the other Sinden profiles, as the Sinden software has the port
   there.
+
+#### MAME on Batocera
+
+Batocera plays MAME games with a RetroArch core unless you choose another, and its MAME cores send
+MESH no outputs. In Batocera, choose the standalone MAME as the emulator for your MAME games.
+
+On the PC you set MESH up on, add a MAME on Emulators > MAME. Set its Directory Structure to
+**Custom**, and type these in its boxes. MESH can't find them on that PC, as they are Batocera's, so
+you can leave the lines it shows under them. If you set MESH up on Batocera itself, please type the
+same paths there, as **Search** leaves this MAME out.
+
+| Box | What to type |
+|---|---|
+| mame.exe File | `/usr/bin/mame/mame` |
+| mame.ini File | `/userdata/system/configs/mame/mame.ini` |
+| plugin.ini File | `/userdata/system/configs/mame/plugin.ini` |
+| ini Folder | `/userdata/system/configs/mame/ini` |
+| plugins Folder | `/userdata/saves/mame/plugins` |
+
+Once your settings are on Batocera, add the MSOP Plugin there.
+
+1. Play one MAME game and quit it. Batocera makes MAME's folders as the first one starts.
+2. Stop the service with `batocera-services stop mesh`.
+3. Run `/userdata/system/mesh/MESH -headless -updatemsop`.
+4. Run `/userdata/system/mesh/MESH -headless -verifyinstall`, which shows each folder it looked in.
+5. Start the service again with `batocera-services start mesh`.
+
+### Recalbox
+
+MESH can run on Recalbox as a service, with no window. It starts and stops with Recalbox, and
+follows each game you pick, launch and quit. It is Experimental, as it has been tried on Recalbox
+10.1.2 in a virtual machine alone. [Recalbox's own documentation](https://wiki.recalbox.com) has
+more on its share and its scripts.
+
+The download to take depends on what Recalbox runs on.
+
+| Recalbox on | Download |
+|---|---|
+| A 64-bit PC | `MESH-linux-x64-portable.tar.gz` |
+| Raspberry Pi 4 or 5, Odroid Go Advance, Anbernic RG353 | `MESH-linux-arm64-portable.tar.gz` |
+| Raspberry Pi 3 or Zero 2, Odroid XU4 | `MESH-linux-arm-portable.tar.gz` |
+| Raspberry Pi 1 or Zero, or a 32-bit PC | None, as MESH isn't made for their processors |
+| Raspberry Pi 2 | None, as its Recalbox is too old for MESH |
+
+1. **Copy MESH there.** Unpack the portable download to `/recalbox/share/mesh`.
+2. **Add the service.** Copy the sample script from `docs/recalbox/mesh` in the MESH repository to
+   `/recalbox/share/system/custom.sh`. Recalbox runs a file of that name as it starts and as it
+   shuts down.
+3. **Turn on Recalbox** on the PC you set MESH up on. It is on Settings > MESH > Frontend.
+4. **Add its RetroArch folder** on that PC. On Emulators > RetroArch, make
+   `/recalbox/share/system/configs/retroarch` your first folder.
+5. **Export your settings** from that PC, as above.
+6. **Import them on Recalbox** with
+   `bash /recalbox/share/system/custom.sh run -importsettings <the zip>`.
+7. **Add the frontend events.** Run
+   `bash /recalbox/share/system/custom.sh run -installfrontendscripts recalbox` once.
+8. **Restart Recalbox.** It starts MESH, and finds the event script.
+
+**More detail**
+
+- **Run each MESH command through the script,** with `run` before it. Recalbox's share is usually an
+  exFAT drive, where no program can be started. The script copies MESH to `/overlay/mesh` on
+  Recalbox's own disk, which takes about 120 MB there, and runs it from that copy. Your settings
+  stay in `/recalbox/share/mesh`.
+- **If you have a `custom.sh` already,** keep yours. Copy the sample to
+  `/recalbox/share/mesh/custom.sh`, and add `bash /recalbox/share/mesh/custom.sh "$@"` to yours as a
+  line of its own. Then use that path in the steps above.
+- **If you edit the script on Windows,** save it with Unix line ends, or Recalbox can't run it.
+- **To replace MESH with a newer one,** unpack its download over the one in `/recalbox/share/mesh`,
+  then restart Recalbox. Your settings stay as they are. If MESH updates itself, the script puts the
+  new one in the share as MESH stops.
+- **As Recalbox shuts down,** the script waits up to 30 seconds for MESH to release your lights and
+  devices. If MESH is still running after that, the script's log tells you.
+- **The script's log** is `/recalbox/share/mesh/mesh-service.log`. It has what MESH printed as it
+  started, or the reason if MESH can't start on your Recalbox. Please read it first if your devices
+  don't work.
+- **You can add the event script from another PC too.** On Settings > MESH > Frontend, turn on
+  Recalbox, press Install and pick its share on your network. Restart Recalbox after.
+- **For a voice,** MESH has nothing to use on Recalbox yet. Recalbox has no voice program, and one
+  put in its share usually can't be started.
+- **For MAME games,** choose the `mame0278` core in Recalbox, which its PC, Pi 4 and Pi 5 versions
+  have. It sends MAME's outputs to MESH with nothing to set up. Recalbox's other MAME cores send
+  none, and no core can use the MSOP Plugin.
 
 ## 27.7 Debug mode
 
@@ -15003,8 +15685,9 @@ DONE|profile|Player 1's pick is Spinner. MESH is still switching to it.
 - A command it doesn't know, or a wrong word in one.
 - An animation, a module or a profile it doesn't have. It doesn't check an event's name, so a
   mistyped one is answered `DONE` and does nothing.
-- An animation while MESH's lighting isn't running, or between games while LEDBlinky has your LED
-  controllers.
+- An animation while your lights are paused or turned off, or between games while LEDBlinky has your
+  LED controllers. If your lights are still starting, MESH answers `DONE` and plays it when they are
+  ready.
 - A profile for a device that isn't ticked on Peripherals > Devices, or for a player past **Players
   with devices** there.
 - A Panel View asked to show that can't, or `show` while MESH runs [with no
@@ -15023,8 +15706,7 @@ DONE|profile|Player 1's pick is Spinner. MESH is still switching to it.
 - **A profile that can't be saved** is answered `DONE`, and the text says it lasts until MESH
   closes.
 - **While MESH starts,** a command waits and is answered once MESH can take it. That can be longer
-  than your script waits. A profile waits for up to a minute, and is then refused. A command that
-  needs the lights can be refused until they are running.
+  than your script waits. A profile waits for up to a minute, and is then refused.
 - **You don't have to read the answer.** MESH takes the command either way.
 - **Frontend events** get no answer.
 
@@ -15080,20 +15762,22 @@ frontend events this port takes too, and what Health Checks says if another prog
 
 | Part | What it covers |
 |---|---|
-| [Staying current](#291-staying-current) | Updating MESH, its data and the MSOP Plugin, with or without the internet |
+| [Staying current](#291-staying-current) | Updating MESH, its data, its manuals, the MSOP Plugin and Piper, with or without the internet |
 | [Where the data lives](#292-where-the-data-lives) | Each folder MESH uses, and its logs |
 | [Sharing what you make](#293-sharing-what-you-make) | Offering your colours, profiles and more to every MESH user |
-| [Storage modes](#294-storage-modes) | Keeping MESH's folder in your user profile or beside MESH |
+| [Storage modes](#294-storage-modes) | Keeping your settings in your user profile or with MESH |
 | [Platforms](#295-platforms) | What to set up on Linux and macOS |
 
 ## 29.1 Staying current
 
-MESH checks for updates as it starts, for itself, for its data and for the MSOP Plugin.
+MESH checks for updates as it starts, for itself, its data, its manuals, the MSOP Plugin and Piper.
 
 | What | How it updates |
 |---|---|
 | **MESH** | It asks you first |
 | **MESH's data**, such as game colours and profiles | By itself |
+| **A correction to the manuals**, made after your version came out | By itself ([Corrected manuals](#corrected-manuals)) |
+| **[Piper](#piper-set-up)** and the voice model you use | It asks you first ([Piper and your voice model](#piper-and-your-voice-model)) |
 | **The [MSOP Plugin](#msop-plugin)**, its game database and a [hooker program](#hooker-program)'s INI files | From Home's MAME and MSOP box. Once the plugin is installed, **Automatic Updates** on [Emulators > MAME](#194-mame) can do it as MESH starts. You pick the Stable or Beta channel there too |
 
 ### MESH itself
@@ -15108,18 +15792,112 @@ keeps the one you have. **Yes** downloads it, closes MESH and starts the new one
 - **Before it closes,** MESH asks [what a close asks](#what-a-close-asks), and you can still call
   the update off. It then releases your devices and closes the programs it started that have
   Auto-Close on.
+- **If you start MESH while an update replaces it,** that start ends, so the update can finish. If
+  you started the update in MESH, the new one then opens as usual.
 - **If a release has no build for your platform,** MESH says so, links to the releases page and
   stays as it is.
 - **From the command line,** `-updatemesh` and `-update` update without asking. A
   [headless](#headless) service doesn't update itself.
 - **After an update,** [Finish Setting
   Up](#54-finish-setting-up) may open the first time you start
-  MESH with its window open, to ask about a program that MESH can now set up.
+  MESH with its window open, to ask about a program that MESH can now set up. MESH may also ask
+  about [new recommended settings](#new-recommended-settings).
+
+### New recommended settings
+
+A new version of MESH can recommend a different value for a setting. MESH leaves yours as it is, and
+**New Recommended Settings** opens to ask. It lists each setting that still has the value MESH used
+to recommend, with the new value and what it does.
+
+| Button | What it does |
+|---|---|
+| **Change** | Changes each ticked setting to the new value. They all start ticked, so untick any you want to keep |
+| **Keep My Settings** | Changes nothing. Closing the list does the same |
+
+MESH asks once, and you can change any of these settings later on its own page.
+
+**More detail**
+
+- **If you picked the old value yourself,** the setting is listed too, as MESH can't tell. Untick it
+  to keep your value.
+- **If you keep your value,** MESH asks about that setting again if a later version recommends
+  another value.
+- **If [Finish Setting Up](#54-finish-setting-up) opens too,**
+  it comes first.
+- **If MESH starts in the tray or minimised,** the list waits until you open the window. It also
+  waits while another program is in front, a game runs, MESH checks for updates or another MESH
+  window is open.
+- **After you import settings,** MESH may ask again the next time it starts, as the ones you brought
+  in can hold older values.
+- **A [headless](#headless) service** can't ask, so it changes nothing and names
+  each setting in its log.
+
+### Piper and your voice model
+
+If Piper AI Voices is your Voice Engine, MESH asks you when there is a newer Piper or a newer model
+of the voice you use. **Piper and Voice Model Updates** opens after MESH starts, and lists each one
+with the size of its download.
+
+| Button | What it does |
+|---|---|
+| **Update Now** | Opens Settings > MESH > Voice Speech and downloads each ticked update there, Piper first. They all start ticked, so untick any you want to keep as it is |
+| **Not Now** | Downloads nothing. Closing the list does the same |
+
+MESH asks once about each update. You can still download it later with **Update Piper** or **Update
+Voice Model** in [Piper Set-Up](#piper-set-up).
+
+**More detail**
+
+- **Once the downloads end,** MESH asks once whether to prepare your speech lines again, if you have
+  any ([Speech Lines](#speech-lines)). You can use MESH while they run. If you
+  are on another page when they end, a message there tells you how they went. If MESH is in the tray
+  or minimised, a notification does.
+- **If a download fails,** Voice Speech gives the reason and you keep what you had. The other one is
+  still downloaded. MESH asks about the one that failed the next time it starts.
+- **If you cancel,** both stop, and MESH doesn't ask about them again. One already updated stays.
+- **If [New Recommended Settings](#new-recommended-settings) opens too,** it comes first.
+- **If MESH is in the tray or minimised,** a notification takes the place of the list. MESH doesn't
+  ask about those updates again.
+- **The list waits** while another program is in front, a game runs, MESH checks for updates or
+  updates itself, Piper or a voice model is downloading, or MESH has another window or question
+  open.
+- **[Fetch Updates](#fetch-updates)** looks for both again, so the list can open then too.
+- **If you turn off Update Available or Show MESH Notifications,** on Settings > MESH >
+  Notifications, MESH doesn't ask.
+- **If you use a Piper you browsed to or put there yourself,** MESH doesn't ask about it or its
+  voices.
+- **After you import settings,** MESH may ask again about an update you have answered.
+- **A [headless](#headless) service** can't ask, so it changes nothing and names
+  each update in its log.
+
+### Corrected manuals
+
+If a manual is corrected after a release, MESH downloads the correction and uses it straight away. A
+correction is only for the version of MESH you have, so your manuals always match your MESH. Help >
+Manuals shows the date they were corrected.
+
+MESH looks for a correction after each start, and when you press [Fetch Updates](#fetch-updates). A
+correction to the User Manual is about 32 MB, and you can use MESH while it downloads.
+
+**Corrected Manuals**, on Settings > MESH > Application, turns this on or off. On by default. With
+it off, MESH keeps the manuals it has, including any correction it has already downloaded.
+
+**More detail**
+
+- **After you update MESH,** you have the new version's own manuals.
+- **If a manual is open in another program,** MESH may not be able to replace it. Help > Manuals and
+  the Fetch Updates list let you know. Please close the manual and press Fetch Updates, or start
+  MESH again.
+- **If you move MESH,** please move its `Docs` folder with it. MESH corrects only the manuals it came
+  with.
+- **From the command line,** `-fetchcontent` downloads a correction, and its report shows whether it
+  did.
 
 ### Downloads the developer signed
 
 The MESH developer signs a record of each release, with the size and SHA-256 of its downloads. MESH
-checks a new MESH, its data and a newer Piper against that record before it uses them.
+checks a new MESH, its data and a newer Piper against that record before it uses them. A correction
+to the manuals has a signed record of its own, which MESH checks in the same way.
 
 - A download that doesn't match isn't used, and MESH keeps what it has.
 - If no signed record covers a newer MESH, MESH says it could not confirm that the update came from
@@ -15133,11 +15911,16 @@ checks a new MESH, its data and a newer Piper against that record before it uses
 Check on Settings > MESH > Application. You need it if a release came out while MESH was open, or if
 MESH started with no network.
 
-It looks for a newer MESH, and downloads the plugin's files, the list of supported games and MESH's
-data. The plugin's files and MESH's data are downloaded again only where they have changed. A list
-on the Application page then shows whether each file was downloaded, already up to date, taken from
-the cache or failed. Point at a row for the reason. If nothing is newer, MESH says you are up to
-date.
+It looks for a newer MESH, and for a newer [Piper and voice model](#piper-and-your-voice-model). It
+also downloads the plugin's files, the list of supported games, MESH's data and any [correction to
+your manuals](#corrected-manuals). The plugin's files, MESH's data and a correction are downloaded again
+only where they have changed. A list on the Application page then shows whether each file was
+downloaded, already up to date, taken from the cache or failed. Point at a row for the reason. If
+there is no newer MESH, it tells you that yours is up to date.
+
+The button turns green for a few seconds once every file has been checked with no fault. If the
+check stopped early or a file could not be refreshed, it goes straight back to **Fetch Updates**
+instead.
 
 With no network, it uses the files it already has. If the check stops for another fault, it asks
 whether to open MESH's releases page in your browser.
@@ -15147,6 +15930,9 @@ whether to open MESH's releases page in your browser.
 MESH keeps what it downloads in its `Cache` folder, so a cabinet with no internet keeps working. The
 plugin is there for both channels, so you can also install it or switch channel. The portable
 download comes with the cache filled.
+
+**If a download stops part way** as MESH starts, MESH gives up once nothing has arrived for 30
+seconds. It then opens with the files it already has.
 
 **If MESH's own data is missing,** such as after a first start with no network, MESH says so and
 Health Checks names what is missing. MESH can do very little until the data arrives. Any one of
@@ -15164,19 +15950,32 @@ MESH asks up to two questions before it closes, updates, imports settings or swi
 1. **Changes you haven't saved to an encoder board.** It is the question on Control Panel >
    Encoders, without Save Changes Temporarily ([Unsaved changes](#unsaved-changes)).
    **Cancel** calls it off, and MESH stays open.
-2. **Editors with unsaved work.** It names each one, such as the Game Editor or Edit Lights. **Yes**
-   discards those changes and goes on. **No** goes back to MESH.
+2. **Windows and pages with unsaved changes.** It names each one, such as the Game Editor, a panel
+   layout or the Setup Wizard. **Yes** discards those changes and goes on. **No** goes back to MESH,
+   and your unsaved changes stay. If you import settings from the Setup Wizard, it doesn't name the
+   wizard, as the import ends it.
 
-**A panel layout, a light priority list or the Setup Wizard** asks about its own unsaved changes,
-and MESH stays open while it does. After **Exit MESH**, MESH closes once you discard the wizard's
-changes. After the others, close MESH again. They ask as Windows shuts down or signs you out too.
+**If you press Exit MESH or Restart MESH with the Setup Wizard open,** the wizard asks first, and
+MESH goes on closing once you discard its changes. If a window over the wizard has unsaved changes,
+such as a panel layout, it asks instead. Press Exit MESH or Restart MESH again after you answer it.
+Configure Board is the exception. MESH asks about its board, then goes on to the wizard by itself.
 
 **If MESH is in the tray,** its window comes back to ask about unsaved changes. Any other question
-waiting there is taken as cancelled. If a MESH update is ready while one of those three is in the
-tray with unsaved changes, the update is called off, and MESH offers it again at its next check.
+or dialog waiting there is closed, as **Cancel** closes it.
+
+**If a window is still working as you close MESH,** such as a scan adding what it found, MESH stays
+open, on screen or in the tray. Close it again once that has finished. If MESH was in the tray, an
+update that was ready is called off, and MESH offers it again at its next check.
+
+**If your system shuts down or restarts, or you sign out,** MESH closes without asking, so no
+question keeps your PC waiting. It releases your lights and devices first, so for a few seconds
+Windows may show MESH as an app it is waiting for. Unsaved changes are lost. The next time MESH
+starts, a notification names each window, page or board that had some. If you have turned off **Show
+MESH Notifications** or **Problems Detected**, look in `shutdown.log`, which lists them too.
 
 MESH saves its own settings as it closes, without asking. The command `-shutdown` asks nothing, and
-lists what wasn't saved in `shutdown.log`.
+lists what wasn't saved in `shutdown.log`. On Linux and macOS, it is the same when you [close MESH
+from a terminal](#other-commands).
 
 **If a settings file couldn't be saved,** as another program had it open, MESH says so the next time
 it starts, and `shutdown.log` names the file. Your last changes to it may be lost. If the disk is
@@ -15185,8 +15984,9 @@ full or doesn't answer, MESH may not be able to say so.
 ## 29.2 Where the data lives
 
 MESH keeps everything in one settings folder. To open it, press **Open MESH Settings Folder** on
-Settings > MESH > Backup & Restore. It is a MESH folder in your user profile, or one beside MESH in
-[Portable storage](#294-storage-modes).
+Settings > MESH > Backup & Restore. It is a MESH folder in your user profile. In [Portable
+storage](#294-storage-modes), it is the folder MESH is in, or a MESH folder beside it. On a Wayland
+desktop, MESH also keeps [a small file for its hotkeys](#linux) in your user profile.
 
 MESH's data is in two layers, as plain JSON files.
 
@@ -15208,11 +16008,11 @@ animations and more.
 | `Cache` | Downloads kept for [working offline](#working-offline). None of your data is in it. If you clear it, do so while you have internet, as MESH downloads the files again |
 | `Voices` | Piper and its voices |
 | `Backups` | Copies MESH kept of other programs' files before it changed them. `Backups\DOFLinx` has those for DOFLinx and DOF, with DOFLinx's Startup shortcut. **Remove**, on [Settings > Hardware Control](#215-doflinx), puts each back if it hasn't changed since. `Backups\ExtraMsopPlugins` has a second copy of the MSOP Plugin that MESH took out of a MAME, for [Restore Extra Copy](#the-mame-settings-files-window). Please keep the folder while MESH's changes are in place |
-| `Backups\Hooker Files` | A copy of each file you changed in a hooker program's folder or in `GamesExportINI`, made before MESH replaced or removed it. Each is in a folder for the program, then the date and time. MESH deletes none of them, so delete the ones you no longer want |
+| `Backups\Hooker Files` | A copy of each file you changed in a hooker program's folder or in `GamesExportINI`, made before MESH replaced or removed it. Each is in a folder for the program, then the date and time. Files in `GamesExportINI` that MESH has no record of writing go in one zip, in `Backups\Hooker Files\GamesExportINI`, before a rebuild of every game first changes them. MESH deletes none of them, so delete the ones you no longer want |
 | `Logs` | [MESH's logs](#logs) |
 | `Memory Dumps` | What a [freeze](#when-mesh-stops-answering) saved |
 | `Licences` | The licence (`LICENCE.txt`), the Contributor and Data Terms (`CONTRIBUTOR-TERMS.txt`) and the third-party notices (`THIRD-PARTY-NOTICES.txt`). MESH writes all three again at each start |
-| `Docs` | The manuals as PDFs in `Docs\Manual`, and this one as web pages in `Docs\Wiki` |
+| `Docs` | The manuals as PDFs in `Docs\Manual`, and this one as web pages in `Docs\Wiki`, with the [Hooker Program Compatibility Matrix](HOOKER-COMPATIBILITY-MATRIX.md). [Corrected manuals](#corrected-manuals) go here too |
 
 An update leaves User alone, except for `User\events\output_fallback_aliases.json`. MESH makes that
 file, and makes it again when it ships a newer one.
@@ -15230,10 +16030,10 @@ bug, please ask on MESH's Discord server first.
 
 | Log | What it tells you |
 |---|---|
-| `crash.log` | Each crash, and each fault MESH carried on from, with the build it happened in. For a crash, it says whether your devices were released. A start stopped by a missing library is here too |
-| `launch.log` | A start that ended before a window showed |
+| `crash.log` | Each crash, and each fault MESH carried on from, with the build it happened in. For a crash, it shows whether your devices were released. A start stopped by a missing or damaged library is here too |
+| `launch.log` | A start that ended before a window showed, and a frontend's call that opened MESH |
 | `freeze.log` | Each time MESH stopped answering, and the memory dump that goes with it |
-| `shutdown.log` | How each device, and DOFLinx, was released at a close or an update, and what it answered, settings not saved in time, and an update that couldn't replace MESH |
+| `shutdown.log` | How each device, and DOFLinx, was released at a close or an update, and what it answered, settings not saved in time, the windows, pages and boards left unsaved when MESH closed without asking, and an update that couldn't replace MESH |
 | `peripherals.log` | Your peripherals, with force feedback |
 | `lighting.log` | Each lighting pass that failed, and what stopped the lighting |
 | `lightgun-software.log` | Each time MESH started, closed or left running a gun's software, and the result of Apply Recommended Sinden Settings |
@@ -15243,7 +16043,7 @@ bug, please ask on MESH's Discord server first.
 | `panel-modules.log` | Each change to a [panel module](#panel-module), and why one failed |
 | `read-aloud.log` | What MESH read aloud, and why a reading stopped or didn't start |
 | `setup-wizard.log` | Each Set Up, from the wizard or from Home, with its result |
-| `headless.log` | What a headless service did, and on Windows each notification it couldn't show |
+| `headless.log` | What a headless service did, each question it couldn't ask, why port 8017 didn't open, and what MESH can't write to if it can't save your settings. On Windows, each notification it couldn't show is here too |
 | `notifications.log` | On macOS, each change in how MESH shows notifications, and why |
 | `mesh-keys.log` | A start where MESH couldn't read its own list of withdrawn keys |
 | `updater-error.log`, `headless-last-run.txt` | The error that ended a command-line run, and the report of the last one |
@@ -15324,26 +16124,61 @@ for Inclusion names them, and their title opens them. MESH keeps a copy in its L
 | Location | Where it is | When to use it |
 |---|---|---|
 | **Standard** | A MESH folder in your user profile. On Windows, it is `%APPDATA%\MESH` | On most PCs. MESH itself can be anywhere |
-| **Portable** | A MESH folder beside MESH | On a cabinet's drive or a USB stick you move between PCs |
+| **Portable** | For the portable download, the folder MESH is in. For any other, a `MESH` folder beside it | On a cabinet's drive or a USB stick you move between PCs |
 
 When you switch, MESH asks first, then asks [what a close asks](#what-a-close-asks) and restarts.
 
-- **Going to Portable** copies your data, and leaves the Standard copy where it was.
+- **Going to Portable** copies your data, and leaves the Standard copy where it was. It replaces any
+  `MESH` folder already beside MESH.
 - **Going to Standard** moves your data back. It replaces the Standard copy, and removes the folder
-  beside MESH.
+  beside MESH. The portable download can't switch while it keeps its settings in the folder it is in.
+
+**To use Standard with the portable download:**
+
+1. Copy only the MESH program and its `Docs` and `Tools` folders to a folder that has no `MESH` folder
+   in it.
+2. Start MESH there. It downloads its data again, so it needs the internet once.
+3. Bring your settings in with [Import from a MESH Folder](#settings-bundle).
+
+**To replace a portable MESH with a newer one,** and keep your settings as they are:
+
+1. Close MESH.
+2. Unpack the portable download somewhere else.
+3. Copy everything in the download over the folder MESH is in. On Windows, that is everything inside
+   the download's `MESH` folder.
+
+Please don't copy the portable download of v1.0.0 or before over a newer MESH. Its blank `mesh.json`
+replaces yours, and MESH's own settings go back to their defaults.
 
 **More detail**
 
 - MESH starts in Portable by itself if there is a MESH folder beside it, or if it is in a folder
-  that has `Settings\mesh.json`.
+  that has `MESH-portable.txt` or `Settings\mesh.json`. The portable download has
+  `MESH-portable.txt`. On Windows, it can also do so [in the MSOP Configurator's
+  folder](#coming-from-the-msop-configurator).
+- If MESH is in Standard, a portable download unpacked beside it is left alone until you open it. Once
+  you do, both use the settings in the download's folder, so please unpack it somewhere else.
+- If both the folder MESH is in and a `MESH` folder beside it have settings, MESH uses the `MESH`
+  folder's. If that one has `MESH-portable.txt` too, MESH uses those in the folder it is in. You can
+  bring the others in with [Import from a MESH Folder](#settings-bundle). [Health
+  Checks](#221-health-checks) and `headless.log` name the folder MESH isn't using.
 - A portable copy on a network share can make MESH pause as it starts.
 - If MESH can't switch, such as when it can't write to the folder, it says why.
+- If MESH can't make its `Logs` folder beside your settings, it doesn't start, and a message names
+  the folder it can't write to. That happens to a new portable MESH in `Program Files` or on a
+  read-only drive, and on Linux where the folder belongs to another user, such as `root`. Give your
+  account permission to write there, or copy a portable MESH to a folder of your own.
+- If you lock the folder once MESH is set up, MESH still starts, on the settings it has. It can't
+  save what you change. On Windows, it can't save to a settings file you have marked read-only
+  either. [Health Checks](#221-health-checks) names what MESH can't write to, and
+  so does the console of `-headless`.
 
 ## 29.5 Platforms
 
 MESH is made to be the same on Windows, Linux and macOS. Outputs sent as Windows messages,
-TeknoParrot, LEDBlinky, DOFLinx and DOF are for Windows alone, as those programs run only there.
-Dolphin Integration works on Windows and Linux, but not on macOS.
+TeknoParrot and LEDBlinky are for Windows alone, as no other system has them. MESH works with
+DOFLinx and DOF on Windows alone, though DOFLinx has a Linux version too. Dolphin Integration works
+on Windows and Linux, but not on macOS.
 
 | Platform | The build to use |
 |---|---|
@@ -15351,7 +16186,9 @@ Dolphin Integration works on Windows and Linux, but not on macOS.
 | Linux on a PC, or on 64-bit or 32-bit Arm | The newest release |
 | macOS and Windows on Arm | None yet. A later version brings one |
 
-If you start MESH while it is already running, the open window shows, even if it was hidden.
+If you start MESH while it is already running, the open window shows, even if it was hidden. A MESH
+you started with `-headless` has no window to show ([Headless service
+mode](#276-headless-service-mode-batocera-and-other-appliance-systems)).
 
 ### Linux
 
@@ -15372,15 +16209,29 @@ MESH also needs these, and most desktops have them already.
 MESH starts without ICU, and Health Checks then says it is missing. Without OpenSSL it can't start,
 and says so.
 
+On a Wayland desktop, MESH's window also needs XWayland. A MESH you start with `-headless` doesn't
+([Headless service
+mode](#276-headless-service-mode-batocera-and-other-appliance-systems)).
+
+A Wayland desktop gives a hotkey only to a program it knows. While you have a [Panel View
+Hotkey](#panel-view) or a [Read Again Hotkey](#reading-aloud)
+set there, MESH keeps a small file at
+`~/.local/share/applications/io.github.djglitch.MESH.desktop`. It adds nothing to your menus, and
+MESH removes it once you clear both. If you delete MESH with a hotkey still set, please delete that
+file too. MESH's icon is in `~/.local/share/mesh`, and that folder can go with it.
+
 **What MESH uses.** Health Checks says if the one for sounds, notifications or speech is missing.
 
 | For | It needs |
 |---|---|
-| Sounds | `aplay` or `paplay` |
+| Sounds, and speech by Piper or another program | `aplay` or `paplay` |
 | Notifications | `notify-send` |
-| Speech | `spd-say` |
+| Speech by System Voices or an INI file | `spd-say` |
 | Serial guns | Your user in the `dialout` group, or `uucp` on some distributions |
 | The tray icon on GNOME | The AppIndicator extension |
+
+If your desktop has no tray, [Background Services](#background-services) tells
+you where MESH goes when you minimise or close it.
 
 **A USB HID board** needs a udev rule before MESH can open it. Without one, LED Controllers,
 Encoders, Query Board and Health Checks say MESH has no permission to read the board, and give you
@@ -15508,7 +16359,8 @@ each platform.
 ### Does MESH work with RetroArch?
 
 Partly. MESH lights a RetroArch game in its colours when your frontend starts it, but most RetroArch
-games don't make MESH react as you play. Its cores send no outputs, except for the Flycast core.
+games don't make MESH react as you play. Its cores send no outputs, except for the Flycast core and
+[Recalbox's `mame0278` core](#recalbox).
 
 For recoil, rumble and lights that react to a MAME game, please use standalone MAME with the MSOP
 Plugin ([RetroArch](#195-retroarch)).
@@ -15517,8 +16369,10 @@ Plugin ([RetroArch](#195-retroarch)).
 
 Its **Enable Outputs** setting in TeknoParrot is probably off. On Emulators > TeknoParrot, turn the
 switch on and choose your TeknoParrot folder. Then close TeknoParrot and press **Set Up**, which
-turns Enable Outputs on in each game that has it. Health Checks names any game that still has it off
-([TeknoParrot](#1913-teknoparrot)).
+turns Enable Outputs on in each game that has it. Health Checks names any game that still has it off.
+
+If it is a lightgun game, it may need another program. MESH gets most of their outputs from U-Shoot or
+DemulShooter ([TeknoParrot](#1913-teknoparrot)).
 
 ### What happens in a game that has no output profile?
 
@@ -15544,15 +16398,20 @@ in](#four-ways-in)).
 | Marked | Frontends | What it means |
 |---|---|---|
 | **Official** | LaunchBox and BigBox | They are tested with MESH |
-| **Experimental** | HyperSpin, RetroFE, CoinOps, ES-DE, RetroBat, Batocera, Attract-Mode and others | The steps come from the frontend's own documentation |
+| **Experimental** | HyperSpin, RetroFE, CoinOps, ES-DE, RetroBat, Batocera, Recalbox, Attract-Mode and others | The steps come from the frontend's own documentation. [Batocera](#batocera) and [Recalbox](#recalbox) have been tried in a virtual machine too |
 
-### Why does MESH close when I quit my frontend?
+### Does MESH close when I quit my frontend?
 
-**Close MESH When the Frontend Closes** is on by default. MESH puts out its lights and releases your
-devices first. If MESH should stay open, turn it off on Settings > MESH > Frontend
-([Frontend](#frontend-1)).
+It stays open, ready for when you start your frontend again. Your lights play MESH's shutdown
+animation, then stay dark until your frontend is back or a game starts. You can keep them lit instead
+with [When the Frontend Closes](#182-startup--shutdown).
 
-PinballX, GameEx, MaLa and AtomicFE don't tell MESH when they close, so MESH stays open after them.
+If you want MESH to close too, turn on **Close MESH When the Frontend Closes** on Settings > MESH >
+Frontend ([Frontend](#frontend-1)). MESH then puts out its lights and releases your
+devices first. If your MESH closes and you want it to stay open, turn that off.
+
+PinballX, GameEx, MaLa and AtomicFE don't tell MESH when they close, so MESH stays open after them,
+and your lights stay as they are.
 
 ### How do I check that MESH hears my frontend?
 
@@ -15748,23 +16607,36 @@ Control Labels ([Voice Speech](#voice-speech-1)).
 
 Piper is a separate program that reads aloud on your computer, with voices made for it. On
 Settings > MESH > Voice Speech, or in the Setup Wizard, pick **Piper AI Voices** as the Voice Engine
-and press **Set Up Piper**. It downloads Piper and a voice for your computer's language, and picks
-that voice. **Download a Voice Model** has the rest ([Piper
-Set-Up](#piper-set-up)).
+and press **Set Up Piper**. It downloads Piper and a voice model to start with, and picks that
+voice. **Download a Voice Model** has the rest ([Piper Set-Up](#piper-set-up)).
+
+### Does Piper update by itself?
+
+No. MESH asks you once about each new Piper, and about a newer model of the voice you use ([Piper
+and your voice model](#piper-and-your-voice-model)). **Update
+Piper** and **Update Voice Model** on Settings > MESH > Voice Speech do the same whenever you like.
+
+### Why does a Piper voice take a while to speak?
+
+The first time a line is needed, Piper has to make it, and a high quality voice takes longer than a
+medium one ([Voice](#voice)). **Prepare Speech Lines for My Games** makes them
+ahead of time ([Speech Lines](#speech-lines)).
 
 ## 30.7 Settings, backups and portable mode
 
 ### Where does MESH keep my settings?
 
 In its settings folder. Press **Open MESH Settings Folder**, on Settings > MESH > Backup & Restore,
-to open it. It is a MESH folder in your user profile, or one beside MESH in portable mode ([Where
-the data lives](#292-where-the-data-lives)).
+to open it. It is a MESH folder in your user profile. In portable mode, it is the folder MESH is in,
+or a MESH folder beside it ([Where the data
+lives](#292-where-the-data-lives)).
 
 ### What is portable mode?
 
-It keeps the settings folder beside MESH, for a cabinet's drive or a USB stick. Set **MESH Storage
-Mode** to Portable on Settings > MESH > Application. MESH copies your data there and restarts
-([Storage modes](#294-storage-modes)).
+It keeps your settings with MESH, for a cabinet's drive or a USB stick. The portable download starts
+this way. For any other, set **MESH Storage Mode** to Portable on Settings > MESH > Application. MESH
+copies your data to a `MESH` folder beside it and restarts ([Storage
+modes](#294-storage-modes)).
 
 ### How do I back up my setup or move it to another PC?
 
@@ -15785,6 +16657,9 @@ copy those over ([Backup & Restore](#backup--restore)).
 
 No. What you make goes in MESH's User folder, and an update replaces only the Official one ([Where
 the data lives](#292-where-the-data-lives)).
+
+MESH keeps your settings too. If it now recommends a different value for one, it [asks you
+first](#new-recommended-settings).
 
 A [hooker program](#hooker-program)'s own folder is different, as an update of the
 MSOP Plugin writes INI files there. If you changed one, MESH copies it to `Backups\Hooker Files`
@@ -15820,7 +16695,7 @@ Plugin with it ([Working offline](#working-offline)).
 Yes on Linux, on a PC or an Arm board such as a Raspberry Pi. macOS has no build yet, and a later
 version brings one.
 
-A few things are for Windows only, such as TeknoParrot, DOFLinx and LEDBlinky
+MESH works with a few things on Windows only, such as TeknoParrot, DOFLinx and LEDBlinky
 ([Platforms](#295-platforms)).
 
 ## 30.9 Cost, licence and the Supporter Edition
@@ -15894,8 +16769,9 @@ answering](#when-mesh-stops-answering)).
 
 ### Where can I ask a question?
 
-On MESH's Discord server, where you can also talk about MESH with other users. **Discord** in Help >
-About opens it ([About](#231-about)).
+On MESH's Discord server, where you can also talk about MESH with other users. To open it, press the
+Discord icon in the footer, or **Discord** in Help > About ([About](#231-about)) or on
+the tray icon's menu.
 
 ---
 
@@ -15979,8 +16855,9 @@ be MESH, another program or nothing ([Hardware Control](#21-hardware-control)).
 
 ### Headless
 
-MESH running with no window, as a service on a cabinet, such as one with Batocera ([Headless service
-mode](#276-headless-service-mode-batocera-and-other-appliance-systems)).
+MESH running with no window, as a service on a cabinet, such as one with Batocera or Recalbox. See
+[Headless service
+mode](#276-headless-service-mode-batocera-and-other-appliance-systems).
 
 ### Hooker program
 
@@ -16062,8 +16939,9 @@ is Windows, Linux or macOS ([Platforms](#295-platforms)).
 
 ### Portable
 
-MESH with its settings folder beside it, and not in your user profile. It is for a cabinet's drive
-or a USB stick ([Storage modes](#294-storage-modes)).
+MESH with its settings in the folder it is in, or in a `MESH` folder beside it, and not in your user
+profile. It is for a cabinet's drive or a USB stick ([Storage
+modes](#294-storage-modes)).
 
 ### Standby
 
@@ -16141,7 +17019,8 @@ These are some you may wonder about.
 
 - Every Diagnostics page, with the Device Monitor.
 - Emulators > TeknoParrot and every other page of Emulators, with the rest of Emulators > MAME.
-- **MESH Storage Mode**, **Control Labels**, Backup & Restore and the search on Settings.
+- **MESH Storage Mode**, **Corrected Manuals**, **Control Labels**, Backup & Restore and the search
+  on Settings.
 - **Lightgun Rapid-Fire Recoil Reduction**, **Lightgun Recoil Rate Ceiling** and **Empty Magazine
   Slide Hold** on Peripherals > Settings.
 - The list and buttons on Effect Stacks, and the rest of Lighting > Settings.
@@ -16161,7 +17040,7 @@ MESH comes with four more documents. To read one, open Help > Manuals and press 
 |---|---|---|
 | **Basic Mode** | You want what Basic mode hides as a document of its own. It has [Basic and Advanced mode](#6-basic-and-advanced-mode) and [Appendix A](#32-appendix-a-basic-and-advanced-quick-reference) | `BASIC-MODE.pdf` |
 | **Command Line** | You run MESH from a script, a [frontend](#frontends) or a terminal. It has [The command line](#27-the-command-line) | `COMMAND-LINE.pdf` |
-| **Hooker Program Compatibility Matrix** | You write INI files for a [hooker program](#hooker-program), and want to know which programs run each command | `HOOKER-COMPATIBILITY-MATRIX.pdf` |
-| **Roadmap** | You want to know what is planned for MESH after v1.0.0, and in which order | `ROADMAP.pdf` |
+| **[Hooker Program Compatibility Matrix](HOOKER-COMPATIBILITY-MATRIX.md)** | You write INI files for a [hooker program](#hooker-program), and want to know which programs run each command | `HOOKER-COMPATIBILITY-MATRIX.pdf` |
+| **Roadmap** | You want to know what is planned for MESH next, and in which order | `ROADMAP.pdf` |
 
 The files are in `Docs\Manual` in MESH's settings folder. The dark one of each ends in `-dark.pdf`.

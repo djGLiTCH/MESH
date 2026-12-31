@@ -1,16 +1,29 @@
 #!/bin/bash
-# MESH background service for Batocera.
+# MESH background service for Batocera. It is Experimental, as it has been tried on
+# Batocera 44 in a virtual machine alone.
 #
 # Install:
 #   1. Unpack the MESH portable bundle to /userdata/system/mesh
-#      (MESH-linux-arm64-portable.tar.gz on Pi-class boards, MESH-linux-arm-portable.tar.gz
-#      on one with a 32-bit Batocera, MESH-linux-x64-portable.tar.gz on PC hardware).
-#   2. Copy this file to /userdata/system/services/mesh and make it executable:
+#      (MESH-linux-x64-portable.tar.gz on a 64-bit PC,
+#      MESH-linux-arm64-portable.tar.gz on a Raspberry Pi 3, 4, 5 or Zero 2 or another board with a 64-bit Batocera,
+#      MESH-linux-arm-portable.tar.gz on a Raspberry Pi 2 or another board with a 32-bit Batocera).
+#      MESH can't run on a Raspberry Pi 1 or Zero, a 32-bit PC, a RISC-V board, or Batocera 36 and older.
+#   2. On the PC you set MESH up on, turn on Batocera on Settings > MESH > Frontend.
+#   3. There too, make /userdata/system/configs/retroarch your first folder on
+#      Emulators > RetroArch.
+#   4. There too, add Batocera's MAME if you play MAME games. MESH's manual has what to put in
+#      each box.
+#   5. Export your settings there, on Settings > MESH > Backup & Restore.
+#   6. Bring them in here:
+#        /userdata/system/mesh/MESH -importsettings <the zip>
+#   7. Make the folder /userdata/system/services where it isn't there, copy this file to
+#      /userdata/system/services/mesh and make it executable:
 #        chmod +x /userdata/system/services/mesh
-#   3. Enable it in EmulationStation: System Settings > Services > mesh.
-#   4. Put MESH's event script in EmulationStation's scripts folder, so it tells the service
+#      Turn it on in EmulationStation, under System Settings > Services.
+#   8. Put MESH's event script in EmulationStation's scripts folder, so it tells the service
 #      each game you highlight, launch and quit:
 #        /userdata/system/mesh/MESH -installfrontendscripts batocera
+#   9. Restart Batocera.
 #
 # The service starts MESH's display-free mode at boot and stops it with the safe hardware
 # shutdown (lights black out, guns release, ports close). Service output goes to
@@ -20,13 +33,28 @@
 MESH_DIR=/userdata/system/mesh
 LOG=/userdata/system/logs/mesh-service.log
 
+# Batocera starts a service with neither of these. A MESH command you type finds the running MESH by
+# its HOME, and MESH reaches Batocera's sound by XDG_RUNTIME_DIR.
+export HOME=/userdata/system XDG_RUNTIME_DIR=/var/run
+
 case "$1" in
     start)
         mkdir -p "$(dirname "$LOG")"
         "$MESH_DIR/MESH" -headless >> "$LOG" 2>&1 &
         ;;
     stop)
-        # The clean stop: the running service tears hardware down, then exits.
-        "$MESH_DIR/MESH" -shutdown >> "$LOG" 2>&1
+        # Batocera asks every service to stop before it starts it.
+        pidof MESH > /dev/null 2>&1 || exit 0
+        # The clean stop: the running service tears hardware down, then exits. A MESH that does not
+        # take -shutdown is sent the stop signal, which closes it the same way. Either returns as
+        # that begins, so this waits up to 30 seconds for it before Batocera goes on.
+        "$MESH_DIR/MESH" -shutdown >> "$LOG" 2>&1 || kill -TERM $(pidof MESH) 2> /dev/null
+        for _ in $(seq 30); do
+            pidof MESH > /dev/null 2>&1 || break
+            sleep 1
+        done
+        if pidof MESH > /dev/null 2>&1; then
+            echo "MESH was still running after 30 seconds." >> "$LOG"
+        fi
         ;;
 esac

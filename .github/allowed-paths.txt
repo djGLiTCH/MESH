@@ -23,6 +23,8 @@ CONTRIBUTING.md
 CONTRIBUTOR-TERMS.md
 imgs/banners/MESH_Banner_Dark.png
 imgs/banners/MESH_Banner_Light.png
+imgs/videos/mesh-reveal-trailer-thumbnail.jpg
+imgs/videos/mesh-showcase-reel-thumbnail.jpg
 
 # The runtime data, as every release's mesh-data.zip carries it
 data/*.json
@@ -47,6 +49,7 @@ docs/ROADMAP.pdf
 docs/ROADMAP-dark.pdf
 docs/linux/70-mesh-gp2040ce.rules
 docs/batocera/mesh
+docs/recalbox/mesh
 
 # The repository's own files
 .gitignore
