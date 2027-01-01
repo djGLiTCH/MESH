@@ -178,12 +178,16 @@ PDFs, with light or dark pages, so that you can read them without an internet co
 please go to Help > Manuals. **Open in Browser** beside the User Manual opens it as web pages, with the
 Hooker Program Compatibility Matrix among them.
 
+The WLED Setup Guide is newer than MESH v1.0.1, so please read it on the wiki, or download it as a PDF with
+[light](docs/WLED-SETUP-GUIDE.pdf) or [dark](docs/WLED-SETUP-GUIDE-dark.pdf) pages.
+
 | Document | What it has |
 | :-- | :-- |
 | **[User Manual](https://github.com/djGLiTCH/MESH/wiki)** | Every page and setting in MESH, starting with Quick Setup |
 | **[Basic Mode](https://github.com/djGLiTCH/MESH/wiki/Appendix-A-Basic-and-Advanced-quick-reference)** | Which controls Basic mode hides on each page |
 | **[Command Line](https://github.com/djGLiTCH/MESH/wiki/The-command-line)** | Everything MESH can do from a script, a frontend or a terminal, headless runs on Batocera and Recalbox included |
 | **[Hooker Program Compatibility Matrix](https://github.com/djGLiTCH/MESH/wiki/Hooker-Program-Compatibility-Matrix)** | The commands an INI file can hold, and which hooker programs run them |
+| **[WLED Setup Guide](https://github.com/djGLiTCH/MESH/wiki/WLED-Setup-Guide)** | How to wire LED strips to a WLED board, set up WLED and add it to MESH |
 | **[Roadmap](docs/ROADMAP.md)** | What is planned for MESH next |
 
 ---
