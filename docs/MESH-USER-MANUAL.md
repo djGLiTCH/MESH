@@ -214,11 +214,12 @@ If you are new to MESH, you can skip what is Advanced only.
   - [19.2 What you need](#192-what-you-need)
   - [19.3 Wiring](#193-wiring)
   - [19.4 Install WLED](#194-install-wled)
-  - [19.5 Set up the LEDs in WLED](#195-set-up-the-leds-in-wled)
+  - [19.5 Set up your strips in WLED](#195-set-up-your-strips-in-wled)
   - [19.6 Add it to MESH](#196-add-it-to-mesh)
-  - [19.7 Other setups](#197-other-setups)
-  - [19.8 If something isn't right](#198-if-something-isnt-right)
-  - [19.9 WLED's own pages](#199-wleds-own-pages)
+  - [19.7 Lighting your buttons with WLED](#197-lighting-your-buttons-with-wled)
+  - [19.8 Other setups](#198-other-setups)
+  - [19.9 If something isn't right](#199-if-something-isnt-right)
+  - [19.10 WLED's own pages](#1910-wleds-own-pages)
 - [20. The Emulators tab](#20-the-emulators-tab)
   - [20.1 Adding your emulators](#201-adding-your-emulators)
   - [20.2 Set Up and Remove](#202-set-up-and-remove)
@@ -8959,13 +8960,14 @@ with a **Hardware Control** button. Each row but the two combo ones has a Locked
 
 **Mode: Basic and Advanced.**
 
-This guide takes you from a new board to LED strips that MESH lights as you play. It covers what to
-buy, how to wire it, how to set up WLED and how to add it to MESH. You don't need to have used WLED
-before.
+This guide takes you from a new board to LED strips that MESH lights as you play, such as one that
+runs round your cabinet. It covers what to buy, how to wire it, how to set up WLED and how to add it
+to MESH. You don't need to have used WLED before.
 
 WLED is free firmware for small Wi-Fi boards that control addressable LED strips. MESH sends it
 colours over your network, so a strip can show a game's colours, flash as you fire, drain with your
-ammo or play an animation.
+ammo or play an animation. It can light arcade buttons too, if they have the right LEDs inside. See
+[Lighting your buttons with WLED](#197-lighting-your-buttons-with-wled).
 
 The steps were written for WLED v16.1.0, the newest release in January 2027. A newer one may name a
 setting differently.
@@ -8978,21 +8980,22 @@ security fixes, and keeping up with them is highly recommended. See
 
 1. [Wire the strip](#193-wiring) to the board and its power supply.
 2. [Install WLED](#194-install-wled) from its web page, and join it to your Wi-Fi.
-3. [Set your LED outputs](#195-set-up-the-leds-in-wled) in WLED, and divide them into segments.
+3. [Tell WLED about your strip](#195-set-up-your-strips-in-wled), and divide it into parts if you want them
+   to light separately.
 4. In MESH, press **Scan LED Controllers** on Lighting > LED Controllers, and
    [add what it finds](#196-add-it-to-mesh).
 5. Press **Identify Lights** to check each light, then choose what it does in a game.
 
 ### Which setup is yours
 
-Count the data wires that run from the board to your LEDs.
-
 | Your LEDs | Follow |
 |---|---|
-| One data wire, to one strip that lights several places | [One strip in several parts](#one-strip-in-several-parts) |
-| A data wire for each strip, and each strip lights one place | [A strip on each output](#a-strip-on-each-output) |
-| Several data wires, and at least one strip that lights several places | [A mix of both](#a-mix-of-both) |
-| Several boards, an RGBW strip, a grid of LEDs or a USB cable in place of Wi-Fi | One of the three above, then [Other setups](#197-other-setups) |
+| One strip that lights up as a whole, such as one round your cabinet | [One strip as one light](#one-strip-as-one-light) |
+| One strip with parts that light separately, such as each side of your cabinet | [One strip in several parts](#one-strip-in-several-parts) |
+| Several strips, each with a data wire of its own | [A strip on each output](#a-strip-on-each-output) |
+| Several strips, and at least one is in several parts | [A mix of both](#a-mix-of-both) |
+| Arcade buttons with addressable LEDs inside | [Lighting your buttons with WLED](#197-lighting-your-buttons-with-wled) |
+| Several boards, an RGBW strip, a grid of LEDs or a USB cable in place of Wi-Fi | One of the setups above, then [Other setups](#198-other-setups) |
 
 ### Words this guide uses
 
@@ -9002,8 +9005,8 @@ Count the data wires that run from the board to your LEDs.
 | **LED controller** | MESH's name for a board that drives LEDs. Each one has its own box on Lighting > [LED Controllers](#16-led-controllers) |
 | **Output** | One data pin on the board, with a strip wired to it |
 | **GPIO** | The number of a pin on the board |
-| **Segment** | A run of LEDs that WLED treats as one light, such as your marquee |
-| **Light** | Anything MESH colours on its own, such as a button or a marquee. On WLED, a light is usually one segment |
+| **Segment** | A part of a strip that WLED treats as one light, such as the left side of your cabinet. A strip starts as one segment |
+| **Light** | Anything MESH colours on its own. On a strip, a light is usually one segment |
 | **Preset** | A look you save in WLED, with a number from 1 to 250 |
 
 ## 19.2 What you need
@@ -9022,20 +9025,21 @@ Count the data wires that run from the board to your LEDs.
 ### Choosing a board
 
 Please pick an original **ESP32** if you are buying one. WLED supports it the most widely, it has the
-most outputs, and it is the only one with a WLED build for a network cable.
+most outputs, and it is the only one with a WLED build for a network cable. The table starts with the
+best choice, and **Recommended** marks the boards worth buying new.
 
-| Board | Outputs | Segments | Network cable | Pick it if |
-|---|---|---|:---:|---|
-| **ESP32** | Up to 16 | 32, or 64 with PSRAM | ✓ | You want the safe choice |
-| **ESP32-S3** | Up to 12 | 32, or 64 with PSRAM | | You want a newer board for several strips |
-| **ESP32-C3** | Up to 2 | 32 | | You have one or two strips and want a small board |
-| **ESP32-S2** | Up to 12 | 32 | | You already have one |
-| **ESP8266** | Up to 3 | 16 | | You already have one, and it has few lights |
+| Rank | Board | Recommended | Outputs | Segments | Network cable | Pick it if |
+|:---:|---|:---:|---|---|:---:|---|
+| 1 | **ESP32** | ✓ | Up to 16 | 32, or 64 with PSRAM | ✓ | You want the safe choice |
+| 2 | **ESP32-S3** | ✓ | Up to 12 | 32, or 64 with PSRAM | | You want a newer board for several strips |
+| 3 | **ESP32-C3** | ✓ | Up to 2 | 32 | | You have one or two strips and want a small board |
+| 4 | **ESP32-S2** | | Up to 12 | 32 | | You already have one |
+| 5 | **ESP8266** | | Up to 3 | 16 | | You already have one, for a few short strips |
 
 PSRAM is extra memory that some boards have. The seller lists it.
 
-**Count your lights before you choose.** Each one usually needs a segment of its own. A two-player
-panel with ten lit buttons for each player needs 20, which is more than an ESP8266 holds.
+**Any of these has enough segments for most cabinets.** A strip needs one for each part that lights
+separately, and the one round the cabinet in this guide has three.
 
 **A network cable is steadier than Wi-Fi.** The WT32-ETH01, the ESP32-POE and some QuinLED boards
 have a socket for one.
@@ -9056,7 +9060,7 @@ common 5 V strip at full white, so 100 LEDs need about 5.5 A.
 - **Join the grounds.** Connect the supply's negative wire to the strip and to the board's GND pin.
   If you have several supplies, join all their grounds, but never their positive wires.
 - **Feed a long strip at several points.** The far end turns dim or yellow at full white if it is
-  short of power.
+  short of power. Connect a strip that runs round a cabinet at both ends.
 - **Fit a fuse.** WLED's own wiring diagrams state that fuses aren't optional. Put it on the supply's
   positive wire, close to the supply. It must be rated for no more than your wire can carry and your
   supply can give. If you have several strips, WLED recommends a fuse for each one.
@@ -9116,8 +9120,15 @@ The installer may offer to put the board on your Wi-Fi. If it doesn't:
 1. On your phone or laptop, join the Wi-Fi network named **WLED-AP**. Its password is **wled1234**.
 2. Open **http://4.3.2.1** in a browser.
 3. Go to **Config > WiFi & Network**. Press **Scan**, pick your network, type its password and press
-   **Save**.
+   **Save & Connect**.
 4. Put your phone or laptop back on your own network.
+
+![WLED's Wi-Fi settings.](manual/images/page-wled-wifi.png)
+
+**To open WLED from then on,** type its address in a browser on the same network. Your router lists the
+board under a name that starts with **wled-**, with its address beside it. The first time you open it,
+WLED asks to share details of your hardware with its developers. That is your choice, and MESH works
+either way.
 
 These boards use 2.4 GHz Wi-Fi, so pick that network if your router has two.
 
@@ -9152,70 +9163,81 @@ after a power cut, so please fix it in one of these ways.
   network on Config > WiFi & Network. The gateway is usually your router's address, and the mask is
   usually 255.255.255.0. Pick an address outside the range your router gives out.
 
-MESH also takes WLED's name in place of a number, such as `wled-marquee.local`. The name is **mDNS
+MESH also takes WLED's name in place of a number, such as `wled-cabinet.local`. The name is **mDNS
 address** on the same page. Please don't leave it blank, as MESH's scan needs it.
 
-## 19.5 Set up the LEDs in WLED
+![A fixed address and a name in WLED.](manual/images/page-wled-address.png)
 
-WLED numbers its LEDs in one long run that starts at **0**. A strip of 60 LEDs is 0 to 59. If you have
-several strips, each one carries on from the last.
+## 19.5 Set up your strips in WLED
 
-A segment has a **Start LED** and a **Stop LED**. The Stop LED is the first one after the segment, so
-Start 0 and Stop 30 is LEDs 0 to 29.
+WLED numbers its LEDs in one long run that starts at **0**. A strip of 120 LEDs is 0 to 119. If you
+have several strips, each one carries on from the last.
 
-### Settings to check first
+### One strip as one light
 
-**On Config > LED & Hardware**
+This is the simplest setup. The example is a strip of 120 LEDs that runs up one
+side of the cabinet, across the top and down the other side. At 30 LEDs a metre, that is 4 metres.
 
-- **Maximum PSU Current** starts at 850 mA, which makes a long strip dim, or leaves it dark. Type your
-  supply's rating, such as 6000 for 6 A.
-- **The LED type** must match your strip. A WS2812B is **WS281x RGB**, and an SK6812 RGBW is
-  **SK6812/WS2814 RGBW**.
-- **The order of its colours** is set in Color Order. Most WS2812B strips use GRB. Change it if red
-  shows as green.
+![Wiring for one strip as one light.](manual/images/drawing-wled-one-strip-wiring.png)
 
-**On Config > Sync Interfaces, under Realtime**
+![One strip as one light, round the cabinet.](manual/images/drawing-wled-one-strip-layout.png)
 
-These are all WLED's own defaults, so only check them if you have changed something.
+The wiring drawing has power at the start of the strip. Connect it at the far end too, as the strip is
+long.
 
-| Setting | Value | What happens otherwise |
-|---|---|---|
-| **Receive UDP realtime** | On | MESH can't light it over DDP or E1.31 |
-| **Use main segment only** | Off | Most of your lights stay dark |
-| **Timeout** | 2500 ms | Under about 1200 ms, your lights drop out about once a second |
-| **DMX start address** | 1 | Your lights can land on the wrong LEDs |
-| **Realtime LED offset** | 0 | Every light moves along the strip |
+1. In WLED, go to **Config > LED & Hardware**.
+2. Type your supply's rating in **Maximum PSU Current**, such as 8000 for 8 A. It starts at 850 mA,
+   which makes a long strip dim, or leaves it dark.
+3. Under LED outputs, choose your strip's type. A WS2812B is **WS281x RGB**, and an SK6812 RGBW is
+   **SK6812/WS2814 RGBW**.
+4. Type how many LEDs the strip has in **Length**, and choose the pin its data wire is on in **Data
+   GPIO**.
+5. Press **Save**.
 
-**Force max brightness** is your choice. With it off, WLED's own brightness slider dims MESH's
-colours.
+![An output for a strip of 120 LEDs in WLED.](manual/images/page-wled-leds.png)
+
+**If red shows as green,** change the strip's Color Order. Most WS2812B strips use GRB.
+
+That is all WLED needs. It treats the whole strip as one segment, and sets that up again each time it
+starts. Go to [Add it to MESH](#196-add-it-to-mesh), where the scan adds the strip as one light with a
+**Start** of 0 and an **LED Count** of 120.
 
 ### One strip in several parts
 
-This example is a strip of 60 LEDs. The first 30 light the marquee. The strip then runs down to the
-front of the control panel, and lights Player 2's side and then Player 1's.
+Divide the strip if you want its parts to light separately. This example is the same strip with the
+same wiring. Its left side can follow Player 1, its right side can follow Player 2, and its top can
+follow both.
 
-![Wiring for one strip in several parts.](manual/images/drawing-wled-one-strip-wiring.png)
+![Wiring for one strip in several parts.](manual/images/drawing-wled-one-strip-parts-wiring.png)
 
-![One strip in several parts, on the cabinet.](manual/images/drawing-wled-one-strip-layout.png)
+![One strip in several parts, round the cabinet.](manual/images/drawing-wled-one-strip-parts-layout.png)
 
-You can cut the strip at a corner and join it again with three wires, for +5 V, GND and data. It is
-still one strip to WLED.
+Each part is a segment, with a **Start LED** and a **Stop LED**. The Stop LED is the first one after
+the segment, so Start 0 and Stop 50 is LEDs 0 to 49.
 
-1. On **Config > LED & Hardware**, set the output's type, its **GPIO** and a **Length** of 60. Press
-   **Save**.
-2. On the **Segments** tab, open Segment 0. Set its Start LED to 0 and its Stop LED to 30, and name it
-   Marquee.
-3. Press **Add segment** for each of the others, and use the numbers below.
-4. [Save a preset](#save-your-segments).
+1. Set the strip up as in [One strip as one light](#one-strip-as-one-light).
+2. On the **Segments** tab, press the arrow on Segment 0 to open it. Set its Stop LED to 50. Press the
+   pencil and type Left Side, then press the tick.
+3. Press **Add segment** for each other part. Type its name and the numbers below, then press its tick.
+4. [Save a preset](#save-your-segments), or WLED forgets the parts when it restarts.
 
 | Segment | Start LED | Stop LED | In MESH, Start | In MESH, LED Count |
 |---|---|---|---|---|
-| Marquee | 0 | 30 | 0 | 30 |
-| Player 2 Edge | 30 | 45 | 30 | 15 |
-| Player 1 Edge | 45 | 60 | 45 | 15 |
+| Left Side | 0 | 50 | 0 | 50 |
+| Top | 50 | 70 | 50 | 20 |
+| Right Side | 70 | 120 | 70 | 50 |
 
-Leave **Grouping** at 1 and **Spacing** at 0. A strip behind a row of buttons divides in the same way,
-with a segment for each button.
+![Three segments on WLED's Segments tab.](manual/images/page-wled-segments.png)
+
+Leave **Grouping** at 1 and **Spacing** at 0. You can cut a strip at a corner and join it again with
+three wires, for +5 V, GND and data. It is still one strip to WLED.
+
+**An effect that moves along a strip follows its wiring.** This strip is wired in one continuous run, up
+the left side and down the right side. The same effect therefore travels up one side and down the other,
+and an ammo bar fills from the bottom on the left and from the top on the right.
+
+**MESH will soon let you reverse a segment,** so that effects travel the same way on both sides. Until
+then, WLED can reverse a strip that has an output to itself, with **Reversed** on that output.
 
 ### A strip on each output
 
@@ -9227,11 +9249,14 @@ panel and the coin door.
 ![A strip on each output, on the cabinet.](manual/images/drawing-wled-separate-strips-layout.png)
 
 1. On **Config > LED & Hardware**, set the first output. Press **+** to add one for each other strip,
-   and give each its type, **GPIO** and **Length**.
+   and give each its type, **Data GPIO** and **Length**.
 2. Leave **Start** as WLED fills it in, and **Custom bus start indices** off.
 3. Tick **Make a segment for each output**, and press **Save**.
-4. On the **Segments** tab, press **Reset segments**. Each strip becomes a segment. Name each one.
+4. On the **Segments** tab, press **Reset segments**. Each strip becomes a segment. Name each one, and
+   press its tick.
 5. [Save a preset](#save-your-segments).
+
+![The last of three outputs in WLED.](manual/images/page-wled-outputs.png)
 
 | Output | Segment | Length | In MESH, Start | In MESH, LED Count |
 |---|---|---|---|---|
@@ -9255,8 +9280,9 @@ speaker. The second is a strip of 20 under the panel.
 1. Set both outputs as in [A strip on each output](#a-strip-on-each-output), with a **Length** of 40
    and 20. Tick **Make a segment for each output**, and press **Save**.
 2. On the **Segments** tab, press **Reset segments**.
-3. Change Segment 0's Stop LED to 24, and name it Marquee. Name Segment 1 Under Panel.
-4. Press **Add segment** for each speaker, and use the numbers below.
+3. Change Segment 0's Stop LED to 24, and name it Marquee. Name Segment 1 Under Panel. Press the tick
+   on each one.
+4. Press **Add segment** for each speaker. Use the numbers below, and press its tick.
 5. [Save a preset](#save-your-segments).
 
 | Segment | Name | Start LED | Stop LED | In MESH, Start | In MESH, LED Count |
@@ -9271,28 +9297,51 @@ make WLED build its segments again.
 
 ### Save your segments
 
-WLED forgets your segments when it restarts, unless a preset brings them back.
+WLED forgets your segments when it restarts, unless a preset brings them back. You don't need one for a
+strip that is one light.
 
 1. On the **Presets** tab, press **+ Preset** and name it.
 2. Leave **Use current state** and **Save segment bounds** on, and **Checked segments only** off.
 3. Tick **Apply at boot**, and press **Save**.
 
+![A preset that WLED applies as it starts.](manual/images/page-wled-preset.png)
+
+### If you have changed WLED's settings
+
+MESH works with WLED's own defaults for these, so only check them if you have changed something. They
+are on **Config > Sync Interfaces**, under Realtime.
+
+| Setting | Value | What happens otherwise |
+|---|---|---|
+| **Receive UDP realtime** | On | MESH can't light it over DDP or E1.31 |
+| **Use main segment only** | Off | Most of your lights stay dark |
+| **Timeout** | 2500 ms | Under about 1200 ms, your lights drop out about once a second |
+| **DMX start address** | 1 | Your lights can land on the wrong LEDs |
+| **Realtime LED offset** | 0 | Every light moves along the strip |
+
+**Force max brightness** is your choice. With it off, WLED's own brightness slider dims MESH's
+colours.
+
 ## 19.6 Add it to MESH
+
+MESH finds your board with a scan of your network, and adds a light for each of its segments.
 
 1. Go to **Lighting > LED Controllers** and press **Scan LED Controllers**. Leave your controller
    ticked, and press **Add Selected**.
 2. Check the connection in its box. **DDP** suits most strips. If it is on **Network** and the box
    offers **Switch to DDP**, press that.
-3. Press **Edit Lights**. The scan adds a light for each segment. Check that each one has a **Start**
-   and an **LED Count**, and press **Query Device** if any are missing.
+3. Press **Edit Lights**. Check that each light has a **Start** and an **LED Count**, and press **Query
+   Device** if any are missing.
 4. Press **Identify Lights**, which flashes each light in turn.
-5. Choose the **Control** for each light that is on a button or another control. Leave it blank for a
-   marquee, underglow or a speaker.
-6. Choose **Reacts To**. A light follows one player's game events, or those of **Any Player**.
+5. Choose **Reacts To**. A light follows one player's game events, or those of **Any Player**. In the
+   example, the left side follows Player 1, the right side Player 2 and the top Any Player.
+6. Leave **Control** blank, as it is for a light on a button.
 7. Press **Save Lights**.
 
-A light with no control rests on white in a game. You can change that on Lighting > Effect Stacks,
-under Default Other.
+![The strip round the cabinet, in Edit Lights.](manual/images/edit-lights-wled.png)
+
+A strip rests on white in a game, until an event lights it. You can change that on Lighting > Effect
+Stacks, under Default Other.
 
 **If the scan doesn't find it,** pick **WLED Generic (ESP32/ESP8266)** in Manufacturer / Model and
 press **+ Add This Model**. Type its address in **IP Address** and press Enter, and MESH reads its
@@ -9305,28 +9354,27 @@ have.
 **If nothing lights in a game,** check Settings > Hardware Control. **Lights the LED Controllers** must
 be on a choice that has MESH in it.
 
-### Choose what your lights do
+### Choose what your strips do
 
 | You want | Go to |
 |---|---|
-| A game's own colours on your buttons | Control Panel > [Game Controls & Colours](#11-game-controls--colours) |
-| Lights that flash as you fire, or drain with your ammo | Lighting > [Effect Stacks](#17-effect-stacks) |
+| A strip that flashes as you fire, or drains with your ammo or life | Lighting > [Effect Stacks](#17-effect-stacks) |
 | To make or change an animation | Lighting > [Animations](#153-animations) |
-| What your lights do between games | Lighting > [Settings](#18-lighting-settings) |
-
-**If a button has a game colour,** it shows that colour alone, so no flash or other event shows on it.
-To have them play over the colour, set Game Colour Position to **Under Effect Stacks** on Lighting >
-Settings.
+| One colour or one animation on every strip while you play | Lighting > [Settings](#18-lighting-settings), under Other Lights |
+| What your strips do between games | Lighting > [Settings](#18-lighting-settings) |
 
 An LED Count lets MESH draw inside a light. Ammo can drain along it, and a rainbow can move through
 it. Without one, the whole light is one colour at a time.
+
+MESH has an **Ammo Bar** and a **Life Bar** ready for a strip. Each one shortens and turns from green to
+red as the value runs down.
 
 ### Which connection to use
 
 | Connection | What it suits | What to know |
 |---|---|---|
 | **DDP** | Most strips | Every LED is exact at any length. There is nothing to turn on in WLED |
-| **Network** | A few short lights | WLED's own look comes back exactly after a game. It is slower, and every light needs a segment |
+| **Network** | A few short strips | WLED's own look comes back exactly after a game. It is slower, and every light needs a segment |
 | **E1.31** | A controller that another program, such as xLights, drives too | WLED's settings have to match MESH's. See [E1.31](#e131) |
 | **Serial** | A controller with no network | It needs a USB cable to the computer. See [A USB cable](#a-usb-cable) |
 
@@ -9355,7 +9403,64 @@ neighbouring LEDs share a colour.
   this over your network, so for a controller on Serial, type its IP Address while the box is on
   Network, then change to Serial.
 
-## 19.7 Other setups
+## 19.7 Lighting your buttons with WLED
+
+WLED suits light strips best, but it can light arcade buttons if each one has an **addressable LED**
+inside. Their data wires join in a chain, from one button to the next, and WLED treats the whole chain
+as one strip.
+
+**Most lit arcade buttons aren't like this.** A button with a plain LED, or an RGB LED with a wire for
+each colour, needs an LED controller made for buttons, such as a PacLED64.
+
+### Add each button to MESH
+
+On **DDP**, a button doesn't need a segment in WLED. MESH lights each one by its own Start and LED
+Count, so WLED can keep the whole chain as one segment.
+
+1. Wire the chain to an output of its own. Set it up as in
+   [One strip as one light](#one-strip-as-one-light), with the number of LEDs in the chain as its
+   **Length**.
+2. [Add the controller to MESH](#196-add-it-to-mesh), and check that it is on **DDP**.
+3. In **Edit Lights**, the scan has added the chain as one light. Change that one to your first button,
+   with its own name, Start and LED Count.
+4. Press **+ Add Segment** for each other button. Type its name, **Start** and **LED Count**. MESH fills
+   in the Segment number, and WLED doesn't need to have it.
+5. Press **Save Lights**, then **Map Lights to Controls**. MESH lights each button in turn, and you
+   press the one that is on.
+
+This example is eight buttons with one LED in each.
+
+| Light | Start | LED Count |
+|---|---|---|
+| Button 1 | 0 | 1 |
+| Button 2 | 1 | 1 |
+| Button 3 | 2 | 1 |
+| And so on, up to Button 8 | 7 | 1 |
+
+![Eight buttons in Edit Lights.](manual/images/edit-lights-wled-buttons.png)
+
+**If a button has several LEDs,** count them all. With four in each, the buttons start at 0, 4, 8 and
+12, and each has an LED Count of 4.
+
+**If the board has strips as well,** the chain's numbers carry on from them. With a strip of 120 LEDs on
+output 1 and the buttons on output 2, Button 1 starts at 120.
+
+### When each button needs a segment
+
+On **Network**, MESH lights each button by its segment, so each one needs a segment of its own in WLED
+and a [preset](#save-your-segments) to keep them. [Choosing a board](#choosing-a-board) lists how many
+segments each board holds. DDP is the better choice for a panel of buttons.
+
+### Your buttons' colours
+
+A button shows a game's own colours once it has a **Control**. To see or change them, go to Control
+Panel > [Game Controls & Colours](#11-game-controls--colours).
+
+**If a button has a game colour,** it shows that colour alone, so no flash or other event shows on it.
+To have them play over the colour, set Game Colour Position to **Under Effect Stacks** on Lighting >
+Settings.
+
+## 19.8 Other setups
 
 ### Several boards or a long run
 
@@ -9401,12 +9506,12 @@ A universe holds 170 RGB LEDs, or 128 RGBW ones. WLED reads 9 universes on an ES
 and 20 on an ESP32 with the Ethernet build. Any LEDs past them stay dark, so use DDP for a strip that
 long.
 
-## 19.8 If something isn't right
+## 19.9 If something isn't right
 
 ### Nothing lights
 
 1. Close MESH and turn the strip on from WLED's own page. If it stays dark, check the power, the
-   **GPIO**, the **Length** and the arrows on the strip.
+   **Data GPIO**, the **Length** and the arrows on the strip.
 2. In MESH, check that the controller is turned on, and press **Test** in its box. The dot goes green if
    it answers.
 3. Check that each light has a Start and an LED Count in Edit Lights.
@@ -9434,7 +9539,9 @@ Diagnostics > Device Monitor shows what MESH is sending.
 | Every light is moved along | Check **DMX start address** is 1 and **Realtime LED offset** is 0 |
 | Only part of the strip lights | Turn **Use main segment only** off |
 | A second strip lights in the wrong place | Its Start counts from the first strip, so it isn't 0 |
-| The segments are gone after a restart | [Save a preset](#save-your-segments) with **Apply at boot** on |
+| A button lights the one beside it | Count its Start again from 0, with every LED before it |
+| An effect travels the wrong way along a strip | It follows the strip's wiring. See [One strip in several parts](#one-strip-in-several-parts) |
+| The segments are gone after a restart, or don't change | Press each one's tick, then [save a preset](#save-your-segments) with **Apply at boot** on |
 
 ### It flickers or lags
 
@@ -9446,7 +9553,7 @@ Diagnostics > Device Monitor shows what MESH is sending.
 | A long strip is slow | Use DDP, with no more than 800 LEDs on an output |
 | WLED's own effects fight with MESH | Stop any other program, WLED timer or second WLED that controls this one |
 
-## 19.9 WLED's own pages
+## 19.10 WLED's own pages
 
 | Page | Where |
 |---|---|
