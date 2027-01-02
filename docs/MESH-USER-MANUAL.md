@@ -44,9 +44,9 @@ Both videos are on YouTube and contain flashing lights.
 | Are new to MESH | [Quick Setup](#1-quick-setup), from a download to a working game in a few steps |
 | Want to know how it works | [Welcome to MESH](#2-welcome-to-mesh) |
 | Have a game that does nothing | [What MESH needs from a game](#3-what-mesh-needs-from-a-game) |
-| Have a question | [Frequently asked questions](#31-frequently-asked-questions) |
-| Meet a word you don't know | [Words MESH uses](#32-words-mesh-uses) |
-| Want to share what you made | [Sharing what you make](#303-sharing-what-you-make). A game's colours or a gun's model can join the official data every MESH user gets |
+| Have a question | [Frequently asked questions](#32-frequently-asked-questions) |
+| Meet a word you don't know | [Words MESH uses](#33-words-mesh-uses) |
+| Want to share what you made | [Sharing what you make](#313-sharing-what-you-make). A game's colours or a gun's model can join the official data every MESH user gets |
 
 This manual explains every page and setting in MESH. Each chapter opens with what it is for, and
 the longer ones keep the finer points under **More detail**, which you can skip on a first read.
@@ -182,135 +182,142 @@ If you are new to MESH, you can skip what is Advanced only.
   - [15.3 Animations](#153-animations)
   - [15.4 Settings](#154-settings)
   - [15.5 LED Controller Models](#155-led-controller-models)
-- [16. LED Controllers](#16-led-controllers)
-  - [16.1 Getting set up](#161-getting-set-up)
-  - [16.2 Add and Map LED Controllers](#162-add-and-map-led-controllers)
-  - [16.3 Each controller](#163-each-controller)
-  - [16.4 Lights put back](#164-lights-put-back)
-  - [16.5 Edit Lights](#165-edit-lights)
-  - [16.6 Comparing the controllers](#166-comparing-the-controllers)
-  - [16.7 Worked example: an ESPHome LED ring, animated LED by LED](#167-worked-example-an-esphome-led-ring-animated-led-by-led)
-- [17. Effect Stacks](#17-effect-stacks)
-  - [17.1 Platform and Game](#171-platform-and-game)
-  - [17.2 The effects list](#172-the-effects-list)
-  - [17.3 The effects MESH ships](#173-the-effects-mesh-ships)
-  - [17.4 The lights](#174-the-lights)
-  - [17.5 Saving your changes](#175-saving-your-changes)
-  - [17.6 The Lighting Effect Stack Editor](#176-the-lighting-effect-stack-editor)
-  - [17.7 Animation events](#177-animation-events)
-  - [17.8 Gauges](#178-gauges)
-  - [17.9 Channel Mix](#179-channel-mix)
-- [18. Lighting Settings](#18-lighting-settings)
-  - [18.1 Lighting Engine](#181-lighting-engine)
-  - [18.2 Startup & Shutdown](#182-startup--shutdown)
-  - [18.3 Idle & Attract](#183-idle--attract)
-  - [18.4 During Play](#184-during-play)
-  - [18.5 Game Colours](#185-game-colours)
-  - [18.6 Lighting Groups](#186-lighting-groups)
-  - [18.7 What every animation row has](#187-what-every-animation-row-has)
-  - [18.8 When another program lights the LED controllers](#188-when-another-program-lights-the-led-controllers)
-- [19. WLED Setup Guide](#19-wled-setup-guide)
-  - [19.1 Before you start](#191-before-you-start)
-  - [19.2 What you need](#192-what-you-need)
-  - [19.3 Wiring](#193-wiring)
-  - [19.4 Install WLED](#194-install-wled)
-  - [19.5 Set up your strips in WLED](#195-set-up-your-strips-in-wled)
-  - [19.6 Add it to MESH](#196-add-it-to-mesh)
-  - [19.7 Lighting your buttons with WLED](#197-lighting-your-buttons-with-wled)
-  - [19.8 Other setups](#198-other-setups)
-  - [19.9 If something isn't right](#199-if-something-isnt-right)
-  - [19.10 WLED's own pages](#1910-wleds-own-pages)
-- [20. The Emulators tab](#20-the-emulators-tab)
-  - [20.1 Adding your emulators](#201-adding-your-emulators)
-  - [20.2 Set Up and Remove](#202-set-up-and-remove)
-  - [20.3 Games MESH reads from memory](#203-games-mesh-reads-from-memory)
-  - [20.4 MAME](#204-mame)
-  - [20.5 RetroArch](#205-retroarch)
-  - [20.6 Dolphin](#206-dolphin)
-  - [20.7 DuckStation](#207-duckstation)
-  - [20.8 Flycast](#208-flycast)
-  - [20.9 Keisho](#209-keisho)
-  - [20.10 Namco 2x Systems](#2010-namco-2x-systems)
-  - [20.11 PCSX2](#2011-pcsx2)
-  - [20.12 Supermodel](#2012-supermodel)
-  - [20.13 TeknoParrot](#2013-teknoparrot)
-- [21. The Settings tab](#21-the-settings-tab)
-  - [21.1 MESH](#211-mesh)
-  - [21.2 Hardware Control](#212-hardware-control)
-  - [21.3 Peripherals](#213-peripherals)
-  - [21.4 Lighting](#214-lighting)
-  - [21.5 Companion Software](#215-companion-software)
-- [22. Hardware Control](#22-hardware-control)
-  - [22.1 Hardware Controller](#221-hardware-controller)
-  - [22.2 Output Routing](#222-output-routing)
-  - [22.3 INI Files](#223-ini-files)
-  - [22.4 LEDBlinky](#224-ledblinky)
-  - [22.5 DOFLinx](#225-doflinx)
-  - [22.6 DOF Outputs](#226-dof-outputs)
-  - [22.7 Pixelcade](#227-pixelcade)
-  - [22.8 Sinden Software](#228-sinden-software)
-- [23. The Diagnostics tab](#23-the-diagnostics-tab)
-  - [23.1 Health Checks](#231-health-checks)
-  - [23.2 Output Monitor](#232-output-monitor)
-  - [23.3 Gauge Scales](#233-gauge-scales)
-  - [23.4 Device Monitor](#234-device-monitor)
-  - [23.5 Input Monitor](#235-input-monitor)
-  - [23.6 Frontend Monitor](#236-frontend-monitor)
-  - [23.7 Live Tests](#237-live-tests)
-- [24. The Help tab](#24-the-help-tab)
-  - [24.1 About](#241-about)
-  - [24.2 Guides](#242-guides)
-  - [24.3 Manuals](#243-manuals)
-  - [24.4 MSOP Guides](#244-msop-guides)
-  - [24.5 Changelog](#245-changelog)
-- [25. The Supporter Edition](#25-the-supporter-edition)
-  - [25.1 How it differs from the Standard Edition](#251-how-it-differs-from-the-standard-edition)
-  - [25.2 How to get it](#252-how-to-get-it)
-- [26. How everything maps, end to end](#26-how-everything-maps-end-to-end)
-  - [26.1 The sequence of mappings](#261-the-sequence-of-mappings)
-  - [26.2 The five layers](#262-the-five-layers)
-  - [26.3 A worked trace](#263-a-worked-trace)
-  - [26.4 Control remaps](#264-control-remaps)
-- [27. Working with external hooker programs](#27-working-with-external-hooker-programs)
-  - [27.1 Reasons to keep one](#271-reasons-to-keep-one)
-  - [27.2 One program for each device](#272-one-program-for-each-device)
-- [28. The command line](#28-the-command-line)
-  - [28.1 Live control commands (run while MESH is open)](#281-live-control-commands-run-while-mesh-is-open)
-  - [28.2 Maintenance commands (run with MESH closed)](#282-maintenance-commands-run-with-mesh-closed)
-  - [28.3 Frontend events (LEDBlinky style)](#283-frontend-events-ledblinky-style)
-  - [28.4 Setting up your frontend](#284-setting-up-your-frontend)
-  - [28.5 Control channel (UDP 8017)](#285-control-channel-udp-8017)
-  - [28.6 Headless service mode (Batocera and other appliance systems)](#286-headless-service-mode-batocera-and-other-appliance-systems)
-  - [28.7 Debug mode](#287-debug-mode)
-- [29. The control port](#29-the-control-port)
-  - [29.1 Sending a command](#291-sending-a-command)
-  - [29.2 The answer](#292-the-answer)
-  - [29.3 From a script](#293-from-a-script)
-  - [29.4 Who can send](#294-who-can-send)
-- [30. Updates, storage and platforms](#30-updates-storage-and-platforms)
-  - [30.1 Staying current](#301-staying-current)
-  - [30.2 Where the data lives](#302-where-the-data-lives)
-  - [30.3 Sharing what you make](#303-sharing-what-you-make)
-  - [30.4 Storage modes](#304-storage-modes)
-  - [30.5 Platforms](#305-platforms)
-- [31. Frequently asked questions](#31-frequently-asked-questions)
-  - [31.1 Games](#311-games)
-  - [31.2 Frontends](#312-frontends)
-  - [31.3 Lightguns, wheels and gamepads](#313-lightguns-wheels-and-gamepads)
-  - [31.4 Lights](#314-lights)
-  - [31.5 Other programs](#315-other-programs)
-  - [31.6 Setting up](#316-setting-up)
-  - [31.7 Settings, backups and portable mode](#317-settings-backups-and-portable-mode)
-  - [31.8 Updates and platforms](#318-updates-and-platforms)
-  - [31.9 Cost, licence and the Supporter Edition](#319-cost-licence-and-the-supporter-edition)
-  - [31.10 Logs, bug reports and questions](#3110-logs-bug-reports-and-questions)
-- [32. Words MESH uses](#32-words-mesh-uses)
-- [33. Appendix A: Basic and Advanced quick reference](#33-appendix-a-basic-and-advanced-quick-reference)
-  - [33.1 Hidden in Basic](#331-hidden-in-basic)
-  - [33.2 Shown only in Basic](#332-shown-only-in-basic)
-  - [33.3 Shown or folded for another reason](#333-shown-or-folded-for-another-reason)
-  - [33.4 The same in both modes](#334-the-same-in-both-modes)
-- [34. Appendix B: further reading](#34-appendix-b-further-reading)
+- [16. Choosing an LED Controller](#16-choosing-an-led-controller)
+  - [16.1 ARGB or RGB](#161-argb-or-rgb)
+  - [16.2 Single LEDs](#162-single-leds)
+  - [16.3 Which one is right for you](#163-which-one-is-right-for-you)
+  - [16.4 Check before you buy](#164-check-before-you-buy)
+  - [16.5 Every LED controller MESH supports](#165-every-led-controller-mesh-supports)
+  - [16.6 Next steps](#166-next-steps)
+- [17. LED Controllers](#17-led-controllers)
+  - [17.1 Getting set up](#171-getting-set-up)
+  - [17.2 Add and Map LED Controllers](#172-add-and-map-led-controllers)
+  - [17.3 Each controller](#173-each-controller)
+  - [17.4 Lights put back](#174-lights-put-back)
+  - [17.5 Edit Lights](#175-edit-lights)
+  - [17.6 Comparing the controllers](#176-comparing-the-controllers)
+  - [17.7 Worked example: an ESPHome LED ring, animated LED by LED](#177-worked-example-an-esphome-led-ring-animated-led-by-led)
+- [18. Effect Stacks](#18-effect-stacks)
+  - [18.1 Platform and Game](#181-platform-and-game)
+  - [18.2 The effects list](#182-the-effects-list)
+  - [18.3 The effects MESH ships](#183-the-effects-mesh-ships)
+  - [18.4 The lights](#184-the-lights)
+  - [18.5 Saving your changes](#185-saving-your-changes)
+  - [18.6 The Lighting Effect Stack Editor](#186-the-lighting-effect-stack-editor)
+  - [18.7 Animation events](#187-animation-events)
+  - [18.8 Gauges](#188-gauges)
+  - [18.9 Channel Mix](#189-channel-mix)
+- [19. Lighting Settings](#19-lighting-settings)
+  - [19.1 Lighting Engine](#191-lighting-engine)
+  - [19.2 Startup & Shutdown](#192-startup--shutdown)
+  - [19.3 Idle & Attract](#193-idle--attract)
+  - [19.4 During Play](#194-during-play)
+  - [19.5 Game Colours](#195-game-colours)
+  - [19.6 Lighting Groups](#196-lighting-groups)
+  - [19.7 What every animation row has](#197-what-every-animation-row-has)
+  - [19.8 When another program lights the LED controllers](#198-when-another-program-lights-the-led-controllers)
+- [20. WLED Setup Guide](#20-wled-setup-guide)
+  - [20.1 Before you start](#201-before-you-start)
+  - [20.2 What you need](#202-what-you-need)
+  - [20.3 Wiring](#203-wiring)
+  - [20.4 Install WLED](#204-install-wled)
+  - [20.5 Set up your strips in WLED](#205-set-up-your-strips-in-wled)
+  - [20.6 Add it to MESH](#206-add-it-to-mesh)
+  - [20.7 Lighting your buttons with WLED](#207-lighting-your-buttons-with-wled)
+  - [20.8 Other setups](#208-other-setups)
+  - [20.9 If something isn't right](#209-if-something-isnt-right)
+  - [20.10 WLED's own pages](#2010-wleds-own-pages)
+- [21. The Emulators tab](#21-the-emulators-tab)
+  - [21.1 Adding your emulators](#211-adding-your-emulators)
+  - [21.2 Set Up and Remove](#212-set-up-and-remove)
+  - [21.3 Games MESH reads from memory](#213-games-mesh-reads-from-memory)
+  - [21.4 MAME](#214-mame)
+  - [21.5 RetroArch](#215-retroarch)
+  - [21.6 Dolphin](#216-dolphin)
+  - [21.7 DuckStation](#217-duckstation)
+  - [21.8 Flycast](#218-flycast)
+  - [21.9 Keisho](#219-keisho)
+  - [21.10 Namco 2x Systems](#2110-namco-2x-systems)
+  - [21.11 PCSX2](#2111-pcsx2)
+  - [21.12 Supermodel](#2112-supermodel)
+  - [21.13 TeknoParrot](#2113-teknoparrot)
+- [22. The Settings tab](#22-the-settings-tab)
+  - [22.1 MESH](#221-mesh)
+  - [22.2 Hardware Control](#222-hardware-control)
+  - [22.3 Peripherals](#223-peripherals)
+  - [22.4 Lighting](#224-lighting)
+  - [22.5 Companion Software](#225-companion-software)
+- [23. Hardware Control](#23-hardware-control)
+  - [23.1 Hardware Controller](#231-hardware-controller)
+  - [23.2 Output Routing](#232-output-routing)
+  - [23.3 INI Files](#233-ini-files)
+  - [23.4 LEDBlinky](#234-ledblinky)
+  - [23.5 DOFLinx](#235-doflinx)
+  - [23.6 DOF Outputs](#236-dof-outputs)
+  - [23.7 Pixelcade](#237-pixelcade)
+  - [23.8 Sinden Software](#238-sinden-software)
+- [24. The Diagnostics tab](#24-the-diagnostics-tab)
+  - [24.1 Health Checks](#241-health-checks)
+  - [24.2 Output Monitor](#242-output-monitor)
+  - [24.3 Gauge Scales](#243-gauge-scales)
+  - [24.4 Device Monitor](#244-device-monitor)
+  - [24.5 Input Monitor](#245-input-monitor)
+  - [24.6 Frontend Monitor](#246-frontend-monitor)
+  - [24.7 Live Tests](#247-live-tests)
+- [25. The Help tab](#25-the-help-tab)
+  - [25.1 About](#251-about)
+  - [25.2 Guides](#252-guides)
+  - [25.3 Manuals](#253-manuals)
+  - [25.4 MSOP Guides](#254-msop-guides)
+  - [25.5 Changelog](#255-changelog)
+- [26. The Supporter Edition](#26-the-supporter-edition)
+  - [26.1 How it differs from the Standard Edition](#261-how-it-differs-from-the-standard-edition)
+  - [26.2 How to get it](#262-how-to-get-it)
+- [27. How everything maps, end to end](#27-how-everything-maps-end-to-end)
+  - [27.1 The sequence of mappings](#271-the-sequence-of-mappings)
+  - [27.2 The five layers](#272-the-five-layers)
+  - [27.3 A worked trace](#273-a-worked-trace)
+  - [27.4 Control remaps](#274-control-remaps)
+- [28. Working with external hooker programs](#28-working-with-external-hooker-programs)
+  - [28.1 Reasons to keep one](#281-reasons-to-keep-one)
+  - [28.2 One program for each device](#282-one-program-for-each-device)
+- [29. The command line](#29-the-command-line)
+  - [29.1 Live control commands (run while MESH is open)](#291-live-control-commands-run-while-mesh-is-open)
+  - [29.2 Maintenance commands (run with MESH closed)](#292-maintenance-commands-run-with-mesh-closed)
+  - [29.3 Frontend events (LEDBlinky style)](#293-frontend-events-ledblinky-style)
+  - [29.4 Setting up your frontend](#294-setting-up-your-frontend)
+  - [29.5 Control channel (UDP 8017)](#295-control-channel-udp-8017)
+  - [29.6 Headless service mode (Batocera and other appliance systems)](#296-headless-service-mode-batocera-and-other-appliance-systems)
+  - [29.7 Debug mode](#297-debug-mode)
+- [30. The control port](#30-the-control-port)
+  - [30.1 Sending a command](#301-sending-a-command)
+  - [30.2 The answer](#302-the-answer)
+  - [30.3 From a script](#303-from-a-script)
+  - [30.4 Who can send](#304-who-can-send)
+- [31. Updates, storage and platforms](#31-updates-storage-and-platforms)
+  - [31.1 Staying current](#311-staying-current)
+  - [31.2 Where the data lives](#312-where-the-data-lives)
+  - [31.3 Sharing what you make](#313-sharing-what-you-make)
+  - [31.4 Storage modes](#314-storage-modes)
+  - [31.5 Platforms](#315-platforms)
+- [32. Frequently asked questions](#32-frequently-asked-questions)
+  - [32.1 Games](#321-games)
+  - [32.2 Frontends](#322-frontends)
+  - [32.3 Lightguns, wheels and gamepads](#323-lightguns-wheels-and-gamepads)
+  - [32.4 Lights](#324-lights)
+  - [32.5 Other programs](#325-other-programs)
+  - [32.6 Setting up](#326-setting-up)
+  - [32.7 Settings, backups and portable mode](#327-settings-backups-and-portable-mode)
+  - [32.8 Updates and platforms](#328-updates-and-platforms)
+  - [32.9 Cost, licence and the Supporter Edition](#329-cost-licence-and-the-supporter-edition)
+  - [32.10 Logs, bug reports and questions](#3210-logs-bug-reports-and-questions)
+- [33. Words MESH uses](#33-words-mesh-uses)
+- [34. Appendix A: Basic and Advanced quick reference](#34-appendix-a-basic-and-advanced-quick-reference)
+  - [34.1 Hidden in Basic](#341-hidden-in-basic)
+  - [34.2 Shown only in Basic](#342-shown-only-in-basic)
+  - [34.3 Shown or folded for another reason](#343-shown-or-folded-for-another-reason)
+  - [34.4 The same in both modes](#344-the-same-in-both-modes)
+- [35. Appendix B: further reading](#35-appendix-b-further-reading)
 
 ---
 
@@ -346,11 +353,11 @@ through it first. You can run it again at any time from Home or Settings > MESH.
 | 1. **Welcome** | Press Next. If you have used MESH before, you can import its settings here |
 | 2. **Licence** | Read the MESH End-User Licence and turn on I accept the MESH End-User Licence |
 | 3. **Appearance** | Pick your theme, and [Basic or Advanced](#6-basic-and-advanced-mode). Basic shows the everyday pages |
-| 4. **Games** | Turn on I use MAME and press Search. The [other emulators](#20-the-emulators-tab) are below it, and all are optional |
+| 4. **Games** | Turn on I use MAME and press Search. The [other emulators](#21-the-emulators-tab) are below it, and all are optional |
 | 5. **Peripherals** | If you have lightguns or force feedback devices, turn on the switch that says so. Press Scan Peripherals, tick what you play with, untick the rest and press Add Selected ([Devices](#141-devices)) |
-| 6. **Lighting** | If you have [LED controllers](#led-controller) or cabinet lighting, turn on the switch that says so and press Scan LED Controllers. Untick any you don't want, then press Add Selected ([LED Controllers](#16-led-controllers)) |
+| 6. **Lighting** | If you have [LED controllers](#led-controller) or cabinet lighting, turn on the switch that says so and press Scan LED Controllers. Untick any you don't want, then press Add Selected ([LED Controllers](#17-led-controllers)) |
 | 7. **Voice Speech** | Turn on Read Control Labels Aloud After a Game Launches, if you want to hear each game's controls ([Voice Speech](#voice-speech-1)) |
-| 8. **Frontend** | If you use a [frontend](#frontends), turn on I use a frontend to launch my games, then your frontend. Follow the steps it shows ([Setting up your frontend](#284-setting-up-your-frontend)) |
+| 8. **Frontend** | If you use a [frontend](#frontends), turn on I use a frontend to launch my games, then your frontend. Follow the steps it shows ([Setting up your frontend](#294-setting-up-your-frontend)) |
 | 9. **Startup** | On a cabinet, turn on Start MESH Automatically on Login, so MESH is ready before your first game |
 | 10. **Final Settings** | If you use MAME, leave Automatically Install and Update the MSOP Plugin on. Turn off any program you don't want MESH to change |
 | 11. **Summary** | Check what it will apply, then press **Finish** |
@@ -387,7 +394,7 @@ usual reasons.
 ## 1.5 Share what you make
 
 If you have fixed a game's colours, or set up a device MESH didn't know, you can offer it for MESH's
-official data. See [Sharing what you make](#303-sharing-what-you-make).
+official data. See [Sharing what you make](#313-sharing-what-you-make).
 
 ---
 
@@ -406,7 +413,7 @@ your devices from those.
 
 A game that sends no outputs gives no recoil, and its lights can't react to what happens in it. The
 exceptions are some lightgun games that [MESH reads from
-memory](#203-games-mesh-reads-from-memory). If your frontend names the game, MESH
+memory](#213-games-mesh-reads-from-memory). If your frontend names the game, MESH
 can still light its Game Colours and play the animations for a game's launch and exit. [What MESH
 needs from a game](#3-what-mesh-needs-from-a-game) says how to check a game.
 
@@ -439,7 +446,7 @@ INI files for you.
 1. You fire. Inside MAME, the MSOP Plugin sees your ammo change, or MAME gives an output of its own.
 2. The output reaches MESH as a line of text, such as `MSOP_P1_Recoil = 1`.
 3. MESH turns it into a shared event, `P1_Recoil`, through the game's profile ([How everything maps,
-   end to end](#26-how-everything-maps-end-to-end)).
+   end to end](#27-how-everything-maps-end-to-end)).
 4. Native Peripheral Control sends your gun its command for a recoil. Native LED Control changes any
    light the event changes.
 5. Diagnostics > Device Monitor shows each command MESH sent, with how long it took.
@@ -491,9 +498,9 @@ MESH hears of a game in one of these ways.
 | Who tells MESH | How | What MESH can do |
 |---|---|---|
 | The game, or its emulator | It sends outputs, which name the game as it starts and say when it ends. MAME does this, and so do TeknoParrot and the [other output programs](#teknoparrot-and-the-other-output-programs) | Everything |
-| Your [frontend](#frontends) | Once it is set up in MESH, it names each game you launch and quit ([Setting up your frontend](#284-setting-up-your-frontend)) | Light the game's colours, play the Game Launch Animation and load the output profile, even for a game with no outputs |
-| DOF, the DirectOutput Framework | Its log names a pinball table as it starts | The same, and work your lights and peripherals from the table once you name DOF's outputs ([DOF Outputs](#226-dof-outputs)) |
-| MESH itself | It reads some lightgun games from the memory of PCSX2, Dolphin or Flycast ([Games MESH reads from memory](#203-games-mesh-reads-from-memory)) | What it does for a game your frontend names, with recoil, and in most games ammo. Some have life and damage too |
+| Your [frontend](#frontends) | Once it is set up in MESH, it names each game you launch and quit ([Setting up your frontend](#294-setting-up-your-frontend)) | Light the game's colours, play the Game Launch Animation and load the output profile, even for a game with no outputs |
+| DOF, the DirectOutput Framework | Its log names a pinball table as it starts | The same, and work your lights and peripherals from the table once you name DOF's outputs ([DOF Outputs](#236-dof-outputs)) |
+| MESH itself | It reads some lightgun games from the memory of PCSX2, Dolphin or Flycast ([Games MESH reads from memory](#213-games-mesh-reads-from-memory)) | What it does for a game your frontend names, with recoil, and in most games ammo. Some have life and damage too |
 
 If a game your frontend named then sends outputs, MESH follows the game from there on.
 
@@ -531,7 +538,7 @@ seen](#games-mesh-has-seen)).
 ## 3.3 Checking whether a game sends outputs
 
 Start MESH, then the game, and open Diagnostics > [Output
-Monitor](#232-output-monitor). Its log fills with lines such as `MSOP_P1_Ammo = 5`
+Monitor](#242-output-monitor). Its log fills with lines such as `MSOP_P1_Ammo = 5`
 as you play. The boxes above it name the game and its output profile, as Home's **Source** and
 **Profile** rows do.
 
@@ -562,7 +569,7 @@ it and the tools that give them.
 
 ### By platform
 
-Each emulator with a link has a page of its own on the [Emulators tab](#20-the-emulators-tab). On
+Each emulator with a link has a page of its own on the [Emulators tab](#21-the-emulators-tab). On
 every page but MAME's, please turn on the switch at the top first, such as **Flycast Integration**,
 as each is off by default. Where a page has **Set Up**, it then turns on the emulator's own setting
 for you.
@@ -570,22 +577,22 @@ for you.
 | Platform | What to use | What to turn on |
 |---|---|---|
 | Arcade games MAME runs | Standalone MAME with the MSOP Plugin | Enable MSOP Plugin, and Network as the output mode, on [Emulators > MAME](#each-mames-settings) |
-| Sega Model 1 and 2 | Keisho. Supermodel gives the lamps alone | [Keisho](#209-keisho)'s outputs, with Set Up |
-| Sega Model 3 | Keisho or Supermodel | [Keisho](#209-keisho)'s or [Supermodel](#2012-supermodel)'s outputs, with Set Up |
-| Namco System 21, 22 and 23 | The [Namco 2x Systems](#2010-namco-2x-systems) programs | Nothing in the program |
-| Sega Naomi, Naomi 2 and Atomiswave | [Flycast](#208-flycast), or its core in RetroArch | Broadcast Digital Outputs, with Set Up, for the start lamps and Ninja Assault's recoil |
+| Sega Model 1 and 2 | Keisho. Supermodel gives the lamps alone | [Keisho](#219-keisho)'s outputs, with Set Up |
+| Sega Model 3 | Keisho or Supermodel | [Keisho](#219-keisho)'s or [Supermodel](#2112-supermodel)'s outputs, with Set Up |
+| Namco System 21, 22 and 23 | The [Namco 2x Systems](#2110-namco-2x-systems) programs | Nothing in the program |
+| Sega Naomi, Naomi 2 and Atomiswave | [Flycast](#218-flycast), or its core in RetroArch | Broadcast Digital Outputs, with Set Up, for the start lamps and Ninja Assault's recoil |
 | Naomi lightgun games [MESH reads](#lightgun-outputs-on-flycast) | Flycast, or its core in RetroArch, on Windows or Linux | Nothing in Flycast. MESH reads the shots, ammo, life and damage |
 | Naomi lightgun games in Demul | DemulShooter. It gives recoil in the same six games, and rumble in Brave Firefighters | Its outputs |
-| PC-based arcade games | [TeknoParrot](#2013-teknoparrot), with OutputBlaster, its output plugin | Enable Outputs in each game, with Set Up |
+| PC-based arcade games | [TeknoParrot](#2113-teknoparrot), with OutputBlaster, its output plugin | Enable Outputs in each game, with Set Up |
 | PC-based arcade lightgun games | U-Shoot, or DemulShooter for a game U-Shoot doesn't support | The outputs in that program |
 | Sega Model 2 lightgun games in the Model 2 Emulator | DemulShooter | Its outputs |
-| PlayStation lightgun games | [DuckStation (Nixxou)](#207-duckstation), on Windows | Its recoil option for MAMEhooker, with Set Up |
+| PlayStation lightgun games | [DuckStation (Nixxou)](#217-duckstation), on Windows | Its recoil option for MAMEhooker, with Set Up |
 | PlayStation 2 lightgun games [MESH reads](#lightgun-outputs-on-pcsx2) | Mainline PCSX2 | PINE, with Set Up |
 | Other PlayStation 2 lightgun games | PCSX2 (Nixxou), on Windows. The gun kicks on each trigger pull, even with no ammo left | Its recoil option for MAMEhooker |
-| Wii lightgun games | [Dolphin (Nixxou)](#206-dolphin) on Windows, or mainline Dolphin on Windows and Linux for the games [MESH reads](#lightgun-outputs-on-dolphin) | In Nixxou's build, its recoil option for MAMEhooker, with Set Up. It gives the recoil and rumble, and MESH adds the ammo in the games it reads. In mainline, nothing |
-| Namco System 246 and 256 lightgun games, which are Cobra The Arcade, Time Crisis 3, Time Crisis 4 and Vampire Night | [PCSX2x6](#2011-pcsx2), or U-Shoot, which starts PCSX2x6 for them | PINE in PCSX2x6, with Set Up, or the outputs in U-Shoot |
+| Wii lightgun games | [Dolphin (Nixxou)](#216-dolphin) on Windows, or mainline Dolphin on Windows and Linux for the games [MESH reads](#lightgun-outputs-on-dolphin) | In Nixxou's build, its recoil option for MAMEhooker, with Set Up. It gives the recoil and rumble, and MESH adds the ammo in the games it reads. In mainline, nothing |
+| Namco System 246 and 256 lightgun games, which are Cobra The Arcade, Time Crisis 3, Time Crisis 4 and Vampire Night | [PCSX2x6](#2111-pcsx2), or U-Shoot, which starts PCSX2x6 for them | PINE in PCSX2x6, with Set Up, or the outputs in U-Shoot |
 | Namco System 357 lightgun games in RPCS3 | U-Shoot, or DemulShooter for Razing Storm | The outputs in that program |
-| Any other platform in RetroArch | [RetroArch](#205-retroarch), for game colours and pause alone | Network Commands, with Set Up |
+| Any other platform in RetroArch | [RetroArch](#215-retroarch), for game colours and pause alone | Network Commands, with Set Up |
 
 **U-Shoot and DemulShooter.** U-Shoot is DemulShooter's successor, so please use it wherever it
 supports your game. It starts the game itself. DemulShooter still works, and runs beside the game.
@@ -642,7 +649,7 @@ you play.
 
 Look at the Output Monitor with a game running, as above. If lines appear as you play, the emulator
 sends outputs, and you can set each one to its game event on Games > Output Profiles. If none
-appear, MESH can light only the game's colours. The [FAQ](#31-frequently-asked-questions) has more on
+appear, MESH can light only the game's colours. The [FAQ](#32-frequently-asked-questions) has more on
 this.
 
 ## 3.5 When MESH does nothing in a game
@@ -654,28 +661,28 @@ Work down this list. Each step names the page that puts it right.
    MESH](#if-mame-starts-before-mesh)).
 2. **Does MESH know the game?** Home's Game Monitor names it. If it doesn't, set up your frontend on
    Settings > MESH > Frontend ([Setting up your
-   frontend](#284-setting-up-your-frontend)), or turn on the emulator's outputs.
+   frontend](#294-setting-up-your-frontend)), or turn on the emulator's outputs.
 3. **Does the game send outputs?** Recoil and reactive lights need them ([Checking whether a game
    sends outputs](#33-checking-whether-a-game-sends-outputs)).
 4. **Does MESH drive your devices?** You choose that on Settings > Hardware Control. MESH drives
    them by default. If it says **Nothing**, MESH drives nothing. The Setup Wizard leaves it there if
    you ticked neither peripherals nor lighting. If you chose an external program, that program
-   drives your peripherals ([Hardware Control](#221-hardware-controller)).
+   drives your peripherals ([Hardware Control](#231-hardware-controller)).
 5. **Are your peripherals set up?** On Peripherals > Devices, set Players with devices to how many
    players have one, then tick and set up each player's device ([Players and their
    devices](#players-and-their-devices)). Diagnostics > Device Monitor shows
    each command MESH sends them.
 6. **Are your lights set up?** Add each [LED controller](#led-controller) on
    Lighting > LED Controllers, and tie its lights to your controls ([Add and Map LED
-   Controllers](#162-add-and-map-led-controllers)). [Set Up Panel](#10-set-up-panel)
+   Controllers](#172-add-and-map-led-controllers)). [Set Up Panel](#10-set-up-panel)
    takes you through your game controls.
 7. **What does Health Checks say?** Diagnostics > Health Checks looks over your whole setup, with a
    button to the page that fixes each thing MESH can put right ([Health
-   Checks](#231-health-checks)). If the MSOP Plugin sent nothing for the last MAME
+   Checks](#241-health-checks)). If the MSOP Plugin sent nothing for the last MAME
    game you played, it says why.
 
 **To test a device with no game running,** use Diagnostics > [Live
-Tests](#237-live-tests). If it reacts there and not in a game, the device is fine
+Tests](#247-live-tests). If it reacts there and not in a game, the device is fine
 and the game is the one to check.
 
 ---
@@ -690,7 +697,7 @@ If you only want to know what to use for each platform, see [Which emulator to
 use](#34-which-emulator-to-use).
 
 Many emulators need their outputs turned on first. **Set Up**, on the emulator's page of the
-[Emulators tab](#202-set-up-and-remove), does that for you on Dolphin, DuckStation,
+[Emulators tab](#212-set-up-and-remove), does that for you on Dolphin, DuckStation,
 Flycast, Keisho, PCSX2, Supermodel and TeknoParrot. MAME has its own switches on its page. In
 U-Shoot, DemulShooter and PCSX2 (Nixxou), you turn the outputs on in that program.
 
@@ -721,7 +728,7 @@ ticks.
 **More detail**
 
 - Not every version of a game sends every output in its row. If nothing reacts in yours, check with
-  Diagnostics > [Output Monitor](#232-output-monitor).
+  Diagnostics > [Output Monitor](#242-output-monitor).
 - OutputBlaster has recoil for The House of the Dead 4, but it sent none when version C of the game was
   tested on TeknoParrot 1.0.0.2388. If your guns don't recoil, please use U-Shoot or DemulShooter.
 - A game with no row has none of these outputs in MESH's profiles. It can still react through the
@@ -1471,7 +1478,7 @@ started, after the wizard if that opens. If it can't delete the folder, it tries
 starts. On Windows, it also deletes the Configurator itself from MESH's own folder.
 
 On Windows, if you put MESH in the Configurator's folder and `MSOPsettings` is there too, MESH
-starts in [Portable storage](#304-storage-modes), unless you have set
+starts in [Portable storage](#314-storage-modes), unless you have set
 MESH up as Standard on this PC or it can't write to the Configurator's folder.
 
 ## 5.2 The wizard, step by step
@@ -1507,7 +1514,7 @@ If you are new to MESH, press **Next**.
   so open it again. These are the same imports as in [Backup &
   Restore](#backup--restore).
 - **If you support MESH,** add the key from your email with **Paste Supporter Key** or **Open Key
-  File** ([The Supporter Edition](#25-the-supporter-edition)). With a key added, you have **Change
+  File** ([The Supporter Edition](#26-the-supporter-edition)). With a key added, you have **Change
   Supporter Key** and a red bin that removes it, after asking.
 
 ![The Setup Wizard's Welcome to MESH step.](manual/images/wizard-welcome.png)
@@ -1541,12 +1548,12 @@ in Basic too, with some under **Show advanced options**.
 ### Games
 
 Turn on each emulator you use. All are off on a new install, and you can set any of them up later on
-the [Emulators tab](#20-the-emulators-tab).
+the [Emulators tab](#21-the-emulators-tab).
 
 | Switch | What it asks for | What it is for |
 |---|---|---|
 | **I use MAME** | The folder of each MAME | MESH reads its games' outputs. **Install the MAME State Output Project (MSOP)**, on by default, adds outputs to more of them |
-| **I use RetroArch** | The folder with `retroarch.cfg` | RetroArch's colours ([RetroArch](#205-retroarch)) |
+| **I use RetroArch** | The folder with `retroarch.cfg` | RetroArch's colours ([RetroArch](#215-retroarch)) |
 | **I use Dolphin**, **DuckStation**, **Flycast**, **Keisho** or **Supermodel** | The emulator's folder | MESH can say whether it sends its outputs |
 | **I use Namco 2x Systems** | The emulator's folder | MESH says which of its games are there. They send their outputs with nothing to turn on |
 | **I use PCSX2** | PCSX2's folder | MESH can tell when a PlayStation 2 game pauses, and reads recoil and ammo in some lightgun games. With none given, it looks in PCSX2's usual data folder |
@@ -1567,7 +1574,7 @@ takes a row out of this setup, and asks first if it has a folder. The first row 
   v0.200 or higher. A folder that isn't RetroArch's holds Next too. If RetroArch hasn't made its
   `retroarch.cfg` yet, you can still go on. The other emulators' folders are optional and never do.
 - **Each folder's name** is the folder's own until you type another ([Adding your
-  emulators](#201-adding-your-emulators)).
+  emulators](#211-adding-your-emulators)).
 - **A MAME's row** also has its folder layout, which MESH works out. You can set it to Standard,
   RetroBat or Custom.
 - **A new MAME** starts with its output mode on Network.
@@ -1597,7 +1604,7 @@ These are under **Show advanced options** in Basic.
 
 | Setting | What it does | Default |
 |---|---|---|
-| **Who controls your peripherals?** | MESH runs them, or an external program runs your Hooker INI files. That one needs the program's folder before you can go on ([Hardware Control](#22-hardware-control)) | MESH |
+| **Who controls your peripherals?** | MESH runs them, or an external program runs your Hooker INI files. That one needs the program's folder before you can go on ([Hardware Control](#23-hardware-control)) | MESH |
 | **Confirm Connection at Game Start and End** | Each gun the game uses rumbles, then recoils, so you can feel that MESH has it. [Device Behaviour](#device-behaviour) has this and the rest in full | On |
 | **Aspect Ratio After a Lightgun Game** | What each gun is set to afterwards, so it aims true on your menu | 16:9 |
 | **Lightgun Rapid-Fire Recoil Reduction** | Skips some recoils in a game that fires faster than a gun can | On |
@@ -1638,7 +1645,7 @@ Selected**. The list is a window named Discovered LED Controllers. Finish adds t
 | **Lighting Travel Direction** | Which way effects cross your panel | Right |
 | **Idle**, **MESH Startup**, **MESH Shutdown**, **Game Launch** and **Game Exit Animation** | Play an animation at each of those times. Under **Show advanced options** in Basic | On |
 
-[Lighting Settings](#18-lighting-settings) explains these, and has the rest. LEDBlinky, Pixelcade and
+[Lighting Settings](#19-lighting-settings) explains these, and has the rest. LEDBlinky, Pixelcade and
 DOFLinx are below them on the step. They show once **I have LED controllers or cabinet lighting, or
 plan to** is on, even if a Pixelcade marquee is all you have.
 
@@ -1666,7 +1673,7 @@ LED controllers in **Lights the LED Controllers**.
 | **LEDBlinky during play, MESH between games** | They take turns the other way round |
 | **LEDBlinky** | LEDBlinky, the whole time |
 
-Only MESH's lights react to what happens in each game. [LEDBlinky](#224-ledblinky) on
+Only MESH's lights react to what happens in each game. [LEDBlinky](#234-ledblinky) on
 Hardware Control has the same choices.
 
 You can bring your LEDBlinky files across too. The step says how many games MESH already has colours
@@ -1702,7 +1709,7 @@ Turn on **I have a Pixelcade marquee or a Pulse strip to add**.
    **Search**. Leave the address blank for this computer.
 2. Press **Test** to see what pixelweb has.
 3. In **Shows the Marquee**, pick MESH, Your Frontend, LEDBlinky or DOFLinx
-   ([Pixelcade](#227-pixelcade)).
+   ([Pixelcade](#237-pixelcade)).
 4. If you have a Pulse strip, press **Add Pulse Strip**. It adds the strip as an LED controller,
    with a light for each zone you turned on in Pixelcade's Companion.
 
@@ -1722,7 +1729,7 @@ Linux and macOS, the settings below are greyed with the reason.
 | **Games Without a DOFLinx File** | MESH Lights Them, or DOFLinx Lights Them | MESH Lights Them |
 
 These are greyed while LEDBlinky lights any of your LED controllers, and the last two need the first
-one on. [DOFLinx](#225-doflinx) on Hardware Control has these too, with LED
+one on. [DOFLinx](#235-doflinx) on Hardware Control has these too, with LED
 Controllers Kept From DOF.
 
 ### Voice Speech
@@ -1757,7 +1764,7 @@ in the list.
 
 Each one you turn on shows the steps that point it at MESH, and when MESH last heard from it. Some
 have a **Set Up** or **Install** button that does it for you, at once. Most have a button that
-copies what to set. [Setting up your frontend](#284-setting-up-your-frontend) covers
+copies what to set. [Setting up your frontend](#294-setting-up-your-frontend) covers
 each one.
 
 | Setting | What it does | Default |
@@ -1802,7 +1809,7 @@ Services](#background-services) tells you how to close it there.
 ![The Setup Wizard's Final Settings step.](manual/images/wizard-final-settings.png)
 
 **Automatically Install and Update the MSOP Plugin** is on by default. Finish puts the plugin and
-its game database on your MAMEs, and turns [Automatic Updates](#204-mame) on. With
+its game database on your MAMEs, and turns [Automatic Updates](#214-mame) on. With
 it off, Automatic Updates stays as it was. It shows if you use MAME and the plugin, and Finish sets
 up a MAME or one has the plugin already.
 
@@ -1817,8 +1824,8 @@ of each file first.
 | **A frontend** | The same as its Set Up or Install on the Frontend step |
 | **RetroArch** | Turn On RetroArch's Network Commands, in your first RetroArch folder |
 | **PCSX2** | Turn On PCSX2's PINE |
-| **Dolphin, DuckStation, Flycast, Keisho, Supermodel and TeknoParrot** | The same as Set Up on [the emulator's page](#20-the-emulators-tab) |
-| **The Sinden software** | Apply Recommended Sinden Settings ([Sinden Software](#228-sinden-software)). It needs the folder set on the Peripherals step |
+| **Dolphin, DuckStation, Flycast, Keisho, Supermodel and TeknoParrot** | The same as Set Up on [the emulator's page](#21-the-emulators-tab) |
+| **The Sinden software** | Apply Recommended Sinden Settings ([Sinden Software](#238-sinden-software)). It needs the folder set on the Peripherals step |
 
 **Navigation** has Show Back Button and Mouse Back and Forward Buttons, both on by default, and Back
 Key, which starts at (none). You can change all three later on Settings > MESH > Application
@@ -1996,7 +2003,7 @@ Each of these is a change of mode away.
 | **MAME's output mode** | Emulators > MAME. Basic says which one is in use |
 | **The MSOP Plugin's technical manuals** | Help > MSOP Guides |
 
-[Appendix A](#33-appendix-a-basic-and-advanced-quick-reference) lists every page and control, and
+[Appendix A](#34-appendix-a-basic-and-advanced-quick-reference) lists every page and control, and
 what each one is for.
 
 ## 6.3 What Basic adds
@@ -2035,7 +2042,7 @@ Click the MESH mark at the top to swap it for the MESH banner, and click the ban
 
 ## 7.1 Getting started
 
-This list runs the same checks as [Health Checks](#231-health-checks). Each row
+This list runs the same checks as [Health Checks](#241-health-checks). Each row
 says what is wrong and what it means when you play, and its button takes you to where you put it
 right. If nothing is wrong and no step is left, the list is one line, "All N health checks pass".
 Anything that is only for your information is then in Full Report alone.
@@ -2199,7 +2206,7 @@ newest one, how many of those MAMEs use it, and their output mode.
 Its button changes with what is needed. **Install**, **Update**, **Reinstall** or **Downgrade**
 downloads the plugin and its game database for your release channel. It puts them on each MAME that
 is turned on with Enable MSOP Plugin on, and takes the plugin off any other MAME that still has it.
-[MAME](#204-mame) has the same button, with the release channel, Uninstall and
+[MAME](#214-mame) has the same button, with the release channel, Uninstall and
 Automatic Updates.
 
 **More detail**
@@ -2248,7 +2255,7 @@ With no game running, Status says one of these, and the other rows but Frontend 
 ### LED Controllers and Peripherals
 
 Each starts with a **MESH** row. It shows whether MESH is lighting your LED controllers, or driving
-your peripherals, as you chose on [Hardware Control](#221-hardware-controller). If it
+your peripherals, as you chose on [Hardware Control](#231-hardware-controller). If it
 isn't, it gives the reason. During a [pause](#engine-control) it shows Paused.
 
 - **LED Controllers** then shows how many you have, how many have lights mapped, and whether each
@@ -2303,9 +2310,9 @@ or up the page.
 
 | Part | What it is for |
 |---|---|
-| The version and edition | Standard Edition, or Supporter Edition in shimmering gold with a [supporter key](#25-the-supporter-edition). A commercial key makes it the Commercial Edition |
+| The version and edition | Standard Edition, or Supporter Edition in shimmering gold with a [supporter key](#26-the-supporter-edition). A commercial key makes it the Commercial Edition |
 | Two lights | What MESH hears |
-| **Fetch Updates** | Looks for updates ([Updates, storage and platforms](#30-updates-storage-and-platforms)) |
+| **Fetch Updates** | Looks for updates ([Updates, storage and platforms](#31-updates-storage-and-platforms)) |
 | The window icon | Puts the window back to its default size |
 | The Discord icon | Opens MESH's Discord server, for questions |
 | **Basic Mode** | Opens Settings > MESH, where you change to Advanced. It shows in Basic |
@@ -2321,7 +2328,7 @@ or up the page.
 | Green | The MSOP Plugin is connected and running a MAME game. When the game ends, the light goes back to blue or grey |
 
 **The frontend light** reads Waiting for Frontend once you have set one up ([Setting up your
-frontend](#284-setting-up-your-frontend)). It turns green once MESH hears from it,
+frontend](#294-setting-up-your-frontend)). It turns green once MESH hears from it,
 and names it if MESH can tell, such as Connected to LaunchBox. It is hidden until then if you have
 no frontend set up.
 
@@ -2405,7 +2412,7 @@ also offer it to MSOP for everyone.
 then installs it into every MAME with the MSOP Plugin on.
 
 Whether a saved game installs by itself depends on Automatic Updates, on Emulators >
-[MAME](#204-mame).
+[MAME](#214-mame).
 
 | Automatic Updates | What a save does |
 |---|---|
@@ -2500,7 +2507,7 @@ window, so that you can keep it beside another tab.
 - MESH keeps your events and changes apart from the ones it ships, so an update still arrives with
   yours on top.
 - If you delete an event, any lighting effects and device profiles that use its commands keep them,
-  but nothing sets them off. [Health Checks](#231-health-checks) names the
+  but nothing sets them off. [Health Checks](#241-health-checks) names the
   lighting effects, and any device profile of your own. The delete is saved at once if nothing else
   is unsaved, and otherwise with your other changes.
 - If you save an event with a name you already have, MESH asks whether to replace its commands.
@@ -2690,7 +2697,7 @@ Always set an output to the event of the game's own player, and let Player Seats
 
 **Gauge Max** has a box each for Ammo, Clip, Life, Gauge and Gauge Lamp. Type the value that gauge
 is full at in this game. Leave it blank for the gauge to learn that as you play
-([Gauges](#178-gauges)).
+([Gauges](#188-gauges)).
 
 **More detail**
 
@@ -2701,7 +2708,7 @@ is full at in this game. Leave it blank for the gauge to learn that as you play
 - An output set to another player's event works too, but the profile then no longer reads as the
   game numbers its players.
 - Gauge Max is used wherever a gauge event's Max Value is Auto, unless you have pinned that gauge on
-  Diagnostics > [Gauge Scales](#233-gauge-scales). For Ammo, Clip and Life, it is
+  Diagnostics > [Gauge Scales](#243-gauge-scales). For Ammo, Clip and Life, it is
   the least that gauge is full at. A player who starts with more, such as in a game set to 5 lives,
   is full at that. A pickup past it raises that player's top until they next refill from empty.
 
@@ -2964,7 +2971,7 @@ the Admin Controls. It lists the changes and asks first.
 ### Input Mode
 
 This tells MESH how to read your MAME bindings, so that game colours follow a game you have remapped
-in MAME ([Control remaps](#264-control-remaps)). It is used while
+in MAME ([Control remaps](#274-control-remaps)). It is used while
 [Follow MAME's Control Remaps](#control-remap-following) is on, as it is by
 default. Auto suits most panels.
 
@@ -2984,7 +2991,7 @@ default. Auto suits most panels.
   2. The player's board, if it is a Brook x RPEG, I-PAC Ultimate I/O, I-PAC 2, I-PAC 4, Mini-PAC or
      J-PAC. A Brook x RPEG counts once Query Device has read it. A second board of the same model,
      such as a Mini-PAC #2, doesn't count, as MESH can't tell which players are wired to it.
-  3. MAME's own settings. Each MAME's box on [Emulators](#204-mame) says what those
+  3. MAME's own settings. Each MAME's box on [Emulators](#214-mame) says what those
      read.
 - **Auto (not detected)** means that MAME's own settings decide, which is normal. They decide on
   **Auto (boards disagree)** too. If colours then land on the wrong buttons, pick the mode yourself.
@@ -3062,7 +3069,7 @@ The line below says which module is in use and why, and its name is under the pl
   again as the next game starts or when you press Check Now.
 - **From a script,** `MESH.exe -profile p1 module Spinner` picks a module, and `-profile p1 module
   automatic` goes back to Automatic. A frontend's script can send the same command itself ([The
-  control port](#29-the-control-port)).
+  control port](#30-the-control-port)).
 - **Lights.** Each module keeps the lights you tied while it was in use. If a board that lights only
   a module not in use isn't plugged in, its box on LED Controllers is grey and says With its module.
   While MESH lights your LED controllers, Health Checks and Home still list it, and say which module
@@ -3231,7 +3238,7 @@ Does](#what-each-control-group-does).
 - **On a Brook x RPEG,** Player Assignment under Auto-Configure Panel & Lights sets which player
   each port reacts to. Extra 1, Extra 2 and Extra 3 (Guide) start on Any Player.
 - **In a one-player game,** every player's lights can play player 1's effects. That needs Light
-  Every Player's Controls in One-Player Games on ([During Play](#184-during-play)).
+  Every Player's Controls in One-Player Games on ([During Play](#194-during-play)).
 
 ## 9.9 Panel Picture
 
@@ -3278,7 +3285,7 @@ one could, it asks which.
   the buttons, it stays, faded.
 - **The rings.** Each is the colour the light rests at, and a light that rests dark has none. With
   Live Panel Pictures on, each follows what its light is doing now ([Game
-  Colours](#185-game-colours)).
+  Colours](#195-game-colours)).
 - **An information icon** beside a player's name says that a board or a layout places their
   controls. It is orange if the board places only some of the buttons.
 - **A Leverless + WASD panel** has two Up buttons, one for the thumb and one above Down. A game sees
@@ -4050,7 +4057,7 @@ stop when you leave the page or a game starts.
 | [Game colours beside lighting effects](#118-game-colours-beside-lighting-effects) | Whether a flash shows over a game's colour, and what Black does |
 
 The lights that react as you play, such as to recoil or damage, are set on [Effect
-Stacks](#17-effect-stacks).
+Stacks](#18-effect-stacks).
 
 **How MESH knows which colours to use.** In MAME, the MSOP Plugin names the game. A
 [frontend](#frontends) names the game and its emulator. A console game needs a
@@ -4059,7 +4066,7 @@ list, its [output profiles](#output-profile) and its colours. A Windows game tha
 MESH knows uses the Windows colours, with or without a frontend.
 
 If no game lights in its colours, check that **Enable Game Colours** is on in [Lighting >
-Settings](#185-game-colours).
+Settings](#195-game-colours).
 
 ## 11.1 Painting a game
 
@@ -4438,7 +4445,7 @@ again to get them all.
 
 ## 11.8 Game colours beside lighting effects
 
-Two settings in Game Colours on [Lighting > Settings](#185-game-colours) say how a
+Two settings in Game Colours on [Lighting > Settings](#195-game-colours) say how a
 game's colours and your effects share a light.
 
 **Game Colour Position**
@@ -4522,7 +4529,7 @@ Each combo is listed with its author, and as one of these.
 Controls ▸** opens the window that puts it right.
 
 **If the whole page is greyed,** Enable Combos is off on [Lighting >
-Settings](#18-lighting-settings). **Combos Settings ▸** takes you to it, and each greyed button says
+Settings](#19-lighting-settings). **Combos Settings ▸** takes you to it, and each greyed button says
 why. Your combos and records are kept.
 
 **If only the Timeline is greyed,** the line at the top of the page says why, such as a game running
@@ -4662,7 +4669,7 @@ These are on [Lighting > Settings](#combos), under During Play.
   LEDBlinky lights the game. While DOFLinx lights a game, combos play only on the lights DOFLinx
   doesn't have.
 - MESH watches up to 64 combos in a game.
-- [Input Monitor](#235-input-monitor)'s Press Reactions lines say how many combos
+- [Input Monitor](#245-input-monitor)'s Press Reactions lines say how many combos
   a game has and for which players. They also name each combo performed, and the first five that
   broke.
 
@@ -4761,7 +4768,7 @@ off, Record and Test are greyed and the bulb plays on the picture alone. You can
 | **Delete Combo** | Deletes a combo of your own, after asking |
 | **Cancel** | Closes the editor. If you have unsaved changes, it asks first, with **Save Changes**, **Discard Changes** and **Cancel**. So does the window's close button |
 | **Export Combo** | Saves the combo's file, as you last saved it, to share |
-| **Submit for Inclusion** | Saves the same file and opens the form in your browser that offers it for MESH's official data ([Sharing what you make](#303-sharing-what-you-make)). The line beside it opens the MESH Contributor and Data Terms, which you offer it under |
+| **Submit for Inclusion** | Saves the same file and opens the form in your browser that offers it for MESH's official data ([Sharing what you make](#313-sharing-what-you-make)). The line beside it opens the MESH Contributor and Data Terms, which you offer it under |
 
 **More detail**
 
@@ -4805,7 +4812,7 @@ same line says why.
 
 An encoder is the part of a board that turns button presses into keyboard or gamepad input. Control
 Panel > Encoders shows how each of your encoder boards is set, read from the board itself. A board's
-lights are set up on [LED Controllers](#16-led-controllers).
+lights are set up on [LED Controllers](#17-led-controllers).
 
 | Board | What you can change here, in Advanced |
 |---|---|
@@ -5300,10 +5307,10 @@ recoil, a force feedback wheel or a gamepad that rumbles.
 
 **To set up a new device:**
 
-1. On Settings > [Hardware Control](#22-hardware-control), choose MESH to drive your peripherals.
+1. On Settings > [Hardware Control](#23-hardware-control), choose MESH to drive your peripherals.
 2. Plug the device in, and press **Scan Peripherals** on Peripherals > Devices.
 3. Press **Identify** to see which one moves, pick its player and press **Add**.
-4. Try it on [Diagnostics > Live Tests](#237-live-tests).
+4. Try it on [Diagnostics > Live Tests](#247-live-tests).
 
 An I-PAC, GP2040-CE or Brook x RPEG is part of your control panel. It is set up on Control Panel >
 [Encoders](#13-encoders), and its lights on Lighting > LED Controllers.
@@ -5448,7 +5455,7 @@ Click a device's heading to open its box. Closed, it still shows the model and t
 | **Network IP : Port** and **Transport** | Where the software of a gun such as a Sinden is |
 | [**Recoil Rate Limit**](#recoil-rate-limit) | The shortest time between two recoils |
 | **Recoil Intensity** and **Recoil Strength** | How hard a Sinden recoils |
-| **Sinden Software** | Applies the settings MESH recommends to the Sinden software ([Sinden Software](#228-sinden-software)) |
+| **Sinden Software** | Applies the settings MESH recommends to the Sinden software ([Sinden Software](#238-sinden-software)) |
 | [**Trigger**](#trigger) | The gun's trigger, for some Dolphin games |
 | [**Gun Lighting**](#gun-lighting) | Whether MESH lights the gun's own LEDs |
 | **Routing Mode** | One Light, for most guns. Several Lights, for one with more, such as a muzzle light and an ammo light |
@@ -5469,7 +5476,7 @@ Click a device's heading to open its box. Closed, it still shows the model and t
   Models](#143-peripheral-models). Between games it is used at once. In a game it waits for the end,
   unless [Apply Peripheral Changes During a Game](#device-behaviour) is on. The command `-profile`
   picks one too ([Live control
-  commands](#281-live-control-commands-run-while-mesh-is-open)).
+  commands](#291-live-control-commands-run-while-mesh-is-open)).
 - **The Baud Rate** is the one in the gun's profile, or 115200 if that has none. One you pick on the
   box stays until you pick another or change Model. Pick the profile's own rate to have the gun
   follow its profile again. If you change the rate in [Peripheral Models](#143-peripheral-models), MESH
@@ -5487,7 +5494,7 @@ Click a device's heading to open its box. Closed, it still shows the model and t
   back at the end. The Loud profile has 80, Quiet 40 and Silent 0. At 0 the gun doesn't recoil. The
   Silent profile never does, whatever you set.
 - **Which command wins the light.** If a game has more than one for it, **Edit Light Priority** and
-  **Edit Display Priority** put them in order ([Effect Stacks](#17-effect-stacks)). With Several
+  **Edit Display Priority** put them in order ([Effect Stacks](#18-effect-stacks)). With Several
   Lights, each light and display has a button of its own.
 
 #### Recoil Rate Limit
@@ -5562,7 +5569,7 @@ on which gun. **Clear** forgets it.
   own lighting until you plug it in again.
 - A game's [output profile](#output-profile) can say when to hand the lights to
   the gun, but not if you have it off here ([The five
-  layers](#262-the-five-layers)).
+  layers](#272-the-five-layers)).
 - LED commands in your own Hooker INI files still run. Health Checks tells you if they might clash.
 
 #### FFB Device
@@ -5636,7 +5643,7 @@ after your last one, or when the game ends.
 | **Linked · no reply** | The gun's software didn't answer |
 
 If a serial gun or any force feedback device is missing between games, you get a notification.
-[Health Checks](#231-health-checks) says more.
+[Health Checks](#241-health-checks) says more.
 
 ## 14.2 Settings
 
@@ -5731,7 +5738,7 @@ games and each game's own settings stay.
   you pause before it comes, with Turn Peripherals Off While a Game Is Paused on, it is left out.
 - **Which start setting wins.** Your own for the game does, then the game's output profile, then the
   platform's ([The sequence of
-  mappings](#261-the-sequence-of-mappings)).
+  mappings](#271-the-sequence-of-mappings)).
 - **If a gun has no command for the mode you picked for afterwards,** MESH doesn't change its mode
   for a game either, as it couldn't put it back.
 
@@ -5777,7 +5784,7 @@ games and each game's own settings stay.
   manufacturer.
 - **Red when empty.** In a game that reports ammo, a gun with a colour LED, such as GUN4IR,
   OpenFIRE, Fusion or Blamcon, stays red from the last shot until you reload. It is the Empty event,
-  which you can change on [Effect Stacks](#17-effect-stacks).
+  which you can change on [Effect Stacks](#18-effect-stacks).
 
 ## 14.3 Peripheral Models
 
@@ -5922,7 +5929,7 @@ Put `.hex` after a value's name to write it as two hex digits, from 0 to 255, as
 - If an output's name has a space, write an underscore, as in `%Speaker_2%`. If both names exist,
   the exact one wins.
 - The text of a `udp` command is sent as you write it. To have MAMEhooker's rule for underscores,
-  turn on Underscores as Spaces in UDP Text on [Settings > Hardware Control](#22-hardware-control).
+  turn on Underscores as Spaces in UDP Text on [Settings > Hardware Control](#23-hardware-control).
 - If you turn a value into hex twice, MESH tells you where.
 
 ---
@@ -5934,10 +5941,10 @@ lights, what each light does in a game, the animations they play and how the lig
 
 | Page | What it is for | Mode |
 |---|---|---|
-| [LED Controllers](#16-led-controllers) | Finding your LED controllers and tying each light to its place on your panel | Basic and Advanced |
-| [Effect Stacks](#17-effect-stacks) | What each light does while a game runs | Basic and Advanced |
+| [LED Controllers](#17-led-controllers) | Finding your LED controllers and tying each light to its place on your panel | Basic and Advanced |
+| [Effect Stacks](#18-effect-stacks) | What each light does while a game runs | Basic and Advanced |
 | [Animations](#153-animations) | Making and changing the animations your lights play | Basic and Advanced |
-| [Settings](#18-lighting-settings) | How the lighting behaves between games and in them | Basic and Advanced |
+| [Settings](#19-lighting-settings) | How the lighting behaves between games and in them | Basic and Advanced |
 
 [LED Controller Models](#155-led-controller-models) is a window of its own, for Advanced mode. Each
 game's colours are on the Control Panel tab, in [Game Controls &
@@ -5945,16 +5952,17 @@ Colours](#11-game-controls--colours). **Search**, the magnifying glass on the ro
 for your words on all four pages.
 
 **If another program lights some of them,** Settings > Hardware Control says which.
-[LEDBlinky](#224-ledblinky) can have your LED controllers.
-[DOFLinx](#225-doflinx) can have its own MAME games, or all of them.
-[Pixelcade](#227-pixelcade) says which program shows your marquee and lights your
+[LEDBlinky](#234-ledblinky) can have your LED controllers.
+[DOFLinx](#235-doflinx) can have its own MAME games, or all of them.
+[Pixelcade](#237-pixelcade) says which program shows your marquee and lights your
 Pulse strips.
 
 ## 15.1 LED Controllers
 
 **Mode: Basic and Advanced.**
 
-See its own chapter, [LED Controllers](#16-led-controllers).
+See its own chapter, [LED Controllers](#17-led-controllers). If you are buying one, see
+[Choosing an LED Controller](#16-choosing-an-led-controller) first.
 
 ![Lighting > LED Controllers with a GP2040-CE and a WLED strip.](manual/images/led-controllers.png)
 
@@ -5962,14 +5970,14 @@ See its own chapter, [LED Controllers](#16-led-controllers).
 
 **Mode: Basic and Advanced.**
 
-See its own chapter, [Effect Stacks](#17-effect-stacks).
+See its own chapter, [Effect Stacks](#18-effect-stacks).
 
 ## 15.3 Animations
 
 **Mode: Basic and Advanced.**
 
 An animation is a run of colours that plays once or loops. [Lighting
-Settings](#18-lighting-settings), its Lighting Groups, your effects and your combos all play them.
+Settings](#19-lighting-settings), its Lighting Groups, your effects and your combos all play them.
 This page is the Lighting Animation Editor, where you make your own.
 
 ![Lighting > Animations.](manual/images/animations.png)
@@ -6046,7 +6054,7 @@ the next.
 
 | Setting | What it sets | Choices |
 |---|---|---|
-| **Motion** | How it moves | **Every Light Together**, or **Travels Across the Panel** in the order your [Lighting Groups](#186-lighting-groups) line the lights up |
+| **Motion** | How it moves | **Every Light Together**, or **Travels Across the Panel** in the order your [Lighting Groups](#196-lighting-groups) line the lights up |
 | **Cycle Duration** | How long one cycle takes | 1 to 10 seconds, or up to 60 for one made for Idle or Game Paused |
 | **Made For** | The moment it is for, which lists it near the top of that moment's own picker | Any Moment, Startup, Shutdown, Game Launch, Game Exit, Game Events, Combos, Game Paused, Idle |
 
@@ -6170,7 +6178,7 @@ name, and **Restore My Copy** puts it back in use.
 
 **Mode: Basic and Advanced.**
 
-See its own chapter, [Lighting Settings](#18-lighting-settings).
+See its own chapter, [Lighting Settings](#19-lighting-settings).
 
 ## 15.5 LED Controller Models
 
@@ -6188,7 +6196,7 @@ It opens from Lighting > LED Controllers.
 | **LED Controller Models**, in the page's heading | The model you last had open, or a blank text-command controller the first time after MESH starts |
 | **+ New LED Controller Model**, beside it | A new text-command controller |
 
-**Edit Console Names**, in Settings > Hardware Control > [Pixelcade](#227-pixelcade),
+**Edit Console Names**, in Settings > Hardware Control > [Pixelcade](#237-pixelcade),
 opens it too.
 
 ![LED Controller Models open on a shipped model.](manual/images/led-controller-models.png)
@@ -6230,7 +6238,7 @@ stays on.
 on it as it stands, with nothing saved. Its lights go red, green, blue and white for a second each,
 then off. A light the model can't reach is named afterwards, such as one past its number of
 channels, or a colour light on outputs that only turn on and off. The controller needs its lights
-set up in [Edit Lights](#165-edit-lights) first.
+set up in [Edit Lights](#175-edit-lights) first.
 
 **More detail**
 
@@ -6328,15 +6336,192 @@ closes too, but can't save them from that question.
 
 ---
 
-# 16. LED Controllers
+# 16. Choosing an LED Controller
+
+This page helps you choose an [LED controller](#led-controller) to buy, or find out
+what the one you have suits best.
+
+You don't have to pick only one. MESH can drive several at once, such as a GP2040-CE for your buttons
+and WLED for a strip round the cabinet.
+
+**MESH's guides aren't endorsements.** Please research any product they mention before you buy it, and
+don't assume that it will work with your setup.
+
+## 16.1 ARGB or RGB
+
+Please check this first. Both types can show any colour, and they look the same when lit, but they are
+wired differently. **An LED controller made for one can't light the other.**
+
+| | ARGB | RGB |
+|---|---|---|
+| **Also called** | Addressable, digital, WS2812B or NeoPixel | Analogue, or 4-pin RGB |
+| **Wires on each light** | Usually three, for power, ground and data | Four, for power, red, green and blue |
+| **How it is wired** | In a chain. The data goes into one light, out of it and into the next | Each light has its own red, green and blue wires to the LED controller. The fourth wire, usually power, is shared |
+| **What it uses on the LED controller** | One data pin for the whole chain | Three outputs for each light |
+| **On a strip** | Each LED can be its own colour | The whole strip is one colour |
+
+![How ARGB and RGB buttons are wired.](manual/images/drawing-led-argb-rgb-wiring.png)
+
+- **To tell which you have,** count the wires or pins on one light. Three is usually ARGB, and four is
+  usually RGB. If you aren't sure, check the seller's page for the names above.
+- **Wire an ARGB chain in the right direction.** Data goes in at the side marked **DIN** or **DI**, and out
+  at **DOUT** or **DO**. If one light fails, those after it can go dark.
+- **Check which wire your RGB lights share.** It can be the power or the ground. A PacLED64 needs lights
+  that share the power wire, which are sold as common anode.
+- **Match the voltage.** Most ARGB lights need 5 V, and a 12 V supply can destroy them.
+
+## 16.2 Single LEDs
+
+A single LED has one colour, as in most plain lit buttons. There are two ways to wire them, and your LED
+controller decides which one you need.
+
+- **Addressable, in a chain.** These have an LED chip inside, so you wire them in the same way as ARGB
+  lights. A Nano-LED needs this type.
+- **Each on its own output.** You wire these in a similar way to RGB lights. Each LED has one wire that goes to
+  its own output, and a second wire that it shares with the other LEDs. This is the most common type.
+
+![How single LEDs are wired.](manual/images/drawing-led-single-wiring.png)
+
+## 16.3 Which one is right for you
+
+Find what you want to light in the first column. Where a choice has a limit, it is the most LEDs that one
+LED controller can light.
+
+| You want to light | Best choice | Also good | Why |
+|---|---|---|---|
+| ARGB buttons, on a new [control panel](#control-panel) | **GP2040-CE**, one for each player | **Brook x RPEG**, one for up to four players | The board reads your buttons and lights them |
+| ARGB buttons, with an [encoder](#encoder) you have | **Nano-LED**, up to 20 ARGB LEDs | **WLED** | It adds the lights, and your encoder stays |
+| RGB buttons, on a new control panel | **I-PAC Ultimate I/O**, up to 32 RGB LEDs | | The board reads your buttons and lights them |
+| RGB buttons, with an encoder you have | **PacLED64**, up to 21 RGB LEDs | | It adds the lights, and your encoder stays |
+| Light strips | **WLED** | **ESPHome**, if you use it already | Each LED has its own colour, for ammo bars and animations |
+| The room | **Philips Hue** | **Nanoleaf**, for wall panels | They light the room or a wall in the game's colours |
+| Lights you have in Home Assistant | **Home Assistant** | | It works with the lights you own, at up to five changes a second |
+| Lamps that are only on or off | **PacDrive** | | It has 16 outputs, with no colour or brightness |
+| A virtual pinball cabinet | **Pinscape** | | It has up to 128 outputs |
+| DMX stage lights | **Art-Net** | | It reaches them through a DMX node |
+
+## 16.4 Check before you buy
+
+Please check these first, as they decide whether an LED controller suits your cabinet.
+
+- **How many LEDs you have.** Count the LEDs in every button, as some have more than one, and leave
+  room for a few more.
+- **How it connects.** USB is the simplest for buttons. A network suits strips and room lights, which
+  are often far from the computer.
+- **Power.** A long strip needs a power supply of its own. The
+  [WLED Setup Guide](#power) shows you how to choose one.
+
+### GP2040-CE boards
+
+GP2040-CE is free firmware, and many manufacturers sell boards that run it. Please buy from a known vendor
+rather than an unknown seller on a marketplace such as AliExpress. GP2040-CE's developers ask you to go
+to your vendor first if you need help, so choose one that answers.
+
+- **For a control panel,** choose a board with screw terminals for your buttons and a connector for ARGB
+  LEDs.
+- **Before you order,** check that the board is on [GP2040-CE's downloads
+  page](https://gp2040-ce.info/downloads). You need its own file to update it, and MESH needs GP2040-CE
+  v0.8.0 or newer.
+- **Turn on Host Lighting.** MESH can't light the board without this add-on, and it is off in the official
+  firmware. See [GP2040-CE](#133-gp2040-ce) for where to find it and the input modes it works in.
+- **For single LEDs,** the board's Reactive LED add-on can light up to 10, as well as its ARGB LEDs. Each
+  one goes on a pin of its own, which has only 3.3 V. The 5 V or 12 V LEDs in some arcade buttons may be
+  dim or need a transistor. See [Reactive LEDs](#reactive-leds) for how MESH lights them.
+
+## 16.5 Every LED controller MESH supports
+
+The three LED columns show the most LEDs of each type that one controller can light. A dash means that it
+isn't made for that type.
+
+- **ARGB LEDs** can each show any colour, and each one counts. A button with three inside uses three.
+- **RGB LEDs** use three outputs each, for red, green and blue.
+- **Single LEDs** use one output each. They share the outputs with the controller's RGB or ARGB LEDs, so you
+  can use all of one type or some of each. A GP2040-CE is different, as you can use all 10 as well as its
+  ARGB LEDs.
+
+A tick under **Confirmed** means that it has worked with MESH on the real hardware. The others aren't
+confirmed yet.
+
+| LED controller | ARGB LEDs | RGB LEDs | Single LEDs | Ideal for | Less suited to | Confirmed |
+|---|:---:|:---:|:---:|---|---|:---:|
+| **GP2040-CE** | 100 | — | 10 | Buttons on a new control panel | More than one player on a board | ✓ |
+| **Brook x RPEG** | 128 | — | — | Buttons for up to four players, with up to 32 LEDs each | A panel with an encoder already | ✓ |
+| **Nano-LED** | 20 | — | 60 | Buttons, with an encoder you have | LEDs that aren't addressable | ✓ |
+| **I-PAC Ultimate I/O** | — | 32 | 96 | Buttons, with an encoder on the same board | A panel with an encoder already | ✓ |
+| **PacLED64** | — | 21 | 64 | Buttons, with an encoder you have | A large panel | ✓ |
+| **LED-Wiz** | — | 10 | 32 | Buttons, if you have one already | Smooth fades | |
+| **LED-Wiz+GP** | — | 5 | 16 | Buttons, if you have one already | Smooth fades | |
+| **PacDrive** | — | — | 16 | Lamps and plain lit buttons, on or off | Colour or brightness | |
+| **U-HID** and **Blue-HID** | — | — | 16 | Plain lit buttons, on or off, if you have the board for its inputs | Colour or brightness | |
+| **Pinscape** | — | 42 | 128 | A virtual pinball cabinet | A simple control panel | |
+| **Art-Net** | — | 170 | 512 | DMX stage lights, through a DMX node | Buttons | |
+| **WLED** | 800 on each output | — | — | Light strips | Reading your buttons, as it isn't an encoder | ✓ |
+| **ESPHome** | Varies by board | — | — | Light strips and rings, if you use it already | A first strip, as WLED is easier to set up | ✓ |
+| **Adalight** | Varies by board | — | — | A strip on an Arduino you have, over USB | A strip far from the computer | |
+
+### Channels and LEDs
+
+Some LED controllers are advertised by how many channels they have, rather than how many lights. Each channel
+controls one colour of one LED, so the number of lights depends on the type you use.
+
+- **A single LED** has one colour, so it uses one channel.
+- **An RGB or ARGB LED** has red, green and blue, so it uses three channels.
+
+| LED controller | Channels | With single LEDs | With colour LEDs |
+|---|:---:|:---:|:---:|
+| **PacLED64** | 64 | Up to 64 | Up to 21 RGB LEDs |
+| **Nano-LED** | 60 | Up to 60 | Up to 20 ARGB LEDs |
+
+**Check how many channels your single LEDs use with a Nano-LED.** Some addressable ones use three channels
+each, even though they only have one colour. A Nano-LED can light up to 20 of those.
+
+**Brightness doesn't need an extra channel.** Each channel also sets how bright its LED is. Most LED controllers
+have 256 levels of brightness. An LED-Wiz has 49, so its fades are less smooth, and a PacDrive, U-HID or Blue-HID
+can only turn an LED on or off.
+
+**A Brook x RPEG has a limit for each player.** Each player can have up to 32 ARGB LEDs, which makes 128 for all
+four. You can't use one player's spare LEDs for another player. The board also has 5 V outputs for single LED
+buttons, but MESH doesn't control them.
+
+**WLED and ESPHome can also light an RGB strip,** if the board they run on supports it. The whole strip shows one
+colour at a time.
+
+### Lights that are ready to use
+
+These work with lights that are ready to plug in, so you don't need to wire any LEDs.
+
+| LED controller | Ideal for | Less suited to | Confirmed |
+|---|---|---|:---:|
+| **Pixelcade Pulse** | The Pulse strips of a Pixelcade you have | Strips from another manufacturer | ✓ |
+| **Philips Hue** | Room lights | Ammo bars, as each light is one colour | ✓ |
+| **Nanoleaf panels** | Wall panels | Fast animations, as it takes 10 changes a second | |
+| **Nanoleaf Essentials** | Nanoleaf's own strips, string lights, rope and floor lamp | Fast animations, as it takes 10 changes a second | |
+| **Home Assistant** | Bulbs and lamps you have in it | Anything fast, as it takes five changes a second | ✓ |
+
+See [Comparing the controllers](#176-comparing-the-controllers) for how each one connects,
+how fast it is and how many brightness levels it has.
+
+## 16.6 Next steps
+
+Once you have your LED controller, set it up in MESH.
+
+1. If you have chosen WLED, follow the [WLED Setup Guide](#20-wled-setup-guide).
+2. If yours also reads your buttons, see [Encoders](#13-encoders).
+3. Plug it in or join it to your network, and press
+   [Scan LED Controllers](#scan-led-controllers).
+
+---
+
+# 17. LED Controllers
 
 **Mode: Basic and Advanced.** A few settings are Advanced only, and each says so below.
 
 On Lighting > LED Controllers you add each [LED controller](#led-controller) MESH
 drives, on your network, on USB or on a serial port, and tie its lights to the controls of your
-[control panel](#control-panel).
+[control panel](#control-panel). If you don't have an LED
+controller yet, see [Choosing an LED Controller](#16-choosing-an-led-controller).
 
-## 16.1 Getting set up
+## 17.1 Getting set up
 
 Four steps take you from a new cabinet to lit controls. Please do them in this order.
 
@@ -6349,7 +6534,7 @@ Four steps take you from a new cabinet to lit controls. Please do them in this o
 In Basic mode, the **Getting set up** row across the top of the page has a button for each of these.
 **More Information** explains the page, and has buttons to Effect Stacks and to Lighting > Settings.
 
-## 16.2 Add and Map LED Controllers
+## 17.2 Add and Map LED Controllers
 
 This section is folded until you open it.
 
@@ -6407,7 +6592,7 @@ board's box on Control Panel > Encoders, makes the same offer.
 **More detail**
 
 - Adding a controller from a scan, or a Brook x RPEG or GP2040-CE that MESH reads as you add it by
-  model, turns on [Native LED Control](#221-hardware-controller), unless LEDBlinky
+  model, turns on [Native LED Control](#231-hardware-controller), unless LEDBlinky
   has your LED controllers. If an external program lit them, MESH does from then on.
 - Accepting Auto-Configure Panel & Lights turns on My cabinet has a control panel.
 - A Pulse strip is found if Pixelcade's software says it is on and it has at least one LED. It
@@ -6467,7 +6652,7 @@ please click the control on the picture instead.
 **Which player a light goes to.** A control of a player's lights for that player. An Admin control,
 such as Escape or Service, and a light that isn't on a control light for any player. A light on a
 Brook x RPEG's port takes only that port's player's controls or an Admin control, unless you give it
-another player's in [Edit Lights](#165-edit-lights).
+another player's in [Edit Lights](#175-edit-lights).
 
 **More detail on the window**
 
@@ -6574,7 +6759,7 @@ runs it first.
 Nothing is saved until you have answered for every board. The lights are then saved before Map
 Lights to Controls opens, so cancelling that keeps them.
 
-**If nothing lights as MESH checks the colours,** it offers [Edit Lights](#165-edit-lights), where you
+**If nothing lights as MESH checks the colours,** it offers [Edit Lights](#175-edit-lights), where you
 name each light on the pins it is really on. Opening it ends this setup, and your answers for other
 boards aren't kept. **Not This Board** leaves this one and carries on. Use it too if your wiring
 skips a pin partway, as every button after the gap is then split across two lights.
@@ -6671,7 +6856,7 @@ System Information on macOS.
 If a network controller doesn't answer or has nothing to map, the status line says so. For an
 ESPHome controller on its Native API, which needs no web server, that is only a caution.
 
-## 16.3 Each controller
+## 17.3 Each controller
 
 Each controller has a box, which starts open. Its heading has its enable switch, its name, **Edit
 Lights** and the bin, and **Encoder Settings** for a board that is also an encoder, other than a
@@ -6722,7 +6907,7 @@ the enabled, disabled, mapped or unmapped ones, with how many of each.
 ### WLED
 
 A WLED controller needs its address, which a scan fills in with a light for each segment. If you are
-starting with a new board, the [WLED Setup Guide](#19-wled-setup-guide) takes you through its wiring,
+starting with a new board, the [WLED Setup Guide](#20-wled-setup-guide) takes you through its wiring,
 WLED's own settings and adding it to MESH.
 
 MESH doesn't check WLED for updates, so please
@@ -6835,7 +7020,7 @@ its own.
 | **E1.31 + Native API** | `api:` and `e131:`, and the `e131` effect on the light |
 | **WLED UDP + Native API** | `api:` and `wled:`, and the `wled` effect on the light |
 
-The [worked example](#167-worked-example-an-esphome-led-ring-animated-led-by-led) shows a whole YAML and
+The [worked example](#177-worked-example-an-esphome-led-ring-animated-led-by-led) shows a whole YAML and
 how to fill in each box.
 
 | Box | What it sets | Blank |
@@ -6890,7 +7075,7 @@ type its name in the box first, or MESH can't find it.
 This lights a Pixelcade Pulse strip through Pixelcade's own software, pixelweb. The box needs the
 address of the computer that runs on, and its Port is 8080 if you leave it blank. It needs pixelweb
 8.1.2 and Pulse firmware 23.12, or newer, and Pixelcade's V2 board. The marquee has its own
-settings, in [Hardware Control](#227-pixelcade).
+settings, in [Hardware Control](#237-pixelcade).
 
 **If the box doesn't open,** it says why.
 
@@ -6907,7 +7092,7 @@ run of the strip's LEDs, with a start and a count. A button comes in as a light 
 Controls to tie. Every other part comes in as a cabinet light, such as Cabinet light Left Speaker
 Ring.
 
-**Its picture** is at the top of the panel's section in [Edit Lights](#165-edit-lights). Each part has
+**Its picture** is at the top of the panel's section in [Edit Lights](#175-edit-lights). Each part has
 its own shape, a ring, a grid for a matrix or rows of 30 for a strip, and each LED shows its colour.
 Click a part to find its row in the table. The parts are drawn in the order of their rows.
 
@@ -7007,7 +7192,7 @@ can paste it there.
 | **Send Rate (Hz)** | How many times a second MESH can send to this controller | The model's own rate, which the box shows | 1 to 240 |
 | **Brightness (%)** | How bright this controller is beside the others | Global, so it follows Global Brightness | 1 to 100 |
 
-MESH never sends faster than [Update Rate](#181-lighting-engine), whatever Send Rate
+MESH never sends faster than [Update Rate](#191-lighting-engine), whatever Send Rate
 says.
 
 Brightness multiplies with Global Brightness and with a game colour group's own brightness. Use it
@@ -7050,7 +7235,7 @@ MESH reads the firmware as you add the board, and each time you open its box on 
 Encoders. Open it there after an update to clear the line. The number is `Lowest_Supported_Firmware`
 in the board's model.
 
-## 16.4 Lights put back
+## 17.4 Lights put back
 
 If a controller can say how its lights were, MESH reads each one before it first lights it. It puts
 it back that way a second after it stops lighting it, and as it closes.
@@ -7066,7 +7251,7 @@ it back that way a second after it stops lighting it, and as it closes.
 | Pixelcade, and the other USB boards | Off |
 | Any other, such as a serial strip | Lighting of its own, if it has any |
 
-**Retain Last Colour on Shutdown**, in [Lighting Settings](#182-startup--shutdown),
+**Retain Last Colour on Shutdown**, in [Lighting Settings](#192-startup--shutdown),
 leaves your lights as MESH last set them when it closes. It is off by default. A Control Handover
 still runs. A GP2040-CE, a Brook x RPEG and WLED on DDP, E1.31 or Serial go back to their own
 lighting, and an ESPHome light on E1.31 or WLED UDP turns off.
@@ -7104,7 +7289,7 @@ lighting whether MESH closes or stops.
 - A Nanoleaf effect that the panels give no name for can't be put back, and Nanoleaf Essentials
   can't be read.
 
-## 16.5 Edit Lights
+## 17.5 Edit Lights
 
 **Edit Lights**, on a controller's box, opens the window that says what each of its lights is.
 
@@ -7302,7 +7487,7 @@ Auto-calculate W channel from RGB to None or Dual. Otherwise WLED replaces the w
 - On Network, WLED also gets the warmth of a CCT or RGBCCT segment, as one colour temperature for
   all of it. WLED's own CCT blending decides how a neutral white lights both whites.
 
-## 16.6 Comparing the controllers
+## 17.6 Comparing the controllers
 
 A dash is a value that depends on your own setup, or one that isn't known.
 
@@ -7342,7 +7527,7 @@ A dash is a value that depends on your own setup, or one that isn't known.
 | Ultimarc U-HID | HID | 60 | 16 | on / off | 2 | — | none | — | no | yes |
 | WLED Generic (ESP32/ESP8266) | Network, Serial, DDP, E1.31 | 40 | up to 900 LEDs | per LED | — | 2500 ms | none | — | yes | no |
 
-## 16.7 Worked example: an ESPHome LED ring, animated LED by LED
+## 17.7 Worked example: an ESPHome LED ring, animated LED by LED
 
 This is an ESPHome controller with a ring of 16 LEDs, which already runs effects from its own
 automations. Three additions to its YAML let MESH light each LED, and nothing already there changes.
@@ -7453,7 +7638,7 @@ a light is dim. It is the same whether you dim it in MESH or on the controller.
 
 ---
 
-# 17. Effect Stacks
+# 18. Effect Stacks
 
 **Mode: Basic and Advanced. The Game Events button at the top right is Advanced only.**
 
@@ -7472,21 +7657,21 @@ off while nothing happens.
 **A control with a game colour shows that colour alone,** unless you change one setting. By default
 the colour stays on top, so no event shows on it. To have flashes and other events play over it, set
 Game Colour Position to **Under Effect Stacks** on [Lighting >
-Settings](#185-game-colours). Guns, and lights the game gives no colour, play their
+Settings](#195-game-colours). Guns, and lights the game gives no colour, play their
 events either way.
 
 | Part of the page | What it is for |
 |---|---|
-| [Platform and Game](#171-platform-and-game) | Pick the game or default to change |
-| [The effects list](#172-the-effects-list), on the left | Every effect, to make, copy, change or delete |
-| [The lights](#174-the-lights), on the right | Which effect each light runs |
-| [The Lighting Effect Stack Editor](#176-the-lighting-effect-stack-editor) | Opens as you make or change an effect |
+| [Platform and Game](#181-platform-and-game) | Pick the game or default to change |
+| [The effects list](#182-the-effects-list), on the left | Every effect, to make, copy, change or delete |
+| [The lights](#184-the-lights), on the right | Which effect each light runs |
+| [The Lighting Effect Stack Editor](#186-the-lighting-effect-stack-editor) | Opens as you make or change an effect |
 
 At the top right, **Game Controls & Colours ▸** opens [the page where you paint each control's
 colour](#11-game-controls--colours), on the game or platform picked here. **Game Events ▸** opens
 Games > Game Events, where each event's commands are set.
 
-## 17.1 Platform and Game
+## 18.1 Platform and Game
 
 These pick what you are changing. Type any part of a name to narrow either list.
 
@@ -7510,7 +7695,7 @@ Settings](#idle-animation).
   under Other Games.
 - **If a switch leaves your changes unused,** a note over the lights says so, with a link to the
   switch. In-Game Default is the switch for the two defaults, and Per-Game Overrides for a game
-  ([During Play](#184-during-play)).
+  ([During Play](#194-during-play)).
 - **The same game on two platforms.** An override belongs to a game on one platform. If another
   platform has a game of the same ROM name, it isn't changed.
 - **Which games a platform lists.** It lists those it has colours for, those MESH has recorded as
@@ -7529,7 +7714,7 @@ other lights keep theirs. It needs Idle Animation on, never plays over attract o
 has closed, and ends as you highlight a game. The Default (Games Missing Colours) row on Game
 Controls & Colours does the same for colours.
 
-## 17.2 The effects list
+## 18.2 The effects list
 
 This holds every effect by name. Each says Official or Custom, and where it is used, such as "3
 lights, 2 games". The tooltip gives its whole name, what it does and those places. Type in the box
@@ -7553,7 +7738,7 @@ A new effect or a copy is on no light until you assign it.
 - **Refresh List** reads your lights and effects again, such as after you edit their files. It keeps
   your unsaved changes.
 
-## 17.3 The effects MESH ships
+## 18.3 The effects MESH ships
 
 MESH ships sixteen effects, marked Official.
 
@@ -7567,7 +7752,7 @@ MESH ships sixteen effects, marked Official.
 | Racing Cabinet | For a driving cabinet. It rests on the game's colour |
 | Ammo Bar (Fill + Gradient), Life Bar (Fill + Gradient) | A strip, or a run of channels, that fills like a gauge |
 | Ammo Gauge, Life Gauge | One light that dims with the value |
-| Lamp Colour, Button Colour | A game's own colour lamps ([Channel Mix](#179-channel-mix)) |
+| Lamp Colour, Button Colour | A game's own colour lamps ([Channel Mix](#189-channel-mix)) |
 
 Two of them play these events.
 
@@ -7626,7 +7811,7 @@ and the rare ones are large.
 - **You can edit all five.** That gives you a copy of your own to assign. A light with no effect of
   its own keeps the built-in one.
 
-## 17.4 The lights
+## 18.4 The lights
 
 Your lights are listed on the right, grouped by [LED controller](#led-controller).
 A heading for each shows its model, players, number of lights and status. Click the status to open
@@ -7713,7 +7898,7 @@ In the first part, each kind of event plays in its own way.
 
 A Channel Mix plays last. It shows its red, then all three colours together, then none.
 
-## 17.5 Saving your changes
+## 18.5 Saving your changes
 
 What you pick changes only the game or default you have picked. A dot marks each light you have
 changed, and its tooltip says the change isn't saved yet. The foot of the page counts them.
@@ -7727,7 +7912,7 @@ them and goes on, and **Cancel** stays where you are. If you close MESH, it asks
 editor together, and can't save them for you ([What a close
 asks](#what-a-close-asks)).
 
-## 17.6 The Lighting Effect Stack Editor
+## 18.6 The Lighting Effect Stack Editor
 
 This makes or changes one effect, and says under its heading where it is used. One opens at a time,
 so close it before you edit another.
@@ -7752,10 +7937,10 @@ Below that line are the fields for its kind.
 | Kind | What it does | Its fields |
 |---|---|---|
 | **Flash** | Flashes as it fires | Fade In, Fade Out, Crossfade and Hold |
-| **Animation** | Plays an animation as it fires | See [Animation events](#177-animation-events) |
-| **Gauge** | Follows a value in the game, such as ammo ([Gauges](#178-gauges)) | Min Colour, Mid Colour, Style and Max Value |
+| **Animation** | Plays an animation as it fires | See [Animation events](#187-animation-events) |
+| **Gauge** | Follows a value in the game, such as ammo ([Gauges](#188-gauges)) | Min Colour, Mid Colour, Style and Max Value |
 | **Lit While On** | Stays lit while something is true, such as a lamp the game has on | None of its own |
-| **Colour Mix** | Makes a colour from three game values ([Channel Mix](#179-channel-mix)) | Red Field, Green Field, Blue Field and Max Value |
+| **Colour Mix** | Makes a colour from three game values ([Channel Mix](#189-channel-mix)) | Red Field, Green Field, Blue Field and Max Value |
 | **Background** | Shows beneath the other events | Style and Cycle Duration |
 
 A Flash, an Animation and a Lit While On also have a **Pixelcade** line ([Pixelcade](#pixelcade-2)).
@@ -7770,7 +7955,7 @@ A Flash, an Animation and a Lit While On also have a **Pixelcade** line ([Pixelc
 | **Hold** | How long the light stays dark before its resting colour returns | 150 ms |
 
 Crossfade and Hold do something only with Flashes Fade to What Is Beneath off on [Lighting >
-Settings](#185-game-colours). It is on by default, so a flash fades straight to what
+Settings](#195-game-colours). It is on by default, so a flash fades straight to what
 is beneath it.
 
 **More detail**
@@ -7948,7 +8133,7 @@ description in place of your unsaved changes.
   why. You can't delete your copy then either, and Delete in the effects list says why as you point
   at it.
 
-## 17.7 Animation events
+## 18.7 Animation events
 
 An animation can play in place of a flash. Set the event's **Kind** to **Animation**, then pick one.
 As it ends, the events below show again.
@@ -8017,7 +8202,7 @@ The other fields say how it plays.
 ### Travel Direction
 
 This is which way an animation played Across the Lights crosses your panel. **Global Travel
-Direction** follows [Lighting Travel Direction](#186-lighting-groups), and its name
+Direction** follows [Lighting Travel Direction](#196-lighting-groups), and its name
 says what that is now. Pick another to have this event go its own way.
 
 | For | Travel Direction |
@@ -8080,7 +8265,7 @@ once they end. If that was a GIF, an LED marquee shows the game's still artwork 
   hit and a death. Racing Cabinet has a win, a leader and a checkpoint. The built-in defaults have a
   death, a hit, a shot, out of ammo and a reload. Classic Flashes has a hit.
 
-## 17.8 Gauges
+## 18.8 Gauges
 
 A gauge follows a value in the game. There are five, **Ammo**, **Clip**, **Life**, **Gauge** and
 **Gauge Lamp**. It shows the value as a share of its Max Value, in one of two styles.
@@ -8122,7 +8307,7 @@ learns it as you play and keeps it for each game.
 A Gauge such as speed or RPM therefore reads too full in a game's first play, until the game first
 reaches its top. Ammo and life usually start at their top, so they read right from the start.
 
-**Diagnostics > [Gauge Scales](#233-gauge-scales)** shows each game's values and
+**Diagnostics > [Gauge Scales](#243-gauge-scales)** shows each game's values and
 where each came from. They are Pinned, Profile, Learned or This Play. While a game runs, it also
 shows each player's own top. **Reset** forgets one gauge, and **Reset Game** forgets all of a
 game's. A number in a gauge's **Pin** box is used as it is until you clear it, in place of the
@@ -8188,7 +8373,7 @@ These two are for gauges a game has of its own.
 H2Overdrive, for example, has a ring of 24 boost lamps, and its output profile gives the same number
 as its Gauge Max. On Auto and Partial, half the ring fills half the light.
 
-## 17.9 Channel Mix
+## 18.9 Channel Mix
 
 Some games send a lamp's colour as three values, for red, green and blue. The Channel Mix event
 (`LED_ChannelMix`) makes one colour from them. Its Kind is Colour Mix.
@@ -8225,14 +8410,14 @@ at Max Value 1.
   light always shows one whole colour.
 - **Before any value arrives,** the events below the Channel Mix show.
 - **With all three at zero,** the light is black. If you turn on Channel Mix at Zero Shows Fallback
-  Colours on [Lighting > Settings](#185-game-colours), which is Advanced only, the
+  Colours on [Lighting > Settings](#195-game-colours), which is Advanced only, the
   events below show instead.
 - **A game's own white,** or another colour it makes from its red, green and blue or that can't be
   told apart from them, is switched off in its output profile, as Lamp Colour shows it.
 
 ---
 
-# 18. Lighting Settings
+# 19. Lighting Settings
 
 **Mode: Basic and Advanced. Update Rate, Channel Mix at Zero Shows Fallback Colours and What Each
 Control Group Does are Advanced only.**
@@ -8242,21 +8427,21 @@ colours behave.
 
 | Section | What it sets |
 |---|---|
-| [Lighting Engine](#181-lighting-engine) | The brightness of every light, and how often they update |
-| [Startup & Shutdown](#182-startup--shutdown) | What the lights do as MESH and your frontend open and close |
-| [Idle & Attract](#183-idle--attract) | What shows between games |
-| [During Play](#184-during-play) | Which games light, for which players, and what every light does as a game starts, pauses and ends |
-| [Game Colours](#185-game-colours) | How a game's colours show, and what the other lights do |
-| [Lighting Groups](#186-lighting-groups) | Which way a moving effect travels, and what each group of controls does |
+| [Lighting Engine](#191-lighting-engine) | The brightness of every light, and how often they update |
+| [Startup & Shutdown](#192-startup--shutdown) | What the lights do as MESH and your frontend open and close |
+| [Idle & Attract](#193-idle--attract) | What shows between games |
+| [During Play](#194-during-play) | Which games light, for which players, and what every light does as a game starts, pauses and ends |
+| [Game Colours](#195-game-colours) | How a game's colours show, and what the other lights do |
+| [Lighting Groups](#196-lighting-groups) | Which way a moving effect travels, and what each group of controls does |
 
 Settings > Lighting shows this page too. The LEDBlinky, DOFLinx and Pixelcade buttons under the list
 open their sections on Settings > Hardware Control.
 
 Whether MESH lights your LED controllers is chosen on [Hardware
-Control](#221-hardware-controller). If your choice leaves MESH out for some or all of
+Control](#231-hardware-controller). If your choice leaves MESH out for some or all of
 the time, a banner at the top of the page says who lights them, with a button to Hardware Control.
 Some rows here are then held off ([When another program lights the LED
-controllers](#188-when-another-program-lights-the-led-controllers)).
+controllers](#198-when-another-program-lights-the-led-controllers)).
 
 **Revert to Defaults** is at the foot of each group of settings. It lists every setting it would
 change, from its value now to its default, and changes nothing until you agree. If all are at their
@@ -8264,7 +8449,7 @@ defaults, it says so. It leaves your [LED controllers](#led-controller) and thei
 maps, your [lighting effects](#effect-stack), the platforms you filed, the combos
 you turned off for a game and Native LED Control as they are.
 
-## 18.1 Lighting Engine
+## 19.1 Lighting Engine
 
 **Native LED Control** shows whether MESH lights your LED controllers. It is a greyed switch, with a
 **Hardware Control** button to the page where you choose.
@@ -8291,7 +8476,7 @@ cabinet.
 - A slower board, such as a PacLED64, is sent the newest colours once it has taken the last ones, so
   it never falls behind.
 
-## 18.2 Startup & Shutdown
+## 19.2 Startup & Shutdown
 
 These set what your lights do as MESH opens and closes, and as your frontend does.
 
@@ -8316,7 +8501,7 @@ Each Also Play switch shows only while the animation above it is on.
 
 **Retain Last Colour on Shutdown** decides how MESH leaves your lights. Off, MESH turns every light
 off as it closes, then puts back each one that can report how it was. On, it does neither ([Lights
-put back](#164-lights-put-back)). MESH Shutdown Animation still plays first, and the
+put back](#174-lights-put-back)). MESH Shutdown Animation still plays first, and the
 one it starts with ends dark. To keep your lights lit, turn that animation off or pick one that ends
 lit.
 
@@ -8327,12 +8512,12 @@ lit.
   When Your Frontend Quits and When the Frontend Closes do nothing then, unless you started MESH with
   `-headless`, which stays open.
 - **The two frontend switches** need a frontend that tells MESH as it starts and quits, events 1 and
-  2 ([Frontend events](#283-frontend-events-ledblinky-style)). They play only between
+  2 ([Frontend events](#293-frontend-events-ledblinky-style)). They play only between
   games, and never while a start-up, shutdown, launch or exit animation is playing. If your
   frontend's start is what opened MESH, only MESH's own start-up animation plays.
 - **Fade Out and Fade In.** The startup animation has Fade Out alone, as nothing shows before it.
   The shutdown animation has Fade In alone. The controls each row has are under [What every
-  animation row has](#187-what-every-animation-row-has).
+  animation row has](#197-what-every-animation-row-has).
 - **The shutdown animation** is cut at 5 seconds, its Fade In included. If Control Panel > Encoders
   is open, MESH takes back the lights on your [encoders](#encoder) first, so it
   plays on them too.
@@ -8340,12 +8525,12 @@ lit.
   end.
 - **Before your frontend first closes,** the idle look plays. MESH always opens lit.
 - **A Pixelcade marquee** has its own When the Frontend Closes
-  ([Pixelcade](#227-pixelcade)).
+  ([Pixelcade](#237-pixelcade)).
 - **With Retain Last Colour on Shutdown on,** a controller's own Control Handover still runs. If
   LEDBlinky takes the LED controllers back as MESH closes, MESH doesn't turn them off first with it
   off either.
 
-## 18.3 Idle & Attract
+## 19.3 Idle & Attract
 
 These set what your cabinet shows while no game runs. The idle look plays while you browse. The
 [attract animation](#attract-animation-1) takes over once nothing has happened for a
@@ -8372,7 +8557,7 @@ plays the animation as it was made. It does nothing to one that changes every li
 while each light plays its own effect.
 
 **Idle Lights** shows while each light plays its own effect. Press **Show Idle Lights** to open it.
-It works as the table of lights on [Effect Stacks](#174-the-lights) does, with its
+It works as the table of lights on [Effect Stacks](#184-the-lights) does, with its
 Assign, Override label, Remove, Save Changes and Revert Changes.
 
 **More detail**
@@ -8405,7 +8590,7 @@ Assign, Override label, Remove, Save Changes and Revert Changes.
 default. It starts at whichever of these comes first.
 
 - Your frontend's screensaver starts (event 5, [Frontend
-  events](#283-frontend-events-ledblinky-style)).
+  events](#293-frontend-events-ledblinky-style)).
 - MESH has heard no game, frontend event or command for the time in **Start After**. The choices are
   Never, 5, 10, 15, 30 and 60 minutes. 10 minutes by default. Never leaves it to the screensaver
   alone.
@@ -8455,14 +8640,14 @@ that travels.
 ### Frontend Preview Time
 
 **Frontend Preview Time** is how long a game you highlight in your frontend keeps its colours lit
-([Frontend events](#283-frontend-events-ledblinky-style)). The choices are No browse
+([Frontend events](#293-frontend-events-ledblinky-style)). The choices are No browse
 previews, 5, 10, 15, 30 and 60 seconds, and Until replaced. 5 seconds by default.
 
 Until replaced keeps the game lit until you highlight something else, start a game or close the
 frontend, or until attract or the screensaver starts. Starting a game always lights its colours,
 whichever you pick.
 
-## 18.4 During Play
+## 19.4 During Play
 
 These set which games light up, and which players' controls light in them.
 
@@ -8559,9 +8744,9 @@ MESH hears of a pause from any of these.
 |---|---|
 | MAME, Keisho | Nothing. They send it themselves, and the [MSOP Plugin](#msop-plugin) sends MAME's too |
 | Supermodel | `Outputs` set to `win` or `net` in `Supermodel.ini` |
-| RetroArch | Network Commands on ([RetroArch](#205-retroarch)) |
-| PCSX2 | PINE on ([PCSX2](#2011-pcsx2)) |
-| Your frontend | Its Game Pause (event 16, [Frontend events](#283-frontend-events-ledblinky-style)). BigBox's pause screen sends it once you have pressed LaunchBox's Set Up |
+| RetroArch | Network Commands on ([RetroArch](#215-retroarch)) |
+| PCSX2 | PINE on ([PCSX2](#2111-pcsx2)) |
+| Your frontend | Its Game Pause (event 16, [Frontend events](#293-frontend-events-ledblinky-style)). BigBox's pause screen sends it once you have pressed LaunchBox's Set Up |
 
 **More detail**
 
@@ -8613,7 +8798,7 @@ it.
     **Button Presses ▸** opens it.
 - A combo's animation plays on network lights and Adalight strips too.
 
-## 18.5 Game Colours
+## 19.5 Game Colours
 
 These set how a game's colours behave as it runs. You paint the colours themselves on [Game Controls
 & Colours](#11-game-controls--colours).
@@ -8640,7 +8825,7 @@ and What Each Control Group Does are hidden.
 - **The two Follow switches** each have a button to that emulator's settings. A new MAME remap
   counts from the next launch. RetroArch's need RetroArch turned on under Emulators, a core MESH
   knows the buttons of, and a frontend that tells MESH which game it starts ([Control
-  remaps](#264-control-remaps)).
+  remaps](#274-control-remaps)).
 - **Game Colour Position and Flashes Fade to What Is Beneath** are explained in [Game colours beside
   lighting effects](#118-game-colours-beside-lighting-effects).
 - **Channel Mix at Zero Shows Fallback Colours** affects only a light with a Channel Mix event. Off,
@@ -8682,7 +8867,7 @@ colours wears those.
   list any other label too, such as Custom or No Colours. If every game you have played has colours,
   Home says nothing.
 - **A pinball table is never recorded,** as MESH holds no controls for one. That covers a table
-  DOF's log starts ([DOF Outputs](#226-dof-outputs)), and any game on a platform
+  DOF's log starts ([DOF Outputs](#236-dof-outputs)), and any game on a platform
   filed under Pinball. If MAME then starts the game with the MSOP Plugin, it counts as a MAME game
   from then on.
 - **Which platforms are Pinball.** MESH files those with pinball in their name there, such as Visual
@@ -8730,7 +8915,7 @@ Controls & Colours is the better fix.
   boards, so MESH's own colours say which buttons a game uses there. They are Naomi, Atomiswave,
   Chihiro, CPS3, Taito F3, Irem M72, Cave CV1000, ST-V, PGM, PGM 2 and Neo Geo.
 
-## 18.6 Lighting Groups
+## 19.6 Lighting Groups
 
 These set which way a moving effect travels across your panel, and which controls it crosses. The
 **Control Panel ▸** button opens the page your panel is laid out on.
@@ -8799,7 +8984,7 @@ Brightness.
 | **Game Colours** | The game's colour for each control. If it has none, Lights on Unused Controls and Games Missing Colours decide |
 | **One Colour** | One colour on every light in the group, whatever the game asks for. White to start with |
 | **An Animation** | One animation across the group's lights, any the idle picker offers, with Direction, Test, Edit and + New. Test plays it once on every light, not on the group's alone |
-| **Its Own Effect** | The effect set for these lights on [Effect Stacks](#17-effect-stacks), with a link there |
+| **Its Own Effect** | The effect set for these lights on [Effect Stacks](#18-effect-stacks), with a link there |
 | **Dark** | Nothing. The lights stay dark while a game runs |
 
 Movement, Game Buttons, Misc Buttons and Special Controls start on Game Colours. Admin Controls,
@@ -8892,11 +9077,11 @@ too. It shows once Game Buttons has a look other than Nothing. Off by default.
   trigger needs it ([Button Presses](#button-presses)).
 - **If LEDBlinky lights the LED controllers during play,** the choices are greyed, with the reason
   and a link.
-- **If a press lights nothing,** open the [Input Monitor](#235-input-monitor)
+- **If a press lights nothing,** open the [Input Monitor](#245-input-monitor)
   after a game. Its Press Reactions lines say whether MESH read presses in that game. The first
   presses are listed under their device, with the control each one named.
 
-## 18.7 What every animation row has
+## 19.7 What every animation row has
 
 The rows that play an animation share these controls, which show only while the row's switch is on.
 Animation and Direction are hidden while the row plays a rotation or each light's own effect.
@@ -8940,7 +9125,7 @@ the editor, and the row plays it once you save.
 - **Import Shared File**, in + New, adds animations another MESH user shared with Share Data. If you
   add only one, it opens in the editor.
 
-## 18.8 When another program lights the LED controllers
+## 19.8 When another program lights the LED controllers
 
 Settings > Hardware Control can give your LED controllers to another program for some or all of the
 time. The rows here for that time are then held off, and a line at the top of the section says why,
@@ -8952,11 +9137,11 @@ with a **Hardware Control** button. Each row but the two combo ones has a Locked
 | LEDBlinky during play, MESH between games | In-Game Default, Per-Game Overrides, the launch, paused and exit animations, Combo Animations in Games and Combo Animations On Top |
 | Another program all the time, or none | All of these but the two combo rows |
 
-[LEDBlinky](#224-ledblinky) explains the two ways of sharing.
+[LEDBlinky](#234-ledblinky) explains the two ways of sharing.
 
 ---
 
-# 19. WLED Setup Guide
+# 20. WLED Setup Guide
 
 **Mode: Basic and Advanced.**
 
@@ -8967,7 +9152,7 @@ to MESH. You don't need to have used WLED before.
 WLED is free firmware for small Wi-Fi boards that control addressable LED strips. MESH sends it
 colours over your network, so a strip can show a game's colours, flash as you fire, drain with your
 ammo or play an animation. It can light arcade buttons too, if they have the right LEDs inside. See
-[Lighting your buttons with WLED](#197-lighting-your-buttons-with-wled).
+[Lighting your buttons with WLED](#207-lighting-your-buttons-with-wled).
 
 The steps were written for WLED v16.1.0, the newest release in January 2027. A newer one may name a
 setting differently.
@@ -8976,14 +9161,14 @@ setting differently.
 security fixes, and keeping up with them is highly recommended. See
 [Keep WLED up to date](#keep-wled-up-to-date).
 
-## 19.1 Before you start
+## 20.1 Before you start
 
-1. [Wire the strip](#193-wiring) to the board and its power supply.
-2. [Install WLED](#194-install-wled) from its web page, and join it to your Wi-Fi.
-3. [Tell WLED about your strip](#195-set-up-your-strips-in-wled), and divide it into parts if you want them
+1. [Wire the strip](#203-wiring) to the board and its power supply.
+2. [Install WLED](#204-install-wled) from its web page, and join it to your Wi-Fi.
+3. [Tell WLED about your strip](#205-set-up-your-strips-in-wled), and divide it into parts if you want them
    to light separately.
 4. In MESH, press **Scan LED Controllers** on Lighting > LED Controllers, and
-   [add what it finds](#196-add-it-to-mesh).
+   [add what it finds](#206-add-it-to-mesh).
 5. Press **Identify Lights** to check each light, then choose what it does in a game.
 
 ### Which setup is yours
@@ -8994,22 +9179,23 @@ security fixes, and keeping up with them is highly recommended. See
 | One strip with parts that light separately, such as each side of your cabinet | [One strip in several parts](#one-strip-in-several-parts) |
 | Several strips, each with a data wire of its own | [A strip on each output](#a-strip-on-each-output) |
 | Several strips, and at least one is in several parts | [A mix of both](#a-mix-of-both) |
-| Arcade buttons with addressable LEDs inside | [Lighting your buttons with WLED](#197-lighting-your-buttons-with-wled) |
-| Several boards, an RGBW strip, a grid of LEDs or a USB cable in place of Wi-Fi | One of the setups above, then [Other setups](#198-other-setups) |
+| Arcade buttons with addressable (ARGB) LEDs inside | [Lighting your buttons with WLED](#207-lighting-your-buttons-with-wled) |
+| Several boards, an RGBW strip, a grid of LEDs or a USB cable in place of Wi-Fi | One of the setups above, then [Other setups](#208-other-setups) |
 
 ### Words this guide uses
 
 | Word | What it means |
 |---|---|
 | **Firmware** | The program that runs on the board. Putting it on the board is called flashing |
-| **LED controller** | MESH's name for a board that drives LEDs. Each one has its own box on Lighting > [LED Controllers](#16-led-controllers) |
+| **LED controller** | MESH's name for a board that drives LEDs. Each one has its own box on Lighting > [LED Controllers](#17-led-controllers) |
+| **Addressable** | Each LED can show its own colour. Shops often call these ARGB LEDs |
 | **Output** | One data pin on the board, with a strip wired to it |
 | **GPIO** | The number of a pin on the board |
 | **Segment** | A part of a strip that WLED treats as one light, such as the left side of your cabinet. A strip starts as one segment |
 | **Light** | Anything MESH colours on its own. On a strip, a light is usually one segment |
 | **Preset** | A look you save in WLED, with a number from 1 to 250 |
 
-## 19.2 What you need
+## 20.2 What you need
 
 - **A board** that WLED supports. See [Choosing a board](#choosing-a-board).
 - **An addressable LED strip,** on which each LED can show its own colour. The common one is the
@@ -9028,6 +9214,9 @@ Please pick an original **ESP32** if you are buying one. WLED supports it the mo
 most outputs, and it is the only one with a WLED build for a network cable. The table starts with the
 best choice, and **Recommended** marks the boards worth buying new.
 
+**MESH's guides aren't endorsements.** Please research any product they mention before you buy it, and
+don't assume that it will work with your setup.
+
 | Rank | Board | Recommended | Outputs | Segments | Network cable | Pick it if |
 |:---:|---|:---:|---|---|:---:|---|
 | 1 | **ESP32** | ✓ | Up to 16 | 32, or 64 with PSRAM | ✓ | You want the safe choice |
@@ -9044,7 +9233,7 @@ separately, and the one round the cabinet in this guide has three.
 **A network cable is steadier than Wi-Fi.** The WT32-ETH01, the ESP32-POE and some QuinLED boards
 have a socket for one.
 
-## 19.3 Wiring
+## 20.3 Wiring
 
 Please turn the power off before you change any wiring, and ask someone qualified about anything on
 the mains side of a power supply.
@@ -9087,7 +9276,7 @@ have.
 
 WLED has [wiring diagrams](https://kno.wled.ge/basics/wiring-guides/) for other strips and supplies.
 
-## 19.4 Install WLED
+## 20.4 Install WLED
 
 ### Put WLED on the board
 
@@ -9168,7 +9357,7 @@ address** on the same page. Please don't leave it blank, as MESH's scan needs it
 
 ![A fixed address and a name in WLED.](manual/images/page-wled-address.png)
 
-## 19.5 Set up your strips in WLED
+## 20.5 Set up your strips in WLED
 
 WLED numbers its LEDs in one long run that starts at **0**. A strip of 120 LEDs is 0 to 119. If you
 have several strips, each one carries on from the last.
@@ -9199,7 +9388,7 @@ long.
 **If red shows as green,** change the strip's Color Order. Most WS2812B strips use GRB.
 
 That is all WLED needs. It treats the whole strip as one segment, and sets that up again each time it
-starts. Go to [Add it to MESH](#196-add-it-to-mesh), where the scan adds the strip as one light with a
+starts. Go to [Add it to MESH](#206-add-it-to-mesh), where the scan adds the strip as one light with a
 **Start** of 0 and an **LED Count** of 120.
 
 ### One strip in several parts
@@ -9322,7 +9511,7 @@ are on **Config > Sync Interfaces**, under Realtime.
 **Force max brightness** is your choice. With it off, WLED's own brightness slider dims MESH's
 colours.
 
-## 19.6 Add it to MESH
+## 20.6 Add it to MESH
 
 MESH finds your board with a scan of your network, and adds a light for each of its segments.
 
@@ -9358,10 +9547,10 @@ be on a choice that has MESH in it.
 
 | You want | Go to |
 |---|---|
-| A strip that flashes as you fire, or drains with your ammo or life | Lighting > [Effect Stacks](#17-effect-stacks) |
+| A strip that flashes as you fire, or drains with your ammo or life | Lighting > [Effect Stacks](#18-effect-stacks) |
 | To make or change an animation | Lighting > [Animations](#153-animations) |
-| One colour or one animation on every strip while you play | Lighting > [Settings](#18-lighting-settings), under Other Lights |
-| What your strips do between games | Lighting > [Settings](#18-lighting-settings) |
+| One colour or one animation on every strip while you play | Lighting > [Settings](#19-lighting-settings), under Other Lights |
+| What your strips do between games | Lighting > [Settings](#19-lighting-settings) |
 
 An LED Count lets MESH draw inside a light. Ammo can drain along it, and a rainbow can move through
 it. Without one, the whole light is one colour at a time.
@@ -9403,14 +9592,15 @@ neighbouring LEDs share a colour.
   this over your network, so for a controller on Serial, type its IP Address while the box is on
   Network, then change to Serial.
 
-## 19.7 Lighting your buttons with WLED
+## 20.7 Lighting your buttons with WLED
 
 WLED suits light strips best, but it can light arcade buttons if each one has an **addressable LED**
 inside. Their data wires join in a chain, from one button to the next, and WLED treats the whole chain
 as one strip.
 
 **Most lit arcade buttons aren't like this.** A button with a plain LED, or an RGB LED with a wire for
-each colour, needs an LED controller made for buttons, such as a PacLED64.
+each colour, needs an LED controller made for buttons, such as a PacLED64. See
+[Choosing an LED Controller](#16-choosing-an-led-controller).
 
 ### Add each button to MESH
 
@@ -9420,7 +9610,7 @@ Count, so WLED can keep the whole chain as one segment.
 1. Wire the chain to an output of its own. Set it up as in
    [One strip as one light](#one-strip-as-one-light), with the number of LEDs in the chain as its
    **Length**.
-2. [Add the controller to MESH](#196-add-it-to-mesh), and check that it is on **DDP**.
+2. [Add the controller to MESH](#206-add-it-to-mesh), and check that it is on **DDP**.
 3. In **Edit Lights**, the scan has added the chain as one light. Change that one to your first button,
    with its own name, Start and LED Count.
 4. Press **+ Add Segment** for each other button. Type its name, **Start** and **LED Count**. MESH fills
@@ -9460,7 +9650,7 @@ Panel > [Game Controls & Colours](#11-game-controls--colours).
 To have them play over the colour, set Game Colour Position to **Under Effect Stacks** on Lighting >
 Settings.
 
-## 19.8 Other setups
+## 20.8 Other setups
 
 ### Several boards or a long run
 
@@ -9506,7 +9696,7 @@ A universe holds 170 RGB LEDs, or 128 RGBW ones. WLED reads 9 universes on an ES
 and 20 on an ESP32 with the Ethernet build. Any LEDs past them stay dark, so use DDP for a strip that
 long.
 
-## 19.9 If something isn't right
+## 20.9 If something isn't right
 
 ### Nothing lights
 
@@ -9553,7 +9743,7 @@ Diagnostics > Device Monitor shows what MESH is sending.
 | A long strip is slow | Use DDP, with no more than 800 LEDs on an output |
 | WLED's own effects fight with MESH | Stop any other program, WLED timer or second WLED that controls this one |
 
-## 19.10 WLED's own pages
+## 20.10 WLED's own pages
 
 | Page | Where |
 |---|---|
@@ -9567,7 +9757,7 @@ Diagnostics > Device Monitor shows what MESH is sending.
 
 ---
 
-# 20. The Emulators tab
+# 21. The Emulators tab
 
 The Emulators tab tells MESH where your emulators are. MESH can then follow your games, install the
 [MSOP Plugin](#msop-plugin) into MAME and know when a game is paused.
@@ -9583,7 +9773,7 @@ that emulator's outputs too. Where MESH gives the same outputs, use MESH for mos
 nothing else has to be set up ([Which emulator to
 use](#34-which-emulator-to-use)).
 
-## 20.1 Adding your emulators
+## 21.1 Adding your emulators
 
 Every page but MAME's and TeknoParrot's works in the same way.
 
@@ -9592,12 +9782,12 @@ Every page but MAME's and TeknoParrot's works in the same way.
    type or once you leave the box.
 3. If you have another copy, press **+ Add Another**. MESH holds up to nine of each emulator.
 4. Read the line under each folder, which says what MESH found there. **Open Folder** opens it.
-5. Press **Set Up**, if the page has it ([Set Up and Remove](#202-set-up-and-remove)).
+5. Press **Set Up**, if the page has it ([Set Up and Remove](#212-set-up-and-remove)).
 
 On the Dolphin, DuckStation, Flycast, Keisho and Supermodel pages, that line names the variant, such
 as Dolphin (Nixxou). It is green if the emulator sends MESH its outputs, and amber if it doesn't,
 with what you can do about it. Mainline Dolphin's is neither while Lightgun Outputs is on, as MESH
-reads its games itself. Diagnostics > [Health Checks](#231-health-checks) says the
+reads its games itself. Diagnostics > [Health Checks](#241-health-checks) says the
 same for each folder you set, while the page's switch is on, with a button to the page.
 
 **Search** gives each copy it finds a row. It fills an empty row first, and leaves a folder you have
@@ -9638,12 +9828,12 @@ Search does the same as each page's.
 - A folder that an earlier row already has is marked in red, and MESH ignores that row.
 - Removing a row asks first if a folder is set. The first row always stays.
 - If Output Interception or Serve Windows Output in [Hardware
-  Control](#222-output-routing) stops MESH reading the way an emulator sends, MESH
+  Control](#232-output-routing) stops MESH reading the way an emulator sends, MESH
   can't hear it. The page says so, unless it is Namco 2x Systems. Set Up is then greyed, unless it
   can move the emulator to the network, as it can for Keisho and a newer Supermodel.
 - Each page links to the emulator's GitHub page, and to its website if it has one.
 
-## 20.2 Set Up and Remove
+## 21.2 Set Up and Remove
 
 An emulator often needs one of its own settings changed before MESH can hear it. **Set Up**, at the
 top of the page, changes it for you in every folder you have set, or for RetroArch in the first one.
@@ -9659,12 +9849,12 @@ top of the page, changes it for you in every folder you have set, or for RetroAr
 | TeknoParrot | Enable Outputs in each game that has it off, on Windows |
 
 Namco 2x Systems has nothing to turn on. MAME's page has its own switches for the MSOP Plugin and
-MAME's settings files ([MAME](#204-mame)).
+MAME's settings files ([MAME](#214-mame)).
 
 Close the emulator before you press either one, as it can save its own settings over the change.
 MESH refuses both while it runs. Set Up has a green edge while there is something to turn on. Once
 every folder is set up, only Remove is left. It turns the setting off even if you turned it on
-yourself, except in a [TeknoParrot](#2013-teknoparrot) game.
+yourself, except in a [TeknoParrot](#2113-teknoparrot) game.
 
 MESH changes these settings only when you press one of the two, press Set Up on Home, or finish the
 Setup Wizard or Finish Setting Up with the emulator's switch on. If the emulator was running then,
@@ -9699,7 +9889,7 @@ in the table above, your frontends and the Sinden software. If one has changed, 
 notification, and Home says what changed ([A program no longer set up for
 MESH](#a-program-no-longer-set-up-for-mesh)).
 
-## 20.3 Games MESH reads from memory
+## 21.3 Games MESH reads from memory
 
 Some lightgun games send no recoil or ammo of their own. MESH reads them from the emulator's memory
 instead, a hundred times a second, and sends each shot to your guns and lights. It changes nothing
@@ -9721,7 +9911,7 @@ names the game and its players, or says why MESH reads nothing.
 - MESH sends nothing for a game it reads while another game is running in MESH. It also sends
   nothing if the emulator was already running the game before your frontend's launch. That is only
   for a launch MESH knew by its title, by your own platform or, on Flycast, by a platform it runs.
-  The [Frontend Monitor](#236-frontend-monitor) says so.
+  The [Frontend Monitor](#246-frontend-monitor) says so.
 - If MESH can't read a game, each lightgun keeps its own recoil. That is when the emulator's
   Integration or Lightgun Outputs is off, PCSX2's PINE is off, or the game isn't in the tables. On
   Dolphin and PCSX2, MESH first gives your guns the platform's Game Start Settings.
@@ -9739,7 +9929,7 @@ names the game and its players, or says why MESH reads nothing.
   Seats](#player-seats-and-gauge-max) in the game's output profile gives those
   outputs to player 1.
 
-## 20.4 MAME
+## 21.4 MAME
 
 **Mode: Basic and Advanced.**
 
@@ -10113,7 +10303,7 @@ again.
   and its Enable MSOP Plugin are on.
 - On RetroBat, MESH checks along the `inipath` that RetroBat's launcher gives MAME.
 
-## 20.5 RetroArch
+## 21.5 RetroArch
 
 **Mode: Basic and Advanced.**
 
@@ -10125,7 +10315,7 @@ Once you press **Set Up**, it follows their pauses too, and a game's remap on it
 | RetroArch's playlists | Each game's platform, so console games get the right colours |
 | Its remap files | Colours that follow the controls you have remapped in a core ([Control Remap Following](#control-remap-following)) |
 | Its answer when MESH asks if a game is paused | The Panel View, Game Paused lighting, Turn Peripherals Off While a Game Is Paused, and a game's remap on its first play ([Game Pause on RetroArch](#game-pause-on-retroarch)) |
-| The Flycast core's outputs, and its lightgun games from its memory | Recoil and lights that react to the game ([Flycast](#208-flycast)) |
+| The Flycast core's outputs, and its lightgun games from its memory | Recoil and lights that react to the game ([Flycast](#218-flycast)) |
 
 RetroArch's other cores send no outputs, apart from [Recalbox's `mame0278`
 core](#recalbox). For recoil, rumble and lights that react to a MAME game, use
@@ -10160,7 +10350,7 @@ again. It shows once MESH can read a folder.
   begins with a drive, such as `C:\userdata`, please type it again.
 - MESH changes RetroArch's own files in three places, each time only when you ask and with a copy
   kept first. They are Network Commands below, the Flycast core's outputs from Set Up on the
-  [Flycast](#208-flycast) page, and Reset RetroArch's Remaps in [The Standard
+  [Flycast](#218-flycast) page, and Reset RetroArch's Remaps in [The Standard
   Layout](#the-standard-layout).
 
 ### Game Pause on RetroArch
@@ -10195,7 +10385,7 @@ Network Commands lets other devices on your local network send RetroArch command
   for RetroArch have Network Commands on already.
 - Each change in RetroArch's answer is a line on the Frontend Monitor.
 
-## 20.6 Dolphin
+## 21.6 Dolphin
 
 **Mode: Basic and Advanced.**
 
@@ -10229,7 +10419,7 @@ On macOS, Dolphin keeps a game's memory private, so Dolphin Integration is greye
 
 ### Lightgun Outputs on Dolphin
 
-[MESH reads](#203-games-mesh-reads-from-memory) the Wii lightgun games below from Dolphin's memory, with
+[MESH reads](#213-games-mesh-reads-from-memory) the Wii lightgun games below from Dolphin's memory, with
 mainline Dolphin or Dolphin (Nixxou). You change nothing in Dolphin.
 
 **Lightgun Outputs** is on by default, and greyed while Dolphin Integration is off. The line under
@@ -10334,7 +10524,7 @@ them, and any player with a trigger MESH can't hear.
 - Dolphin (Nixxou) sends the recoil of these games itself once its outputs are on, and MESH leaves
   them to it.
 
-## 20.7 DuckStation
+## 21.7 DuckStation
 
 **Mode: Basic and Advanced.**
 
@@ -10357,7 +10547,7 @@ the page is greyed with that reason.
 - Each lightgun has those start settings and keeps its own recoil until DuckStation (Nixxou) sends
   the game's outputs. MESH then takes them over.
 
-## 20.8 Flycast
+## 21.8 Flycast
 
 **Mode: Basic and Advanced.**
 
@@ -10370,7 +10560,7 @@ RetroArch. MESH gets a game's outputs from it in two ways, and they work togethe
 | MESH reads the game itself ([Lightgun Outputs](#lightgun-outputs-on-flycast)) | Recoil, ammo, life and damage in six lightgun games | Windows or Linux |
 
 Turn on **Flycast Integration**, set your Flycast folder and press **Set Up**. If you use the core,
-set your RetroArch folder on the [RetroArch](#205-retroarch) page and turn RetroArch Integration on.
+set your RetroArch folder on the [RetroArch](#215-retroarch) page and turn RetroArch Integration on.
 This page then has a line for the core in each RetroArch that holds it and a `retroarch.cfg`, and
 Set Up turns the outputs on in both.
 
@@ -10421,7 +10611,7 @@ change nothing in Flycast.
 
 **Lightgun Outputs** is on by default, and greyed on macOS and while Flycast Integration is off. The
 line under it names the game MESH reads, or says why it reads none. See [Games MESH reads from
-memory](#203-games-mesh-reads-from-memory).
+memory](#213-games-mesh-reads-from-memory).
 
 The start lamps come from Flycast itself, so please turn on Broadcast Digital Outputs for them.
 
@@ -10459,7 +10649,7 @@ with RetroArch.
 - MESH has no addresses for Flycast's other lightgun games or its Dreamcast games.
 - Each game's file has the name of the first set in it, such as `hotd2.json`.
 
-## 20.9 Keisho
+## 21.9 Keisho
 
 **Mode: Basic and Advanced.**
 
@@ -10482,7 +10672,7 @@ turns on `outputs_network` in `keisho.ini`, and sets the port to 8000, the one M
 | Linux | `$XDG_CONFIG_HOME/keisho`, or `~/.config/keisho` |
 | macOS | `~/Library/Application Support/Keisho` |
 
-## 20.10 Namco 2x Systems
+## 21.10 Namco 2x Systems
 
 **Mode: Basic and Advanced.**
 
@@ -10496,7 +10686,7 @@ it in. Each runs there under a short name of its own. If you built one from sour
 you run it from on this page. MESH then knows it, though the line says MESH finds none of the
 programs there by name.
 
-## 20.11 PCSX2
+## 21.11 PCSX2
 
 **Mode: Basic and Advanced.**
 
@@ -10573,7 +10763,7 @@ Two things to know before you turn PINE on:
 
 ### Lightgun Outputs on PCSX2
 
-[MESH reads](#203-games-mesh-reads-from-memory) each shot and the ammo count of the games below from
+[MESH reads](#213-games-mesh-reads-from-memory) each shot and the ammo count of the games below from
 PCSX2.
 
 **Lightgun Outputs** is on by default, and greyed while PCSX2 Integration is off. It needs PINE. The
@@ -10649,7 +10839,7 @@ so that one shot can kick twice.
   for one version alone. If every version has its value and yours matches none, the game gets no
   recoil or ammo, and the line under the switch and Health Checks say so.
 
-## 20.12 Supermodel
+## 21.12 Supermodel
 
 **Mode: Basic and Advanced.**
 
@@ -10683,14 +10873,14 @@ otherwise `win` on Windows.
 - If there is no program file to read, as with an AppImage, Set Up writes `win` on Windows. On Linux
   and macOS it can't turn the outputs on, and the line says to set `net` yourself if your Supermodel
   is from 6 May 2026 or later.
-- If Output Interception in [Hardware Control](#222-output-routing) has MESH read
+- If Output Interception in [Hardware Control](#232-output-routing) has MESH read
   Windows messages alone, Set Up writes `win`. It leaves a `net` you have set, and says that MESH
   isn't reading the network.
 - An older Supermodel can't be set up on Linux or macOS, so please update it. On Windows, it can't
   be set up while Output Interception or Serve Windows Output has MESH read the network alone.
   Please update it or check those two settings.
 
-## 20.13 TeknoParrot
+## 21.13 TeknoParrot
 
 **Mode: Basic and Advanced.**
 
@@ -10758,23 +10948,23 @@ their recoil from its outputs. Set Up on this page turns it on again, as it does
 
 ---
 
-# 21. The Settings tab
+# 22. The Settings tab
 
 The Settings tab holds how MESH behaves, who drives your hardware, and the settings of your
 peripherals and lights.
 
 | Page | What it sets | Mode |
 |---|---|---|
-| [MESH](#211-mesh) | MESH's look, updates, backups, start-up, voice and notifications | Basic and Advanced |
-| [Hardware Control](#22-hardware-control) | Who drives your peripherals and LED controllers | Basic and Advanced |
-| [Peripherals](#213-peripherals) | The same page as Peripherals > Settings | Basic and Advanced |
-| [Lighting](#214-lighting) | The same page as Lighting > Settings | Basic and Advanced |
-| [Companion Software](#215-companion-software) | Other programs to start and close with MESH | Advanced only |
+| [MESH](#221-mesh) | MESH's look, updates, backups, start-up, voice and notifications | Basic and Advanced |
+| [Hardware Control](#23-hardware-control) | Who drives your peripherals and LED controllers | Basic and Advanced |
+| [Peripherals](#223-peripherals) | The same page as Peripherals > Settings | Basic and Advanced |
+| [Lighting](#224-lighting) | The same page as Lighting > Settings | Basic and Advanced |
+| [Companion Software](#225-companion-software) | Other programs to start and close with MESH | Advanced only |
 
 **Search**, the magnifying glass on the row of tabs, looks for your words on every Settings page. It
 jumps to the first match, and dims the settings that don't match.
 
-## 21.1 MESH
+## 22.1 MESH
 
 **Mode: Basic and Advanced.**
 
@@ -10802,11 +10992,11 @@ on one to see whether it was downloaded, already up to date, taken from the cach
 
 - **Standard** keeps it in your user account. This is the default.
 - **Portable** keeps it with MESH, so that the two move together. The portable download starts
-  this way, and [Storage modes](#304-storage-modes) has the steps to use
+  this way, and [Storage modes](#314-storage-modes) has the steps to use
   Standard with it.
 
 Switching takes your data across and restarts MESH, after asking you ([Storage
-modes](#304-storage-modes)).
+modes](#314-storage-modes)).
 
 **Corrected Manuals** downloads a manual that was corrected after your version of MESH came out. On
 by default. You may want it off on a slow or limited connection ([Corrected
@@ -10826,7 +11016,7 @@ LEDBlinky.exe in a `Frontend` folder and the State Output Simulator in a `Tools`
 
 #### The Supporter Edition's own settings
 
-Four settings need a [supporter key](#25-the-supporter-edition). Without one, each is held at the
+Four settings need a [supporter key](#26-the-supporter-edition). Without one, each is held at the
 look in the last column under a gold lock. What you chose while you had a key is kept for when you
 add one again.
 
@@ -10916,12 +11106,12 @@ limit, and a long session of a game with many outputs can then fill hundreds of 
 
 ### Button Presses
 
-A [lighting group](#186-lighting-groups) or a combo can react to the buttons on your
+A [lighting group](#196-lighting-groups) or a combo can react to the buttons on your
 panel. This section decides whether MESH hears them while a game is in front.
 
 You need it only if your panel sends keys or mouse buttons, or a lightgun's trigger does. Joysticks,
 gamepads and encoders that act as game controllers are always heard. Diagnostics > [Input
-Monitor](#235-input-monitor) shows what MESH hears.
+Monitor](#245-input-monitor) shows what MESH hears.
 
 **Read Button Presses Outside MESH** is off by default.
 
@@ -10991,7 +11181,7 @@ MESH asks whether to turn it on when:
 | Report a problem | [Log Files](#log-files) |
 
 **Settings Files** has **Open MESH Settings Folder**, which opens the folder MESH's settings are in
-([Where the data lives](#302-where-the-data-lives)). An amber line shows
+([Where the data lives](#312-where-the-data-lives)). An amber line shows
 here if MESH couldn't load one of the files.
 
 #### Settings Bundle
@@ -11003,7 +11193,7 @@ A settings bundle is one .zip that holds your setup.
 - **Import from a MESH Folder** does the same from the folder another MESH keeps its settings in.
   For a portable MESH, pick the folder MESH is in. If there is a `MESH` folder beside it too, pick
   the one with the settings you want ([Storage
-  modes](#304-storage-modes)).
+  modes](#314-storage-modes)).
 
 Each first shows a list called **Contents**, with a line on what each group holds. Untick a group to
 leave it out of the bundle, or to keep yours on an import.
@@ -11104,7 +11294,7 @@ what you imported at once, and an output profile from the next game.
 
 **Submit for Inclusion** offers what you made for MESH's official data. It makes the same file, then
 opens its folder and the Data Submission form on MESH's GitHub page, which needs a free GitHub
-account ([Sharing what you make](#303-sharing-what-you-make)). The line
+account ([Sharing what you make](#313-sharing-what-you-make)). The line
 beside it opens the MESH Contributor and Data Terms.
 
 **More detail on sharing**
@@ -11354,7 +11544,7 @@ your panel's lights rest for them too.
 
 Nobody is rested if **No Colours for Players Who Sit a Game Out** is off. **Light Every Player's
 Controls in One-Player Games** lights every player's controls in a one-player game, so nobody is
-rested there either. Both are in [Lighting Settings](#184-during-play).
+rested there either. Both are in [Lighting Settings](#194-during-play).
 
 **More detail**
 
@@ -11403,7 +11593,7 @@ RetroBat. Please turn on any other yourself, and yours on Linux and macOS if it 
 
 Each one you turn on shows how to point it at MESH, what quitting it does to MESH, and the last
 thing MESH has heard from any frontend since it opened. [Setting up your
-frontend](#284-setting-up-your-frontend) takes each in turn.
+frontend](#294-setting-up-your-frontend) takes each in turn.
 
 ![Settings > MESH > Frontend with LaunchBox turned on.](manual/images/settings-frontend.png)
 
@@ -11419,7 +11609,7 @@ and older. For HyperSpin 2.0, please set the path in HyperHQ, as its steps show.
 
 **Close MESH When the Frontend Closes** closes MESH safely as you quit your frontend. Off by default,
 so MESH stays open, ready for when you start your frontend again. [When the Frontend
-Closes](#182-startup--shutdown) sets what your lights do until then. MESH stays open
+Closes](#192-startup--shutdown) sets what your lights do until then. MESH stays open
 with it on too if you started it with `-headless`, or if your frontend is PinballX, GameEx, MaLa or
 AtomicFE, as those don't tell MESH that they have closed.
 
@@ -11472,7 +11662,7 @@ switch of its own too, and a **Test** button that sends a sample. All are on by 
 |---|---|
 | Start-Up Summary | MESH has started, as one summary in place of several notifications |
 | Game Detected | A game has started, by its own outputs or from your frontend. It gives the game's title. A pinball table that DOF's log starts goes by its name there. If the log has only its rom, it goes by MAME's title, or by the rom if MAME has none |
-| Game Has No Control Colours Yet | A game ran with no colours. It is sent once for each game, which is then listed as SEEN on Game Controls & Colours. It needs [Record Games Missing Colours](#185-game-colours) on, which is the default |
+| Game Has No Control Colours Yet | A game ran with no colours. It is sent once for each game, which is then listed as SEEN on Game Controls & Colours. It needs [Record Games Missing Colours](#195-game-colours) on, which is the default |
 | Engines Hooking | MAME connected, or MESH started driving your peripherals or lights |
 | Problems Detected | Something needs your attention, such as a device MESH couldn't open or a port another program holds |
 | Question Waiting | MESH has a question while its window is minimised or in the tray |
@@ -11585,7 +11775,7 @@ read again. If Jump is player 1's Button 1 and player 2's Button 3, it is read o
 - The reading waits for the game's launch animation to end, and starts at least 4 seconds after the
   game does. On Windows it also waits for a sound an INI file is playing.
 - A pinball table is never read at its launch, but the hotkey reads one. [Game
-  Colours](#185-game-colours) says which games MESH treats as tables.
+  Colours](#195-game-colours) says which games MESH treats as tables.
 - If MESH isn't lighting the game, the voice tells you first and reads the controls with no lights
   flashing. It names LEDBlinky, the hooker program or DOFLinx if one of them lights the game, and
   tells you if MESH's lighting is off or paused.
@@ -11802,7 +11992,7 @@ list has a newer model of it.
   and MD5. If a download of Piper fails, fails its check or is cancelled, the Piper you had stays as
   it was.
 - The release MESH fetches is the one this version carries, or a newer one the MESH developer has
-  signed ([Updates, storage and platforms](#30-updates-storage-and-platforms)). MESH names the
+  signed ([Updates, storage and platforms](#31-updates-storage-and-platforms)). MESH names the
   release beside the program. It learns of a newer one as it checks for its own updates, and never
   downloads Piper by itself.
 - Update Piper replaces the program folder whole and leaves your voice models alone. MESH never
@@ -11921,26 +12111,26 @@ to, or replace the voice model with Import Voice Model.
   they take and, if MESH has prepared before, about how long that many takes.
 - If Piper or another program can't make a line, its own last words are in `Logs\read-aloud.log`.
 
-## 21.2 Hardware Control
+## 22.2 Hardware Control
 
 **Mode: Basic and Advanced.**
 
-See its own chapter, [Hardware Control](#22-hardware-control).
+See its own chapter, [Hardware Control](#23-hardware-control).
 
-## 21.3 Peripherals
+## 22.3 Peripherals
 
 **Mode: Basic and Advanced.**
 
 This is the same page as Peripherals > Settings ([The Peripherals
 tab](#142-settings)).
 
-## 21.4 Lighting
+## 22.4 Lighting
 
 **Mode: Basic and Advanced.**
 
-This is the same page as Lighting > Settings ([Lighting Settings](#18-lighting-settings)).
+This is the same page as Lighting > Settings ([Lighting Settings](#19-lighting-settings)).
 
-## 21.5 Companion Software
+## 22.5 Companion Software
 
 **Mode: Advanced only.**
 
@@ -11948,7 +12138,7 @@ MESH can start and close other programs with itself, such as a frontend helper, 
 on-screen display. You can list up to nine.
 
 Your hooker program, LEDBlinky and the Sinden software are set up on [Hardware
-Control](#22-hardware-control) instead, and the note at the top has a button to it. MESH won't take
+Control](#23-hardware-control) instead, and the note at the top has a button to it. MESH won't take
 any of them here, even if you haven't set them up there.
 
 1. Turn on the switch before **Companion Software**. It is off by default, and the rest is greyed
@@ -11984,7 +12174,7 @@ move up.
 
 ---
 
-# 22. Hardware Control
+# 23. Hardware Control
 
 **Mode: Basic and Advanced. INI Files, Pixelcade's Console Names and the rows under MESH runs your
 Hooker INI files are Advanced only.**
@@ -11996,14 +12186,14 @@ the Sinden software, or if you have a Pixelcade. The list on the left picks a se
 
 | Section | What it is for |
 |---|---|
-| [Hardware Controller](#221-hardware-controller) | What drives your peripherals and LED controllers |
-| [Output Routing](#222-output-routing) | How a game's outputs reach MESH and other programs |
-| [INI Files](#223-ini-files) | The files a hooker program reads |
-| [LEDBlinky](#224-ledblinky) | Sharing your LED controllers with LEDBlinky |
-| [DOFLinx](#225-doflinx) | Sharing your MAME games with DOFLinx |
-| [DOF Outputs](#226-dof-outputs) | Taking a pinball table's outputs from DOF |
-| [Pixelcade](#227-pixelcade) | Your Pixelcade marquee and Pulse strips |
-| [Sinden Software](#228-sinden-software) | Keeping your Sinden lightguns and MESH in step |
+| [Hardware Controller](#231-hardware-controller) | What drives your peripherals and LED controllers |
+| [Output Routing](#232-output-routing) | How a game's outputs reach MESH and other programs |
+| [INI Files](#233-ini-files) | The files a hooker program reads |
+| [LEDBlinky](#234-ledblinky) | Sharing your LED controllers with LEDBlinky |
+| [DOFLinx](#235-doflinx) | Sharing your MAME games with DOFLinx |
+| [DOF Outputs](#236-dof-outputs) | Taking a pinball table's outputs from DOF |
+| [Pixelcade](#237-pixelcade) | Your Pixelcade marquee and Pulse strips |
+| [Sinden Software](#238-sinden-software) | Keeping your Sinden lightguns and MESH in step |
 
 Peripherals > Settings and Lighting > Settings each say what drives their devices, with a button
 back to this page.
@@ -12016,7 +12206,7 @@ for a wrong one. Hooker Content Folder has no such line.
 first lists every setting it would change. The folders and files you chose, the Sinden profile MESH
 reads, a hooker program's launch settings and the Companion Software page stay as they are.
 
-## 22.1 Hardware Controller
+## 23.1 Hardware Controller
 
 **Hardware Controller** is the choice the rest of the page follows. The line beneath it says what
 your choice means.
@@ -12050,7 +12240,7 @@ Nothing, and only one program lights them at a time.
 - **The external program** lights them from its INI files. It shows only while an external program
   drives your peripherals, by that program's name once its folder is set.
 
-[LEDBlinky](#224-ledblinky) explains how the two take turns, and has this same dropdown.
+[LEDBlinky](#234-ledblinky) explains how the two take turns, and has this same dropdown.
 
 A change is made as you pick it. MESH asks first if it would stop MESH driving your peripherals or
 your LED controllers, or rewrite the files in a hooker program's folder. After a rewrite, restart
@@ -12092,7 +12282,7 @@ amber if the folder holds none of them, or more than one.
 
 MESH hands over your peripherals as you make the choice, and starts the program once it recognises
 it. To fill the program's folder with files, install or update the MSOP Plugin, then press **Hooker
-INI Game Files** in [INI Files](#223-ini-files). Each program can drive only some lightguns, as
+INI Game Files** in [INI Files](#233-ini-files). Each program can drive only some lightguns, as
 [Lightguns in each program](#lightguns-in-each-program)
 says.
 
@@ -12104,7 +12294,7 @@ are greyed until MESH recognises the program.
 
 - MESH writes its files each time the MSOP Plugin is installed or updated. An automatic update
   writes only to a folder that an install or update you started has already filled. While
-  Auto-Compile Hooker INI Files is on in [INI Files](#223-ini-files), it also writes each game's INI
+  Auto-Compile Hooker INI Files is on in [INI Files](#233-ini-files), it also writes each game's INI
   file as the game starts. Hook Of The Reaper takes its own kind of game files at an install or
   update.
 - Once you have pressed Hooker INI Game Files, or a game has started with Auto-Compile on, MESH
@@ -12139,7 +12329,7 @@ are greyed until MESH recognises the program.
 
 **What happens to files of your own**
 
-An install or update of the MSOP Plugin, or a rebuild from [INI Files](#223-ini-files), can change files
+An install or update of the MSOP Plugin, or a rebuild from [INI Files](#233-ini-files), can change files
 in the program's folder.
 
 | When | What MESH does there |
@@ -12193,10 +12383,10 @@ keeps using.
 
 The **Possible hardware conflict** notification doesn't come while an external program is your
 choice. While a program is named, the [live control
-command](#281-live-control-commands-run-while-mesh-is-open) that turns Native
+command](#291-live-control-commands-run-while-mesh-is-open) that turns Native
 Peripheral Control on is refused, and its answer gives the reason.
 
-## 22.2 Output Routing
+## 23.2 Output Routing
 
 A game's [outputs](#outputs) tell MESH what is happening, such as a gun firing or
 a lamp turning on. Emulators and output programs send them over the network, as Windows messages, or
@@ -12232,7 +12422,7 @@ the network. Off by default.
 **MSOP Ingest Port** is where the MSOP Plugin sends its outputs to MESH when MAME doesn't pass them
 on itself. Leave it at 8004 unless another program uses that port.
 
-The **DOF Outputs** button opens [DOF Outputs](#226-dof-outputs).
+The **DOF Outputs** button opens [DOF Outputs](#236-dof-outputs).
 
 **More detail**
 
@@ -12282,7 +12472,7 @@ their games.
 | [Namco 2x Systems](#namco-2x-systems) | Namco System 21, 22 and 23 | They are always on |
 | [Flycast](#flycast) | Sega Naomi, Naomi 2 and Atomiswave | Broadcast Digital Outputs |
 
-[The Emulators tab](#20-the-emulators-tab) has a **Set Up** button for TeknoParrot, Keisho,
+[The Emulators tab](#21-the-emulators-tab) has a **Set Up** button for TeknoParrot, Keisho,
 Supermodel and Flycast, and [Which emulator to
 use](#34-which-emulator-to-use) helps you pick one for each platform.
 [Outputs by Emulator](#4-outputs-by-emulator) lists what each game sends.
@@ -12293,7 +12483,7 @@ Namco 2x Systems programs share Namco22.
 #### TeknoParrot
 
 Each supported game has an **Enable Outputs** setting in TeknoParrot, off by default. Choose your
-TeknoParrot folder on [Emulators > TeknoParrot](#2013-teknoparrot), and **Set Up**
+TeknoParrot folder on [Emulators > TeknoParrot](#2113-teknoparrot), and **Set Up**
 there turns it on in every game that has it. Please close TeknoParrot first. Set Up can't run while
 MESH isn't listening for Windows messages. With **TeknoParrot Integration** on, Health Checks names
 the games that still have it off, apart from any that Home already names.
@@ -12302,7 +12492,7 @@ The outputs come from OutputBlaster, TeknoParrot's open-source output plugin, an
 them. If a game sends nothing with Enable Outputs on, please check that `OutputBlaster.dll` is in the
 game's folder, as [OutputBlaster's page](https://github.com/Boomslangnz/OutputBlaster) explains. Most
 lightgun games need U-Shoot or DemulShooter instead ([what each game
-needs](#2013-teknoparrot)).
+needs](#2113-teknoparrot)).
 
 TeknoParrot's own force feedback comes from FFBlaster. It is closed source, locked behind a paid
 TeknoParrot subscription, and has no public documentation. For that reason, its compatibility with
@@ -12313,7 +12503,7 @@ MESH can't be confirmed, but it should work.
 | Lamp | What lights it |
 |---|---|
 | The main lamp and the buttons, and the lamp Maximum Tune sends for its speaker rings | MESH's Lamp Colour and Button Colour effects |
-| The woofer, side and rear lamps, and any other colour lamp | An effect you make with a Channel Mix event ([Effect Stacks](#17-effect-stacks)) |
+| The woofer, side and rear lamps, and any other colour lamp | An effect you make with a Channel Mix event ([Effect Stacks](#18-effect-stacks)) |
 
 **More detail**
 
@@ -12325,7 +12515,7 @@ MESH can't be confirmed, but it should work.
   is switched off.
 - OutputBlaster sends Windows messages unless its own settings say otherwise. MESH then can't hear
   it if Output Interception is Exclusive with Network preferred, or while Serve Windows Output stops
-  MESH listening ([Output Routing](#222-output-routing)).
+  MESH listening ([Output Routing](#232-output-routing)).
 - TeknoParrot names each game by its title, which MESH looks up in `events/game_name_aliases.json`.
   To add titles, copy that file into `events` in your User folder and add them to the copy. MESH
   then reads your copy alone, so keep what is already in it. Its Platform field names the profile
@@ -12419,7 +12609,7 @@ ends. These programs use MAME's own names for the games too.
 #### Flycast
 
 Flycast sends MESH the start lamps of its lightgun games once **Broadcast Digital Outputs** is on
-([Flycast](#208-flycast)). On Windows and Linux, MESH reads the recoil, ammo, life
+([Flycast](#218-flycast)). On Windows and Linux, MESH reads the recoil, ammo, life
 and damage of the ones it knows from Flycast's memory ([Lightgun Outputs on
 Flycast](#lightgun-outputs-on-flycast)).
 
@@ -12519,7 +12709,7 @@ is not used.
   emulator, while the page's switch is on. A renamed copy of Supermodel is still Supermodel, and the
   program Dolphin (Nixxou) starts to send its outputs is Dolphin's.
 - A program in the folder of one of your MAMEs, or with the same file name as one, is MAME. A MAME
-  you haven't added on [Emulators > MAME](#204-mame) is a program MESH doesn't know.
+  you haven't added on [Emulators > MAME](#214-mame) is a program MESH doesn't know.
 - A folder set for two emulators names neither. Nor does a folder of your operating system's own
   programs, or one on its search path.
 - Where MESH can't read who has port 8000, as on a Mac, and nothing else proves the sender, the note
@@ -12570,7 +12760,7 @@ is not used.
 - An Output Monitor log export has a line for each choice under How Each Output Profile Was Picked,
   with everything it was made from. A pin that was not used is named there.
 
-## 22.3 INI Files
+## 23.3 INI Files
 
 **Advanced only.** Hooker programs read an INI file for each game, and MESH can write those from
 your output profiles. You need this section only if you run INI files.
@@ -12592,7 +12782,7 @@ game later.
 **More detail**
 
 - Auto-Compile skips a game with no output profile, a profile that uses no devices, and a pinball
-  table. [Game Colours](#185-game-colours) says which games MESH treats as tables.
+  table. [Game Colours](#195-game-colours) says which games MESH treats as tables.
 - **Hooker INI Game Files** waits up to 10 seconds for your MAME folders, as the files depend on
   which MSOP Plugin you have. If MESH can't tell, it names the one the files are for.
 - MESH's own copies, in GamesExportINI, keep the LED-Wiz and Ultimarc commands, which MESH can leave
@@ -12600,7 +12790,7 @@ game later.
   program](#using-an-external-program)). Where a link makes the two folders one, there is one copy
   of each file, and MESH can leave those commands out of it.
 
-## 22.4 LEDBlinky
+## 23.4 LEDBlinky
 
 [LEDBlinky](#ledblinky-2) is another program that lights LED controllers. It and
 MESH can share yours, with one lighting them during a game and the other between games.
@@ -12608,7 +12798,7 @@ MESH can share yours, with one lighting them during a game and the other between
 ![Settings > Hardware Control > LEDBlinky, sharing the LED controllers with MESH.](manual/images/hardware-ledblinky.png)
 
 **Lights the LED Controllers** is the same choice as in [Hardware
-Controller](#221-hardware-controller), so a change in either place changes both.
+Controller](#231-hardware-controller), so a change in either place changes both.
 
 | Choice | During a game | Between games |
 |---|---|---|
@@ -12663,7 +12853,7 @@ the folder holds a LEDBlinky that can start.
   reading ends, or for 20 seconds after the game starts, then starts LEDBlinky.
 - If MESH can't find or start LEDBlinky, MESH lights that game itself, using the greyed settings
   above as you left them. Health Checks and the [Frontend
-  Monitor](#236-frontend-monitor) say why.
+  Monitor](#246-frontend-monitor) say why.
 
 ### Using MESH's lighting tools
 
@@ -12721,15 +12911,15 @@ seconds after you finish. If you use several in a row, LEDBlinky opens again onc
   MESH is lighting the LED controllers. It counts the frontend events that were passed and says when
   any reached nothing. If MESH couldn't start passing them on, it asks you to restart MESH.
 - **Companion Software** won't take LEDBlinky.exe or another program in its folder, as this section
-  starts it ([Companion Software](#215-companion-software)).
+  starts it ([Companion Software](#225-companion-software)).
 
 While MESH lights the LED controllers, a [frontend](#frontends) that calls MESH
 can also show each game's control colours as you browse ([Frontend
-events](#283-frontend-events-ledblinky-style)). That needs Game Colours on and a
+events](#293-frontend-events-ledblinky-style)). That needs Game Colours on and a
 Frontend Preview Time other than No browse previews, and doesn't happen under **MESH during play,
 LEDBlinky between games**.
 
-## 22.5 DOFLinx
+## 23.5 DOFLinx
 
 DOFLinx lights MAME games from files of its own. This section shares your MAME games between DOFLinx
 and MESH, so that they don't light the same lights at once. It is for Windows only, and is marked
@@ -12759,7 +12949,7 @@ Without it, nothing lights them in DOFLinx's games.
 which gives DOFLinx every MAME game.
 
 These three choices are greyed, with the reason, on Linux and macOS and while
-[LEDBlinky](#224-ledblinky) has a part in lighting your LED controllers. The last two are also greyed
+[LEDBlinky](#234-ledblinky) has a part in lighting your LED controllers. The last two are also greyed
 until DOFLinx Lights Its Own Games is on. The Setup Wizard has the folder and the same choices on
 its Lighting step, under **I use DOFLinx**. DOFLinx Lights Its Own Games starts on there if you
 haven't set DOFLinx up yet.
@@ -12816,7 +13006,7 @@ DOFLinx needs two things from the rest of your setup.
   and its config folder. DOFLinx's MAME files are in the folder that `PATH_MAME` names in
   `DOFLinx.INI`, or in DOFLinx's own. MESH only reads the MAME files. It changes `DOFLinx.INI` only
   when you use [Button Links](#button-links).
-- The [Frontend Monitor](#236-frontend-monitor)'s DOFLinx lines show what MESH
+- The [Frontend Monitor](#246-frontend-monitor)'s DOFLinx lines show what MESH
   read, each command it sent with DOFLinx's answer, and who lights each MAME game.
 
 ### LED Controllers Kept From DOF
@@ -12835,7 +13025,7 @@ any, keeps a copy of each file first, and restarts DOFLinx between games if it i
 | DOF opened others too, or there is no such shortcut | It lists MESH's LED controllers in DOF's cabinet file, as ones for DOF to leave alone. DOF still finds the others |
 
 **Remove** puts each file back from its copy, and restarts DOFLinx if it is running. If you pressed
-Set Up in [DOF Outputs](#226-dof-outputs) after this one, press Remove there first ([Before you stop
+Set Up in [DOF Outputs](#236-dof-outputs) after this one, press Remove there first ([Before you stop
 using MESH](#before-you-stop-using-mesh)).
 
 **More detail**
@@ -12911,7 +13101,7 @@ for a light with one LED.
 | DOFLinx can light the same LED controllers as MESH in the games MESH hands it | Press Set Up on LED Controllers Kept From DOF, or turn on Allow DOFLinx to Drive All LED Controllers |
 | Visual Pinball or PinballX can light the same LED controllers as MESH | Change its cabinet file ([Keep DOF off your LED controllers by hand](#keep-dof-off-your-led-controllers-by-hand)) |
 | DOFLinx lights no button in its games | Press + Add on Button Links, or turn off Allow DOFLinx to Drive All LED Controllers |
-| Both can light the Pulse strips | Turn on DOFLinx Lights Its Own Games. You can also set **Who Lights Your Pulse Strips** in [Pixelcade](#227-pixelcade) to Pixelcade in Games, MESH Between Games, or turn off the strips' LED controller |
+| Both can light the Pulse strips | Turn on DOFLinx Lights Its Own Games. You can also set **Who Lights Your Pulse Strips** in [Pixelcade](#237-pixelcade) to Pixelcade in Games, MESH Between Games, or turn off the strips' LED controller |
 | Both send the Pixelcade marquee | Turn on DOFLinx Lights Its Own Games, or set **Shows the Marquee** to DOFLinx |
 | DOFLinx's attract mode shows marquees while MESH shows the marquee | Set `ATTRACT_MARQUEE_TIME` to 0 in `DOFLinx.INI` and restart DOFLinx, or set Shows the Marquee to DOFLinx |
 
@@ -12944,7 +13134,7 @@ for a light with one LED.
 ### Before you stop using MESH
 
 Press **Remove** on LED Controllers Kept From DOF and on Button Links, and on MESH's Node in DOF's
-Cabinet File under [DOF Outputs](#226-dof-outputs). DOF's files, DOFLinx's Startup shortcut and
+Cabinet File under [DOF Outputs](#236-dof-outputs). DOF's files, DOFLinx's Startup shortcut and
 `DOFLinx.INI` are then as they were before MESH, unless something else has changed them since.
 
 LED Controllers Kept From DOF and DOF Outputs can both change the same cabinet file. Please press
@@ -12964,7 +13154,7 @@ it was made.
 choices back to their defaults. If that stops DOFLinx lighting the buttons while MESH's links are in
 `DOFLinx.INI`, it asks whether to remove them, unless a game is running.
 
-## 22.6 DOF Outputs
+## 23.6 DOF Outputs
 
 DOF, the DirectOutput Framework, works the lights and toys on a pinball cabinet. Visual Pinball,
 PinballX and DOFLinx all use it. This section has DOF send its outputs to MESH too, so that a
@@ -13177,7 +13367,7 @@ three colours is three Levels. Pick each new row's Event yourself.
 
 **More detail**
 
-- Read From DOFLinx needs your folder set in [DOFLinx](#225-doflinx), and DOFLinx to have run once since
+- Read From DOFLinx needs your folder set in [DOFLinx](#235-doflinx), and DOFLinx to have run once since
   you pressed Set Up. It leaves your own rows and `DOFLinx.INI` as they are.
 - If two rows have the same channel or the same name, only the first is read.
 - The line under Channels lists the first 12 channels with no name, then how many more there are.
@@ -13227,7 +13417,7 @@ outputs it sets.
   list MESH, or lists it at another address or universe. It also says when MESH can't listen, or
   when no channel has a name.
 
-## 22.7 Pixelcade
+## 23.7 Pixelcade
 
 MESH shows your games on a Pixelcade marquee through pixelweb, Pixelcade's own software. Each Pulse
 strip is an LED controller, set up on [Lighting > LED Controllers](#pixelcade-1).
@@ -13252,7 +13442,7 @@ The port is 8080 unless you change it.
 **Shows the Marquee** picks the one program that shows your games on the marquee. The choices are
 **MESH**, the default, **Your Frontend**, **LEDBlinky** and **DOFLinx**. If you pick another, please
 turn Pixelcade on in that program. Please turn it off in the rest, so that they don't take turns
-with it. Leave it on in DOFLinx if [DOFLinx Lights Its Own Games](#225-doflinx) is on, as DOFLinx then
+with it. Leave it on in DOFLinx if [DOFLinx Lights Its Own Games](#235-doflinx) is on, as DOFLinx then
 shows its own games.
 
 **The software MESH needs** is pixelweb 8.1.2 or newer. A V2 board also needs the latest firmware
@@ -13275,7 +13465,7 @@ update it in Pixelcade's Companion.
 
 These choices, and the rest of this section apart from LCD Marquee, are live while **Shows the
 Marquee** is MESH. Your frontend has to tell MESH of each moment ([Frontend
-events](#283-frontend-events-ledblinky-style)). Without that, the marquee shows only
+events](#293-frontend-events-ledblinky-style)). Without that, the marquee shows only
 the games that start.
 
 | Moment | Choices, with the default first |
@@ -13324,7 +13514,7 @@ Text, unless your frontend's start or close shows Text. An LCD scrolls at a spee
 
 **Startup & Shutdown ▸** opens the page where MESH's Startup and Shutdown Animations are set. Your
 Pulse strip plays those, and your lights have a When the Frontend Closes of their own there
-([Startup & Shutdown](#182-startup--shutdown)).
+([Startup & Shutdown](#192-startup--shutdown)).
 
 **More detail**
 
@@ -13351,7 +13541,7 @@ Pulse strip plays those, and your lights have a When the Frontend Closes of thei
 ### During a Game
 
 **Game Events on the Marquee** plays the Pixelcade effects that your [effect
-stacks](#17-effect-stacks) name, on your marquees or on a zone of your Pulse strip. On by default. It
+stacks](#18-effect-stacks) name, on your marquees or on a zone of your Pulse strip. On by default. It
 also plays Pixelcade's resume effect when you unpause a game. The effects on a Pulse strip's zone
 still play while another program shows the marquee.
 
@@ -13404,7 +13594,7 @@ is 2 by default. The game's artwork then comes back.
   on with **Pixelcade in Games, MESH Between Games**, and so do DOFLinx's in the games it lights.
 - While DOFLinx runs with **DOFLinx Lights Its Own Games** on, and is set up for Pixelcade, it lights
   the strips in each MAME game it has a file for. With **Games Without a DOFLinx File** on DOFLinx
-  Lights Them, it lights them in every MAME game ([DOFLinx](#225-doflinx)).
+  Lights Them, it lights them in every MAME game ([DOFLinx](#235-doflinx)).
 
 ### Smart Lights
 
@@ -13444,7 +13634,7 @@ In LCD HDMI Mode, Pixelcade's LCD bar runs from the computer's second HDMI outpu
 gives the LCD's address, and MESH uses that address by itself. One you type under Its Own Address
 comes first.
 
-## 22.8 Sinden Software
+## 23.8 Sinden Software
 
 Sinden lightguns usually get their recoil through Sinden's own program, the Sinden Lightgun
 Software, so it has to be open while you play. This section links that program to MESH. MESH can
@@ -13459,7 +13649,7 @@ MESH, so its recoil needs neither the program nor this section. The gun still ai
 Sinden software.
 
 The section is greyed unless MESH drives your peripherals, under the first two choices in
-[Hardware Controller](#221-hardware-controller).
+[Hardware Controller](#231-hardware-controller).
 
 ### Linking the software
 
@@ -13641,7 +13831,7 @@ the gun can't aim, as only the Sinden software turns what its camera sees into a
 
 ---
 
-# 23. The Diagnostics tab
+# 24. The Diagnostics tab
 
 **Mode: Basic and Advanced.**
 
@@ -13650,13 +13840,13 @@ dark or a device doesn't react. Start with Health Checks.
 
 | Page | What it answers |
 |---|---|
-| [Health Checks](#231-health-checks) | Is something in my setup wrong? |
-| [Output Monitor](#232-output-monitor) | What is the game sending? |
-| [Gauge Scales](#233-gauge-scales) | What does MESH count as a full magazine or full life? |
-| [Device Monitor](#234-device-monitor) | What is MESH sending to my devices? |
-| [Input Monitor](#235-input-monitor) | Does MESH hear my buttons? |
-| [Frontend Monitor](#236-frontend-monitor) | Does my frontend tell MESH about each game? |
-| [Live Tests](#237-live-tests) | Does a device react, with no game running? |
+| [Health Checks](#241-health-checks) | Is something in my setup wrong? |
+| [Output Monitor](#242-output-monitor) | What is the game sending? |
+| [Gauge Scales](#243-gauge-scales) | What does MESH count as a full magazine or full life? |
+| [Device Monitor](#244-device-monitor) | What is MESH sending to my devices? |
+| [Input Monitor](#245-input-monitor) | Does MESH hear my buttons? |
+| [Frontend Monitor](#246-frontend-monitor) | Does my frontend tell MESH about each game? |
+| [Live Tests](#247-live-tests) | Does a device react, with no game running? |
 
 **If a game does nothing,** look at the Output Monitor while it runs. If nothing arrives, the game
 or its emulator isn't sending [outputs](#outputs), and [What MESH needs from a
@@ -13681,7 +13871,7 @@ The Output, Device, Input and Frontend Monitors work the same way.
 - **Wrap Text**, on by default, puts a long line on more than one row. Off, point at a line to read
   it whole. The Output Monitor doesn't have it.
 
-## 23.1 Health Checks
+## 24.1 Health Checks
 
 Health Checks looks over your whole setup. It runs as you open the page, and **Refresh** runs it
 again. It changes none of your settings.
@@ -13717,11 +13907,11 @@ what each one leaves out.
 | **Players and devices** | A player with no device, address or profile, a Sinden gun that isn't attached, and Sinden settings that would stop recoil |
 | **Panel and lights** | Lights that aren't on a control, controls with no light, two buttons that send one key, presses that don't match an Input Map, and presses MESH can't hear during a game. **Game Fit** lists the controls a game needs that your panel can't show |
 | **LED controllers and encoders** | A board that can't be reached, or has the wrong firmware or permission. Which program lights each gun's LEDs, and the Brook x RPEG's handover |
-| **Other programs** | A hooker program, LEDBlinky, DOFLinx, Pixelcade, Visual Pinball or PinballX that could drive the same devices as MESH, and whether [Outputs From DOF](#226-dof-outputs) is working |
+| **Other programs** | A hooker program, LEDBlinky, DOFLinx, Pixelcade, Visual Pinball or PinballX that could drive the same devices as MESH, and whether [Outputs From DOF](#236-dof-outputs) is working |
 | **Emulators** | Whether each one sends its outputs, and whether MESH can read the games it reads from memory |
 | **Your frontend** | Whether it has called MESH since MESH started. On Windows, whether LaunchBox points at this MESH |
 | **Programs MESH sets up** | One that is turned on in MESH but isn't set up, or no longer is |
-| **A venue's licence** | A Commercial Licence year that has ended. MESH keeps running ([About](#241-about)) |
+| **A venue's licence** | A Commercial Licence year that has ended. MESH keeps running ([About](#251-about)) |
 
 ### What the findings mean
 
@@ -13787,7 +13977,7 @@ for MESH](#a-program-no-longer-set-up-for-mesh)).
   Hardware Control.
 
 **Games MESH reads from memory.** PCSX2, Dolphin and Flycast each have a row for their [lightgun
-outputs](#203-games-mesh-reads-from-memory), while their integration is on.
+outputs](#213-games-mesh-reads-from-memory), while their integration is on.
 
 - With no game running, it gives the number of games MESH can read.
 - During a game, it names the game and each player's USB port in PCSX2, or Wii Remote in Dolphin.
@@ -13804,7 +13994,7 @@ outputs](#203-games-mesh-reads-from-memory), while their integration is on.
   or Flycast that changes too fast to be one.
 - On macOS, Flycast's row says that Flycast keeps a game's memory private.
 
-## 23.2 Output Monitor
+## 24.2 Output Monitor
 
 The Output Monitor shows every output the running game sends, as it arrives. It records from when
 MESH starts, so you can open it partway through a game.
@@ -13856,7 +14046,7 @@ up to a disk limit shared with the Device Monitor. They are cleared by Reset Log
 Multi-Game Log off, and as MESH closes. If an export has lost its oldest lines, it says so at the
 top.
 
-## 23.3 Gauge Scales
+## 24.3 Gauge Scales
 
 A gauge on Auto needs to know what full is, such as a magazine of 6 or of 30. Gauge Scales shows
 what MESH uses for each game, and lets you set it yourself. The running game is first, then each
@@ -13886,7 +14076,7 @@ game with a value, by platform.
   2 is full at 20 for now." after a pickup. It goes once that player's top is the scale again, which
   a refill usually does. A pinned gauge has no such line.
 
-## 23.4 Device Monitor
+## 24.4 Device Monitor
 
 The Device Monitor shows every command MESH sends to your
 [peripherals](#peripheral) and [LED
@@ -13907,7 +14097,7 @@ first if it has any.
 - **Force Feedback Only** shows which wheel or gamepad each player's force feedback opened, each
   force command a profile mapped, and any effect the device refused.
 - **Refresh Devices** reads your devices again.
-- **Live Tests ▸** opens [Live Tests](#237-live-tests), where you can send a command to one device.
+- **Live Tests ▸** opens [Live Tests](#247-live-tests), where you can send a command to one device.
 
 **What the log says**
 
@@ -13953,7 +14143,7 @@ in.
 - If a game began before the oldest row that is left, use Export Session Log for it.
 - A force feedback row has the kind FFB.
 
-## 23.5 Input Monitor
+## 24.5 Input Monitor
 
 The Input Monitor shows every press MESH hears from game controllers, your panel's keys and mouse
 buttons. Press each button in turn to see that it arrives, and which control MESH takes it for.
@@ -14044,7 +14234,7 @@ Settings](#combos), they say:
   Trial](#122-the-timeline). A combo of two steps needs one
 - as the game ends, how many were performed and how many broke.
 
-## 23.6 Frontend Monitor
+## 24.6 Frontend Monitor
 
 The Frontend Monitor shows every call your [frontend](#frontends) makes to MESH.
 It records from when MESH starts. You can also see whether your frontend's pause screen sends Game
@@ -14063,7 +14253,7 @@ from.
 | Source | What its lines are |
 |---|---|
 | A frontend, by its program's name | The calls it made |
-| **A Script or Plug-in** | Calls to MESH's event port ([Frontend events](#283-frontend-events-ledblinky-style)) |
+| **A Script or Plug-in** | Calls to MESH's event port ([Frontend events](#293-frontend-events-ledblinky-style)) |
 | **MESH** | Each game LEDBlinky didn't start for, and why. With Pass Frontend Events to LEDBlinky on, also each call it passed on to LEDBlinky |
 | **RetroArch**, **PCSX2** | Each change in whether a game is paused, playing or not loaded, or the emulator doesn't answer |
 | **PCSX2**, **Dolphin**, **Flycast** | When MESH starts and stops reading a lightgun game's memory, and why if it sends nothing for that game |
@@ -14088,11 +14278,11 @@ from.
   game to stop or is taken for the one already running.
 - If DOFLinx was left on hold when MESH last closed, a line says that MESH took the hold up again.
 
-## 23.7 Live Tests
+## 24.7 Live Tests
 
 Live Tests sends outputs and commands to your devices with no game running, and shows where each of
 a game's outputs goes. It changes none of your settings. The simulated outputs and force feedback
-tests need MESH to drive the device, on Settings > [Hardware Control](#22-hardware-control). The
+tests need MESH to drive the device, on Settings > [Hardware Control](#23-hardware-control). The
 aspect ratio tests and the Device Test Command Console don't.
 
 ### Event Mapping Audit
@@ -14124,7 +14314,7 @@ why nothing was, such as a profile without that command.
 
 | Test | What it does |
 |---|---|
-| **Device Test Command Console** | Sends one device the exact commands you type, with no game involved. As in the [Device Monitor](#234-device-monitor), an LED controller you connect again there gets its lights back |
+| **Device Test Command Console** | Sends one device the exact commands you type, with no game involved. As in the [Device Monitor](#244-device-monitor), an LED controller you connect again there gets its lights back |
 | **Custom Output** | Sends an output by name, such as `P1_CtmRecoil` or `Credits`, if the running game's profile reads it. A value of 1 pulses a trigger, a number sets a value such as Ammo, and 0 clears it |
 | **Rumble** | Buzzes a gun's rumble motor or a rumble pad |
 | **Start Lamp** | Flashes the start button, if a light is on it |
@@ -14175,7 +14365,7 @@ Folder** takes you to both.
 
 ---
 
-# 24. The Help tab
+# 25. The Help tab
 
 **Mode: Basic and Advanced.** MSOP Guides is Advanced only.
 
@@ -14184,11 +14374,11 @@ You add a supporter or Commercial key here too.
 
 | Page | What it has |
 |---|---|
-| [About](#241-about) | Your version of MESH, how to get help, keys, credits and the licence |
-| [Guides](#242-guides) | A short guide to each part of MESH |
-| [Manuals](#243-manuals) | This manual and four others, to read or print |
-| [MSOP Guides](#244-msop-guides) | Technical guides for building on MSOP |
-| [Changelog](#245-changelog) | What changed in each release |
+| [About](#251-about) | Your version of MESH, how to get help, keys, credits and the licence |
+| [Guides](#252-guides) | A short guide to each part of MESH |
+| [Manuals](#253-manuals) | This manual and four others, to read or print |
+| [MSOP Guides](#254-msop-guides) | Technical guides for building on MSOP |
+| [Changelog](#255-changelog) | What changed in each release |
 
 Each page but Manuals lists its topics on the left, under **Sections**.
 
@@ -14201,16 +14391,16 @@ internet. A topic with no chapter of its own, such as Credits, opens the front p
 that has them, marks the words, and dims the parts of each topic that don't. Clear the box to see
 everything again. The search doesn't cover Manuals, and covers MSOP Guides in Advanced only.
 
-## 24.1 About
+## 25.1 About
 
 These topics say what MESH is, how to start with it and who made it.
 
 | Topic | What it has |
 |---|---|
 | **About** | Your version, the developer's links, and Support MESH |
-| **How It Works** | A short account of how [outputs](#outputs) reach your hardware, and when to keep another program you use. [How everything maps, end to end](#26-how-everything-maps-end-to-end) has it in full |
+| **How It Works** | A short account of how [outputs](#outputs) reach your hardware, and when to keep another program you use. [How everything maps, end to end](#27-how-everything-maps-end-to-end) has it in full |
 | **Getting Started** | The steps of a first setup ([Quick Setup](#1-quick-setup)) |
-| **Supporter Edition** | What a supporter key adds and how to get one, with the same key buttons as Support MESH and one that opens the settings for supporters ([The Supporter Edition](#25-the-supporter-edition)) |
+| **Supporter Edition** | What a supporter key adds and how to get one, with the same key buttons as Support MESH and one that opens the settings for supporters ([The Supporter Edition](#26-the-supporter-edition)) |
 | **Credits** | Everyone MESH thanks, and the open-source parts it is built with |
 | **Licence** | The MESH End-User Licence in full |
 | **Disclaimer** | What MESH does and doesn't promise, and what to look after with your hardware |
@@ -14224,7 +14414,7 @@ The line under it describes your copy, such as Windows x64 · Native · Portable
 |---|---|
 | **Native** | The build every release has |
 | **Test Build** | A build made for testing |
-| **Portable**, **Standard** | Where your settings are, with MESH or in your user profile ([Storage modes](#304-storage-modes)) |
+| **Portable**, **Standard** | Where your settings are, with MESH or in your user profile ([Storage modes](#314-storage-modes)) |
 
 **Developer**, below it, names who made MESH and has buttons for MESH's **Discord** server, where
 you can ask a question, for MESH's Showcase Reel on **YouTube**, and for the **GitHub** pages of
@@ -14235,7 +14425,7 @@ at the end of the topic.
 
 - **Donate / Tip** opens the MESH developer's Ko-fi page, as on the tray icon's menu.
 - **Add Supporter Key** adds the key you are emailed for supporting MESH. The [Supporter
-  Edition](#252-how-to-get-it) chapter says how. MESH then thanks you by name,
+  Edition](#262-how-to-get-it) chapter says how. MESH then thanks you by name,
   unless you asked it not to, with your supporter number, your tier, your marks and the date you
   first supported MESH.
 - **Play Supporter Special** plays a light show across your cabinet. It is greyed, with a gold lock,
@@ -14276,9 +14466,9 @@ has one.
 
 **View Full Third-Party Notices** opens the notices for MESH's open-source parts. They are in the
 `Licences` folder of MESH's settings folder, with the licence and the MESH Contributor and Data
-Terms ([Where the data lives](#302-where-the-data-lives)).
+Terms ([Where the data lives](#312-where-the-data-lives)).
 
-## 24.2 Guides
+## 25.2 Guides
 
 ![Help > Guides on Using MESH.](manual/images/help-guides.png)
 
@@ -14288,10 +14478,10 @@ Terms ([Where the data lives](#302-where-the-data-lives)).
 | **Control Panel** | The steps of [Set Up Panel](#10-set-up-panel), then [Combo Trial](#12-combo-trial) |
 | **Peripherals** | Setting up each player, looking after a solenoid, Sinden lightguns, and keeping another program on your [peripherals](#peripheral) |
 | **Lighting** | From adding your [LED controllers](#led-controller) to game colours, effects and animations. Then Pixelcade, DOFLinx, DOF's outputs and [LEDBlinky](#ledblinky-2) |
-| **Frontend** | Setting up each [frontend](#frontends) MESH knows, and what each event does ([Frontend events](#283-frontend-events-ledblinky-style)) |
-| **Command Lines** | The two kinds of command, the exit codes and where the full list is ([The command line](#28-the-command-line)) |
+| **Frontend** | Setting up each [frontend](#frontends) MESH knows, and what each event does ([Frontend events](#293-frontend-events-ledblinky-style)) |
+| **Command Lines** | The two kinds of command, the exit codes and where the full list is ([The command line](#29-the-command-line)) |
 
-## 24.3 Manuals
+## 25.3 Manuals
 
 Each manual is a PDF, with **Open Light** and **Open Dark** for light or dark pages.
 
@@ -14311,14 +14501,14 @@ manuals](#corrected-manuals)).
 web pages are in `Wiki`, where `MESH Wiki.html` is the front page. MESH comes with them in a `Docs`
 folder of its own, gets new ones with each update, and puts back any that are missing as it starts.
 If one is still missing, opening it says so, and [Health
-Checks](#231-health-checks) lists it.
+Checks](#241-health-checks) lists it.
 
-## 24.4 MSOP Guides
+## 25.4 MSOP Guides
 
 **Advanced only.** These are the full technical guides for building on MSOP, which are Games
 Database, Database Compiler, Hooker Compiler and MAME Plugin.
 
-## 24.5 Changelog
+## 25.5 Changelog
 
 Changelog has the history of MESH, the Database Compiler, and the MSOP Plugin's Stable and Beta
 channels. Each opens on its latest release. **Show Previous Versions** lists the ones before, if
@@ -14329,11 +14519,11 @@ there are any.
 
 MESH gets the history with its updates. If there is none yet, the page says so. Press **Fetch
 Updates** in the footer to get it ([Staying
-current](#301-staying-current)).
+current](#311-staying-current)).
 
 ---
 
-# 25. The Supporter Edition
+# 26. The Supporter Edition
 
 **Mode: Basic and Advanced.**
 
@@ -14357,7 +14547,7 @@ and About shows both.
 A tip buys nothing, and a supporter key is the thank-you for it. A supporter key changes nothing in
 MESH's licence for personal use.
 
-## 25.1 How it differs from the Standard Edition
+## 26.1 How it differs from the Standard Edition
 
 **Your name in MESH**
 
@@ -14404,7 +14594,7 @@ settings](#the-supporter-editions-own-settings) has every choice.
 
 If you remove your key, MESH keeps what you chose here for when you add one again.
 
-## 25.2 How to get it
+## 26.2 How to get it
 
 1. Press **Donate / Tip** in Help > About or on the tray icon's menu, and tip on the MESH
    developer's Ko-fi page.
@@ -14440,7 +14630,7 @@ After that:
 
 MESH checks the key as it starts, with no internet needed. The key is kept through every update, as
 `supporter.meshkey` in the `Settings` folder of [MESH's settings
-folder](#302-where-the-data-lives).
+folder](#312-where-the-data-lives).
 
 If MESH can't accept a key, it tells you why and what to do. The key may have been changed since it
 was made, withdrawn, or made for another version of MESH. It may also need replacing, if MESH no
@@ -14451,14 +14641,14 @@ or altered, or if its payment was later charged back.
 
 ---
 
-# 26. How everything maps, end to end
+# 27. How everything maps, end to end
 
 This chapter follows an output from a game to the recoil, rumble or light it sets off, and names the
 file behind each step. You don't need it to use MESH. It is for you if you want to read or edit
 MESH's data by hand, or to know why a remapped button lights as it does. Each file also has a page
 in MESH, linked at its step.
 
-## 26.1 The sequence of mappings
+## 27.1 The sequence of mappings
 
 Every output a game sends goes through the same five steps, in the same order.
 
@@ -14475,7 +14665,7 @@ MAME itself, another emulator, or a program such as OutputBlaster, DemulShooter 
 
 **2. MESH reads it.** Outputs arrive from the plugin on `127.0.0.1:8004`, over the network on port
 8000, or as Windows messages. You can change the plugin's port, 8004, with **MSOP Ingest Port** on
-Settings > [Hardware Control](#222-output-routing). Some lightgun games send nothing,
+Settings > [Hardware Control](#232-output-routing). Some lightgun games send nothing,
 so MESH reads their memory and makes the outputs itself ([below](#games-mesh-reads-from-memory)).
 The Game Monitor on [Home](#game-monitor) names the output profile the game is
 using, and why.
@@ -14494,8 +14684,8 @@ says whether it is a Trigger or a Value, and which commands it sends.
 | Hardware | What decides its answer |
 |---|---|
 | Guns, wheels and other devices | Each player's device profile, edited in the [Peripheral Models](#143-peripheral-models) window. It turns the command into what that device expects, sent over its own connection |
-| Lights | The effects on Lighting > [Effect Stacks](#17-effect-stacks). Every light with an effect for that command reacts. Lighting > [LED Controllers](#16-led-controllers) says which channel of the board each light is on |
-| [Hooker programs](#hooker-program) | The INI files MESH writes for them, with the same meanings in each program's own format ([Hardware Control](#22-hardware-control)). What a program on port 8000 gets depends on MAME's output mode ([Each MAME's settings](#each-mames-settings)) |
+| Lights | The effects on Lighting > [Effect Stacks](#18-effect-stacks). Every light with an effect for that command reacts. Lighting > [LED Controllers](#17-led-controllers) says which channel of the board each light is on |
+| [Hooker programs](#hooker-program) | The INI files MESH writes for them, with the same meanings in each program's own format ([Hardware Control](#23-hardware-control)). What a program on port 8000 gets depends on MAME's output mode ([Each MAME's settings](#each-mames-settings)) |
 
 **Game colours** take a path of their own. [Game Controls & Colours](#11-game-controls--colours)
 gives each of the game's controls its colour, and Control Panel > [Panel
@@ -14528,7 +14718,7 @@ number, [Player Seats](#player-seats-and-gauge-max) in the game's output profile
 gives the outputs to the right player. A file of your own with two players on one port isn't used,
 and Health Checks names it.
 
-## 26.2 The five layers
+## 27.2 The five layers
 
 Each layer answers one question. Each is a file, or a set of them, that you can open. The paths are
 inside MESH's Official and User folders.
@@ -14545,7 +14735,7 @@ inside MESH's Official and User folders.
 
 **Official and User.** MESH's own files are in the Official folder, and yours are in the User
 folder. Yours win, and an update never overwrites them ([Where the data
-lives](#302-where-the-data-lives)). The one exception is your compiled
+lives](#312-where-the-data-lives)). The one exception is your compiled
 fallback aliases, which MESH compiles again if an update brings newer ones.
 
 | Data | How yours and MESH's go together |
@@ -14617,7 +14807,7 @@ An output profile has two blocks.
 - The INI files MESH writes for a hooker program don't have `Recoil_While_Held`. So a held recoil
   isn't repeated by those programs, or by MESH while it runs a game from one of those files.
 
-## 26.3 A worked trace
+## 27.3 A worked trace
 
 1. The game sends `MSOP_P1_Recoil = 1`.
 2. Its output profile maps that to `P1_Recoil`.
@@ -14627,14 +14817,14 @@ An output profile has two blocks.
 5. MESH sends it, once the gun's shortest gap since its last command has passed.
 6. Every light with an effect for `LED_Recoil` flashes.
 
-## 26.4 Control remaps
+## 27.4 Control remaps
 
 If you have remapped a game's controls in MAME or RetroArch, MESH follows the remap, so each colour
 is on the button that now plays that control. It knows which button is which from your [Panel
 Layout](#91-panel-layout).
 
 **Follow MAME's Control Remaps** and **Follow RetroArch's Control Remaps** turn each on, on
-[Lighting > Settings](#18-lighting-settings). The Emulators tab shows [what each has
+[Lighting > Settings](#19-lighting-settings). The Emulators tab shows [what each has
 found](#control-remap-following).
 
 The rest of this section is the full detail of how MESH reads a remap. You need it only if a button
@@ -14987,14 +15177,14 @@ whether a control was moved there or was its own. RetroArch's remaps go by the s
 ### Remaps and one-player games
 
 No Colours for Players Who Sit a Game Out and Light Every Player's Controls in One-Player Games, on
-[Lighting > Settings](#18-lighting-settings), work before a remap does. They go by the game's own
+[Lighting > Settings](#19-lighting-settings), work before a remap does. They go by the game's own
 controls. So if you move a one-player game onto player 2's side, it is still a one-player game, and
 its controls light on player 2's buttons, though player 2 sits the game out. The Panel View names
 and lights them the same way.
 
 ---
 
-# 27. Working with external hooker programs
+# 28. Working with external hooker programs
 
 **Mode: Basic and Advanced.**
 
@@ -15002,18 +15192,18 @@ MESH can drive all of your hardware by itself, and that is what most people shou
 is for you if you would rather keep a [hooker program](#hooker-program),
 LEDBlinky, DOFLinx or DOF for all or part of it.
 
-You choose on Settings > [Hardware Control](#22-hardware-control).
+You choose on Settings > [Hardware Control](#23-hardware-control).
 
-## 27.1 Reasons to keep one
+## 28.1 Reasons to keep one
 
 Find what you would like to keep, and set it up as its row says.
 
 | You want to keep | What to do |
 |---|---|
-| INI files you have tuned, with their scripts, displays and sounds | Have MESH run them itself, with settings of their own in Advanced mode, or keep the program ([Hardware Controller](#221-hardware-controller)) |
-| LEDBlinky's attract animations, frontend effects and speech | Give LEDBlinky the lights between games and MESH in games, or the other way round ([LEDBlinky](#224-ledblinky)) |
-| DOFLinx's own files for some MAME games | Let DOFLinx light those games ([DOFLinx](#225-doflinx)) |
-| DOF for the toys of a pinball table, from Visual Pinball, PinballX or DOFLinx | Let DOF run them. MESH can react to what DOF sends ([DOF Outputs](#226-dof-outputs)) |
+| INI files you have tuned, with their scripts, displays and sounds | Have MESH run them itself, with settings of their own in Advanced mode, or keep the program ([Hardware Controller](#231-hardware-controller)) |
+| LEDBlinky's attract animations, frontend effects and speech | Give LEDBlinky the lights between games and MESH in games, or the other way round ([LEDBlinky](#234-ledblinky)) |
+| DOFLinx's own files for some MAME games | Let DOFLinx light those games ([DOFLinx](#235-doflinx)) |
+| DOF for the toys of a pinball table, from Visual Pinball, PinballX or DOFLinx | Let DOF run them. MESH can react to what DOF sends ([DOF Outputs](#236-dof-outputs)) |
 | Something MESH doesn't do | Keep the program for that hardware |
 
 MESH doesn't play sound on a device you pick, run a board's own fades or a U-HID's own flash
@@ -15022,7 +15212,7 @@ scripts, or drive IOWarrior and MaLa boards, which are no longer made.
 You can also move over in steps, such as keeping your program on the guns while you try MESH's
 lighting, or the other way round.
 
-## 27.2 One program for each device
+## 28.2 One program for each device
 
 Please have only one program drive a device at a time. Two programs that write to one device get in
 each other's way. If you pick a program on Hardware Control, it has your peripherals and MESH leaves
@@ -15094,7 +15284,7 @@ took.
   external program](#using-an-external-program)).
 - **Games MESH reads from memory.** With **Serve Windows Output** on, a program that reads Windows
   messages gets the outputs MESH makes for PCSX2, Dolphin and Flycast games too ([Games MESH reads
-  from memory](#203-games-mesh-reads-from-memory)). It gets none if Windows is your
+  from memory](#213-games-mesh-reads-from-memory)). It gets none if Windows is your
   Preferred Method, if a MAME with the MSOP Plugin on is set to Windows output, or while any other
   MAME that sends Windows messages is open.
 - **If you write INI files,** [Hooker Program Compatibility
@@ -15105,7 +15295,7 @@ took.
 
 ---
 
-# 28. The command line
+# 29. The command line
 
 **Mode: Basic and Advanced.** The command line works the same in both modes.
 
@@ -15115,12 +15305,12 @@ folder, type `MESH.exe`, then a command. On Linux and macOS, type `./MESH`. For 
 
 | What you want to do | Where to look |
 |---|---|
-| Tell the open MESH to do something, such as pause or close | [Live control commands](#281-live-control-commands-run-while-mesh-is-open) |
-| Update MESH, check it or move its settings, with no window | [Maintenance commands](#282-maintenance-commands-run-with-mesh-closed) |
-| Have a frontend tell MESH about each game | [Setting up your frontend](#284-setting-up-your-frontend) |
-| See what each frontend event does | [Frontend events](#283-frontend-events-ledblinky-style) |
-| Run MESH on a machine with no screen, such as Batocera | [Headless service mode](#286-headless-service-mode-batocera-and-other-appliance-systems) |
-| Test MESH with simulated devices | [Debug mode](#287-debug-mode) |
+| Tell the open MESH to do something, such as pause or close | [Live control commands](#291-live-control-commands-run-while-mesh-is-open) |
+| Update MESH, check it or move its settings, with no window | [Maintenance commands](#292-maintenance-commands-run-with-mesh-closed) |
+| Have a frontend tell MESH about each game | [Setting up your frontend](#294-setting-up-your-frontend) |
+| See what each frontend event does | [Frontend events](#293-frontend-events-ledblinky-style) |
+| Run MESH on a machine with no screen, such as Batocera | [Headless service mode](#296-headless-service-mode-batocera-and-other-appliance-systems) |
+| Test MESH with simulated devices | [Debug mode](#297-debug-mode) |
 
 **Examples**
 
@@ -15145,8 +15335,8 @@ MESH.exe -exportsupport report.zip      save the logs and settings for a bug rep
 - A word in `<angle brackets>` is one you fill in. One in `[square brackets]` can be left out.
 - If a name or a path has a space in it, put it in quotes.
 - A file with no folder, such as `health.txt`, goes in MESH's own folder.
-- Give one [live command](#281-live-control-commands-run-while-mesh-is-open) at a time. You can put
-  several [maintenance commands](#282-maintenance-commands-run-with-mesh-closed) on one line, such as
+- Give one [live command](#291-live-control-commands-run-while-mesh-is-open) at a time. You can put
+  several [maintenance commands](#292-maintenance-commands-run-with-mesh-closed) on one line, such as
   `-updatemsop -verifyinstall`. MESH runs them in its own order, with the exports and `-checkhealth`
   last.
 
@@ -15209,7 +15399,7 @@ MESH.exe -exportsupport report.zip      save the logs and settings for a bug rep
   `Logs/headless-last-run.txt`, except for the board scans, `-ffbtest` and the two frontend script
   commands.
 
-## 28.1 Live control commands (run while MESH is open)
+## 29.1 Live control commands (run while MESH is open)
 
 Each sends one command to the open MESH and prints its answer. If MESH isn't running, it ends with
 2.
@@ -15328,7 +15518,7 @@ you want to keep.
   haven't saved are lost.
 - **What `-shutdown` does to your devices.** The lights go out first, then the guns are released.
   Lights that can report how they were are [put back as they
-  were](#164-lights-put-back).
+  were](#174-lights-put-back).
 - **While MESH is starting,** it may not answer in 2 seconds. The command then ends with 3, and MESH
   does it once it can. If you send a command as you start MESH, it can end with 2, as MESH isn't
   open yet. Please send it again.
@@ -15336,7 +15526,7 @@ you want to keep.
   licence](#accepting-the-licence),** it refuses all but
   `-show` and `-shutdown`.
 
-## 28.2 Maintenance commands (run with MESH closed)
+## 29.2 Maintenance commands (run with MESH closed)
 
 These do one job with no window, and end. They work on a machine with no display too. Please close
 MESH first, as they are refused with exit code 2 while it is open. `-scangp2040ce` and the two
@@ -15404,7 +15594,7 @@ file after `-verifyinstall`.
 
 | Command | What it does |
 |---|---|
-| `-checkhealth [file]` | Runs [Health Checks](#231-health-checks). It ends with 1 if there are warnings |
+| `-checkhealth [file]` | Runs [Health Checks](#241-health-checks). It ends with 1 if there are warnings |
 | `-ffbtest [name]` | Lists your game controllers, and moves the first one with force feedback, or the one you name |
 | `-scanrpeg [file]` | Lists a Brook x RPEG's connections, with the player and mode of each |
 | `-scanrpegbrook [file]` | The same, then asks each port what the Brook tool asks as it connects. It names any that doesn't answer |
@@ -15444,7 +15634,7 @@ them changes a board.
 | `-installfrontendscripts <frontend> [folder] [replace]` | Puts MESH's script or plug-in in `batocera`, `recalbox`, `es-de`, `retrobat` or `attract-mode` |
 | `-removefrontendscripts <frontend> [folder]` | Takes it out again. It leaves a file that isn't MESH's |
 | `-extracttools <folder>` | Saves a copy of the stand-in LEDBlinky.exe and the State Output Simulator, which the Windows build has inside it |
-| `-headless` | Runs MESH with no window ([Headless service mode](#286-headless-service-mode-batocera-and-other-appliance-systems)) |
+| `-headless` | Runs MESH with no window ([Headless service mode](#296-headless-service-mode-batocera-and-other-appliance-systems)) |
 
 **More detail**
 
@@ -15517,7 +15707,7 @@ data.
   then the controls MAME gives each player. A clone goes by its parent. It needs the files that
   `-compilecontrols` makes, which runs first if you give both.
 
-## 28.3 Frontend events (LEDBlinky style)
+## 29.3 Frontend events (LEDBlinky style)
 
 A frontend that can talk to LEDBlinky can talk to MESH in the same way. It runs `MESH.exe` with a
 number for what happened, and the game and its platform.
@@ -15607,7 +15797,7 @@ previews, or Until replaced.
 
 ### If you use LEDBlinky too
 
-**Pass Frontend Events to LEDBlinky**, on Settings > [Hardware Control](#22-hardware-control), sends
+**Pass Frontend Events to LEDBlinky**, on Settings > [Hardware Control](#23-hardware-control), sends
 each call on to LEDBlinky, so it still hears your frontend. On by default. It is for Windows, and
 works if LEDBlinky lights your LED controllers the whole time or between games.
 
@@ -15618,7 +15808,7 @@ works if LEDBlinky lights your LED controllers the whole time or between games.
   call at a time. If you highlight games quickly, it gets the latest. MESH never takes its own
   stand-in for the real LEDBlinky, or passes on a call it made itself.
 
-## 28.4 Setting up your frontend
+## 29.4 Setting up your frontend
 
 The steps for each frontend are in MESH too, in the Setup Wizard, on Settings > MESH >
 [Frontend](#frontend-1) and in Help > Guides > Frontend.
@@ -15806,20 +15996,20 @@ MESH's file out.
 
 Each frontend's steps end with a line that says when it last spoke to MESH, and what it sent. Home
 and the footer show whether your frontend is connected. If nothing has come, [Health
-Checks](#231-health-checks) tells you. It does so with no frontend set up too,
+Checks](#241-health-checks) tells you. It does so with no frontend set up too,
 until you answer that you use none.
 
 If you have more than one copy of a frontend, a line says which folder MESH uses. Another says so if
 LaunchBox runs from a different one. **Browse** picks another, and **Use Found Folder** goes back to
 the one MESH found.
 
-To see each call, use the [Frontend Monitor](#236-frontend-monitor).
+To see each call, use the [Frontend Monitor](#246-frontend-monitor).
 
-## 28.5 Control channel (UDP 8017)
+## 29.5 Control channel (UDP 8017)
 
 The live control commands and the frontend events reach the open MESH as short text messages, on
 port 8017 of the same computer. Your own program can send them too, without starting `MESH.exe`. The
-User Manual's chapter [The control port](#29-the-control-port) says how to send a command, what MESH
+User Manual's chapter [The control port](#30-the-control-port) says how to send a command, what MESH
 answers and who can send one.
 
 **Frontend events** go to the same port. MESH doesn't answer them, and ignores an event that isn't
@@ -15827,7 +16017,7 @@ one of these.
 
 | Message | What it is |
 |---|---|
-| `FE\|<event number>[\|<rom>][\|<emulator>]` | A [frontend event](#283-frontend-events-ledblinky-style), such as `FE\|3\|sf2\|MAME` |
+| `FE\|<event number>[\|<rom>][\|<emulator>]` | A [frontend event](#293-frontend-events-ledblinky-style), such as `FE\|3\|sf2\|MAME` |
 | `FE\|<animation>.lwax[\|...]` | An LEDBlinky animation, which goes on to LEDBlinky alone |
 | `FEP\|<caller>\|<text>\|<event number>[\|<rom>][\|<emulator>]` | The same event as `MESH.exe` sends it, with the program that called and its exact words |
 
@@ -15841,7 +16031,7 @@ one of these.
 - With Pass Frontend Events to LEDBlinky on, a program that sends an event can have MESH start
   `LEDBlinky.exe` with its words.
 
-## 28.6 Headless service mode (Batocera and other appliance systems)
+## 29.6 Headless service mode (Batocera and other appliance systems)
 
 `-headless` runs MESH with no window, for a machine with no screen or desktop. MESH starts as it
 does with a window. Your devices, lights, companion software and the MSOP Plugin's
@@ -15873,7 +16063,7 @@ seconds.
   few quick ones.
 - **When your frontend closes,** it stays open, even with Close MESH When the Frontend Closes on.
   Your lights play the shutdown animation, then stay dark until your frontend is back or a game
-  starts. They stay lit if [When the Frontend Closes](#182-startup--shutdown) is Keep
+  starts. They stay lit if [When the Frontend Closes](#192-startup--shutdown) is Keep
   Lit.
 - **It reads aloud** as MESH with a window does, apart from the Read Again Hotkey, if the machine
   [has a voice](#a-voice-for-the-service). That is
@@ -16091,7 +16281,7 @@ The download to take depends on what Recalbox runs on.
   have. It sends MAME's outputs to MESH with nothing to set up. Recalbox's other MAME cores send
   none, and no core can use the MSOP Plugin.
 
-## 28.7 Debug mode
+## 29.7 Debug mode
 
 **Advanced detail.** Debug mode is for testing MESH itself. `-debug` turns it on, and nothing else
 here works without it. You can add these to any command, or start MESH's window with them. The
@@ -16237,7 +16427,7 @@ the table says not. `all` adds every device except those marked "not in `all`".
 
 ---
 
-# 29. The control port
+# 30. The control port
 
 **Mode: Basic and Advanced.** The control port works the same in both.
 
@@ -16249,10 +16439,10 @@ did, or why it refused. You need this chapter only if you write such a script or
 2. Read the answer, which MESH sends back to the address and port the command came from.
 
 `MESH.exe`'s own [live control
-commands](#281-live-control-commands-run-while-mesh-is-open) do the same, and print
+commands](#291-live-control-commands-run-while-mesh-is-open) do the same, and print
 the answer. That chapter explains what each command does.
 
-## 29.1 Sending a command
+## 30.1 Sending a command
 
 A command is UTF-8 text, `CMD|<command>|<words>`, with a `|` between its parts. Parts in square
 brackets can be left out.
@@ -16277,7 +16467,7 @@ brackets can be left out.
   cabinet takes `gamepad` only.
 - **A profile's name** is everything after the kind, so it can have a `|` in it. No other part can.
 
-## 29.2 The answer
+## 30.2 The answer
 
 MESH answers each command with one datagram.
 
@@ -16340,7 +16530,7 @@ DONE|profile|Player 1's pick is Spinner. MESH is still switching to it.
 - **You don't have to read the answer.** MESH takes the command either way.
 - **Frontend events** get no answer.
 
-## 29.3 From a script
+## 30.3 From a script
 
 Each of these sends one command, waits up to 2 seconds for the answer and prints it. The first picks
 a Sinden profile for player 1, who needs a lightgun ticked on [Peripherals >
@@ -16375,30 +16565,30 @@ except (socket.timeout, ConnectionResetError):
     print("No answer")
 ```
 
-## 29.4 Who can send
+## 30.4 Who can send
 
 Any program on the same computer can send MESH a command, as it could by running `MESH.exe`. Another
 computer can't, as MESH listens on `127.0.0.1` alone. Please send to that address and not to
 `localhost`, which can mean another one on some computers.
 
-[Control channel](#285-control-channel-udp-8017) on the command line page lists the
+[Control channel](#295-control-channel-udp-8017) on the command line page lists the
 frontend events this port takes too, and what Health Checks says if another program is using it.
 
 ---
 
-# 30. Updates, storage and platforms
+# 31. Updates, storage and platforms
 
 **Mode: Basic and Advanced.**
 
 | Part | What it covers |
 |---|---|
-| [Staying current](#301-staying-current) | Updating MESH, its data, its manuals, the MSOP Plugin and Piper, with or without the internet |
-| [Where the data lives](#302-where-the-data-lives) | Each folder MESH uses, and its logs |
-| [Sharing what you make](#303-sharing-what-you-make) | Offering your colours, profiles and more to every MESH user |
-| [Storage modes](#304-storage-modes) | Keeping your settings in your user profile or with MESH |
-| [Platforms](#305-platforms) | What to set up on Linux and macOS |
+| [Staying current](#311-staying-current) | Updating MESH, its data, its manuals, the MSOP Plugin and Piper, with or without the internet |
+| [Where the data lives](#312-where-the-data-lives) | Each folder MESH uses, and its logs |
+| [Sharing what you make](#313-sharing-what-you-make) | Offering your colours, profiles and more to every MESH user |
+| [Storage modes](#314-storage-modes) | Keeping your settings in your user profile or with MESH |
+| [Platforms](#315-platforms) | What to set up on Linux and macOS |
 
-## 30.1 Staying current
+## 31.1 Staying current
 
 MESH checks for updates as it starts, for itself, its data, its manuals, the MSOP Plugin and Piper.
 
@@ -16408,7 +16598,7 @@ MESH checks for updates as it starts, for itself, its data, its manuals, the MSO
 | **MESH's data**, such as game colours and profiles | By itself |
 | **A correction to the manuals**, made after your version came out | By itself ([Corrected manuals](#corrected-manuals)) |
 | **[Piper](#piper-set-up)** and the voice model you use | It asks you first ([Piper and your voice model](#piper-and-your-voice-model)) |
-| **The [MSOP Plugin](#msop-plugin)**, its game database and a [hooker program](#hooker-program)'s INI files | From Home's MAME and MSOP box. Once the plugin is installed, **Automatic Updates** on [Emulators > MAME](#204-mame) can do it as MESH starts. You pick the Stable or Beta channel there too |
+| **The [MSOP Plugin](#msop-plugin)**, its game database and a [hooker program](#hooker-program)'s INI files | From Home's MAME and MSOP box. Once the plugin is installed, **Automatic Updates** on [Emulators > MAME](#214-mame) can do it as MESH starts. You pick the Stable or Beta channel there too |
 
 ### MESH itself
 
@@ -16570,7 +16760,7 @@ these brings it in.
 
 - Press **Fetch Updates** while online, or start MESH again.
 - Download MESH again from its releases page. The portable download has the data.
-- Put the release's `mesh-data.zip` in `Cache`, in [MESH's settings folder](#302-where-the-data-lives),
+- Put the release's `mesh-data.zip` in `Cache`, in [MESH's settings folder](#312-where-the-data-lives),
   and start MESH again.
 
 ### What a close asks
@@ -16611,11 +16801,11 @@ from a terminal](#other-commands).
 it starts, and `shutdown.log` names the file. Your last changes to it may be lost. If the disk is
 full or doesn't answer, MESH may not be able to say so.
 
-## 30.2 Where the data lives
+## 31.2 Where the data lives
 
 MESH keeps everything in one settings folder. To open it, press **Open MESH Settings Folder** on
 Settings > MESH > Backup & Restore. It is a MESH folder in your user profile. In [Portable
-storage](#304-storage-modes), it is the folder MESH is in, or a MESH folder beside it. On a Wayland
+storage](#314-storage-modes), it is the folder MESH is in, or a MESH folder beside it. On a Wayland
 desktop, MESH also keeps [a small file for its hotkeys](#linux) in your user profile.
 
 MESH's data is in two layers, as plain JSON files.
@@ -16637,7 +16827,7 @@ animations and more.
 | `GamesExportINI` | The INI file MESH writes for each game. You can put packs of INI files, sounds and scripts here. If you change one MESH wrote, MESH copies it to `Backups\Hooker Files` before writing over it |
 | `Cache` | Downloads kept for [working offline](#working-offline). None of your data is in it. If you clear it, do so while you have internet, as MESH downloads the files again |
 | `Voices` | Piper and its voices |
-| `Backups` | Copies MESH kept of other programs' files before it changed them. `Backups\DOFLinx` has those for DOFLinx and DOF, with DOFLinx's Startup shortcut. **Remove**, on [Settings > Hardware Control](#225-doflinx), puts each back if it hasn't changed since. `Backups\ExtraMsopPlugins` has a second copy of the MSOP Plugin that MESH took out of a MAME, for [Restore Extra Copy](#the-mame-settings-files-window). Please keep the folder while MESH's changes are in place |
+| `Backups` | Copies MESH kept of other programs' files before it changed them. `Backups\DOFLinx` has those for DOFLinx and DOF, with DOFLinx's Startup shortcut. **Remove**, on [Settings > Hardware Control](#235-doflinx), puts each back if it hasn't changed since. `Backups\ExtraMsopPlugins` has a second copy of the MSOP Plugin that MESH took out of a MAME, for [Restore Extra Copy](#the-mame-settings-files-window). Please keep the folder while MESH's changes are in place |
 | `Backups\Hooker Files` | A copy of each file you changed in a hooker program's folder or in `GamesExportINI`, made before MESH replaced or removed it. Each is in a folder for the program, then the date and time. Files in `GamesExportINI` that MESH has no record of writing go in one zip, in `Backups\Hooker Files\GamesExportINI`, before a rebuild of every game first changes them. MESH deletes none of them, so delete the ones you no longer want |
 | `Logs` | [MESH's logs](#logs) |
 | `Memory Dumps` | What a [freeze](#when-mesh-stops-answering) saved |
@@ -16677,7 +16867,7 @@ bug, please ask on MESH's Discord server first.
 | `notifications.log` | On macOS, each change in how MESH shows notifications, and why |
 | `mesh-keys.log` | A start where MESH couldn't read its own list of withdrawn keys |
 | `updater-error.log`, `headless-last-run.txt` | The error that ended a command-line run, and the report of the last one |
-| `performance.log` | Timings, with `-debug` and `-perflog` ([The command line](#28-the-command-line)) |
+| `performance.log` | Timings, with `-debug` and `-perflog` ([The command line](#29-the-command-line)) |
 | `list-presses.log` | Each press in a dropdown's list, in debug mode |
 | `GameEvents`, `DeviceMonitor` | The monitors' older lines, with Extended Export History on. MESH deletes them as it closes, and Export MESH Logs leaves them out. To keep them, export from the monitor first |
 
@@ -16710,7 +16900,7 @@ Linux or macOS, so the switch is greyed there.
   until MESH answers.
 - While MESH starts, only a stop of over 30 seconds is noted.
 
-## 30.3 Sharing what you make
+## 31.3 Sharing what you make
 
 If you have fixed a game's colours, or set up a device MESH didn't know, you can offer it for MESH's
 official data. Once it is accepted, every copy of MESH gets it with its next data update. Yours
@@ -16737,7 +16927,7 @@ reviewed before it is accepted.
 | [LED controller](#led-controller) profiles | [LED Controller Models](#155-led-controller-models), Advanced only |
 | Output profiles | [Output Profiles](#84-output-profiles) |
 | Panel layouts | [Panel Layout](#91-panel-layout) |
-| Effects and lighting animations | [Effect Stacks](#17-effect-stacks) and [Animations](#153-animations) |
+| Effects and lighting animations | [Effect Stacks](#18-effect-stacks) and [Animations](#153-animations) |
 | Combos | [Combo Editor](#127-the-combo-editor) |
 
 **An effect** takes any animation of yours that it plays with it. **A combo** does too, and has its
@@ -16747,7 +16937,7 @@ own **Submit for Inclusion**, in the Combo Editor, which opens the same form.
 for Inclusion names them, and their title opens them. MESH keeps a copy in its Licences folder, as
 `CONTRIBUTOR-TERMS.txt`. If it can't write the copy, the link opens the terms on GitHub.
 
-## 30.4 Storage modes
+## 31.4 Storage modes
 
 **MESH Storage Mode**, on Settings > MESH > Application, says where the settings folder is.
 
@@ -16791,7 +16981,7 @@ replaces yours, and MESH's own settings go back to their defaults.
 - If both the folder MESH is in and a `MESH` folder beside it have settings, MESH uses the `MESH`
   folder's. If that one has `MESH-portable.txt` too, MESH uses those in the folder it is in. You can
   bring the others in with [Import from a MESH Folder](#settings-bundle). [Health
-  Checks](#231-health-checks) and `headless.log` name the folder MESH isn't using.
+  Checks](#241-health-checks) and `headless.log` name the folder MESH isn't using.
 - A portable copy on a network share can make MESH pause as it starts.
 - If MESH can't switch, such as when it can't write to the folder, it says why.
 - If MESH can't make its `Logs` folder beside your settings, it doesn't start, and a message names
@@ -16800,10 +16990,10 @@ replaces yours, and MESH's own settings go back to their defaults.
   account permission to write there, or copy a portable MESH to a folder of your own.
 - If you lock the folder once MESH is set up, MESH still starts, on the settings it has. It can't
   save what you change. On Windows, it can't save to a settings file you have marked read-only
-  either. [Health Checks](#231-health-checks) names what MESH can't write to, and
+  either. [Health Checks](#241-health-checks) names what MESH can't write to, and
   so does the console of `-headless`.
 
-## 30.5 Platforms
+## 31.5 Platforms
 
 MESH is made to be the same on Windows, Linux and macOS. Outputs sent as Windows messages,
 TeknoParrot and LEDBlinky are for Windows alone, as no other system has them. MESH works with
@@ -16818,7 +17008,7 @@ on Windows and Linux, but not on macOS.
 
 If you start MESH while it is already running, the open window shows, even if it was hidden. A MESH
 you started with `-headless` has no window to show ([Headless service
-mode](#286-headless-service-mode-batocera-and-other-appliance-systems)).
+mode](#296-headless-service-mode-batocera-and-other-appliance-systems)).
 
 ### Linux
 
@@ -16841,7 +17031,7 @@ and says so.
 
 On a Wayland desktop, MESH's window also needs XWayland. A MESH you start with `-headless` doesn't
 ([Headless service
-mode](#286-headless-service-mode-batocera-and-other-appliance-systems)).
+mode](#296-headless-service-mode-batocera-and-other-appliance-systems)).
 
 A Wayland desktop gives a hotkey only to a program it knows. While you have a [Panel View
 Hotkey](#panel-view) or a [Read Again Hotkey](#reading-aloud)
@@ -16913,24 +17103,24 @@ from Script Editor.
 
 ---
 
-# 31. Frequently asked questions
+# 32. Frequently asked questions
 
 The link at the end of each answer has the detail.
 
 | Section | What it answers |
 |---|---|
-| [Games](#311-games) | Why a game does nothing, and which emulators work |
-| [Frontends](#312-frontends) | Whether you need one, and how MESH works with it |
-| [Lightguns, wheels and gamepads](#313-lightguns-wheels-and-gamepads) | Recoil, a gun's light and force feedback |
-| [Lights](#314-lights) | Dark buttons, mapping and a game's colours |
-| [Other programs](#315-other-programs) | LEDBlinky, DOFLinx, MAMEhooker and Pixelcade |
-| [Setting up](#316-setting-up) | The Setup Wizard, modes and voices |
-| [Settings, backups and portable mode](#317-settings-backups-and-portable-mode) | Where your settings are, and how to back them up or reset them |
-| [Updates and platforms](#318-updates-and-platforms) | How MESH updates, and where it runs |
-| [Cost, licence and the Supporter Edition](#319-cost-licence-and-the-supporter-edition) | What MESH costs, who may use it, and keys |
-| [Logs, bug reports and questions](#3110-logs-bug-reports-and-questions) | How to get help |
+| [Games](#321-games) | Why a game does nothing, and which emulators work |
+| [Frontends](#322-frontends) | Whether you need one, and how MESH works with it |
+| [Lightguns, wheels and gamepads](#323-lightguns-wheels-and-gamepads) | Recoil, a gun's light and force feedback |
+| [Lights](#324-lights) | Dark buttons, mapping and a game's colours |
+| [Other programs](#325-other-programs) | LEDBlinky, DOFLinx, MAMEhooker and Pixelcade |
+| [Setting up](#326-setting-up) | The Setup Wizard, modes and voices |
+| [Settings, backups and portable mode](#327-settings-backups-and-portable-mode) | Where your settings are, and how to back them up or reset them |
+| [Updates and platforms](#328-updates-and-platforms) | How MESH updates, and where it runs |
+| [Cost, licence and the Supporter Edition](#329-cost-licence-and-the-supporter-edition) | What MESH costs, who may use it, and keys |
+| [Logs, bug reports and questions](#3210-logs-bug-reports-and-questions) | How to get help |
 
-## 31.1 Games
+## 32.1 Games
 
 ### Why does MESH do nothing in my game?
 
@@ -16982,7 +17172,7 @@ MESH](#if-mame-starts-before-mesh)).
 | **Dolphin, PCSX2, Flycast** | Some lightgun games send no outputs. Turn on the emulator's switch on Emulators, and MESH reads their shots and ammo from memory. PCSX2 needs its own PINE setting on too, and MESH then follows its pause |
 | **RetroArch** | The game from your frontend, its platform from RetroArch's playlists, and when it is paused |
 
-Some of these work on Windows only. See [The Emulators tab](#20-the-emulators-tab) for each, and
+Some of these work on Windows only. See [The Emulators tab](#21-the-emulators-tab) for each, and
 [Which emulator to use](#34-which-emulator-to-use) for the best one for
 each platform.
 
@@ -16993,7 +17183,7 @@ games don't make MESH react as you play. Its cores send no outputs, except for t
 [Recalbox's `mame0278` core](#recalbox).
 
 For recoil, rumble and lights that react to a MAME game, please use standalone MAME with the MSOP
-Plugin ([RetroArch](#205-retroarch)).
+Plugin ([RetroArch](#215-retroarch)).
 
 ### Why does my TeknoParrot game do nothing?
 
@@ -17002,7 +17192,7 @@ switch on and choose your TeknoParrot folder. Then close TeknoParrot and press *
 turns Enable Outputs on in each game that has it. Health Checks names any game that still has it off.
 
 If it is a lightgun game, it may need another program. MESH gets most of their outputs from U-Shoot or
-DemulShooter ([TeknoParrot](#2013-teknoparrot)).
+DemulShooter ([TeknoParrot](#2113-teknoparrot)).
 
 ### What happens in a game that has no output profile?
 
@@ -17012,13 +17202,13 @@ stay with the game until such an output comes for them.
 If the game sent any outputs, it is on Games > Output Profiles as SEEN once it ends. There you can
 set what each of its outputs does ([Games MESH has seen](#games-mesh-has-seen)).
 
-## 31.2 Frontends
+## 32.2 Frontends
 
 ### Do I need a frontend?
 
 No. MESH follows a game that sends outputs without one. A frontend adds the games that send none, so
 they light in their [game colours](#game-colours) ([Setting up your
-frontend](#284-setting-up-your-frontend)).
+frontend](#294-setting-up-your-frontend)).
 
 ### Which frontends does MESH work with?
 
@@ -17034,7 +17224,7 @@ in](#four-ways-in)).
 
 It stays open, ready for when you start your frontend again. Your lights play MESH's shutdown
 animation, then stay dark until your frontend is back or a game starts. You can keep them lit instead
-with [When the Frontend Closes](#182-startup--shutdown).
+with [When the Frontend Closes](#192-startup--shutdown).
 
 If you want MESH to close too, turn on **Close MESH When the Frontend Closes** on Settings > MESH >
 Frontend ([Frontend](#frontend-1)). MESH then puts out its lights and releases your
@@ -17049,7 +17239,7 @@ Diagnostics > Frontend Monitor shows each call from your frontend, newest first.
 steps on Settings > MESH > Frontend also end with when MESH last heard from it, and Home's Game
 Monitor has a Frontend row ([What MESH has heard](#what-mesh-has-heard)).
 
-## 31.3 Lightguns, wheels and gamepads
+## 32.3 Lightguns, wheels and gamepads
 
 ### Which lightguns does MESH support?
 
@@ -17069,7 +17259,7 @@ If it doesn't kick, check these.
 - Settings > Hardware Control has MESH driving your [peripherals](#peripheral).
 - The gun is ticked and set up for its player on Peripherals > Devices.
 - A Sinden set to use its own software has that software open, with recoil on in it ([Sinden
-  Software](#228-sinden-software)).
+  Software](#238-sinden-software)).
 
 A few guns have no recoil to test, such as an AimTrak, or a Sinden on its silent profile
 ([Devices](#141-devices)).
@@ -17118,7 +17308,7 @@ up on Control Panel > Encoders. If it has LEDs, it is also an [LED
 controller](#led-controller), so add it on Lighting > LED Controllers too
 ([Encoders](#13-encoders)).
 
-## 31.4 Lights
+## 32.4 Lights
 
 ### Which LED controllers does MESH support?
 
@@ -17128,15 +17318,16 @@ controller](#led-controller), so add it on Lighting > LED Controllers too
 | **USB** | GP2040-CE, Brook x RPEG, Ultimarc PacLED64 and PacDrive families, LED-Wiz, Pinscape and others |
 | **Serial** | A strip, which you add by its model |
 
-**Scan LED Controllers** finds those on your network and USB. See [Comparing the
-controllers](#166-comparing-the-controllers) for all of them.
+[Choosing an LED Controller](#16-choosing-an-led-controller) has what each one suits best. **Scan LED
+Controllers** finds those on your network and USB. See [Comparing the
+controllers](#176-comparing-the-controllers) for all of them.
 
 ### Why do my buttons stay dark?
 
 Press **Test Mapped Lights** on Home, which flashes each mapped light in turn.
 
 If they don't flash, check these ([Add and Map LED
-Controllers](#162-add-and-map-led-controllers)).
+Controllers](#172-add-and-map-led-controllers)).
 
 - **Lights the LED Controllers** on Settings > Hardware Control has MESH in it.
 - The controller is on Lighting > LED Controllers, with its switch on.
@@ -17144,7 +17335,7 @@ Controllers](#162-add-and-map-led-controllers)).
 
 If they flash but stay dark in a game, check that Home's Game Monitor names the game. Then look at
 **Enable Game Colours** and **Games Missing Colours** on Lighting > Settings. If they are dark only
-between games, look at **Idle Animation** there ([Lighting Settings](#18-lighting-settings)).
+between games, look at **Idle Animation** there ([Lighting Settings](#19-lighting-settings)).
 
 ### What is the quickest way to set up a control panel?
 
@@ -17174,7 +17365,7 @@ Yes, on Control Panel > Game Controls & Colours. MESH uses your colours over its
 Most other platforms have a default of their own ([Game Controls &
 Colours](#11-game-controls--colours)).
 
-## 31.5 Other programs
+## 32.5 Other programs
 
 ### Can I keep LEDBlinky or DOFLinx beside MESH?
 
@@ -17185,12 +17376,12 @@ Yes, on Windows, and both are on Settings > Hardware Control.
 - **DOFLinx** can light the MAME games it has a file for, and MESH lights the rest.
 
 Please have only one program drive a device at a time ([Working with external hooker
-programs](#27-working-with-external-hooker-programs)).
+programs](#28-working-with-external-hooker-programs)).
 
 ### Can I keep MAMEhooker and my INI files?
 
 Yes, in either of two ways. You choose on Settings > Hardware Control
-([Hardware Controller](#221-hardware-controller)).
+([Hardware Controller](#231-hardware-controller)).
 
 - **MESH runs your INI files itself,** with MAMEhooker packs too.
 - **MESH writes the files** for MAMEhooker, OutputHooker or QMamehook, and that program drives your
@@ -17205,15 +17396,15 @@ external program](#using-an-external-program)).
 
 Yes. MESH shows the game on the marquee through Pixelcade's own software, pixelweb, and a Pulse
 strip is an LED controller. Turn it on in the Setup Wizard, or on Settings > Hardware Control >
-Pixelcade ([Pixelcade](#227-pixelcade)).
+Pixelcade ([Pixelcade](#237-pixelcade)).
 
 ### Can a script or another program control MESH?
 
 Yes. A script can run `MESH.exe` with a command while MESH is open. A program on the same computer
 can send the same commands to `127.0.0.1:8017` over UDP. MESH answers each one with what it did, or
-why it refused ([The control port](#29-the-control-port)).
+why it refused ([The control port](#30-the-control-port)).
 
-## 31.6 Setting up
+## 32.6 Setting up
 
 ### Can I run the Setup Wizard again?
 
@@ -17252,21 +17443,21 @@ The first time a line is needed, Piper has to make it, and a high quality voice 
 medium one ([Voice](#voice)). **Prepare Speech Lines for My Games** makes them
 ahead of time ([Speech Lines](#speech-lines)).
 
-## 31.7 Settings, backups and portable mode
+## 32.7 Settings, backups and portable mode
 
 ### Where does MESH keep my settings?
 
 In its settings folder. Press **Open MESH Settings Folder**, on Settings > MESH > Backup & Restore,
 to open it. It is a MESH folder in your user profile. In portable mode, it is the folder MESH is in,
 or a MESH folder beside it ([Where the data
-lives](#302-where-the-data-lives)).
+lives](#312-where-the-data-lives)).
 
 ### What is portable mode?
 
 It keeps your settings with MESH, for a cabinet's drive or a USB stick. The portable download starts
 this way. For any other, set **MESH Storage Mode** to Portable on Settings > MESH > Application. MESH
 copies your data to a `MESH` folder beside it and restarts ([Storage
-modes](#304-storage-modes)).
+modes](#314-storage-modes)).
 
 ### How do I back up my setup or move it to another PC?
 
@@ -17286,7 +17477,7 @@ copy those over ([Backup & Restore](#backup--restore)).
 ### Will an update overwrite what I have made?
 
 No. What you make goes in MESH's User folder, and an update replaces only the Official one ([Where
-the data lives](#302-where-the-data-lives)).
+the data lives](#312-where-the-data-lives)).
 
 MESH keeps your settings too. If it now recommends a different value for one, it [asks you
 first](#new-recommended-settings).
@@ -17305,14 +17496,14 @@ before it replaces or removes it.
   defaults, so you set them up again. The colours, profiles and effects you have made stay
   ([Settings, frontends and tools](#settings-frontends-and-tools)).
 
-## 31.8 Updates and platforms
+## 32.8 Updates and platforms
 
 ### How does MESH update?
 
 MESH checks as it starts. If there is a newer version, it shows what changed and asks whether to
 install it. If MESH started in the tray or minimised, a notification tells you instead. To check
 again without a restart, press **Fetch Updates** in the footer. MESH installs only what the MESH
-developer has signed ([Staying current](#301-staying-current)).
+developer has signed ([Staying current](#311-staying-current)).
 
 ### Does MESH need an internet connection?
 
@@ -17326,14 +17517,14 @@ Yes on Linux, on a PC or an Arm board such as a Raspberry Pi. macOS has no build
 version brings one.
 
 MESH works with a few things on Windows only, such as TeknoParrot, DOFLinx and LEDBlinky
-([Platforms](#305-platforms)).
+([Platforms](#315-platforms)).
 
-## 31.9 Cost, licence and the Supporter Edition
+## 32.9 Cost, licence and the Supporter Edition
 
 ### What does MESH cost?
 
 Nothing for personal use, and every feature works the same in every edition. A business needs a MESH
-Commercial Licence ([The Supporter Edition](#25-the-supporter-edition)).
+Commercial Licence ([The Supporter Edition](#26-the-supporter-edition)).
 
 ### Who may use MESH?
 
@@ -17349,7 +17540,7 @@ A museum, school, registered charity or non-profit community club may ask for pe
 for non-commercial use, and a supplier may ask for permission as a hardware partner to test and
 support its own products with MESH.
 
-The full licence is in Help > About, under Licence ([About](#241-about)).
+The full licence is in Help > About, under Licence ([About](#251-about)).
 
 ### Why does MESH ask me to accept the licence?
 
@@ -17362,21 +17553,21 @@ licence](#accepting-the-licence)).
 It is MESH with a supporter key, the MESH developer's thanks to those who tip to support MESH. It
 adds a few extras, such as a gold mark, a thank-you by name and the Supporter Special light show.
 You don't need one to use any feature ([How it differs from the Standard
-Edition](#251-how-it-differs-from-the-standard-edition)).
+Edition](#261-how-it-differs-from-the-standard-edition)).
 
 ### How do I get a supporter key and add it?
 
 1. Press **Donate / Tip** in Help > About and tip on the MESH developer's Ko-fi page.
 2. The MESH developer emails you your key. You get one from your first tip.
 3. Press **Add Supporter Key** in Help > About, then **Paste Key** or **Open Key File** ([How to get
-   it](#252-how-to-get-it)).
+   it](#262-how-to-get-it)).
 
 ### Do I need to add my key again after an update?
 
 No. MESH keeps it through every update. You need to add it again only on another PC, as a Settings
-Bundle leaves it out ([How to get it](#252-how-to-get-it)).
+Bundle leaves it out ([How to get it](#262-how-to-get-it)).
 
-## 31.10 Logs, bug reports and questions
+## 32.10 Logs, bug reports and questions
 
 ### Where are the logs?
 
@@ -17400,12 +17591,12 @@ answering](#when-mesh-stops-answering)).
 ### Where can I ask a question?
 
 On MESH's Discord server, where you can also talk about MESH with other users. To open it, press the
-Discord icon in the footer, or **Discord** in Help > About ([About](#241-about)) or on
+Discord icon in the footer, or **Discord** in Help > About ([About](#251-about)) or on
 the tray icon's menu.
 
 ---
 
-# 32. Words MESH uses
+# 33. Words MESH uses
 
 MESH has a few words of its own. Each has a link to the page that says more.
 
@@ -17440,7 +17631,7 @@ Layout](#91-panel-layout)).
 
 A list of the game events a light reacts to, each with a colour, a style and a timing. The most
 important is first, and the first one that is happening shows on the light ([Effect
-Stacks](#17-effect-stacks)).
+Stacks](#18-effect-stacks)).
 
 ### Encoder
 
@@ -17458,7 +17649,7 @@ Control](#hardware-control) says whether each one runs.
 
 Programs you pick your games in, such as LaunchBox, RetroFE or HyperSpin. One you have set up in
 MESH tells it which game is starting and when it ends ([Setting up your
-frontend](#284-setting-up-your-frontend)).
+frontend](#294-setting-up-your-frontend)).
 
 ### Game colours
 
@@ -17481,19 +17672,19 @@ on](#24-what-you-can-rely-on)).
 ### Hardware Control
 
 The page of Settings where you choose what drives your peripherals and your LED controllers. It can
-be MESH, another program or nothing ([Hardware Control](#22-hardware-control)).
+be MESH, another program or nothing ([Hardware Control](#23-hardware-control)).
 
 ### Headless
 
 MESH running with no window, as a service on a cabinet, such as one with Batocera or Recalbox. See
 [Headless service
-mode](#286-headless-service-mode-batocera-and-other-appliance-systems).
+mode](#296-headless-service-mode-batocera-and-other-appliance-systems).
 
 ### Hooker program
 
 A program that reads a game's outputs and drives your devices from a file for each game, such as
 MAMEhooker with its INI files. MESH can run those INI files itself, or write them for a program you
-keep ([Working with external hooker programs](#27-working-with-external-hooker-programs)).
+keep ([Working with external hooker programs](#28-working-with-external-hooker-programs)).
 
 ### Idle
 
@@ -17511,13 +17702,13 @@ Controls](#105-map-inputs-to-controls)).
 ### LED controller
 
 A board or device that drives lights, such as a GP2040-CE, an Ultimarc PacLED64, a WLED strip or a
-Philips Hue bridge ([LED Controllers](#16-led-controllers)).
+Philips Hue bridge ([LED Controllers](#17-led-controllers)).
 
 ### LEDBlinky
 
 A lighting program that many frontends work with. MESH can take its place, pass your frontend's
 events on to it on Windows, and import and export its files ([Frontend events (LEDBlinky
-style)](#283-frontend-events-ledblinky-style)).
+style)](#293-frontend-events-ledblinky-style)).
 
 ### Model
 
@@ -17536,7 +17727,7 @@ parts](#22-the-two-parts)).
 
 The two layers of MESH's data. Official is what MESH ships, and an update replaces it. User is what
 you make. An update leaves it alone, and MESH uses yours first ([Where the data
-lives](#302-where-the-data-lives)).
+lives](#312-where-the-data-lives)).
 
 On a device's profile or a frontend, Official means that it is tested with MESH, and Experimental
 means that it isn't yet. A profile you made is marked Custom.
@@ -17565,29 +17756,29 @@ gamepad that rumbles ([The Peripherals tab](#14-the-peripherals-tab)).
 ### Platform
 
 For a game, it is what the game runs on, such as MAME, TeknoParrot or a console. For MESH itself, it
-is Windows, Linux or macOS ([Platforms](#305-platforms)).
+is Windows, Linux or macOS ([Platforms](#315-platforms)).
 
 ### Portable
 
 MESH with its settings in the folder it is in, or in a `MESH` folder beside it, and not in your user
 profile. It is for a cabinet's drive or a USB stick ([Storage
-modes](#304-storage-modes)).
+modes](#314-storage-modes)).
 
 ### Standby
 
 What a light shows when no event in its effect is happening. It is a colour or an animation at the
 bottom of the [effect stack](#effect-stack). Many effects rest on the game's colour instead ([Effect
-Stacks](#17-effect-stacks)).
+Stacks](#18-effect-stacks)).
 
 ---
 
-# 33. Appendix A: Basic and Advanced quick reference
+# 34. Appendix A: Basic and Advanced quick reference
 
 This is the full list of what each mode shows, page by page. Anything not listed is the same in
 both. [Basic and Advanced mode](#6-basic-and-advanced-mode) explains the two, and how to change
 mode.
 
-## 33.1 Hidden in Basic
+## 34.1 Hidden in Basic
 
 **Whole pages**
 
@@ -17620,7 +17811,7 @@ mode.
 | Settings > Hardware Control, with MESH running your Hooker INI files | **Hooker Content Folder**, **Allow App & File Commands** and **Underscores as Spaces in UDP Text** | Finer points of those files. The choice itself, and the settings for an external program, stay in Basic |
 | Settings > Hardware Control, Pixelcade | **Edit Console Names** | Opens LED Controller Models on Pixelcade's model |
 
-## 33.2 Shown only in Basic
+## 34.2 Shown only in Basic
 
 Advanced leaves these out.
 
@@ -17631,7 +17822,7 @@ Advanced leaves these out.
   switches MESH to Advanced. Each board but a U-HID has one with **Configure Board**, which does the
   same and opens that board's settings.
 
-## 33.3 Shown or folded for another reason
+## 34.3 Shown or folded for another reason
 
 The mode isn't the only thing that decides what you see.
 
@@ -17643,7 +17834,7 @@ The mode isn't the only thing that decides what you see.
   Lighting steps in Basic. The Lighting step's [LEDBlinky](#ledblinky-2) part always
   shows.
 
-## 33.4 The same in both modes
+## 34.4 The same in both modes
 
 These are some you may wonder about.
 
@@ -17661,15 +17852,15 @@ These are some you may wonder about.
 
 ---
 
-# 34. Appendix B: further reading
+# 35. Appendix B: further reading
 
 MESH comes with four more documents. To read one, open Help > Manuals and press **Open Light** or
-**Open Dark** beside it ([Manuals](#243-manuals)).
+**Open Dark** beside it ([Manuals](#253-manuals)).
 
 | Document | Read it when | File |
 |---|---|---|
-| **Basic Mode** | You want what Basic mode hides as a document of its own. It has [Basic and Advanced mode](#6-basic-and-advanced-mode) and [Appendix A](#33-appendix-a-basic-and-advanced-quick-reference) | `BASIC-MODE.pdf` |
-| **Command Line** | You run MESH from a script, a [frontend](#frontends) or a terminal. It has [The command line](#28-the-command-line) | `COMMAND-LINE.pdf` |
+| **Basic Mode** | You want what Basic mode hides as a document of its own. It has [Basic and Advanced mode](#6-basic-and-advanced-mode) and [Appendix A](#34-appendix-a-basic-and-advanced-quick-reference) | `BASIC-MODE.pdf` |
+| **Command Line** | You run MESH from a script, a [frontend](#frontends) or a terminal. It has [The command line](#29-the-command-line) | `COMMAND-LINE.pdf` |
 | **[Hooker Program Compatibility Matrix](HOOKER-COMPATIBILITY-MATRIX.md)** | You write INI files for a [hooker program](#hooker-program), and want to know which programs run each command | `HOOKER-COMPATIBILITY-MATRIX.pdf` |
 | **Roadmap** | You want to know what is planned for MESH next, and in which order | `ROADMAP.pdf` |
 

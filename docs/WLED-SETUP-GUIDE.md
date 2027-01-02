@@ -85,7 +85,7 @@ security fixes, and keeping up with them is highly recommended. See
 | One strip with parts that light separately, such as each side of your cabinet | [One strip in several parts](#one-strip-in-several-parts) |
 | Several strips, each with a data wire of its own | [A strip on each output](#a-strip-on-each-output) |
 | Several strips, and at least one is in several parts | [A mix of both](#a-mix-of-both) |
-| Arcade buttons with addressable LEDs inside | [Lighting your buttons with WLED](#lighting-your-buttons-with-wled) |
+| Arcade buttons with addressable (ARGB) LEDs inside | [Lighting your buttons with WLED](#lighting-your-buttons-with-wled) |
 | Several boards, an RGBW strip, a grid of LEDs or a USB cable in place of Wi-Fi | One of the setups above, then [Other setups](#other-setups) |
 
 ### Words this guide uses
@@ -94,6 +94,7 @@ security fixes, and keeping up with them is highly recommended. See
 |---|---|
 | **Firmware** | The program that runs on the board. Putting it on the board is called flashing |
 | **LED controller** | MESH's name for a board that drives LEDs. Each one has its own box on Lighting > LED Controllers |
+| **Addressable** | Each LED can show its own colour. Shops often call these ARGB LEDs |
 | **Output** | One data pin on the board, with a strip wired to it |
 | **GPIO** | The number of a pin on the board |
 | **Segment** | A part of a strip that WLED treats as one light, such as the left side of your cabinet. A strip starts as one segment |
@@ -118,6 +119,9 @@ security fixes, and keeping up with them is highly recommended. See
 Please pick an original **ESP32** if you are buying one. WLED supports it the most widely, it has the
 most outputs, and it is the only one with a WLED build for a network cable. The table starts with the
 best choice, and **Recommended** marks the boards worth buying new.
+
+**MESH's guides aren't endorsements.** Please research any product they mention before you buy it, and
+don't assume that it will work with your setup.
 
 | Rank | Board | Recommended | Outputs | Segments | Network cable | Pick it if |
 |:---:|---|:---:|---|---|:---:|---|
@@ -501,7 +505,8 @@ inside. Their data wires join in a chain, from one button to the next, and WLED 
 as one strip.
 
 **Most lit arcade buttons aren't like this.** A button with a plain LED, or an RGB LED with a wire for
-each colour, needs an LED controller made for buttons, such as a PacLED64.
+each colour, needs an LED controller made for buttons, such as a PacLED64. See
+Choosing an LED Controller.
 
 ### Add each button to MESH
 
